@@ -35,7 +35,6 @@ namespace Content.Shared.Localizations
             _loc.AddFunction(culture, "UNITS", FormatUnits);
             _loc.AddFunction(culture, "TOSTRING", args => FormatToString(culture, args));
             _loc.AddFunction(culture, "LOC", FormatLoc);
-            _loc.AddFunction(culture, Content.Shared._WG.AdultContent.WGAdultText.Function, args => Content.Shared._WG.AdultContent.WGAdultText.Pick(_loc, args, false)); // WOLFGATE(AdultContent): plain until the client's gate switches it
             _loc.AddFunction(culture, "NATURALFIXED", FormatNaturalFixed);
             _loc.AddFunction(culture, "NATURALPERCENT", FormatNaturalPercent);
             _loc.AddFunction(culture, "PLAYTIME", FormatPlaytime);
@@ -47,16 +46,10 @@ namespace Content.Shared.Localizations
              * localization you should NOT modify these, instead add new functions specific to your language/culture.
              * This ensures the english translations continue to work as expected when fallbacks are needed.
              */
-            var cultureEn = new CultureInfo("en-US");
+            var cultureEn = new CultureInfo("uk-UA");
 
             _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
             _loc.AddFunction(cultureEn, "MANY", FormatMany);
-
-            if (culture.Name != cultureEn.Name)
-            {
-                _loc.AddFunction(culture, "MAKEPLURAL", FormatMakePlural);
-                _loc.AddFunction(culture, "MANY", FormatMany);
-            }
         }
 
         private ILocValue FormatMany(LocArgs args)
