@@ -1,4 +1,4 @@
 # WOLFGATE(Species): ported from HardLight
-species-name-felionoid = Felionoid
-species-name-avali = Avali
-species-name-shadekin = Shadekin
+species-name-felionoid = Феліоноїд
+species-name-avali = Авалі
+species-name-shadekin = Шейдкін

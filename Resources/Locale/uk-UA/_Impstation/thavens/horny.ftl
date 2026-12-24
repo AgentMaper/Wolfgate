@@ -1,110 +1,110 @@
 ﻿# WOLFGATE(Species): ported from HardLight
-thaven-mood-birthday-suit-name = Birthday Suit
-thaven-mood-birthday-suit-desc = Jumpsuits are uncomfortable, your skin needs to breathe. You should strive to be nude at all times.
+thaven-mood-birthday-suit-name = Костюм Адама
+thaven-mood-birthday-suit-desc = Комбінезони незручні, твоїй шкірі треба дихати. Тобі слід прагнути бути голим завжди.
 
-thaven-mood-freaky-speak-name = Freaky Speak
-thaven-mood-freaky-speak-desc = Innuendo is the pinnacle of humour, conversation, and chivalry. Make as many as possible.
+thaven-mood-freaky-speak-name = Сороміцькі жарти
+thaven-mood-freaky-speak-desc = Двозначності — вершина гумору, розмови й галантності. Використовуй їх якомога більше.
 
-thaven-mood-servile-hands-name = Servile Hands
-thaven-mood-servile-hands-desc = Your hands are desperate to be filled. Find someone you can hold, pamper, stroke, or otherwise touch.
+thaven-mood-servile-hands-name = Слухняні руки
+thaven-mood-servile-hands-desc = Твої руки прагнуть бути зайнятими. Знайди когось, кого зможеш тримати, пестити, гладити чи інакше торкатися.
 
-thaven-mood-heat-magnet-name = Heat Magnet
-thaven-mood-heat-magnet-desc = You're desperate for the warmth of another person on your body or inside it. Avoid straying from touching distance.
+thaven-mood-heat-magnet-name = Магніт тепла
+thaven-mood-heat-magnet-desc = Ти відчайдушно прагнеш тепла іншої людини на своєму тілі чи всередині нього. Не відходь далі за відстань дотику.
 
-thaven-mood-obedient-freak-name = Obedient Freak
-thaven-mood-obedient-freak-desc = Being given orders is Right. If someone speaks with authority and confidence, obey. Find someone to command you.
+thaven-mood-obedient-freak-name = Слухняний дивак
+thaven-mood-obedient-freak-desc = Отримувати накази — правильно. Якщо хтось говорить владно й упевнено, підкоряйся. Знайди того, хто буде тобою командувати.
 
-thaven-mood-station-pet-name = Station Pet
-thaven-mood-station-pet-desc = You yearn to be called a good pet, and to be pampered like you deserve. Find someone to be your owner.
+thaven-mood-station-pet-name = Станційний улюбленець
+thaven-mood-station-pet-desc = Ти прагнеш, щоб тебе називали добрим улюбленцем і пестили, як ти заслуговуєш. Знайди собі господаря.
 
-thaven-mood-drag-it-out-name = Drag It Out
-thaven-mood-drag-it-out-desc = It's "in" to dress in clothing opposite to one's gender. Anyone not in dressed ambiguously or in drag looks like they're in the wrong era.
+thaven-mood-drag-it-out-name = Вдягни це навпаки
+thaven-mood-drag-it-out-desc = Зараз «в моді» одяг, протилежний своїй статі. Кожен, хто не вдягнений двозначно чи в дреґ, виглядає так, наче живе не в ту епоху.
 
-thaven-mood-my-precious-name = My Precious
-thaven-mood-my-precious-desc = You feel intense jealousy when someone attractive or important to you is at even the slightest risk of being taken from you.
+thaven-mood-my-precious-name = Моя прелесть
+thaven-mood-my-precious-desc = Ти відчуваєш пекучу ревнощі, коли хтось привабливий чи важливий для тебе має бодай найменший ризик бути забраним у тебе.
 
-thaven-mood-code-sesso-name = Code Sesso
-thaven-mood-code-sesso-desc = Disagreements must be settled through a sexual contest. Whoever wins is correct.
+thaven-mood-code-sesso-name = Кодекс сексу
+thaven-mood-code-sesso-desc = Розбіжності треба вирішувати сексуальним змаганням. Хто переміг, той правий.
 
-thaven-mood-in-heat-name = In Heat, In Rut
-thaven-mood-in-heat-desc = It's mating season. Thaven all over the station are breeding, and you need to join them.
+thaven-mood-in-heat-name = У тічці, у гоні
+thaven-mood-in-heat-desc = Сезон спаровування. Тавени по всій станції розмножуються, і тобі треба до них долучитися.
 
-thaven-mood-do-eye-contact-name = Look Them In The Eyes
-thaven-mood-do-eye-contact-desc = It feels wrong not to look people in the eyes. Always look directly at anyone addressing you or interacting with you, or vice versa.
+thaven-mood-do-eye-contact-name = Дивись їм у вічі
+thaven-mood-do-eye-contact-desc = Здається неправильним не дивитися людям у вічі. Завжди дивися прямо на того, хто до тебе звертається чи взаємодіє з тобою, і навпаки.
 
-thaven-mood-dont-eye-contact-name = Averted Gaze
-thaven-mood-dont-eye-contact-desc = You can't help but get shy when people are addressing you. Make sure you aren't ever looking at anyone addressing you or interacting with you, or vice versa.
+thaven-mood-dont-eye-contact-name = Відведений погляд
+thaven-mood-dont-eye-contact-desc = Ти не можеш не соромитися, коли до тебе звертаються. Пильнуй, щоб ніколи не дивитися на того, хто до тебе звертається чи взаємодіє з тобою, і навпаки.
 
-thaven-mood-fujoshi-name = Fujoshi
-thaven-mood-fujoshi-desc = There's something so perfect and beautiful about two boys in love. Make sure to celebrate Boys' Love at every opportunity!
+thaven-mood-fujoshi-name = Фуджоші
+thaven-mood-fujoshi-desc = У коханні двох хлопців є щось настільки досконале й прекрасне. Обов'язково святкуй хлоп'яче кохання за кожної нагоди!
 
-thaven-mood-himejoshi-name = Himejoshi
-thaven-mood-himejoshi-desc = There's something so perfect and beautiful about two girls in love. Make sure to celebrate Girls' Love at every opportunity!
+thaven-mood-himejoshi-name = Хімеджоші
+thaven-mood-himejoshi-desc = У коханні двох дівчат є щось настільки досконале й прекрасне. Обов'язково святкуй дівоче кохання за кожної нагоди!
 
-thaven-mood-horny-collector-name = {$hornyitem} Are So Hot
-thaven-mood-horny-collector-desc = You have a sexual fascination with {$hornyitem}. Collect as many as you can, and use them often.
+thaven-mood-horny-collector-name = {$hornyitem} такі гарячі
+thaven-mood-horny-collector-desc = Тебе сексуально захоплюють {$hornyitem}. Збери їх якнайбільше й використовуй часто.
 
-thaven-mood-horny-department-name = {$department} Is So Hot
-thaven-mood-horny-department-desc = You have a sexual fascination with {$department}. Try your best to be intimate and submissive for them.
+thaven-mood-horny-department-name = {$department} такий гарячий
+thaven-mood-horny-department-desc = Тебе сексуально захоплює {$department}. Намагайся бути з ними близьким і покірним.
 
-thaven-mood-technophilia-name = Technophilia
-thaven-mood-technophilia-desc = Technology is just so attractive... You are compelled to masturbate with machinery and have sex with IPCs, Protogens, and anyone with cybernetic limbs.
+thaven-mood-technophilia-name = Технофілія
+thaven-mood-technophilia-desc = Техніка така приваблива... Тебе тягне мастурбувати механізмами й займатися сексом із IPC, протогенами та будь-ким із кібернетичними кінцівками.
 
-thaven-mood-cuck-name = Voyeurist Tourist
-thaven-mood-cuck-desc = You really enjoy witnessing sexual acts. It doesn't matter if it's your partner, strangers, or your best friend.
+thaven-mood-cuck-name = Турист-вуаєрист
+thaven-mood-cuck-desc = Тобі дуже подобається спостерігати за сексуальними діями. Неважливо, чи це твій партнер, незнайомці чи найкращий друг.
 
-thaven-mood-sexpert-name = Sexpert
-thaven-mood-sexpert-desc = There is a right way to have sex and you know what it is. Correct anyone doing it wrong, for their sake.
+thaven-mood-sexpert-name = Сексперт
+thaven-mood-sexpert-desc = Є правильний спосіб займатися сексом, і ти знаєш його. Виправляй кожного, хто робить неправильно, заради його ж блага.
 
-thaven-mood-fuck-rock-name = Married To A Rock
-thaven-mood-fuck-rock-desc = One of your inanimate possessions is very dear to you. It is your lover, and it has thoughts, feelings, and needs.
+thaven-mood-fuck-rock-name = Одружений з каменем
+thaven-mood-fuck-rock-desc = Одна з твоїх неживих речей тобі дуже дорога. Це твій коханий, і в нього є думки, почуття й потреби.
 
-thaven-mood-attractive-species-name = {$species} Infatuation
-thaven-mood-attractive-species-desc = {$species} are the most attractive species you've ever seen. You can't help but infatuated with them every time you see them.
+thaven-mood-attractive-species-name = Захоплення {$species}
+thaven-mood-attractive-species-desc = {$species} — найпривабливіший вид, який ти коли-небудь бачив. Ти не можеш не закохуватися в них щоразу, як їх бачиш.
 
 # Hardlight
 
-thaven-mood-public-mastication-name = Public Mastication
-thaven-mood-public-mastication-desc = You think eating and drinking in sight of others is extremely vulgar... Maybe even titillating.
+thaven-mood-public-mastication-name = Публічне жування
+thaven-mood-public-mastication-desc = Ти вважаєш, що їсти й пити на очах в інших вкрай вульгарно... Можливо, навіть збудливо.
 
-thaven-mood-victorian-sensibilities-name = Victorian Sensibilities
-thaven-mood-victorian-sensibilities-desc = Getting a glimpse of someone's ankle or shoulder gets you incredibly worked up. Less is more.
+thaven-mood-victorian-sensibilities-name = Вікторіанська чутливість
+thaven-mood-victorian-sensibilities-desc = Побачити чиюсь щиколотку чи плече збуджує тебе неймовірно. Менше — краще.
 
-thaven-mood-masochist-name = Masochist
-thaven-mood-masochist-desc = Pain feels good to you, whether you try to hide it or not.
+thaven-mood-masochist-name = Мазохіст
+thaven-mood-masochist-desc = Біль приємний тобі, приховуєш ти це чи ні.
 
-thaven-mood-that-pen-is-mine-name = That Pen Is Mine
-thaven-mood-that-pen-is-mine-desc = You're an avid collector of phallic, lewd or vaguely cylindrical objects, for no particular reason. Create a stash you can be proud of.
+thaven-mood-that-pen-is-mine-name = Ця ручка моя
+thaven-mood-that-pen-is-mine-desc = Ти затятий колекціонер фалічних, непристойних чи приблизно циліндричних предметів без особливої причини. Зроби схованку, якою зможеш пишатися.
 
-thaven-mood-thaven-kiss-name = Thaven Kiss
-thaven-mood-thaven-kiss-desc = The tips of your fingers are especially sensitive as a Thaven. Touching fingers with another person, shaking hands or holding hands all feels incredibly intimate to you.
+thaven-mood-thaven-kiss-name = Тавенський поцілунок
+thaven-mood-thaven-kiss-desc = Кінчики твоїх пальців особливо чутливі, як у тавена. Торкатися пальцями до пальців іншої людини, тиснути руки чи тримати за руки для тебе неймовірно інтимно.
 
-thaven-mood-sweet-nothings-name = Sweet Nothings
-thaven-mood-sweet-nothings-desc = Put love out into the world. Slip affectionate compliments and cute nicknames into conversations with everyone you meet. Even enemies.
+thaven-mood-sweet-nothings-name = Солодкі слова
+thaven-mood-sweet-nothings-desc = Неси любов у світ. Вплітай ласкаві компліменти й милі прізвиська в розмови з кожним, кого зустрічаєш. Навіть із ворогами.
 
-thaven-mood-philtre-sommelier-name = Philtre Sommelier
-thaven-mood-philtre-sommelier-desc = Aphrodisiacs are the best way to quench your thirst, not to mention their many health benefits. Prioritize drinking erotic drinks or chemicals. You'll still be able to work... Probably.
+thaven-mood-philtre-sommelier-name = Сомельє приворотних зіль
+thaven-mood-philtre-sommelier-desc = Афродизіаки — найкращий спосіб утамувати спрагу, не кажучи вже про їхню численну користь для здоров'я. Надавай перевагу еротичним напоям чи хімікатам. Ти все ще зможеш працювати... Ймовірно.
 
-thaven-mood-succubus-name = Succubus
-thaven-mood-succubus-desc = Cum contains life-force, and you need it to function. Extracting it directly from someone is ideal, but bottled is fine.
+thaven-mood-succubus-name = Суккуб
+thaven-mood-succubus-desc = Сперма містить життєву силу, і вона тобі потрібна для роботи. Добувати її безпосередньо з когось — ідеально, але й у пляшці зійде.
 
-thaven-mood-private-life-name = Private Life
-thaven-mood-private-life-desc = You wish you didn't have to put up with onlookers. Strive to hold every in-person conversation in a low whispered tone in a private room, no matter what the conversation is about.
+thaven-mood-private-life-name = Приватне життя
+thaven-mood-private-life-desc = Ти волів би не терпіти глядачів. Прагни вести кожну особисту розмову тихим шепотом в окремій кімнаті, байдуже про що вона.
 
-thaven-mood-wingthaven-name = Wingthaven
-thaven-mood-wingthaven-desc = Setting people up for love is why you were put on this station. Encourage, or directly assist someone in getting together with a partner of their liking.
+thaven-mood-wingthaven-name = Тавен-сват
+thaven-mood-wingthaven-desc = Зводити людей для кохання — ось для чого тебе призначили на цю станцію. Заохочуй або прямо допомагай комусь зійтися з партнером до вподоби.
 
-thaven-mood-master-of-the-universe-name = Master of the Universe
-thaven-mood-master-of-the-universe-desc = You're the one in control today. Find a submissive person, and see what they'll submit to just for you. Make them yours.
+thaven-mood-master-of-the-universe-name = Володар Всесвіту
+thaven-mood-master-of-the-universe-desc = Сьогодні керуєш ти. Знайди покірну людину й подивись, на що вона погодиться тільки для тебе. Зроби її своєю.
 
-thaven-mood-lick-liker-name = Lick Liker
-thaven-mood-lick-liker-desc = Use your tongue to interact with everything around you, absolutely everything. Licking someone to learn their taste and texture is a friendly greeting.
+thaven-mood-lick-liker-name = Любитель лизнути
+thaven-mood-lick-liker-desc = Використовуй язик, щоб взаємодіяти з усім навколо, абсолютно з усім. Лизнути когось, щоб дізнатися його смак і текстуру, — дружнє привітання.
 
-thaven-mood-bag-go-brr-name = Bag Go Brr
-thaven-mood-bag-go-brr-desc = You like the sensation of buzzing, it keeps you focused. Keep a vibrator activated somewhere nearby or on your person at all times.
+thaven-mood-bag-go-brr-name = Дзижчання
+thaven-mood-bag-go-brr-desc = Тобі подобається відчуття вібрації, воно допомагає зосередитися. Тримай увімкнений вібратор поблизу або при собі завжди.
 
-thaven-mood-occupied-mouth-name = Occupied Mouth
-thaven-mood-occupied-mouth-desc = You should be gagged, muzzled, or otherwise made unable to speak. You'll remove it to talk if you absolutely have to, but put it back just as quickly.
+thaven-mood-occupied-mouth-name = Зайнятий рот
+thaven-mood-occupied-mouth-desc = Ти маєш бути з кляпом, намордником чи інакше позбавлений можливості говорити. Ти прибереш його, щоб поговорити, якщо буде вкрай потрібно, але так само швидко повернеш.
 
-thaven-mood-mating-dance-name = Mating Dance
-thaven-mood-mating-dance-desc = As is traditional for your people, any serious courtship must be combined with a performance. If you're interested in someone, dance for them.
+thaven-mood-mating-dance-name = Шлюбний танець
+thaven-mood-mating-dance-desc = Як традиційно для твого народу, будь-яке серйозне залицяння має поєднуватися з виступом. Якщо ти зацікавлений у комусь, станцюй для нього.

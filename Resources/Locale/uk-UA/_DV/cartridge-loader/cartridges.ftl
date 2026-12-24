@@ -1,13 +1,13 @@
 mail-metrics-program-name = MailMetrics
-mail-metrics-header = Income from Mail Deliveries
-mail-metrics-opened = Earnings (Opened)
-mail-metrics-expired = Losses (Expired)
-mail-metrics-damaged = Losses (Damaged)
-mail-metrics-tampered = Losses (Tampered)
-mail-metrics-unopened = Unopened
-mail-metrics-count-header = Packages
+mail-metrics-header = Дохід від доставки пошти
+mail-metrics-opened = Прибуток (відкриті)
+mail-metrics-expired = Втрати (прострочені)
+mail-metrics-damaged = Втрати (пошкоджені)
+mail-metrics-tampered = Втрати (зіпсовані)
+mail-metrics-unopened = Невідкриті
+mail-metrics-count-header = Пакунки
 # WOLFGATE(Currency): the currency is thalers
-mail-metrics-money-header = Thalers
-mail-metrics-total = Total
-mail-metrics-progress = {$opened} out of {$total} packages opened!
-mail-metrics-progress-percent = Success rate: {$successRate}%
+mail-metrics-money-header = Талери
+mail-metrics-total = Разом
+mail-metrics-progress = Відкрито {$opened} з {$total} пакунків!
+mail-metrics-progress-percent = Успішність: {$successRate}%

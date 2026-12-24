@@ -1,18 +1,18 @@
 research-discipline-ussp = USSP
 
 # T1 USSP
-research-technology-ussp-ships-basic = USSP Tier I Ships
-research-technology-ussp-suits-basic = USSP Basic Equipment
-research-technology-ussp-explosives-medium = USSP Weaponized Explosives
+research-technology-ussp-ships-basic = Кораблі USSP, рівень I
+research-technology-ussp-suits-basic = Базове обладнання USSP
+research-technology-ussp-explosives-medium = Збройна вибухівка USSP
 
 # T2 USSP
-research-technology-ussp-guns-medium = USSP Standard Armaments
-research-technology-ussp-guns-ak410 = USSP Specialized Armaments
-research-technology-ussp-ships-medium = USSP Tier II Ships
-research-technology-ussp-suits-medium = USSP Standard Equipment
+research-technology-ussp-guns-medium = Стандартне озброєння USSP
+research-technology-ussp-guns-ak410 = Спеціалізоване озброєння USSP
+research-technology-ussp-ships-medium = Кораблі USSP, рівень II
+research-technology-ussp-suits-medium = Стандартне обладнання USSP
 
 # T3 USSP
-research-technology-ussp-guns-advanced = USSP Advanced Armaments
-research-technology-ussp-ships-advanced = USSP Tier III Ships
-research-technology-ussp-ships-ledokol = USSP Ledokol
-research-technology-ussp-suits-advanced = USSP Advanced Equipment
+research-technology-ussp-guns-advanced = Просунуте озброєння USSP
+research-technology-ussp-ships-advanced = Кораблі USSP, рівень III
+research-technology-ussp-ships-ledokol = USSP «Льодокіл»
+research-technology-ussp-suits-advanced = Просунуте обладнання USSP

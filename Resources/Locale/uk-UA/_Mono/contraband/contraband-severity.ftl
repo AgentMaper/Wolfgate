@@ -1,11 +1,11 @@
-contraband-examine-text-Class2-Restricted = [color=#fc5e03]This item is restricted to a certain group or multiple groups, and its possession is illegal outside of them.[/color]
-contraband-examine-text-Class3-Chemical = [color=#ff0040]This is an illegal C3-level chemical. It's possession is completely illegal.[/color]
+contraband-examine-text-Class2-Restricted = [color=#fc5e03]Цей предмет обмежений для певної групи чи кількох груп, і володіння ним поза ними незаконне.[/color]
+contraband-examine-text-Class3-Chemical = [color=#ff0040]Це незаконна хімічна речовина рівня C3. Володіння нею цілком незаконне.[/color]
 
-contraband-examine-text-faction-gear-0 = [color=#bbaa22]This item belongs to a major faction, but isn't of any considerable technological interest.
-contraband-examine-text-faction-gear-1 = [color=#ff8833]This item belongs to a major faction and is of some technological interest.
-contraband-examine-text-faction-gear-2 = [color=#ff4422]This item belongs to a major faction and is of considerable technological interest.
-contraband-examine-text-faction-gear-3 = [color=#ff55ff]This item belongs to a major faction and is of great technological interest.
+contraband-examine-text-faction-gear-0 = [color=#bbaa22]Цей предмет належить великій фракції, але не становить значного технологічного інтересу.
+contraband-examine-text-faction-gear-1 = [color=#ff8833]Цей предмет належить великій фракції й становить певний технологічний інтерес.
+contraband-examine-text-faction-gear-2 = [color=#ff4422]Цей предмет належить великій фракції й становить значний технологічний інтерес.
+contraband-examine-text-faction-gear-3 = [color=#ff55ff]Цей предмет належить великій фракції й становить великий технологічний інтерес.
 
-contraband-examine-text-monolith-loot-1 = [color=#b83afc]This item is related to a Monolithic anomaly and is of some technological interest.
-contraband-examine-text-monolith-loot-2 = [color=#b83afc]This item is related to a Monolithic anomaly and is of considerable technological interest.
-contraband-examine-text-monolith-loot-3 = [color=#b83afc]This item is related to a Monolithic anomaly and is of great technological interest.
+contraband-examine-text-monolith-loot-1 = [color=#b83afc]Цей предмет пов'язаний з аномалією Моноліту й становить певний технологічний інтерес.
+contraband-examine-text-monolith-loot-2 = [color=#b83afc]Цей предмет пов'язаний з аномалією Моноліту й становить значний технологічний інтерес.
+contraband-examine-text-monolith-loot-3 = [color=#b83afc]Цей предмет пов'язаний з аномалією Моноліту й становить великий технологічний інтерес.

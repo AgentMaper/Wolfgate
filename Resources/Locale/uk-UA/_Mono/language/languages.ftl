@@ -1,25 +1,24 @@
-language-Gary-name = Gary
-chat-language-Gary-name = Gary
-language-Gary-description =  Some horrible "language" from the depths of hell. Gary!
+language-Gary-name = Гарі
+chat-language-Gary-name = Гарі
+language-Gary-description = Якась жахлива «мова» з глибин пекла. Гарі!
 
 language-NovaCygni-name = Nova Cygni
 chat-language-NovaCygni-name = Nova Cygni
-language-NovaCygni-description =  The state language of the USSP.
+language-NovaCygni-description = Державна мова USSP.
 
-language-UndergroundCodespeak-name = Underground Codespeak
-chat-language-UndergroundCodespeak-name = Underground Codespeak
+language-UndergroundCodespeak-name = Підпільний кодекс
+chat-language-UndergroundCodespeak-name = Підпільний кодекс
 # WOLFGATE(LoreBook): the UN name; was "Trans-Solarian Federation"
-language-UndergroundCodespeak-description =
-    Living a criminal life under the United Nations Trans-Solar Federation in the Perseus Arm was a dangerous gambit.
-    To avoid being caught saying something incriminating in the TSF's surveillance state and almost certainly executed by firing squad, crime families resorted to euphemisms.
-    A long cat-and-mouse game between TSF authorities and the crime families has led to these euphemisms becoming multi-faceted, arguably nonsensical and far too detached from their origins to infer their meanings, while still designed to sound natural to a surveillance centre barely paying attention.
-    Due to its extremely overcomplicated nature, most modern criminals opt to use translator implants rather than attempt to memorise the entire system manually.
-    To the uninitiated, it sounds just like Andromeda Standard, but with nonsensical grammar and phrasing. To those with implants, it is indifferentiable.
+language-UndergroundCodespeak-description = Жити злочинним життям під владою Об'єднаних Націй Транссонячної Федерації в рукаві Персея було небезпечною грою.
+    Щоб не потрапити на слові, що викриває, під наглядом держави TSF і майже напевно не бути розстріляним, кримінальні родини вдавалися до евфемізмів.
+    Довга гра в кота-і-мишку між владою TSF і кримінальними родинами призвела до того, що ці евфемізми стали багатогранними, можливо безглуздими й надто відірваними від витоків, щоб виводити їхнє значення, водночас розробленими, щоб звучати природно для центру нагляду, що ледве звертає увагу.
+    Через надзвичайну ускладненість більшість сучасних злочинців обирають імпланти-перекладачі замість спроб вивчити всю систему вручну.
+    Для непосвячених це звучить як стандартна андромедська, але з безглуздою граматикою й фразуванням. Для тих, хто має імпланти, вона нерозрізненна.
 
-language-Felyaic-name = Felyaic
-chat-language-Felyaic-name = Felyaic
-language-Felyaic-description = Long-forgotten, and previously thought lost.
+language-Felyaic-name = Феляйська
+chat-language-Felyaic-name = Феляйська
+language-Felyaic-description = Давно забута й раніше вважалася втраченою.
 
-language-Classical-name = Classical
-chat-language-Classical-name = Classical
-language-Classical-description = Wait a minute, this is just Old Terran Greek!
+language-Classical-name = Класична
+chat-language-Classical-name = Класична
+language-Classical-description = Хвилинку, це ж просто давньоземна грецька!

@@ -1,123 +1,123 @@
-uplink-security-anti-poison-pen-name = Poison auto-injector
-uplink-security-anti-poison-pen-desc = A rapid dose of anti-poison. Contains ultravasculine and epinephrine.
+uplink-security-anti-poison-pen-name = Автоін'єктор від отрути
+uplink-security-anti-poison-pen-desc = Швидка доза протиотрути. Містить ультраваскулін та епінефрин.
 
-uplink-security-puncturase-pen-name = Puncturase auto-injector
-uplink-security-puncturase-pen-desc = A rapid dose of puncturase and tranexamic acid, intended for combat applications.
+uplink-security-puncturase-pen-name = Автоін'єктор пунктурази
+uplink-security-puncturase-pen-desc = Швидка доза пунктурази й транексамової кислоти для бойового застосування.
 
-uplink-security-pyrazine-pen-name = Pyrzine auto-injector
-uplink-security-pyrazine-pen-desc = A rapid dose of pyrazine and dermaline, intended for combat applications.
+uplink-security-pyrazine-pen-name = Автоін'єктор піразину
+uplink-security-pyrazine-pen-desc = Швидка доза піразину й дермаліну для бойового застосування.
 
-uplink-security-rad-pen-name = Rad auto-injector
-uplink-security-rad-pen-desc = A rapid dose of anti-radiation. Contains arithrazine and bicaridine.
+uplink-security-rad-pen-name = Автоін'єктор від радіації
+uplink-security-rad-pen-desc = Швидка доза протирадіаційного засобу. Містить аритразин та бікариди.
 
-uplink-security-combat-pen-name = Combat Medipen
-uplink-security-combat-pen-desc = A general use shot of omnizine, packaged in a autoinjector.
+uplink-security-combat-pen-name = Бойовий медипен
+uplink-security-combat-pen-desc = Загального призначення порція омнізину в автоін'єкторі.
 
-uplink-security-syringe-case-name = Medipen Case
-uplink-security-syringe-case-desc = A pocket case filled with medipens for most combat scenarios.
+uplink-security-syringe-case-name = Футляр для медипенів
+uplink-security-syringe-case-desc = Кишеньковий футляр із медипенами для більшості бойових ситуацій.
 
-uplink-security-compact-defibrillator-name = Compact Defibrillator
-uplink-security-compact-defibrillator-desc = A portable defibrillator made for field revivals.
-
-# WOLFGATE(Currency): the currency is thalers
-uplink-security-cash7500-name = 7,500 Thalers
-uplink-security-cash7500-desc = Cold, hard cash.
+uplink-security-compact-defibrillator-name = Компактний дефібрилятор
+uplink-security-compact-defibrillator-desc = Портативний дефібрилятор для реанімації в польових умовах.
 
 # WOLFGATE(Currency): the currency is thalers
-uplink-security-cash10000-name = 10,000 Thalers
-uplink-security-cash10000-desc = Cold, hard cash.
+uplink-security-cash7500-name = 7 500 талерів
+uplink-security-cash7500-desc = Холодна тверда готівка.
 
-uplink-security-thrusterkit-name = Thruster Upgrade Kit
-uplink-security-thrusterkit-desc = Contains 32 super capaciters. Perfect for upgrading eight thrusters.
+# WOLFGATE(Currency): the currency is thalers
+uplink-security-cash10000-name = 10 000 талерів
+uplink-security-cash10000-desc = Холодна тверда готівка.
 
-uplink-security-cyborg-module-name = Security Cyborg Module
-uplink-security-cyborg-module-desc = A machete, an energy gun, and a stun baton, made specifically for borgs. Wait, doesnt the Phaethon Dynasty have the same thing?
+uplink-security-thrusterkit-name = Набір для покращення двигунів
+uplink-security-thrusterkit-desc = Містить 32 суперконденсатори. Ідеально для покращення восьми двигунів.
 
-uplink-security-eg4-name = EG-4 Energy Revolver
-uplink-security-eg4-desc = A self-recharging energy weapon, capable of shooting both disabling and lethal bolts. Like a mini-energy gun.
+uplink-security-cyborg-module-name = Модуль кіборга-охоронця
+uplink-security-cyborg-module-desc = Мачете, енергетична рушниця й шокова палиця, зроблені спеціально для кіборгів. Стоп, а в династії Фаетон хіба не те саме?
 
-uplink-security-annie-name = Annie
-uplink-security-annie-desc = A 7.62x39mm subsonic weapon, made to shoulder the weight of impossible operations.
+uplink-security-eg4-name = Енергетичний револьвер EG-4
+uplink-security-eg4-desc = Самозарядний енергетичний засіб, здатний стріляти як оглушливими, так і смертельними зарядами. Як міні-енергорушниця.
+
+uplink-security-annie-name = Енні
+uplink-security-annie-desc = Дозвукова зброя 7,62x39 мм, створена витримувати тягар неможливих операцій.
 
 uplink-security-mr8c-name = QBU-243 Xian BR
-uplink-security-mr8c-desc = A semi-auto rifle firing 8x65mm SKR rounds, specially made for MARSOC usage. You're one lucky marine.
+uplink-security-mr8c-desc = Напівавтоматична гвинтівка під набій 8x65 мм SKR, зроблена спеціально для MARSOC. Тобі пощастило, морпіх.
 
 uplink-security-mr8b-name = QJY-244 LWMMG
-uplink-security-mr8b-desc = An expensive (relatively) light-weight GPMG branched off from the QBU-243. Compatible with both 8x65mm magazines and boxes.
+uplink-security-mr8b-desc = Дорогий (відносно) легкий єдиний кулемет, створений на базі QBU-243. Сумісний із магазинами й коробами 8x65 мм.
 
-uplink-security-8x65mm-magazine-name = 8x65mm SKR Magazine
-uplink-security-8x65mm-magazine-desc = Compatible with the QBU-243 and QJY-244. Contains 25 rounds.
+uplink-security-8x65mm-magazine-name = Магазин 8x65 мм SKR
+uplink-security-8x65mm-magazine-desc = Сумісний із QBU-243 та QJY-244. Містить 25 набоїв.
 
-uplink-security-8x65mm-boxmag-name = 8x65mm SKR Box Magazine
-uplink-security-8x65mm-boxmag-desc = Compatible with the QJY-244 only. Contains 75 rounds.
+uplink-security-8x65mm-boxmag-name = Коробчастий магазин 8x65 мм SKR
+uplink-security-8x65mm-boxmag-desc = Сумісний лише з QJY-244. Містить 75 набоїв.
 
-uplink-security-8x65mm-box-name = 8x65mm SKR Box
-uplink-security-8x65mm-box-desc = Used to refill magazines/boxes for the MQBU-243 and QJY-244. Contains 100 rounds.
+uplink-security-8x65mm-box-name = Коробка 8x65 мм SKR
+uplink-security-8x65mm-box-desc = Використовується для поповнення магазинів і коробів для QBU-243 та QJY-244. Містить 100 набоїв.
 
-uplink-security-68x52mm-magazine-name = 6.8x52mm Caseless Magazine
-uplink-security-68x52mm-magazine-desc = Compatible with the Lecter. Contains 30 rounds.
+uplink-security-68x52mm-magazine-name = Магазин безгільзових 6,8x52 мм
+uplink-security-68x52mm-magazine-desc = Сумісний із Lecter. Містить 30 набоїв.
 
-uplink-security-68x52mm-box-name = 6.8x52mm Caseless Box
-uplink-security-68x52mm-box-desc = Used to refill magazines for the Lecter. Contains 200 rounds.
+uplink-security-68x52mm-box-name = Коробка безгільзових 6,8x52 мм
+uplink-security-68x52mm-box-desc = Використовується для поповнення магазинів для Lecter. Містить 200 набоїв.
 
-uplink-security-portable-recharger-name = Portable Recharger
-uplink-security-portable-recharger-desc = An experimental portable recharger equipped with an inbuilt microreactor.
-
-# WOLFGATE(Currency): the currency is thalers
-uplink-security-cash75000-name = 75,000 Thalers
-uplink-security-cash75000-desc = Cold, hard cash, in bulk.
+uplink-security-portable-recharger-name = Портативний зарядний пристрій
+uplink-security-portable-recharger-desc = Експериментальний портативний зарядний пристрій із вбудованим мікрореактором.
 
 # WOLFGATE(Currency): the currency is thalers
-uplink-security-cash100000-name = 100,000 Thalers
-uplink-security-cash100000-desc = Cold, hard cash, in bulk.
+uplink-security-cash75000-name = 75 000 талерів
+uplink-security-cash75000-desc = Холодна тверда готівка, оптом.
 
-uplink-security-surgery-duffel-name = Advanced Surgery Kit
-uplink-security-surgery-duffel-desc = A duffel filled with advanced surgery tools, perfect for re-attaching some heads.
+# WOLFGATE(Currency): the currency is thalers
+uplink-security-cash100000-name = 100 000 талерів
+uplink-security-cash100000-desc = Холодна тверда готівка, оптом.
 
-uplink-security-omnizine-jug-name = Omnizine Jug
-uplink-security-omnizine-jug-desc = A jug of omnizine, used for making medipens and keeping your allies up. Imported from Harmony Medical Enterprises.
+uplink-security-surgery-duffel-name = Набір для складної хірургії
+uplink-security-surgery-duffel-desc = Сумка зі складними хірургічними інструментами; ідеальна, щоб пришити дещо назад.
 
-uplink-security-medical-assembler-name = Medical Assembler Flatpack
-uplink-security-medical-assembler-desc = An assembler that can be used to make useful medical supplies.
+uplink-security-omnizine-jug-name = Сулія омнізину
+uplink-security-omnizine-jug-desc = Сулія омнізину для виготовлення медипенів і підтримки союзників. Імпортована з Harmony Medical Enterprises.
 
-uplink-security-hfblade-name = HF-Katana
-uplink-security-hfblade-desc = A tool of justice.
+uplink-security-medical-assembler-name = Плоский пакет медичного збирача
+uplink-security-medical-assembler-desc = Збирач, який можна використовувати для виготовлення корисних медичних засобів.
+
+uplink-security-hfblade-name = HF-Катана
+uplink-security-hfblade-desc = Знаряддя справедливості.
 
 uplink-exosuit-aurora-name = M-320X AURORA
-uplink-exosuit-aurora-desc = A prototype exosuit for the future of warfare. Utilizes nanomachines in a basic amount to protect the wearer from vacuum, and protects very well against HF blades, while enhancing the wearers mobility.
+uplink-exosuit-aurora-desc = Прототип екзокостюма для майбутнього війни. Використовує невелику кількість наномашин для захисту власника від вакууму й дуже добре захищає від HF-клинків, а також підвищує рухливість власника.
 
 uplink-security-ashstorm-name = EM72 Ashstorm
-uplink-security-ashstorm-desc = The TSF-EM72 Ashstorm is a directed-energy light machine gun developed by Aetherion Dynamics under TSF weapons contract 934A.
+uplink-security-ashstorm-desc = TSF-EM72 Ashstorm — променевий легкий кулемет, розроблений Aetherion Dynamics за контрактом на озброєння TSF 934A.
 
 uplink-security-smilodon-name = QBH-50-C Smilodon
-uplink-security-smilodon-desc = The QBH-50-C Smilodon is a directed-energy light machine gun used by the TSF. Devastating.
+uplink-security-smilodon-desc = QBH-50-C Smilodon — променевий легкий кулемет, який використовує TSF. Спустошливий.
 
 uplink-security-anubis-name = QLU-907 Anubis
-uplink-security-anubis-desc = The QLU-907 Anubis, a magazine-fed six-shot 35mm grenade launcher as the TSF's answer to the PDV's China Lake.
+uplink-security-anubis-desc = QLU-907 Anubis — магазинний шестизарядний 35-мм гранатомет, відповідь TSF на China Lake від PDV.
 
-uplink-security-t0-voucher-name = TSFMC Tier 0 Ship Voucher
-uplink-security-t0-voucher-desc = A single-use voucher for any small ship.
+uplink-security-t0-voucher-name = Ваучер на корабель TSFMC, рівень 0
+uplink-security-t0-voucher-desc = Одноразовий ваучер на будь-який малий корабель.
 
-uplink-security-t1-voucher-name = TSFMC Tier 1 Ship Voucher
-uplink-security-t1-voucher-desc = A TSF requisitions voucher for any medium ship.
+uplink-security-t1-voucher-name = Ваучер на корабель TSFMC, рівень 1
+uplink-security-t1-voucher-desc = Ваучер постачання TSF на будь-який середній корабель.
 
-uplink-security-t2-voucher-name = TSFMC Tier 2 Ship Voucher
-uplink-security-t2-voucher-desc = A TSF requisitions voucher for any medium ship.
+uplink-security-t2-voucher-name = Ваучер на корабель TSFMC, рівень 2
+uplink-security-t2-voucher-desc = Ваучер постачання TSF на будь-який середній корабель.
 
-uplink-security-sentry-mk290-name = MK-290 Deployable Sentry System
-uplink-security-sentry-mk290-desc = A multipurpose portable sentry, capable of feeding from 5.56x45mm, 6.8x52mm, and 7.62x39mm magazines. Requires a screwdriver to disassemble once placed. DOES NOT come with ammo, and empty before packing.
+uplink-security-sentry-mk290-name = Розгортувана турель MK-290
+uplink-security-sentry-mk290-desc = Багатоцільова портативна турель, яка живиться з магазинів 5,56x45 мм, 6,8x52 мм і 7,62x39 мм. Після встановлення для розбирання потрібна викрутка. НЕ постачається з набоями; збирай порожньою.
 
-uplink-security-hardsuit-m82b-name = M82b Hardsuit
-uplink-security-hardsuit-m82b-desc = A variant of the M-82c for NBC protection, usually utilized by corpsmen.
+uplink-security-hardsuit-m82b-name = Важкий скафандр M82b
+uplink-security-hardsuit-m82b-desc = Варіант M-82c для захисту від ОМЗ, який зазвичай використовують санітари.
 
-uplink-security-hardsuit-m82c-name = M82c Hardsuit
-uplink-security-hardsuit-m82c-desc = A basic protective system for dangerous environments (such as space). Takes the role of an armor vest in the average TSF marine's gear.
+uplink-security-hardsuit-m82c-name = Важкий скафандр M82c
+uplink-security-hardsuit-m82c-desc = Базовий захисний комплекс для небезпечних середовищ (як-от космос). Займає роль бронежилета у звичайному спорядженні морпіха TSF.
 
-uplink-security-pulserifle-name = Pulse Rifle
-uplink-security-pulserifle-desc = A large, automatic pulse weapon. Larger cell, and high powered, perfect for chewing through groups of foes.
+uplink-security-pulserifle-name = Імпульсна гвинтівка
+uplink-security-pulserifle-desc = Велика автоматична імпульсна зброя. Більша батарея й висока потужність; ідеально, щоб прорідити натовп ворогів.
 
-uplink-security-wearable-cameratsf-name = Wireless Camera
-uplink-security-wearable-cameratsf-desc = Camera used for overwatching an operation area. Can be worn or placed somewhere.
+uplink-security-wearable-cameratsf-name = Бездротова камера
+uplink-security-wearable-cameratsf-desc = Камера для спостереження за зоною операції. Її можна носити або поставити десь.
 
-uplink-HardBomb-TSF-name = TSF "Hiroshima" Bunker Buster
-uplink-HardBomb-TSF-desc = The TSF's answer to not enough boom
+uplink-HardBomb-TSF-name = TSF «Hiroshima» бункеробійка
+uplink-HardBomb-TSF-desc = Відповідь TSF на нестачу вибухівки

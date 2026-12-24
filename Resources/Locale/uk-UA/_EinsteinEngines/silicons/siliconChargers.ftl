@@ -1,4 +1,4 @@
-silicon-charger-overheatwarning = You feel like you're in a microwave!
-silicon-charger-chargerate-string = Charge rate
-silicon-charger-efficiency-string = Efficiency
-silicon-charger-list-full = {CAPITALIZE(THE($charger))} can only accommodate so many targets!
+silicon-charger-overheatwarning = Ти відчуваєш себе як у мікрохвильовці!
+silicon-charger-chargerate-string = Швидкість заряджання
+silicon-charger-efficiency-string = Ефективність
+silicon-charger-list-full = {CAPITALIZE(THE($charger))} може вмістити лише стільки цілей!

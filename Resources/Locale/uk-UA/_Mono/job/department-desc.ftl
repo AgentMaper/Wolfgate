@@ -1,3 +1,3 @@
-﻿department-PMC-description = Combat focused contractors, who have less restrictions on gear they can carry.
-department-Medical-description = Emergency medical responders, deployed across space for rapid aid and rescue.
-department-Viper-description = Elite contractors belonging to a company of syndicate origins.
+﻿department-PMC-description = Бойові підрядники, які мають менше обмежень на спорядження, яке можуть носити.
+department-Medical-description = Екстрені медичні рятувальники, розгорнуті в космосі для швидкої допомоги й порятунку.
+department-Viper-description = Елітні підрядники з компанії синдикатського походження.

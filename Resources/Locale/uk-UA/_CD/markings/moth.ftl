@@ -1,7 +1,7 @@
 # WOLFGATE(Species): ported from HardLight
-marking-MothHairHighPonytail = Curly Ponytail
-marking-MothHairShortCut = Short Cut
-marking-MothHairShortMessy = Short Messy
-marking-MothHairSidePonytail = Side Ponytail
-marking-MothHairSideSwept = Side Swept
-marking-MothHairTuft = Tuft
+marking-MothHairHighPonytail = Високий кучерявий хвіст
+marking-MothHairShortCut = Коротка стрижка
+marking-MothHairShortMessy = Коротке нечесане волосся
+marking-MothHairSidePonytail = Хвіст збоку
+marking-MothHairSideSwept = Зачесане набік
+marking-MothHairTuft = Пучок

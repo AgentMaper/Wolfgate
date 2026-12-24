@@ -1,1 +1,1 @@
-shield-user-attempt-shoot = You can't fire this gun while holding a shield!
+shield-user-attempt-shoot = Ти не можеш стріляти з цієї зброї, тримаючи щит!

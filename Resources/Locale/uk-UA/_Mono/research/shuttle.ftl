@@ -1,2 +1,2 @@
-research-technology-shuttle-advanced-components = Shuttle Advanced Components
-research-technology-bluespace-drive-ctla-advanced = Advanced CTLA Bluespace Drives
+research-technology-shuttle-advanced-components = Просунуті компоненти шатла
+research-technology-bluespace-drive-ctla-advanced = Просунуті CTLA блюспейс-двигуни

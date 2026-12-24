@@ -1,15 +1,15 @@
 # WOLFGATE(AdultContent): bar drinks from Floof, through Panta-Rhei
-reagent-name-dragonsblood = dragon's blood
-reagent-desc-dragonsblood = Legend says this is what gives the space dragons their firey mouth.
+reagent-name-dragonsblood = кров дракона
+reagent-desc-dragonsblood = Легенда каже, що саме це дає космічним драконам вогняний подих.
 
-reagent-name-holyvice = holy vice
-reagent-desc-holyvice = Despite seeming somewhat contrary, the ingredients of this cocktail mix nicely.
+reagent-name-holyvice = священний порок
+reagent-desc-holyvice = Хоч це й здається дещо суперечливим, інгредієнти цього коктейлю добре поєднуються.
 
-reagent-name-salvagersdelight = salvager's delight
-reagent-desc-salvagersdelight = Said to have originated as a hazing ritual among deep-space salvagers, this vile concoction can only be stomached by true sons of Salvonia.
+reagent-name-salvagersdelight = радість рятувальника
+reagent-desc-salvagersdelight = Кажуть, він виник як обряд посвяти серед глибококосмічних рятувальників; цю гидку суміш здатен витримати лише справжній син Сальвонії.
 
-reagent-name-slimesdelight = slime's delight
-reagent-desc-slimesdelight = A somewhat gross drink for many people to imagine consuming. Most end up ordering something else.
+reagent-name-slimesdelight = радість слизу
+reagent-desc-slimesdelight = Досить огидний напій для багатьох. Більшість замовляє щось інше.
 
-reagent-name-syndicatesoverseer = syndicate's overseer
-reagent-desc-syndicatesoverseer = This drink is menacing, you don't even know if you should be drinking this or not.
+reagent-name-syndicatesoverseer = наглядач Синдикату
+reagent-desc-syndicatesoverseer = Цей напій загрозливий; ти навіть не знаєш, чи варто його пити.

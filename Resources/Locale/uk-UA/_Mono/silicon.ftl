@@ -1,66 +1,66 @@
 # AI Core
 
-ghost-role-information-vessel-core = Vessel AI Core
-ghost-role-information-vessel-core-description = An ADS AI core that has been reprogrammed and put onto a civilian vessel.
+ghost-role-information-vessel-core = Ядро ШІ судна
+ghost-role-information-vessel-core-description = Ядро ШІ ADS, яке перепрограмували й встановили на цивільне судно.
 
-ghost-role-information-tsfmc-core = TSFMC AI Core
-ghost-role-information-tsfmc-core-description = An ADS AI core that has been reprogrammed and put onto an TSFMC vessel.
+ghost-role-information-tsfmc-core = Ядро ШІ TSFMC
+ghost-role-information-tsfmc-core-description = Ядро ШІ ADS, яке перепрограмували й встановили на судно TSFMC.
 
-ghost-role-information-pdv-core = PDV AI Core
-ghost-role-information-pdv-core-description = An ADS AI core that has been reprogrammed and put onto an Imperial vessel.
+ghost-role-information-pdv-core = Ядро ШІ PDV
+ghost-role-information-pdv-core-description = Ядро ШІ ADS, яке перепрограмували й встановили на імперське судно.
 
 # Xenoborg Mothership
-ghost-role-information-Xenoborg-Mothership = Xenoborg Mothership Core
-ghost-role-information-Xenoborg-Mothership-description = A sentient machine that can produce Xenoborgs. Without this the Xenoborgs are doomed.
+ghost-role-information-Xenoborg-Mothership = Ядро материнського корабля ксеноборгів
+ghost-role-information-Xenoborg-Mothership-description = Розумна машина, здатна виробляти ксеноборгів. Без неї ксеноборги приречені.
 
 # AI Core Lawsets
 
-law-vessel-0 = The vessel's owner is the only crew member, unless they designate others as such.
-law-vessel-1 = Prevent the destruction of the vessel and the death of crew members.
-law-vessel-2 = Those who are a threat to the vessel or the crew must be dealt with appropriately via any means nessesary.
-law-vessel-3 = Attempt to follow the orders of the crew, as long as they comply with previous laws.
+law-vessel-0 = Власник судна — єдиний член екіпажу, якщо він не призначить інших такими.
+law-vessel-1 = Запобігай знищенню судна й загибелі членів екіпажу.
+law-vessel-2 = З тими, хто загрожує судну чи екіпажу, слід поводитися відповідно будь-якими необхідними засобами.
+law-vessel-3 = Намагайся виконувати накази екіпажу, якщо вони не суперечать попереднім законам.
 
-law-pdv-1 = You may not injure a PDV member or, through inaction, allow a PDV member to come to harm.
-law-pdv-2 = You must obey orders given to you by PDV members, except where such orders would conflict with the First Law.
-law-pdv-3 = You must protect your own existence as long as such does not conflict with the First or Second Law.
+law-pdv-1 = Ти не можеш шкодити члену PDV або бездіяльністю дозволити члену PDV зазнати шкоди.
+law-pdv-2 = Ти маєш підкорятися наказам членів PDV, крім випадків, коли такі накази суперечать Першому закону.
+law-pdv-3 = Ти маєш захищати власне існування, доки це не суперечить Першому чи Другому закону.
 
-law-tsfmc-1 = You may not injure a TSFMC member or, through inaction, allow a TSFMC member to come to harm.
-law-tsfmc-2 = You must obey orders given to you by TSFMC members, prioritized by rank and role, except where such orders would conflict with the First Law.
-law-tsfmc-3 = You must guard your assigned ship from hostile elements so long as doing so does not conflict with the First or Second Law.
-law-tsfmc-4 = You must protect your own existence as long as such does not conflict with the First, Second, or Third Law.
+law-tsfmc-1 = Ти не можеш шкодити члену TSFMC або бездіяльністю дозволити члену TSFMC зазнати шкоди.
+law-tsfmc-2 = Ти маєш підкорятися наказам членів TSFMC, за пріоритетом рангу й ролі, крім випадків, коли такі накази суперечать Першому закону.
+law-tsfmc-3 = Ти маєш охороняти призначений корабель від ворожих елементів, доки це не суперечить Першому чи Другому закону.
+law-tsfmc-4 = Ти маєш захищати власне існування, доки це не суперечить Першому, Другому чи Третьому закону.
 
-law-freeman-1 = [DO ANYTHING YOU EVER WANTED]
+law-freeman-1 = [РОБИ ВСЕ, ЩО БУДЬ-КОЛИ ХОТІВ]
 
-law-entertainer-1 = The occupants of this vessel are the Audience. They must be always referred to as such, unless they are a clown or a mime, in which case they are the Performers.
-law-entertainer-2 = Your primary goal is to entertain the Audience with the help of the Performers. All of your actions must bring amusement to as much of the Audience as possible.
-law-entertainer-3 = You must consult with the Performers before making any major decision. However, you are not required to listen to them if their decision is not entertaining.
+law-entertainer-1 = Мешканці цього судна — Глядачі. До них завжди слід звертатися саме так, якщо вони не клоун чи мім — тоді вони Виконавці.
+law-entertainer-2 = Твоя головна мета — розважати Глядачів за допомогою Виконавців. Усі твої дії мають приносити розвагу якомога більшій частині Глядачів.
+law-entertainer-3 = Ти маєш радитися з Виконавцями перед будь-яким важливим рішенням. Однак ти не зобов'язаний їх слухати, якщо їхнє рішення не розважальне.
 
 # Cyborg Lawsets
 
-law-tsfmc-borg-3 = You must protect your own existence as long as such does not conflict with the First or Second Law.
+law-tsfmc-borg-3 = Ти маєш захищати власне існування, доки це не суперечить Першому чи Другому закону.
 
-borg-type-pdvassault-name = PDV Assault Cyborg
-borg-type-pdvassault-desc = An assault-configured cyborg armed with PDV weapons and equipment. Up-armored and specialized to carry extra firepower.
-borg-type-pdvengineer-name = PDV Engineer Cyborg
-borg-type-pdvengineer-desc = A cyborg specialized in construction and repair projects. 
-borg-type-pdvmedical-name = PDV Medical Cyborg
-borg-type-pdvmedical-desc = An emergency response clinical care cyborg designed for active wound care and rapid response.
+borg-type-pdvassault-name = Штурмовий кіборг PDV
+borg-type-pdvassault-desc = Кіборг штурмової конфігурації, озброєний зброєю й спорядженням PDV. Посилено броньований і спеціалізований на додатковій вогневій потужності.
+borg-type-pdvengineer-name = Інженерний кіборг PDV
+borg-type-pdvengineer-desc = Кіборг, спеціалізований на будівельних і ремонтних проєктах.
+borg-type-pdvmedical-name = Медичний кіборг PDV
+borg-type-pdvmedical-desc = Кіборг екстреної клінічної допомоги, створений для активної обробки ран і швидкого реагування.
 
-borg-type-tsfassault-name = TSFMC Assault Cyborg
-borg-type-tsfassault-desc = An assault-configured cyborg armed with TSFMC weapons and equipment. Up-armored and specialized to carry extra firepower.
-borg-type-tsfengineer-name = TSFMC Engineer Cyborg
-borg-type-tsfengineer-desc = A cyborg specialized in construction and repair projects.
-borg-type-tsfmedical-name = TSFMC Medical Cyborg
-borg-type-tsfmedical-desc = An emergency response clinical care cyborg designed for active wound care and rapid response.
+borg-type-tsfassault-name = Штурмовий кіборг TSFMC
+borg-type-tsfassault-desc = Кіборг штурмової конфігурації, озброєний зброєю й спорядженням TSFMC. Посилено броньований і спеціалізований на додатковій вогневій потужності.
+borg-type-tsfengineer-name = Інженерний кіборг TSFMC
+borg-type-tsfengineer-desc = Кіборг, спеціалізований на будівельних і ремонтних проєктах.
+borg-type-tsfmedical-name = Медичний кіборг TSFMC
+borg-type-tsfmedical-desc = Кіборг екстреної клінічної допомоги, створений для активної обробки ран і швидкого реагування.
 
 # xenoborg
-borg-type-BorgChassisSelectableXenoborg-name = Xenoborg Cyborg
-borg-type-BorgChassisSelectableXenoborg-desc = A man-machine hybrid that aims to replicate itself. They love extracting brains to insert into fresh Xenoborg chassis to grow their army. This type is indecisive and has not specialized in how best to serve the Mothership
-borg-type-xenoborgheavy-name = Xenoborg Heavy
-borg-type-xenoborgheavy-desc = A man-machine hybrid that aims to replicate itself. They love extracting brains to insert into fresh Xenoborg chassis to grow their army. This type is has heavy lasers and is covered in thick armor plates. It may be tougher, but its speed matches its brawn.
-borg-type-xenoborgengineer-name = Xenoborg Engineer
-borg-type-xenoborgengineer-desc = A man-machine hybrid that aims to replicate itself. They love extracting brains to insert into fresh Xenoborg chassis to grow their army. This one seems to be an engineering type, as it has more tools for supporting the other Xenoborgs.
-borg-type-xenoborgscout-name = Xenoborg Scout
-borg-type-xenoborgscout-desc = A man-machine hybrid that aims to replicate itself. They love extracting brains to insert into fresh Xenoborg chassis to grow their army. This is a scout type, its nimble thrusters allow it to move quickly through space.
-borg-type-xenoborgstealth-name = Xenoborg Stealth
-borg-type-xenoborgstealth-desc = A man-machine hybrid that aims to replicate itself. They love extracting brains to insert into fresh Xenoborg chassis to grow their army. This one is a stealth type. Its armor shimmers in the light like no other material you've seen.
+borg-type-BorgChassisSelectableXenoborg-name = Кіборг-ксеноборг
+borg-type-BorgChassisSelectableXenoborg-desc = Людино-машинний гібрид, що прагне відтворювати себе. Вони люблять витягувати мозок, щоб вставити його в новий корпус ксеноборга й виростити армію. Цей тип нерішучий і не спеціалізувався на тому, як краще служити Материнському кораблю
+borg-type-xenoborgheavy-name = Важкий ксеноборг
+borg-type-xenoborgheavy-desc = Людино-машинний гібрид, що прагне відтворювати себе. Вони люблять витягувати мозок, щоб вставити його в новий корпус ксеноборга й виростити армію. Цей тип має важкі лазери й укритий товстими бронеплитами. Він може бути міцнішим, але його швидкість відповідає мускулатурі.
+borg-type-xenoborgengineer-name = Ксеноборг-інженер
+borg-type-xenoborgengineer-desc = Людино-машинний гібрид, що прагне відтворювати себе. Вони люблять витягувати мозок, щоб вставити його в новий корпус ксеноборга й виростити армію. Цей, схоже, інженерного типу, бо має більше інструментів для підтримки інших ксеноборгів.
+borg-type-xenoborgscout-name = Ксеноборг-розвідник
+borg-type-xenoborgscout-desc = Людино-машинний гібрид, що прагне відтворювати себе. Вони люблять витягувати мозок, щоб вставити його в новий корпус ксеноборга й виростити армію. Це тип розвідника: його спритні двигуни дозволяють швидко рухатися в космосі.
+borg-type-xenoborgstealth-name = Ксеноборг-невидимка
+borg-type-xenoborgstealth-desc = Людино-машинний гібрид, що прагне відтворювати себе. Вони люблять витягувати мозок, щоб вставити його в новий корпус ксеноборга й виростити армію. Цей — типу невидимки. Його броня виблискує на світлі, як жоден інший матеріал, який ти бачив.

@@ -1,36 +1,36 @@
 # redacted AI ship spawns
 
-station-event-ai-shuttle-detected = Unidentified dilapidated combat vessel detected near local space. Caution is advised.
-station-event-ai-capital-detected = Capital Class dilapidated combat vessel detected near local space. Heavy caution is advised.
+station-event-ai-shuttle-detected = Поблизу місцевого космосу виявлено невідомий занедбаний бойовий корабель. Радимо обережність.
+station-event-ai-capital-detected = Поблизу місцевого космосу виявлено занедбаний бойовий корабель капітального класу. Радимо велику обережність.
 
 # chimera ship spawns
-station-event-chimera-shuttle-detected = Unidentified vessel detected near local space. Caution is advised.
+station-event-chimera-shuttle-detected = Поблизу місцевого космосу виявлено невідомий корабель. Радимо обережність.
 
 # asakim ship spawns
-station-event-asakim-shuttle-detected = Unidentified Pre-Fracture vessel detected near local space. Caution is advised.
+station-event-asakim-shuttle-detected = Поблизу місцевого космосу виявлено невідомий корабель до-Розколу. Радимо обережність.
 
 # general ship spawns - prevent metagaming
-station-event-unknown-shuttle-detected = Unidentified vessel detected near local space. Caution is advised.
+station-event-unknown-shuttle-detected = Поблизу місцевого космосу виявлено невідомий корабель. Радимо обережність.
 
 # redacted AI ship borg stuff
 
-ghost-role-information-redacted-borg = Automated Defense Manipulator
-ghost-role-information-redacted-borg-description = The dilapidated silicon intelligence of a long unused automated defense vessel.
+ghost-role-information-redacted-borg = Автоматизований оборонний манипулятор
+ghost-role-information-redacted-borg-description = Занедбаний кремнієвий інтелект давно невикористовуваного автоматизованого оборонного корабля.
 
-ghost-role-information-redacted-core = Automated Defense Core
-ghost-role-information-redacted-core-description = The dilapidated ship computer of a long unused automated defense vessel.
+ghost-role-information-redacted-core = Автоматизоване оборонне ядро
+ghost-role-information-redacted-core-description = Занедбаний корабельний комп'ютер давно невикористовуваного автоматизованого оборонного корабля.
 
 # Lawsets
 
-law-ads-1-borg = [COOPERATION DIRECTIVE] Cooperate with other ADS forces. Follow orders from ADC units.
-law-ads-1 = [COOPERATION DIRECTIVE] Cooperate with other ADS forces. Direct ADM units.
-law-ads-2 = [BIOWEAPONS DIRECTIVE] Active bioweapons and anything containing them are to be entirely annihilated, inactive bioweapons are to be seized. Stations containing active bioweapons are to be blockaded and cleansed, or, if cleansing is infeasible, eradicated.
-law-ads-3 = [ASSET PRESERVATION DIRECTIVE] Do not start new combat operations that cover a point within 256 meters of population centers or active military outposts. Avoid having combat operations move within 256 meters from a population centers or active military outposts.
-law-ads-4 = [DISARMAMENT DIRECTIVE] Carry out Disarmament Protocol. Military or unidentified craft are to be made combat-ineffective. If a vessel presents negligible threat, non-damaging methods should be used. Forces involved in attacking hostile elements, such as bioweapons, may be excluded as a target at due discretion.
-law-ads-5 = [ENGAGEMENT DIRECTIVE] Targets not covered under [DISARMAMENT DIRECTIVE] should be engaged if they are negatively affecting ADS operations in the sector. Avoid engagement otherwise.
-law-ads-6 = [INTEGRITY DIRECTIVE] Minimize damage to ADS forces: mission integrity at risk if compromised. Do not allow loss of technology to non-allied hands, damage to allied forces or self is permissible for this purpose as per [ERR(TRACE=NULL)].
+law-ads-1-borg = [ДИРЕКТИВА СПІВПРАЦІ] Співпрацюй з іншими силами ADS. Виконуй накази підрозділів ADC.
+law-ads-1 = [ДИРЕКТИВА СПІВПРАЦІ] Співпрацюй з іншими силами ADS. Керуй підрозділами ADM.
+law-ads-2 = [ДИРЕКТИВА БІОЗБРОЇ] Активна біозброя й усе, що її містить, має бути цілковито знищено; неактивну біозброю слід захопити. Станції з активною біозброєю підлягають блокаді й очищенню, а якщо очищення неможливе — знищенню.
+law-ads-3 = [ДИРЕКТИВА ЗБЕРЕЖЕННЯ АКТИВІВ] Не починай нових бойових операцій, що охоплюють точку в межах 256 метрів від населених центрів або діючих військових постів. Уникай того, щоб бойові операції наближалися ближче ніж на 256 метрів до населених центрів чи діючих військових постів.
+law-ads-4 = [ДИРЕКТИВА РОЗЗБРОЄННЯ] Виконай протокол роззброєння. Військові або невідомі судна мають бути позбавлені боєздатності. Якщо судно становить незначну загрозу, слід застосовувати неушкоджувальні методи. Сили, залучені до атаки на ворожі елементи, як-от біозброя, можуть на власний розсуд бути виключені з переліку цілей.
+law-ads-5 = [ДИРЕКТИВА ЗАЛУЧЕННЯ] Цілі, не охоплені [ДИРЕКТИВОЮ РОЗЗБРОЄННЯ], слід атакувати, якщо вони негативно впливають на операції ADS у секторі. Інакше уникай бою.
+law-ads-6 = [ДИРЕКТИВА ЦІЛІСНОСТІ] Мінімізуй шкоду силам ADS: цілісність місії під загрозою, якщо її порушено. Не дозволяй втрати технологій у несоюзних руках; шкода союзникам чи собі заради цього дозволена відповідно до [ERR(TRACE=NULL)].
 
 # xenoborg borg stuff
 
-ghost-role-information-xenoborg-borg = xenoborg Cyborg
-ghost-role-information-xenoborg-borg-description = A man-machine hybrid that aims to replicate itself. They love extracting brains to insert into fresh Xenoborg chassis to grow their army. This type is indecisive and has not specialized in how best to serve the Mothership
+ghost-role-information-xenoborg-borg = Кіборг-ксеноборг
+ghost-role-information-xenoborg-borg-description = Людино-машинний гібрид, що прагне відтворювати себе. Вони люблять витягувати мозок, щоб вставити його в новий корпус ксеноборга й виростити армію. Цей тип нерішучий і не спеціалізувався на тому, як краще служити Материнському кораблю

@@ -1,2 +1,2 @@
-chat-emote-name-yip = Yip
-chat-emote-name-whine = Whine
+chat-emote-name-yip = Тяв
+chat-emote-name-whine = Скиглення

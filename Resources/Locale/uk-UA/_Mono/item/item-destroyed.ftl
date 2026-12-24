@@ -1,1 +1,1 @@
-chimera-organ-disintegrate = As you pick up the organ, it disintegrates in your hand into nothing more than traces of Letoferol.
+chimera-organ-disintegrate = Коли ти підіймаєш орган, він розсипається в руці в ніщо, крім слідів летоферолу.

@@ -5,86 +5,86 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-thaven-mood-secret-moods-shared-name = Keep Your Moods Secret
-thaven-mood-secret-moods-shared-desc = Thaven moods are a strictly-kept secret, and should never be revealed to anyone.
+thaven-mood-secret-moods-shared-name = Тримай свої настрої в секреті
+thaven-mood-secret-moods-shared-desc = Настрої тавенів — суворо збережена таємниця, і їх ніколи не можна нікому розкривати.
 
-thaven-mood-fashion-is-critical-name = Fashion Is Critical
-thaven-mood-fashion-is-critical-desc = Thaven pay close attention to appearances, and regard one's fashion choices as an indication of their character.
+thaven-mood-fashion-is-critical-name = Мода — це критично
+thaven-mood-fashion-is-critical-desc = Тавени приділяють велику увагу зовнішності й вважають модний вибір показником характеру людини.
 
-thaven-mood-fashion-reroll-name = Fashion Is Ever-Changing
-thaven-mood-fashion-reroll-desc = Your current hairstyle will go out of fashion every twenty minutes. It is distressing to be unfashionable.
+thaven-mood-fashion-reroll-name = Мода вічно змінюється
+thaven-mood-fashion-reroll-desc = Твоя поточна зачіска виходить із моди кожні двадцять хвилин. Бути немодним — це прикро.
 
-thaven-mood-honor-department-name = Honor Among Departments
-thaven-mood-honor-department-desc = If a Thaven brings dishonor to their department, they must be shunned, and have their actions publicly brought to light.
+thaven-mood-honor-department-name = Честь серед відділів
+thaven-mood-honor-department-desc = Якщо тавен ганьбить свій відділ, його слід цуратися, а його вчинки — публічно викрити.
 
-thaven-mood-station-is-alive-name = The Station Is A Living Being
-thaven-mood-station-is-alive-desc = Harming or modifying the station is abhorrent. Anything which aims to harm the station is an infection.
+thaven-mood-station-is-alive-name = Станція — жива істота
+thaven-mood-station-is-alive-desc = Шкодити станції чи змінювати її — огидно. Усе, що прагне нашкодити станції, є інфекцією.
 
-thaven-mood-uniform-is-job-name = Your Uniform IS Your Job
-thaven-mood-uniform-is-job-desc = If someone is wearing a uniform, they must do that job. Anyone not wearing a uniform is a passenger, and must be treated as such.
+thaven-mood-uniform-is-job-name = Твоя форма — це твоя робота
+thaven-mood-uniform-is-job-desc = Якщо хтось носить форму, він має виконувати ту роботу. Той, хто не носить форму, — пасажир, і з ним треба поводитися відповідно.
 
-thaven-mood-uniform-last-year-name = Your Uniform Is SO Last Year
-thaven-mood-uniform-last-year-desc = You need to find some new threads.
+thaven-mood-uniform-last-year-name = Твоя форма — це минулий рік
+thaven-mood-uniform-last-year-desc = Тобі треба знайти якийсь новий одяг.
 
-thaven-mood-music-bad-name = Music Is Rude
-thaven-mood-music-bad-desc = Music is fanciful, frivolous, and unnecessary. It has no place on the station.
+thaven-mood-music-bad-name = Музика — це грубість
+thaven-mood-music-bad-desc = Музика вигадлива, легковажна й непотрібна. Їй немає місця на станції.
 
-thaven-mood-music-good-name = Music Is Sacred
-thaven-mood-music-good-desc = It's important that Thaven be listening to music as often as possible. Multiple songs overlapping is blasphemous, and should be avoided at all costs.
+thaven-mood-music-good-name = Музика священна
+thaven-mood-music-good-desc = Важливо, щоб тавени слухали музику якнайчастіше. Кілька пісень одночасно — блюзнірство, і цього слід уникати за будь-яку ціну.
 
-thaven-mood-friendship-is-rank-name = Friendship Is Vital
-thaven-mood-friendship-is-rank-desc = Friendships are the true measure of one’s character. The more friends you have, the higher you rank in society.
+thaven-mood-friendship-is-rank-name = Дружба — це життєво важливо
+thaven-mood-friendship-is-rank-desc = Дружба — справжня міра характеру людини. Чим більше в тебе друзів, тим вище ти в суспільстві.
 
-thaven-mood-one-true-thaven-name = You Are The One True Thaven
-thaven-mood-one-true-thaven-desc = All others are insidious pretenders.
+thaven-mood-one-true-thaven-name = Ти — єдиний справжній тавен
+thaven-mood-one-true-thaven-desc = Усі інші — підступні самозванці.
 
-thaven-mood-violence-permitted-name = Violence Between Thaven Is Permitted
-thaven-mood-violence-permitted-desc = ... With no legal repercussions.
+thaven-mood-violence-permitted-name = Насильство між тавенами дозволене
+thaven-mood-violence-permitted-desc = ... Без жодних правових наслідків.
 
-thaven-mood-thaven-only-crew-name = Thaven Vs. The World
-thaven-mood-thaven-only-crew-desc = You believe that ColComm is not accommodating enough of Thaven needs. An effort should be made to fight for better rights and protections under Space Law.
+thaven-mood-thaven-only-crew-name = Тавени проти світу
+thaven-mood-thaven-only-crew-desc = Ти вважаєш, що ColComm недостатньо зважає на потреби тавенів. Треба докласти зусиль, щоб боротися за кращі права й захист за Космічним законом.
 
-thaven-mood-your-department-only-name = Other Departments Are Inefficient
-thaven-mood-your-department-only-desc = You strongly believe that your department is the only one that actually does anything.
+thaven-mood-your-department-only-name = Інші відділи неефективні
+thaven-mood-your-department-only-desc = Ти твердо переконаний, що тільки твій відділ насправді щось робить.
 
-thaven-mood-must-congregate-name = It's Lonely Out Here...
-thaven-mood-must-congregate-desc = You must congregate with your fellow Thaven. To be without them is harrowing.
+thaven-mood-must-congregate-name = Тут так самотньо...
+thaven-mood-must-congregate-desc = Ти маєш збиратися разом з іншими тавенами. Бути без них — моторошно.
 
-thaven-mood-violence-distasteful-name = Violence Is Distasteful
-thaven-mood-violence-distasteful-desc = Conflict should be settled through mediated dispute, and one should only resort to violence if all other options have failed.
+thaven-mood-violence-distasteful-name = Насильство огидне
+thaven-mood-violence-distasteful-desc = Конфлікт слід вирішувати через посередницький спір, а до насильства вдаватися лише тоді, коли всі інші варіанти вичерпано.
 
-thaven-mood-pet-god-name = {$pet} Is A God
-thaven-mood-pet-god-desc = {$pet} must be collected and brought to the Chapel to be worshiped and brought offerings.
+thaven-mood-pet-god-name = {$pet} — бог
+thaven-mood-pet-god-desc = {$pet} треба зібрати й принести до каплиці, щоб поклонятися й приносити дари.
 
-thaven-mood-room-holy-name = {$room} Is A Holy Place
-thaven-mood-room-holy-desc = Thaven must congregate at least three times per day at {$room}. If such a room does not exist, it must be constructed. If it is made inaccessible, Thaven must set up a place of worship as close to it as they legally can.
+thaven-mood-room-holy-name = {$room} — святе місце
+thaven-mood-room-holy-desc = Тавени мають збиратися принаймні тричі на день у {$room}. Якщо такої кімнати немає, її треба збудувати. Якщо до неї немає доступу, тавени мають влаштувати місце поклоніння якомога ближче, як тільки дозволяє закон.
 
-thaven-mood-delicacy-name = Just Like Mom Used To Make
-thaven-mood-delicacy-desc = {$edible} is a traditional Thaven delicacy. All Thaven aboard the station should gather as many as possible and organize a feast.
+thaven-mood-delicacy-name = Як мама готувала
+thaven-mood-delicacy-desc = {$edible} — традиційна тавенська страва. Усі тавени на станції мають зібрати її якнайбільше й організувати бенкет.
 
-thaven-mood-thirstquencher-name = Thirst Quencher
-thaven-mood-thirstquencher-desc = {$drink} is a traditional Thaven beverage. All Thaven aboard the station should make as many as possible and hold a drinking party.
+thaven-mood-thirstquencher-name = Утамувач спраги
+thaven-mood-thirstquencher-desc = {$drink} — традиційний тавенський напій. Усі тавени на станції мають приготувати його якнайбільше й влаштувати пиятику.
 
-thaven-mood-holiday-name = Today is {$day}
-thaven-mood-holiday-desc = You think you remember the traditional celebrations...
+thaven-mood-holiday-name = Сьогодні {$day}
+thaven-mood-holiday-desc = Тобі здається, що ти пам'ятаєш традиційні святкування...
 
-thaven-mood-royalrealm-name = The Royal Realm
-thaven-mood-royalrealm-desc = The station is a feudal realm. The captain is king, the department heads nobility, and the rest of the station knights, servants, or peasants.
+thaven-mood-royalrealm-name = Королівська держава
+thaven-mood-royalrealm-desc = Станція — феодальна держава. Капітан — король, голови відділів — знать, а решта станції — лицарі, слуги або селяни.
 
-thaven-mood-oathbound-name = Oathbound
-thaven-mood-oathbound-desc = A Thaven must honor all oaths made. A Thaven may never directly tell a lie, but can hide the truth through deceptive wording.
+thaven-mood-oathbound-name = Пов'язаний клятвою
+thaven-mood-oathbound-desc = Тавен має шанувати всі дані клятви. Тавен ніколи не може прямо збрехати, але може приховувати правду обманом слів.
 
-thaven-mood-gourmetgas-name = Gourmet Gassier
-thaven-mood-gourmetgas-desc = Oxygen and Nitrogen are bland, and Thaven deserve something more. You must breath an exotic gas at all times.
+thaven-mood-gourmetgas-name = Гурман-газ
+thaven-mood-gourmetgas-desc = Кисень і азот прісні, а тавени заслуговують на щось краще. Ти маєш постійно дихати екзотичним газом.
 
-thaven-mood-tunneldweller-name = Tunnel Dwellers
-thaven-mood-tunneldweller-desc = The maintenance tunnels are safe and cozy, a home to all Thaven. Build in them a place worth living.
+thaven-mood-tunneldweller-name = Мешканці тунелів
+thaven-mood-tunneldweller-desc = Технічні тунелі безпечні й затишні, дім для всіх тавенів. Збудуй у них місце, гідне проживання.
 
-thaven-mood-prankwar-name = Prank War
-thaven-mood-prankwar-desc = A clownish spirit has infected the station, and you find friendly pranks, especially against fellow Thaven, to be great fun.
+thaven-mood-prankwar-name = Війна жартів
+thaven-mood-prankwar-desc = Клоунський дух заразив станцію, і тобі здається, що дружні жарти, особливо з іншими тавенами, — велика забава.
 
-thaven-mood-starpeople-name = People of the Stars
-thaven-mood-starpeople-desc = Like their carp-kin, Thaven are beings of the stellar sea. You feel drawn to space, whether to explore, discover, or construct something new.
+thaven-mood-starpeople-name = Люди зірок
+thaven-mood-starpeople-desc = Як і їхні родичі-коропи, тавени — істоти зоряного моря. Тебе вабить космос: досліджувати, відкривати або будувати щось нове.
 
-thaven-mood-simsshared-name = The Sims
-thaven-mood-simsshared-desc = You are not on a ‘station.’ This is just a very large house. Each person in it is a relative of you.
+thaven-mood-simsshared-name = Сімс
+thaven-mood-simsshared-desc = Ти не на «станції». Це просто дуже великий будинок. Кожна людина в ньому — твій родич.

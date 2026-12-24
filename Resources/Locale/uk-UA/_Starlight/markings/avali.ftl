@@ -1,135 +1,135 @@
-# WOLFGATE(Species): ported from HardLight
-marking-AvaliEarsBase = (Base) Avali Ears 
-marking-AvaliEarsBase-ears_avalibase_primary = Top Ears
-marking-AvaliEarsBase-ears_avalibase_secondary = Bottom Ears
+﻿# WOLFGATE(Species): ported from HardLight
+marking-AvaliEarsBase = (база) Вуха авалі
+marking-AvaliEarsBase-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsBase-ears_avalibase_secondary = Нижні вуха
 
-marking-AvaliTailBase = (Base) Avali Tail
-marking-AvaliTailBase-tail_avalibase = Base Tail
-
-
-marking-AvaliEarsStripeOne = (Type One) Striped Avali Ears
-marking-AvaliEarsStripeOne-ears_avalibase_primary = Top Ears
-marking-AvaliEarsStripeOne-ears_top_primary = Top Stripe (Primary)
-marking-AvaliEarsStripeOne-ears_top_secondary = Top Stripe (Secondary)
-marking-AvaliEarsStripeOne-ears_avalibase_secondary = Bottom Ears
-marking-AvaliEarsStripeOne-ears_bottom_primary = Bottom Stripe (Primary)
-marking-AvaliEarsStripeOne-ears_bottom_secondary = Bottom Stripe (Secondary)
-
-marking-AvaliHeadStripeOne = (Type One) Striped Avali Head
-marking-AvaliHeadStripeOne-head_primary = Primary
-marking-AvaliHeadStripeOne-head_secondary = Secondary
-
-marking-AvaliTorsoStripeOne = (Type One) Striped Avali Chest
-marking-AvaliTorsoStripeOne-torso_primary = Primary
-marking-AvaliTorsoStripeOne-torso_secondary = Secondary
-
-marking-AvaliLArmStripeOne = (Type One) Striped Avali Left Arm
-marking-AvaliLArmStripeOne-larm_primary = Primary
-marking-AvaliLArmStripeOne-larm_secondary = Secondary
-
-marking-AvaliLHandStripeOne = (Type One) Striped Avali Left Hand
-marking-AvaliLHandStripeOne-lhand_primary = Primary
-marking-AvaliLHandStripeOne-lhand_secondary = Secondary
-
-marking-AvaliRArmStripeOne = (Type One) Striped Avali Right Arm
-marking-AvaliRArmStripeOne-rarm_primary = Primary
-marking-AvaliRArmStripeOne-rarm_secondary = Secondary
-
-marking-AvaliRHandStripeOne = (Type One) Striped Avali Right Hand
-marking-AvaliRHandStripeOne-rhand_primary = Primary
-marking-AvaliRHandStripeOne-rhand_secondary = Secondary
-
-marking-AvaliLLegStripeOne = (Type One) Striped Avali Left Leg
-marking-AvaliLLegStripeOne-lleg = Primary
-
-marking-AvaliRLegStripeOne = (Type One) Striped Avali Right Leg
-marking-AvaliRLegStripeOne-rleg = Primary
-
-marking-AvaliTailStripeOne = (Type One) Striped Avali Tail
-marking-AvaliTailStripeOne-tail_avalibase = Base Tail
-marking-AvaliTailStripeOne-tail_avali_primary = Primary
-marking-AvaliTailStripeOne-tail_avali_secondary = Secondary
+marking-AvaliTailBase = (база) Хвіст авалі
+marking-AvaliTailBase-tail_avalibase = Основа хвоста
 
 
-marking-AvaliEarsTrimOne = (Type One) Trimmed Avali Ears
-marking-AvaliEarsTrimOne-ears_avalibase_primary = Top Ears
-marking-AvaliEarsTrimOne-ears_top_primary = Top Trim (Primary)
-marking-AvaliEarsTrimOne-ears_top_secondary = Top Trim (Secondary)
-marking-AvaliEarsTrimOne-ears_avalibase_secondary = Bottom Ears
-marking-AvaliEarsTrimOne-ears_bottom_primary = Bottom Trim (Primary)
-marking-AvaliEarsTrimOne-ears_bottom_secondary = Bottom Trim (Secondary)
+marking-AvaliEarsStripeOne = (тип 1) Striped Вуха авалі
+marking-AvaliEarsStripeOne-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsStripeOne-ears_top_primary = Верхня смуга (основна)
+marking-AvaliEarsStripeOne-ears_top_secondary = Верхня смуга (додаткова)
+marking-AvaliEarsStripeOne-ears_avalibase_secondary = Нижні вуха
+marking-AvaliEarsStripeOne-ears_bottom_primary = Нижня смуга (основна)
+marking-AvaliEarsStripeOne-ears_bottom_secondary = Нижня смуга (додаткова)
 
-marking-AvaliHeadTrimOne = (Type One) Trimmed Avali Head
-marking-AvaliHeadTrimOne-head_primary = Primary
-marking-AvaliHeadTrimOne-head_secondary = Secondary
+marking-AvaliHeadStripeOne = (тип 1) Смугаста голова авалі
+marking-AvaliHeadStripeOne-head_primary = Основний
+marking-AvaliHeadStripeOne-head_secondary = Додатковий
 
-marking-AvaliTorsoTrimOne = (Type One) Trimmed Avali Chest
-marking-AvaliTorsoTrimOne-torso_primary = Primary
-marking-AvaliTorsoTrimOne-torso_secondary = Secondary
+marking-AvaliTorsoStripeOne = (тип 1) Смугасті груди авалі
+marking-AvaliTorsoStripeOne-torso_primary = Основний
+marking-AvaliTorsoStripeOne-torso_secondary = Додатковий
 
-marking-AvaliLArmTrimOne = (Type One) Trimmed Avali Left Arms
-marking-AvaliLArmTrimOne-larm_primary = Primary
-marking-AvaliLArmTrimOne-larm_secondary = Secondary
+marking-AvaliLArmStripeOne = (тип 1) Смугаста ліва рука авалі
+marking-AvaliLArmStripeOne-larm_primary = Основний
+marking-AvaliLArmStripeOne-larm_secondary = Додатковий
 
-marking-AvaliRArmTrimOne = (Type One) Trimmed Avali Right Arms
-marking-AvaliRArmTrimOne-rarm_primary = Primary
-marking-AvaliRArmTrimOne-rarm_secondary = Secondary
+marking-AvaliLHandStripeOne = (тип 1) Смугаста ліва кисть авалі
+marking-AvaliLHandStripeOne-lhand_primary = Основний
+marking-AvaliLHandStripeOne-lhand_secondary = Додатковий
 
-marking-AvaliLHandTrimOne = (Type One) Trimmed Avali Left Hands
-marking-AvaliLHandTrimOne-lhand_primary = Primary
-marking-AvaliLHandTrimOne-lhand_secondary = Secondary
+marking-AvaliRArmStripeOne = (тип 1) Смугаста права рука авалі
+marking-AvaliRArmStripeOne-rarm_primary = Основний
+marking-AvaliRArmStripeOne-rarm_secondary = Додатковий
 
-marking-AvaliRHandTrimOne = (Type One) Trimmed Avali Right Hands
-marking-AvaliRHandTrimOne-rhand_primary = Primary
-marking-AvaliRHandTrimOne-rhand_secondary = Secondary
+marking-AvaliRHandStripeOne = (тип 1) Смугаста права кисть авалі
+marking-AvaliRHandStripeOne-rhand_primary = Основний
+marking-AvaliRHandStripeOne-rhand_secondary = Додатковий
 
-marking-AvaliLLegTrimOne = (Type One) Trimmed Avali Left Leg
-marking-AvaliLLegTrimOne-lleg_primary = Primary
-marking-AvaliLLegTrimOne-lleg_secondary = Secondary
+marking-AvaliLLegStripeOne = (тип 1) Смугаста ліва нога авалі
+marking-AvaliLLegStripeOne-lleg = Основний
 
-marking-AvaliRLegTrimOne = (Type One) Trimmed Avali Right Leg
-marking-AvaliRLegTrimOne-rleg_primary = Primary
-marking-AvaliRLegTrimOne-rleg_secondary = Secondary
+marking-AvaliRLegStripeOne = (тип 1) Смугаста права нога авалі
+marking-AvaliRLegStripeOne-rleg = Основний
 
-marking-AvaliTailTrimOne = (Type One) Trimmed Avali Tail
-marking-AvaliTailTrimOne-tail_avalibase = Base Tail
-marking-AvaliTailTrimOne-tail_avali_primary = Primary
-marking-AvaliTailTrimOne-tail_avali_secondary = Secondary
+marking-AvaliTailStripeOne = (тип 1) Striped Хвіст авалі
+marking-AvaliTailStripeOne-tail_avalibase = Основа хвоста
+marking-AvaliTailStripeOne-tail_avali_primary = Основний
+marking-AvaliTailStripeOne-tail_avali_secondary = Додатковий
 
 
-marking-AvaliEarsTrimTwo = (Type Two) Trimmed Avali Ears
-marking-AvaliEarsTrimTwo-ears_avalibase_primary = Top Ears
-marking-AvaliEarsTrimTwo-ears_top_primary = Top Trim (Primary)
-marking-AvaliEarsTrimTwo-ears_top_secondary = Top Trim (Secondary)
-marking-AvaliEarsTrimTwo-ears_avalibase_secondary = Bottom Ears
-marking-AvaliEarsTrimTwo-ears_bottom_primary = Bottom Trim (Primary)
-marking-AvaliEarsTrimTwo-ears_bottom_secondary = Bottom Trim (Secondary)
+marking-AvaliEarsTrimOne = (тип 1) Trimmed Вуха авалі
+marking-AvaliEarsTrimOne-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsTrimOne-ears_top_primary = Верхня облямівка (основна)
+marking-AvaliEarsTrimOne-ears_top_secondary = Верхня облямівка (додаткова)
+marking-AvaliEarsTrimOne-ears_avalibase_secondary = Нижні вуха
+marking-AvaliEarsTrimOne-ears_bottom_primary = Нижня облямівка (основна)
+marking-AvaliEarsTrimOne-ears_bottom_secondary = Нижня облямівка (додаткова)
 
-marking-AvaliHeadTrimTwo = (Type Two) Trimmed Avali Head
-marking-AvaliHeadTrimTwo-head_primary = Primary
-marking-AvaliHeadTrimTwo-head_secondary = Secondary
+marking-AvaliHeadTrimOne = (тип 1) Облямована голова авалі
+marking-AvaliHeadTrimOne-head_primary = Основний
+marking-AvaliHeadTrimOne-head_secondary = Додатковий
 
-marking-AvaliTorsoTrimTwo = (Type Two) Trimmed Avali Chest
-marking-AvaliTorsoTrimTwo-torso_primary = Primary
-marking-AvaliTorsoTrimTwo-torso_secondary = Secondary
+marking-AvaliTorsoTrimOne = (тип 1) Облямовані груди авалі
+marking-AvaliTorsoTrimOne-torso_primary = Основний
+marking-AvaliTorsoTrimOne-torso_secondary = Додатковий
 
-marking-AvaliLArmTrimTwo = (Type Two) Trimmed Avali Left Arms
-marking-AvaliLArmTrimTwo-larm_primary = Primary
-marking-AvaliLArmTrimTwo-larm_secondary = Secondary
+marking-AvaliLArmTrimOne = (тип 1) Облямована ліва рука авалі
+marking-AvaliLArmTrimOne-larm_primary = Основний
+marking-AvaliLArmTrimOne-larm_secondary = Додатковий
 
-marking-AvaliRArmTrimTwo = (Type Two) Trimmed Avali Right Arms
-marking-AvaliRArmTrimTwo-rarm_primary = Primary
-marking-AvaliRArmTrimTwo-rarm_secondary = Secondary
+marking-AvaliRArmTrimOne = (тип 1) Облямована права рука авалі
+marking-AvaliRArmTrimOne-rarm_primary = Основний
+marking-AvaliRArmTrimOne-rarm_secondary = Додатковий
 
-marking-AvaliLHandTrimTwo = (Type Two) Trimmed Avali Left Hands
-marking-AvaliLHandTrimTwo-lhand_primary = Primary
-marking-AvaliLHandTrimTwo-lhand_secondary = Secondary
+marking-AvaliLHandTrimOne = (тип 1) Облямована ліва кисть авалі
+marking-AvaliLHandTrimOne-lhand_primary = Основний
+marking-AvaliLHandTrimOne-lhand_secondary = Додатковий
 
-marking-AvaliRHandTrimTwo = (Type Two) Trimmed Avali Right Hands
-marking-AvaliRHandTrimTwo-rhand_primary = Primary
-marking-AvaliRHandTrimTwo-rhand_secondary = Secondary
+marking-AvaliRHandTrimOne = (тип 1) Облямована права кисть авалі
+marking-AvaliRHandTrimOne-rhand_primary = Основний
+marking-AvaliRHandTrimOne-rhand_secondary = Додатковий
 
-marking-AvaliTailTrimTwo = (Type Two) Trimmed Avali Tail
-marking-AvaliTailTrimTwo-tail_avalibase = Tail Base
-marking-AvaliTailTrimTwo-tail_avali_primary = Primary
-marking-AvaliTailTrimTwo-tail_avali_secondary = Secondary
+marking-AvaliLLegTrimOne = (тип 1) Облямована ліва нога авалі
+marking-AvaliLLegTrimOne-lleg_primary = Основний
+marking-AvaliLLegTrimOne-lleg_secondary = Додатковий
+
+marking-AvaliRLegTrimOne = (тип 1) Облямована права нога авалі
+marking-AvaliRLegTrimOne-rleg_primary = Основний
+marking-AvaliRLegTrimOne-rleg_secondary = Додатковий
+
+marking-AvaliTailTrimOne = (тип 1) Trimmed Хвіст авалі
+marking-AvaliTailTrimOne-tail_avalibase = Основа хвоста
+marking-AvaliTailTrimOne-tail_avali_primary = Основний
+marking-AvaliTailTrimOne-tail_avali_secondary = Додатковий
+
+
+marking-AvaliEarsTrimTwo = (тип 2) Trimmed Вуха авалі
+marking-AvaliEarsTrimTwo-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsTrimTwo-ears_top_primary = Верхня облямівка (основна)
+marking-AvaliEarsTrimTwo-ears_top_secondary = Верхня облямівка (додаткова)
+marking-AvaliEarsTrimTwo-ears_avalibase_secondary = Нижні вуха
+marking-AvaliEarsTrimTwo-ears_bottom_primary = Нижня облямівка (основна)
+marking-AvaliEarsTrimTwo-ears_bottom_secondary = Нижня облямівка (додаткова)
+
+marking-AvaliHeadTrimTwo = (тип 2) Облямована голова авалі
+marking-AvaliHeadTrimTwo-head_primary = Основний
+marking-AvaliHeadTrimTwo-head_secondary = Додатковий
+
+marking-AvaliTorsoTrimTwo = (тип 2) Облямовані груди авалі
+marking-AvaliTorsoTrimTwo-torso_primary = Основний
+marking-AvaliTorsoTrimTwo-torso_secondary = Додатковий
+
+marking-AvaliLArmTrimTwo = (тип 2) Облямована ліва рука авалі
+marking-AvaliLArmTrimTwo-larm_primary = Основний
+marking-AvaliLArmTrimTwo-larm_secondary = Додатковий
+
+marking-AvaliRArmTrimTwo = (тип 2) Облямована права рука авалі
+marking-AvaliRArmTrimTwo-rarm_primary = Основний
+marking-AvaliRArmTrimTwo-rarm_secondary = Додатковий
+
+marking-AvaliLHandTrimTwo = (тип 2) Облямована ліва кисть авалі
+marking-AvaliLHandTrimTwo-lhand_primary = Основний
+marking-AvaliLHandTrimTwo-lhand_secondary = Додатковий
+
+marking-AvaliRHandTrimTwo = (тип 2) Облямована права кисть авалі
+marking-AvaliRHandTrimTwo-rhand_primary = Основний
+marking-AvaliRHandTrimTwo-rhand_secondary = Додатковий
+
+marking-AvaliTailTrimTwo = (тип 2) Trimmed Хвіст авалі
+marking-AvaliTailTrimTwo-tail_avalibase = Основа хвоста
+marking-AvaliTailTrimTwo-tail_avali_primary = Основний
+marking-AvaliTailTrimTwo-tail_avali_secondary = Додатковий

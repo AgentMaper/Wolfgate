@@ -5,94 +5,94 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-marking-ThavenEars1-ears1 = Small Ears
-marking-ThavenEars1 = Small Ears
+marking-ThavenEars1-ears1 = Малі вуха
+marking-ThavenEars1 = Малі вуха
 
-marking-ThavenEars2-ears2 = Medium Ears
-marking-ThavenEars2 = Medium Ears
+marking-ThavenEars2-ears2 = Середні вуха
+marking-ThavenEars2 = Середні вуха
 
-marking-ThavenEars3-ears3 = Long Ears
-marking-ThavenEars3 = Long Ears
+marking-ThavenEars3-ears3 = Довгі вуха
+marking-ThavenEars3 = Довгі вуха
 
-marking-ThavenEars4-ears4 = Droopy Ears
-marking-ThavenEars4 = Droopy Ears
+marking-ThavenEars4-ears4 = Обвислі вуха
+marking-ThavenEars4 = Обвислі вуха
 
-marking-ThavenPiercings-piercings = Helix Piercing
-marking-ThavenPiercings =  Helix Piercing
+marking-ThavenPiercings-piercings = Пірсинг хелікса
+marking-ThavenPiercings =  Пірсинг хелікса
 
-marking-ThavenPiercings2-piercings2 = Hoop Piercing
-marking-ThavenPiercings2 = Hoop Piercing
+marking-ThavenPiercings2-piercings2 = Пірсинг-кільце
+marking-ThavenPiercings2 = Пірсинг-кільце
 
-marking-ThavenChestTattoo1-chesttat1 = Back Tattoo
-marking-ThavenChestTattoo1 = Back Tattoo
+marking-ThavenChestTattoo1-chesttat1 = Татуювання на спині
+marking-ThavenChestTattoo1 = Татуювання на спині
 
-marking-ThavenLArmTattoo1-larmtat1 = Arm Band (Left)
-marking-ThavenLArmTattoo1 = Arm Band (Left)
+marking-ThavenLArmTattoo1-larmtat1 = Браслет на руку (лівий)
+marking-ThavenLArmTattoo1 = Браслет на руку (лівий)
 
-marking-ThavenRArmTattoo1-rarmtat1 = Arm Band (Right)
-marking-ThavenRArmTattoo1 =  Arm Band (Right)
+marking-ThavenRArmTattoo1-rarmtat1 = Браслет на руку (правий)
+marking-ThavenRArmTattoo1 =  Браслет на руку (правий)
 
-marking-ThavenREyeGlow-reyeglow = Glowing Eye (Right)
-marking-ThavenREyeGlow = Glowing Eye (Right)
+marking-ThavenREyeGlow-reyeglow = Сяюче око (праве)
+marking-ThavenREyeGlow = Сяюче око (праве)
 
-marking-ThavenLEyeGlow-leyeglow = Glowing Eye (Left)
-marking-ThavenLEyeGlow = Glowing Eye (Left)
+marking-ThavenLEyeGlow-leyeglow = Сяюче око (ліве)
+marking-ThavenLEyeGlow = Сяюче око (ліве)
 
-marking-ThavenTailEel-taileel1 = Tail
-marking-ThavenTailEel-taileel2 = Fin
-marking-ThavenTailEel = Eel Tail (Underlay)
+marking-ThavenTailEel-taileel1 = Хвіст
+marking-ThavenTailEel-taileel2 = Плавець
+marking-ThavenTailEel = Вугровий хвіст (основа)
 
-marking-ThavenTailEelOverlay-taileel3 = Eel Tail (Overlay)
-marking-ThavenTailEelOverlay = Eel Tail (Overlay)
+marking-ThavenTailEelOverlay-taileel3 = Вугровий хвіст (накладка)
+marking-ThavenTailEelOverlay = Вугровий хвіст (накладка)
 
-marking-ThavenTailNurse-tailnurse1 = Tail
-marking-ThavenTailNurse-tailnurse2 = Stripes
-marking-ThavenTailNurse = Swept Tail
+marking-ThavenTailNurse-tailnurse1 = Хвіст
+marking-ThavenTailNurse-tailnurse2 = Смуги
+marking-ThavenTailNurse = Відведений хвіст
 
-marking-ThavenTailStub-tailstub1 = Tail
-marking-ThavenTailStub-tailstub2 = Stripes
-marking-ThavenTailStub = Stub Tail
+marking-ThavenTailStub-tailstub1 = Хвіст
+marking-ThavenTailStub-tailstub2 = Смуги
+marking-ThavenTailStub = Куций хвіст
 
 # the ftl file got lost and i genuinely cant find it, dunno if these are from DV or imp
-marking-ThavenHeadCap = Head Cap
-marking-ThavenHeadStripes = Stripes
+marking-ThavenHeadCap = Шапочка на голову
+marking-ThavenHeadStripes = Смуги
 
-marking-SharkminnowEyeliner = Sharkminnow Eyeliner
-marking-ThavenHeadScales = Head Scales
+marking-SharkminnowEyeliner = Підводка акули-міноу
+marking-ThavenHeadScales = Луска на голові
 
-marking-ThavenEarsBigFins = Big Fins
-marking-ThavenFishEars = Fish Ears
+marking-ThavenEarsBigFins = Великі плавці (вуха)
+marking-ThavenFishEars = Риб'ячі вуха
 
-marking-ThavenBiteMark = Bite Mark
-marking-ThavenBodyStripes = Body Stripes
-marking-ThavenChestScales = Chest Scales
-marking-ThavenSpines = Spines
-marking-ThavenTattooVines = Tattoo Vines
-marking-ThavenTattooWave = Tattoo Wave
-marking-ThavenTiger = Tiger Underbelly
-marking-ThavenTopSurgery = Top Surgery
-marking-Gills = Gills
+marking-ThavenBiteMark = Слід укусу
+marking-ThavenBodyStripes = Смуги на тілі
+marking-ThavenChestScales = Луска на грудях
+marking-ThavenSpines = Шипи
+marking-ThavenTattooVines = Татуювання-лози
+marking-ThavenTattooWave = Татуювання-хвиля
+marking-ThavenTiger = Тигрове черево
+marking-ThavenTopSurgery = Операція на грудях
+marking-Gills = Зябра
 
-marking-ThavenLArmScales = Scales (Left)
-marking-ThavenRArmScales = Scales (Right)
-marking-ThavenTigerRArm = Tiger (Right)
-marking-ThavenTigerLArm = Tiger (Left)
+marking-ThavenLArmScales = Луска (ліва рука)
+marking-ThavenRArmScales = Луска (права рука)
+marking-ThavenTigerRArm = Тигрове (права рука)
+marking-ThavenTigerLArm = Тигрове (ліва рука)
 
-marking-ThavenLLegScales = Scales (Left)
-marking-ThavenRLegScales = Scales (Right)
+marking-ThavenLLegScales = Луска (ліва нога)
+marking-ThavenRLegScales = Луска (права нога)
 
-marking-ThavenArmFinsBigLeft = Large Fin (Left)
-marking-ThavenArmFinsBigRight = Large Fin (Right)
-marking-ThavenArmFinsSmallLeft = Small Fin (Left)
-marking-ThavenArmFinsSmallRight = Small Fin (Right)
-marking-ThavenLegFinsSmallLeft = Leg Fin (Left)
-marking-ThavenLegFinsSmallRight = Leg Fin (Right)
-marking-ThavenBackFin = Dorsal Fin
-marking-ThavenTailCarpish = Carpish Tail
-marking-ThavenTailFish = Fishy Tail
-marking-ThavenTailDraconic = Draconic Tail
-marking-ThavenTailDraconicLong = Dragonic Tail Long
+marking-ThavenArmFinsBigLeft = Великий плавець (ліва рука)
+marking-ThavenArmFinsBigRight = Великий плавець (права рука)
+marking-ThavenArmFinsSmallLeft = Малий плавець (ліва рука)
+marking-ThavenArmFinsSmallRight = Малий плавець (права рука)
+marking-ThavenLegFinsSmallLeft = Плавець на нозі (ліва)
+marking-ThavenLegFinsSmallRight = Плавець на нозі (права)
+marking-ThavenBackFin = Спинний плавець
+marking-ThavenTailCarpish = Короп'ячий хвіст
+marking-ThavenTailFish = Риб'ячий хвіст
+marking-ThavenTailDraconic = Драконячий хвіст
+marking-ThavenTailDraconicLong = Довгий драконячий хвіст
 
-marking-ThavenHeadFinsFairy = Fairy
-marking-ThavenHeadAnglerStem = Angler Stem
-marking-ThavenHeadAnglerBulb = Angler Bulb
+marking-ThavenHeadFinsFairy = Фея
+marking-ThavenHeadAnglerStem = Стебло вудильника
+marking-ThavenHeadAnglerBulb = Ліхтар вудильника

@@ -1,5 +1,5 @@
-holopad-ussp-baikal = USSP Station Camelot
-holopad-ussp-commissar = USSP Commissar
-holopad-pdv-jupiter = PDV Jupiter-Class Carrier
-holopad-vg = Camelot - Viper Group
-holopad-underground-godfather = Underground Black Market - Godfather's Room
+holopad-ussp-baikal = Станція USSP «Камелот»
+holopad-ussp-commissar = Комісар USSP
+holopad-pdv-jupiter = Носій PDV класу «Юпітер»
+holopad-vg = Камелот — Viper Group
+holopad-underground-godfather = Підпільний чорний ринок — кімната Хрещеного батька

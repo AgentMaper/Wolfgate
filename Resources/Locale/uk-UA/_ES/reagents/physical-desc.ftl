@@ -1,1 +1,1 @@
-es-reagent-physical-desc-smoky = smoky
+es-reagent-physical-desc-smoky = димний

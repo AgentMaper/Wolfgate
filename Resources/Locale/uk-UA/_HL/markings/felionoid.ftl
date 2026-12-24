@@ -1,17 +1,17 @@
 # WOLFGATE(Species): ported from HardLight
-marking-FelionoidTailAnimated = Felionoid Tail (wag)
+marking-FelionoidTailAnimated = Хвіст феліоноїда (махає)
 
 # WOLFGATE(Species): ported from HardLight
-marking-FelionoidFacialHairBeard = Felionoid Facial Hair Beard
-marking-FelionoidFacialHairColonel = Felionoid Facial Hair Colonel
-marking-FelionoidFacialHairFu = Felionoid Facial Hair Fu
-marking-FelionoidFacialHairMane = Felionoid Facial Mane
-marking-FelionoidFacialHairNeck = Felionoid Facial Hair Neck
-marking-FelionoidHairCrestedQuills = Felionoid Crested Quills
-marking-FelionoidHairFlowing = Felionoid Hair Flowing
-marking-FelionoidHairHawk = Felionoid Hair Hawk
-marking-FelionoidHairKeelQuills = Felionoid Hair Keel Quills
-marking-FelionoidHairKeetQuills = Felionoid Hair Keet Quills
-marking-FelionoidHairKingly = Felionoid Hair Kingly
-marking-FelionoidHairMange = Felionoid Hair Mane
-marking-FelionoidHairNights = Felionoid Hair Nights
+marking-FelionoidFacialHairBeard = Борода феліоноїда
+marking-FelionoidFacialHairColonel = Бакенбарди феліоноїда (полковник)
+marking-FelionoidFacialHairFu = Вуса феліоноїда
+marking-FelionoidFacialHairMane = Грива феліоноїда
+marking-FelionoidFacialHairNeck = Шия з шерстю феліоноїда
+marking-FelionoidHairCrestedQuills = Гребінчасті голки феліоноїда
+marking-FelionoidHairFlowing = Хвилясте волосся феліоноїда
+marking-FelionoidHairHawk = Волосся-яструб феліоноїда
+marking-FelionoidHairKeelQuills = Кільові голки феліоноїда
+marking-FelionoidHairKeetQuills = Голки кіт феліоноїда
+marking-FelionoidHairKingly = Королівське волосся феліоноїда
+marking-FelionoidHairMange = Грива феліоноїда
+marking-FelionoidHairNights = Нічне волосся феліоноїда

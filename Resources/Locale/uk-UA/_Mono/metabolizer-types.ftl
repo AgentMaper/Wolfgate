@@ -1,3 +1,3 @@
-metabolizer-type-chimera = Chimera
+metabolizer-type-chimera = Химера
 # WOLFGATE: dropped a removed species
-metabolizer-type-ias = Internal Air System
+metabolizer-type-ias = Внутрішня повітряна система

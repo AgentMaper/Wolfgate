@@ -1,62 +1,62 @@
-overwatch-window-title = Overwatch Console
+overwatch-window-title = Консоль спостереження
 
-overwatch-filters-title = Filters
-overwatch-search-placeholder = Search by name...
-overwatch-status-label = STATUS:
-overwatch-squad-label = SQUAD:
+overwatch-filters-title = Фільтри
+overwatch-search-placeholder = Пошук за ім'ям...
+overwatch-status-label = СТАТУС:
+overwatch-squad-label = ЗАГІН:
 
-overwatch-status-all = All
-overwatch-status-alive = ALIVE
+overwatch-status-all = Усі
+overwatch-status-alive = ЖИВИЙ
 overwatch-status-ssd = SSD
-overwatch-status-dead = DEAD
+overwatch-status-dead = МЕРТВИЙ
 
-overwatch-squad-all = ALL UNITS
-overwatch-squad-unassigned = UNASSIGNED
+overwatch-squad-all = УСІ ОДИНИЦІ
+overwatch-squad-unassigned = БЕЗ ЗАГОНУ
 
-overwatch-members-title = MEMBERS
+overwatch-members-title = ЧЛЕНИ
 
-overwatch-admin-announcement-title = ANNOUNCEMENT
-overwatch-admin-announcement-to-label = TARGET:
-overwatch-admin-announcement-to-all = ALL
-overwatch-admin-announcement-placeholder = Type text...
-overwatch-admin-announcement-send = SEND ANNOUNCEMENT
+overwatch-admin-announcement-title = ОГОЛОШЕННЯ
+overwatch-admin-announcement-to-label = ЦІЛЬ:
+overwatch-admin-announcement-to-all = УСІ
+overwatch-admin-announcement-placeholder = Введи текст...
+overwatch-admin-announcement-send = НАДІСЛАТИ ОГОЛОШЕННЯ
 
-overwatch-admin-create-squad-title = CREATE SQUAD
-overwatch-admin-create-squad-placeholder = SQUAD NAME
+overwatch-admin-create-squad-title = СТВОРИТИ ЗАГІН
+overwatch-admin-create-squad-placeholder = НАЗВА ЗАГОНУ
 overwatch-admin-create-squad-button = +
 
-overwatch-admin-squads-title = SQUADS
-overwatch-squad-delete-button = DELETE
+overwatch-admin-squads-title = ЗАГОНИ
+overwatch-squad-delete-button = ВИДАЛИТИ
 overwatch-squad-member-count = ({ $count })
 
-overwatch-member-view-camera-button = VIEW CAM
-overwatch-member-watching-button = WATCHING
-overwatch-member-no-camera-button = NO CAMERA
-overwatch-member-squad-button = SQUAD
-overwatch-member-squad-assign = ASSIGN
-overwatch-member-squad-no-squad = UNASSIGNED
-overwatch-member-status-alive = ALIVE
+overwatch-member-view-camera-button = КАМЕРА
+overwatch-member-watching-button = СПОСТЕРЕЖЕННЯ
+overwatch-member-no-camera-button = НЕМА КАМЕРИ
+overwatch-member-squad-button = ЗАГІН
+overwatch-member-squad-assign = ПРИЗНАЧИТИ
+overwatch-member-squad-no-squad = БЕЗ ЗАГОНУ
+overwatch-member-status-alive = ЖИВИЙ
 overwatch-member-status-ssd = SSD
-overwatch-member-status-dead = DEAD
-overwatch-member-status-unknown = UNK
+overwatch-member-status-dead = МЕРТВИЙ
+overwatch-member-status-unknown = НЕВ
 overwatch-member-coordinates = ({ $x }, { $y })
 overwatch-member-coordinates-none = —
 
-overwatch-stop-watching-button = STOP WATCHING
+overwatch-stop-watching-button = ЗУПИНИТИ СПОСТЕРЕЖЕННЯ
 
 overwatch-title-tsf = TSFMC HALCYON
-overwatch-title-tsfhighcomm = TSF HIGH COMMAND
+overwatch-title-tsfhighcomm = ВИЩЕ КОМАНДУВАННЯ TSF
 overwatch-title-pdv = PDV HELIOS
 overwatch-title-ussp = ST-NAV
 overwatch-title-md = CCTC MD
 overwatch-title-colonial = CCTC SC
 overwatch-title-mmc = COMP. NET
 overwatch-title-thevipergroup = V.NET
-overwatch-title-default = Overwatch
+overwatch-title-default = Спостереження
 
-overwatch-announcement-title = [{ $overwatchTitle }] - { $targetName }
+overwatch-announcement-title = [{ $overwatchTitle }] — { $targetName }
 
-overwatch-announcement-target-all = ALL
-overwatch-announcement-target-squad = SQUAD
+overwatch-announcement-target-all = УСІ
+overwatch-announcement-target-squad = ЗАГІН
 
-overwatch-job-title-unknown = UNKNOWN
+overwatch-job-title-unknown = НЕВІДОМО

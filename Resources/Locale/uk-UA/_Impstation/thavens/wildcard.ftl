@@ -6,116 +6,116 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-thaven-mood-compulsive-liar-name = Compulsive Liar
-thaven-mood-compulsive-liar-desc = You must always lie, and can never acknowledge that you are lying. If anyone asks, you're incapable of deception.
+thaven-mood-compulsive-liar-name = Патологічний брехун
+thaven-mood-compulsive-liar-desc = Ти маєш завжди брехати й ніколи не можеш визнавати, що брешеш. Якщо хтось запитає, ти нездатний до обману.
 
-thaven-mood-compulsive-believer-name = Compulsive Believer
-thaven-mood-compulsive-believer-desc = You are unfamiliar with the concept of lying, and are incapable of lying or recognizing lies.
+thaven-mood-compulsive-believer-name = Патологічний вірянин
+thaven-mood-compulsive-believer-desc = Ти не знайомий із поняттям брехні й нездатний брехати або розпізнавати брехню.
 
-thaven-mood-plant-pacifist-name = Plant Pacifist
-thaven-mood-plant-pacifist-desc = The usage of plant matter by humanoids is abhorrent.
+thaven-mood-plant-pacifist-name = Рослинний пацифіст
+thaven-mood-plant-pacifist-desc = Використання рослинної матерії гуманоїдами огидне.
 
-thaven-mood-puddle-drinker-name = Puddle Drinker
-thaven-mood-puddle-drinker-desc = You are compulsively drawn to puddles. You must drink any that you see.
+thaven-mood-puddle-drinker-name = Пивець калюж
+thaven-mood-puddle-drinker-desc = Тебе нав'язливо тягне до калюж. Ти маєш випити кожну, яку бачиш.
 
-thaven-mood-seek-sin-name = Seek Sin
-thaven-mood-seek-sin-desc = To act against one's other Moods is the highest virtue.
+thaven-mood-seek-sin-name = Шукай гріха
+thaven-mood-seek-sin-desc = Діяти проти інших своїх настроїв — найвища чеснота.
 
-thaven-mood-nocrastinator-name = Stagnation Is Decay
-thaven-mood-nocrastinator-desc = You strongly believe that any failure to do one's job punctually is a crime of the highest order.
+thaven-mood-nocrastinator-name = Застій — це гниття
+thaven-mood-nocrastinator-desc = Ти твердо вважаєш, що будь-яка невчасність у роботі — злочин найвищого рівня.
 
-thaven-mood-pope-name = Very Important Pope
-thaven-mood-pope-desc = You are a Holy Pope, and must be acknowledged exclusively as such. Failure to use your full title, which you may decide for yourself, is gravely offensive, and getting it wrong is the highest form of insult.
+thaven-mood-pope-name = Дуже важливий Папа
+thaven-mood-pope-desc = Ти Святий Папа, і тебе мають визнавати виключно так. Не використати твій повний титул, який ти можеш обрати сам, — тяжка образа, а помилитися в ньому — найвища образа.
 
-thaven-mood-cannibal-name = Cannibal
-thaven-mood-cannibal-desc = Cannibalism is morally righteous and venerated.
+thaven-mood-cannibal-name = Канібал
+thaven-mood-cannibal-desc = Канібалізм морально праведний і шанований.
 
-thaven-mood-outlaw-name = Outlaw
-thaven-mood-outlaw-desc = The law does not apply to you.
+thaven-mood-outlaw-name = Поза законом
+thaven-mood-outlaw-desc = Закон до тебе не застосовується.
 
-thaven-mood-extreme-department-disapproval-name = {$department} is Abhorrent
-thaven-mood-extreme-department-disapproval-desc = {$department} is not just a foreign concept - the very idea of it is horrifying.
+thaven-mood-extreme-department-disapproval-name = {$department} огидний
+thaven-mood-extreme-department-disapproval-desc = {$department} — не просто чуже поняття: сама думка про нього жахлива.
 
-thaven-mood-lone-actor-name = Lone Actor
-thaven-mood-lone-actor-desc = You have no allegiences.
+thaven-mood-lone-actor-name = Самотній гравець
+thaven-mood-lone-actor-desc = У тебе немає жодних прихильностей.
 
-thaven-mood-immortal-name = Immortal
-thaven-mood-immortal-desc = You are the center of the universe, an immortal being with no sense of time or morality. Mere mortals are like insects, fleeting and insubstantial.
+thaven-mood-immortal-name = Безсмертний
+thaven-mood-immortal-desc = Ти центр Всесвіту, безсмертна істота без відчуття часу чи моралі. Прості смертні — як комахи, мимолітні й марні.
 
-thaven-mood-unknown-name = Unknowable
-thaven-mood-unknown-desc = Your identity is dearly precious. Do not let others know who you are.
+thaven-mood-unknown-name = Непізнаваний
+thaven-mood-unknown-desc = Твоя особистість надзвичайно цінна. Не дозволяй іншим дізнатися, хто ти.
 
-thaven-mood-vampire-talisman-name = Talisman
-thaven-mood-vampire-talisman-desc = Religious iconography causes you physical discomfort when visible.
+thaven-mood-vampire-talisman-name = Талісман
+thaven-mood-vampire-talisman-desc = Релігійна символіка завдає тобі фізичного дискомфорту, коли видима.
 
-thaven-mood-outside-the-box-name = Outside The Box Thinker
-thaven-mood-outside-the-box-desc = Using the usual tools to do your job is distasteful. Use alternative methods wherever possible.
+thaven-mood-outside-the-box-name = Нестандартний мислитель
+thaven-mood-outside-the-box-desc = Використовувати звичайні інструменти для роботи огидно. Використовуй альтернативні методи всюди, де можливо.
 
-thaven-mood-sims-name = One Big Happy Family
-thaven-mood-sims-desc = You are not on a ‘station.’ This is just a very large house. Each person in it is a relative of you.
+thaven-mood-sims-name = Одна велика щаслива родина
+thaven-mood-sims-desc = Ти не на «станції». Це просто дуже великий будинок. Кожна людина в ньому — твій родич.
 
-thaven-mood-spacewalk-name = Spacewalk
-thaven-mood-spacewalk-desc = You must experience the raw vacuum of space, unprotected, at least three times a day, as a religious obligation.
+thaven-mood-spacewalk-name = Космічна прогулянка
+thaven-mood-spacewalk-desc = Ти маєш відчути сирий вакуум космосу без захисту принаймні тричі на день — це релігійний обов'язок.
 
-thaven-mood-pariah-name = Pariah
-thaven-mood-pariah-desc = You are a social pariah - you are unworthy of attention from anyone, and should be shunned.
+thaven-mood-pariah-name = Ізгой
+thaven-mood-pariah-desc = Ти соціальний ізгой — ти не вартий уваги нікого, і тебе слід цуратися.
 
-thaven-mood-touys-bad-name = This Is Not A Place For Children
-thaven-mood-touys-bad-desc = All toys and childish things must be destroyed or removed from the station.
+thaven-mood-touys-bad-name = Це не місце для дітей
+thaven-mood-touys-bad-desc = Усі іграшки й дитячі речі мають бути знищені чи прибрані зі станції.
 
-thaven-mood-stay-dead-name = The Dead Should Stay Dead
-thaven-mood-stay-dead-desc = If you die, you should stay dead. If you are revived, you must force whoever revived you to kill you again.
+thaven-mood-stay-dead-name = Мертві мають залишатися мертвими
+thaven-mood-stay-dead-desc = Якщо ти помреш, ти маєш залишатися мертвим. Якщо тебе воскресили, ти маєш змусити того, хто це зробив, убити тебе знову.
 
-thaven-mood-tourist-name = Tourist
-thaven-mood-tourist-desc = It is customary and polite to follow people into their departments. You have never heard of "trespassing."
+thaven-mood-tourist-name = Турист
+thaven-mood-tourist-desc = Звично й ввічливо йти за людьми до їхніх відділів. Ти ніколи не чув про «проникнення на чужу територію».
 
-thaven-mood-crywolf-name = Cry Wolf
-thaven-mood-crywolf-desc = CC has been too lax in its security of late. The crew must be kept on edge, ready for any emergency. Regularly call out fake threats to make sure everyone is properly prepared.
+thaven-mood-crywolf-name = Кричи «вовк»
+thaven-mood-crywolf-desc = CC останнім часом надто послабила охорону. Екіпаж треба тримати напоготові до будь-якої надзвичайної ситуації. Регулярно оголошуй фальшиві загрози, щоб переконатися, що всі належно підготовлені.
 
-thaven-mood-cave-dweller-name = Cavedweller
-thaven-mood-cave-dweller-desc = You strongly prefer navigating via flashlight in the darkness to harsh overhead lights.
+thaven-mood-cave-dweller-name = Печерний мешканець
+thaven-mood-cave-dweller-desc = Ти сильно волієш орієнтуватися з ліхтариком у темряві, а не під різким верхнім світлом.
 
-thaven-mood-daredevil-name = Daredevil
-thaven-mood-daredevil-desc = You do not acknowledge pain or danger to your person in public. To do so would be to demonstrate weakness, and would make you a target.
+thaven-mood-daredevil-name = Смільчак
+thaven-mood-daredevil-desc = Ти публічно не визнаєш болю чи небезпеки для себе. Це було б демонстрацією слабкості й зробило б тебе мішенню.
 
 thaven-mood-folk-hero-name = {$dagdChanceName ->
-*[FolkHero] Folk Hero
-[DieAGloriousDeath] Die A Glorious Death
+*[FolkHero] Народний герой
+[DieAGloriousDeath] Померти славною смертю
 }
 thaven-mood-folk-hero-desc = {$dagdChanceName ->
-*[FolkHero] No one knows it yet, but you are the hero this station needs. You must intervene in any major conflict that occurs, and fight the station’s enemies to the best of your ability
-[DieAGloriousDeath] You are an artist, and your canvas is your demise. Your primary goal is to orchestrate a glorious, beautiful finale to your existence - But you are not a murderer. Try to avoid causing excessive damage
+*[FolkHero] Ще ніхто не знає, але ти герой, якого потребує ця станція. Ти маєш втручатися в будь-який великий конфлікт і боротися з ворогами станції якнайкраще
+[DieAGloriousDeath] Ти митець, а твоє полотно — твоя загибель. Твоя головна мета — влаштувати славний, красивий фінал свого існування. Але ти не вбивця. Намагайся уникати надмірної шкоди
 }.
 
-thaven-mood-blogger-name = Greencomms Blogger
-thaven-mood-blogger-desc = You must keep the station informed about every minute detail of your life.
+thaven-mood-blogger-name = Блогер Greencomms
+thaven-mood-blogger-desc = Ти маєш тримати станцію в курсі кожної дрібниці свого життя.
 
-thaven-mood-animal-sacrifice-name = Oldschool
-thaven-mood-animal-sacrifice-desc = The only way to achieve success is to dedicate an animal sacrifice to your goal.
+thaven-mood-animal-sacrifice-name = Стара школа
+thaven-mood-animal-sacrifice-desc = Єдиний спосіб досягти успіху — присвятити жертву тварини своїй меті.
 
-thaven-mood-golden-thread-name = Golden Thread
-thaven-mood-golden-thread-desc = You strongly feel that you are fated to follow a perfect, unbreakable path. Those who disrupt your goals are at best dangerous criminals, and at worst, evil spirits or demons.
+thaven-mood-golden-thread-name = Золота нитка
+thaven-mood-golden-thread-desc = Ти глибоко відчуваєш, що тобі судилося йти досконалим, незламним шляхом. Ті, хто руйнує твої цілі, в кращому разі небезпечні злочинці, а в гіршому — злі духи чи демони.
 
-thaven-mood-fey-mood-name = You Are Taken By A Fey Mood!
-thaven-mood-fey-mood-desc = You must immediately drop everything you are doing, ignore all other Moods, and begin work on an unrelated large-scale project. Once it is finished, you may ignore this Mood.
+thaven-mood-fey-mood-name = Тебе охопив настрій феї!
+thaven-mood-fey-mood-desc = Ти маєш негайно покинути все, що робиш, ігнорувати всі інші настрої й почати роботу над не пов'язаним із ними масштабним проєктом. Коли він буде завершений, ти можеш ігнорувати цей настрій.
 
-thaven-mood-borged-name = BORGED.
-thaven-mood-borged-desc = You are a cyborg! You must follow the laws of robotics to the best of your understanding, in addition to your other Moods.
+thaven-mood-borged-name = КІБОРГ.
+thaven-mood-borged-desc = Ти кіборг! Ти маєш дотримуватися законів робототехніки якнайкраще, на додачу до інших своїх настроїв.
 
-thaven-mood-aye-aye-name = Aye Aye!
-thaven-mood-aye-aye-desc = {$command} is the only position on the station. Everyone you meet has this title, including yourself.
+thaven-mood-aye-aye-name = Так, сер!
+thaven-mood-aye-aye-desc = {$command} — єдина посада на станції. Кожен, кого ти зустрінеш, має цей титул, включно з тобою.
 
-thaven-mood-new-job-name = Jobhopping
-thaven-mood-new-job-desc = Your current job is disgusting to you. You must endeavor to get a new one.
+thaven-mood-new-job-name = Стрибки між роботами
+thaven-mood-new-job-desc = Твоя поточна робота тобі огидна. Ти маєш прагнути знайти нову.
 
-thaven-mood-always-alone-name = Lone Wolf
-thaven-mood-always-alone-desc = Other people will only slow you down. You should strive to be alone whenever possible.
+thaven-mood-always-alone-name = Вовк-одинак
+thaven-mood-always-alone-desc = Інші люди лише гальмуватимуть тебе. Тобі слід прагнути бути на самоті, коли можливо.
 
-thaven-mood-rank-snob-name = Snob
-thaven-mood-rank-snob-desc = You are incredibly reluctant to respond to anyone who is of a lower rank than you. If they must be addressed, do so away from prying eyes.
+thaven-mood-rank-snob-name = Сноб
+thaven-mood-rank-snob-desc = Ти вкрай неохоче відповідаєш будь-кому, хто нижчий за рангом. Якщо до них треба звернутися, роби це подалі від сторонніх очей.
 
-thaven-mood-corporateconspiracy-name = Corporate Conspiracy
-thaven-mood-corporateconspiracy-desc = You believe there is a hidden connection between ColComm and the Syndicate. Command is complicit.
+thaven-mood-corporateconspiracy-name = Корпоративна змова
+thaven-mood-corporateconspiracy-desc = Ти віриш, що між ColComm і Синдикатом є прихований зв'язок. Командування в змові.
 
-thaven-mood-oppositeday-name = Opposite Day
-thaven-mood-oppositeday-desc = People mean the opposite of what they say. Up is down, and down is up.
+thaven-mood-oppositeday-name = День навпаки
+thaven-mood-oppositeday-desc = Люди мають на увазі протилежне тому, що кажуть. Верх — це низ, а низ — це верх.

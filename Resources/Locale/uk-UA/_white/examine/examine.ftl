@@ -1,48 +1,48 @@
 ﻿# Poggers examine system
 
-examine-name = It's [bold]{$name}[/bold]!
-examine-can-see = Looking at {OBJECT($ent)}, you can see:
-examine-can-see-nothing = {CAPITALIZE(GENDER($ent))} is completely naked!
+examine-name = Це [bold]{$name}[/bold]!
+examine-can-see = Дивлячись на {OBJECT($ent)}, ти бачиш:
+examine-can-see-nothing = {CAPITALIZE(GENDER($ent))} повністю голий!
 
-id-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} belt.
-head-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} head.
-eyes-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} eyes.
-mask-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} face.
-neck-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} neck.
-ears-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} ears.
-jumpsuit-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] {SUBJECT($ent)} is wearing.
-outer-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} body.
-suitstorage-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} shoulder.
-back-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} back.
-gloves-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} hands.
-belt-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] {SUBJECT($ent)} is wearing.
-shoes-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] on {POSS-ADJ($ent)} feet.
+id-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на {POSS-ADJ($ent)} поясі.
+head-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на {POSS-ADJ($ent)} голові.
+eyes-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] в очах.
+mask-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на обличчі.
+neck-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на шиї.
+ears-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] у вухах.
+jumpsuit-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] — {SUBJECT($ent)} носить.
+outer-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на тілі.
+suitstorage-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на плечі.
+back-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на спині.
+gloves-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на руках.
+belt-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] — {SUBJECT($ent)} носить.
+shoes-examine = • {CAPITALIZE(POSS-ADJ($ent))} [bold]{$item}[/bold] на ногах.
 
-id-card-examine-full = • {CAPITALIZE(POSS-ADJ($wearer))} ID: [bold]{$nameAndJob}[/bold].
+id-card-examine-full = • ID {CAPITALIZE(POSS-ADJ($wearer))}: [bold]{$nameAndJob}[/bold].
 
 # Selfaware version
 
-examine-name-selfaware = This is you, [bold]{$name}[/bold]!
-examine-can-see-selfaware = Looking at yourself, you can see:
-examine-can-see-nothing-selfaware = You are completely naked!
+examine-name-selfaware = Це ти, [bold]{$name}[/bold]!
+examine-can-see-selfaware = Дивлячись на себе, ти бачиш:
+examine-can-see-nothing-selfaware = Ти повністю голий!
 
-id-examine-selfaware = • Your [bold]{$item}[/bold] on your belt.
-head-examine-selfaware = • Your [bold]{$item}[/bold] on your head.
-eyes-examine-selfaware = • Your [bold]{$item}[/bold] on your eyes.
-mask-examine-selfaware = • Your [bold]{$item}[/bold] on your face.
-neck-examine-selfaware = • Your [bold]{$item}[/bold] on your neck.
-ears-examine-selfaware = • Your [bold]{$item}[/bold] on your ears.
-jumpsuit-examine-selfaware = • Your [bold]{$item}[/bold] you are wearing.
-outer-examine-selfaware = • Your [bold]{$item}[/bold] on your body.
-suitstorage-examine-selfaware = • Your [bold]{$item}[/bold] on your shoulder.
-back-examine-selfaware = • Your [bold]{$item}[/bold] on your back.
-gloves-examine-selfaware = • Your [bold]{$item}[/bold] on your hands.
-belt-examine-selfaware = • Your [bold]{$item}[/bold] you are wearing.
-shoes-examine-selfaware = • Your [bold]{$item}[/bold] on your feet.
+id-examine-selfaware = • Твій [bold]{$item}[/bold] на твоєму поясі.
+head-examine-selfaware = • Твій [bold]{$item}[/bold] на твоїй голові.
+eyes-examine-selfaware = • Твій [bold]{$item}[/bold] в очах.
+mask-examine-selfaware = • Твій [bold]{$item}[/bold] на обличчі.
+neck-examine-selfaware = • Твій [bold]{$item}[/bold] на шиї.
+ears-examine-selfaware = • Твій [bold]{$item}[/bold] у вухах.
+jumpsuit-examine-selfaware = • Твій [bold]{$item}[/bold], який ти носиш.
+outer-examine-selfaware = • Твій [bold]{$item}[/bold] на тілі.
+suitstorage-examine-selfaware = • Твій [bold]{$item}[/bold] на плечі.
+back-examine-selfaware = • Твій [bold]{$item}[/bold] на спині.
+gloves-examine-selfaware = • Твій [bold]{$item}[/bold] на руках.
+belt-examine-selfaware = • Твій [bold]{$item}[/bold], який ти носиш.
+shoes-examine-selfaware = • Твій [bold]{$item}[/bold] на ногах.
 
 # Selfaware examine
 
-comp-hands-examine-empty-selfaware = You are not holding anything.
-comp-hands-examine-selfaware = You are holding { $items }.
+comp-hands-examine-empty-selfaware = Ти нічого не тримаєш.
+comp-hands-examine-selfaware = Ти тримаєш { $items }.
 
-humanoid-appearance-component-examine-selfaware = You are { INDEFINITE($age) } { $age } { $species }.
+humanoid-appearance-component-examine-selfaware = Ти { INDEFINITE($age) } { $age } { $species }.

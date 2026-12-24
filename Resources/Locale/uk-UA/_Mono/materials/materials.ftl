@@ -1,39 +1,39 @@
-materials-iridite = iridite
-stack-iridite = iridite
+materials-iridite = іридит
+stack-iridite = іридит
 
-materials-plastitanium = plastitanium
-stack-plastitanium = plastitanium
+materials-plastitanium = пластитаній
+stack-plastitanium = пластитаній
 
-materials-uraniumfissile = fissile uranium
-stack-uraniumfissile = fissile uranium
+materials-uraniumfissile = подільний уран
+stack-uraniumfissile = подільний уран
 
-materials-uraniumdepleted = depleted uranium
-stack-uraniumdepleted = depleted uranium
+materials-uraniumdepleted = збіднений уран
+stack-uraniumdepleted = збіднений уран
 
-materials-pdvcomposite = adamantite
-stack-pdvcomposite = adamantite
+materials-pdvcomposite = адамантит
+stack-pdvcomposite = адамантит
 
 # Industry
 
 # Ores
-materials-raw-copper = malachite
-materials-raw-lithium = lithium
+materials-raw-copper = малахіт
+materials-raw-lithium = літій
 
 # Components
-materials-components-electronics = electronics
-materials-components-electronics-advanced = advanced electronics
-materials-components-explosives = pyrotechnics
-materials-components-fcs = fire control systems
-materials-components-mechanical = mechanical parts
-materials-components-plates = armor components
-materials-components-recievers = recievers
-materials-components-sensors = sensors
-materials-components-ship = ship components
-materials-components-steriles = sterilized parts
+materials-components-electronics = електроніка
+materials-components-electronics-advanced = вдосконалена електроніка
+materials-components-explosives = піротехніка
+materials-components-fcs = системи керування вогнем
+materials-components-mechanical = механічні деталі
+materials-components-plates = броньові компоненти
+materials-components-recievers = приймачі
+materials-components-sensors = сенсори
+materials-components-ship = корабельні компоненти
+materials-components-steriles = стерильні деталі
 
 # Sheets
-materials-iridite-slag = iridite slag
-materials-lithium = lithium
-stack-lithium = lithium
-materials-copper = copper
-stack-copper = copper
+materials-iridite-slag = іридитовий шлак
+materials-lithium = літій
+stack-lithium = літій
+materials-copper = мідь
+stack-copper = мідь

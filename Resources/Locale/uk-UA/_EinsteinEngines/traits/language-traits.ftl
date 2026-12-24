@@ -1,62 +1,51 @@
 # This file is only for the language traits. If we add species-specific languages to the list of traits,
 # we should add them here in the order they are in the list, for organization. Maybe add more languages later.
 
-trait-category-languages = Languages
+trait-category-languages = Мови
 
-trait-language-foreigner-light-name = Foreigner Light
-trait-language-foreigner-light-desc =
-    You understand the common language, Andromeda Standard Basic, but you can't quite speak it yet.
-    You have a translator to help you with your basic understanding of the language, better keep it charged.
+trait-language-foreigner-light-name = Іноземець (легкий)
+trait-language-foreigner-light-desc = Ти розумієш спільну мову, Стандарт Андромеди, але ще не можеш нею добре говорити.
+    У тебе є перекладач, який допомагає з базовим розумінням мови; краще тримай його зарядженим.
 
-trait-language-foreigner-name = Foreigner
-trait-language-foreigner-desc =
-    You can't understand the common language, Andromeda Standard, and you require a translator at all times to talk.
-    You have a translator to help you with your understanding and speaking, make sure to keep it charged.
+trait-language-foreigner-name = Іноземець
+trait-language-foreigner-desc = Ти не розумієш спільну мову, Стандарт Андромеди, і тобі постійно потрібен перекладач, щоб говорити.
+    У тебе є перекладач для розуміння й мовлення; обов'язково тримай його зарядженим.
 
-trait-language-signlanguage-name = Sign Language
-trait-language-signlanguage-desc =
-    The use of body language, hand signs, and other forms of dexterous movements to get your point across.
-    You can understand and use Andromeda Standard Basic Sign Language (TCB-SL).
-    If you are mute for any reason, you can still communicate with sign language.
+trait-language-signlanguage-name = Мова жестів
+trait-language-signlanguage-desc = Використання мови тіла, жестів рук та інших спритних рухів, щоб донести свою думку.
+    Ти розумієш і використовуєш Базову жестову мову Стандарту Андромеди (TCB-SL).
+    Якщо ти з будь-якої причини німий, ти все одно можеш спілкуватися жестовою мовою.
 
-trait-language-solcommon-name = Sol Common
+trait-language-solcommon-name = Спільна Сола
 # WOLFGATE(LoreBook): the UN name; was "Trans-Solar Federation"
-trait-language-solcommon-desc =
-    With its roots in Mandarin Chinese - Common evolved as the official language of the United Nations Trans-Solar Federation - with officials working to tie it together with a common tongue.
-    It's spoken by state officials, the armed forces, by those who either feel a sense of national pride in the Federation or otherwise fell sway to the culture.
+trait-language-solcommon-desc = Маючи коріння в мандаринській китайській, Спільна розвинулася як офіційна мова Транссолярної Федерації Об'єднаних Націй, а чиновники працювали над тим, щоб об'єднати її спільною говіркою.
+    Нею говорять державні чиновники, збройні сили та ті, хто відчуває національну гордість за Федерацію або піддався впливу культури.
 
-trait-language-tradeband-name = Tradeband
-trait-language-tradeband-desc =
-    Descended from latin and romance languages of old Earth - Tradeband remains the main tongue of the upper class of humanity.
-    The language sounds elegant and well structured to most ears. It remains in popular use with traders - diplomats - and those seeking to hold onto a piece of a romantic past.
+trait-language-tradeband-name = Торгова
+trait-language-tradeband-desc = Походить від латини й романських мов старої Землі — Торгова залишається головною мовою вищого класу людства.
+    Для більшості вух мова звучить елегантно й добре структуровано. Вона популярна серед торговців, дипломатів і тих, хто прагне зберегти часточку романтичного минулого.
 
-trait-language-freespeak-name = Asher
-trait-language-freespeak-desc =
-    A rarely heard language outside of the colossus sector, developed over time through isolation from the main systems and lost colonies abandoned to die on this edge of civilized space.
-    Usually equated to slurred speach, relying more on tone to have the words mean something.
+trait-language-freespeak-name = Ешер
+trait-language-freespeak-desc = Рідко почута поза сектором Колос мова, що розвинулася через ізоляцію від головних систем і загублені колонії, покинуті вмирати на краю цивілізованого космосу.
+    Зазвичай її прирівнюють до невиразного мовлення, де сенс слів більше залежить від тону.
 
-trait-language-elyran-name = Elyran
-trait-language-elyran-desc =
-    Constructed using elements of Farsi - Arabic - and Turkish - influence from all three of these languages can be seen throughout its grammar and vocabulary.
+trait-language-elyran-name = Елірійська
+trait-language-elyran-desc = Створена з елементів фарсі, арабської та турецької; вплив усіх трьох мов видно в її граматиці й словнику.
 
-trait-language-valyrianstandard-name = Valyrian Standard
+trait-language-valyrianstandard-name = Валірійський стандарт
 # WOLFGATE(LoreBook): the UN name; was "Trans-Solar Federation"
-trait-language-valyrianstandard-desc =
-    A language descended from eastern european languages of old earth - Valyrian Standard is the commonly spoken tongue of Harpies brought up on their homeworld of Valyrian 4b
-    It is rarely spoken outside of the worlds of its native speakers, and has in modern times been supplanted by the 'Conlangs of the United Nations Trans-Solar Federation.
-    Its speakers are those who wish to uphold the traditions and beliefs of ancient peoples from before the colonial era.
+trait-language-valyrianstandard-desc = Мова, що походить від східноєвропейських мов старої Землі — Валірійський стандарт є поширеною говіркою гарпій, вирощених на їхньому рідному світі Валірія 4б.
+    Нею рідко говорять поза світами її носіїв, і вона в наші дні була витіснена штучними мовами Транссолярної Федерації Об'єднаних Націй.
+    Її носії — ті, хто прагне зберігати традиції й вірування давніх народів до колоніальної ери.
 
-trait-language-novunederic-name = Novu-Nederic
-trait-language-novunederic-desc =
-    Once the language of seafarers and merchants, now the voice of spacers, terraformers, and pioneers.
-    Spoken in the New-Netherlands, this direct and pragmatic trade language carries the sharp consonants and clipped vowels of its old-world roots.
-    Built on centuries of seafaring, land reclamation, and commerce, it thrives among those who shape entire worlds — just as their ancestors shaped the land from the sea.
+trait-language-novunederic-name = Нову-недерійська
+trait-language-novunederic-desc = Колись мова мореплавців і купців, тепер голос космонавтів, тераформерів і піонерів.
+    Нею говорять у Новій Нідерландах; ця пряма й прагматична торгова мова несе різкі приголосні та обірвані голосні своїх старих коренів.
+    Побудована на століттях мореплавства, осушення земель і торгівлі, вона процвітає серед тих, хто формує цілі світи — як їхні предки формували землю з моря.
 
-trait-language-azaziba-name = Sinta'Azaziba
-trait-language-azaziba-desc =
-    A language of Moghes consisting of a combination of spoken word and gesticulation.
-    While waning since Moghes entered the galactic stage - it enjoys popular use by Unathi that never fell to the Hegemony's cultural dominance.
+trait-language-azaziba-name = Сінта'Азазіба
+trait-language-azaziba-desc = Мова Могес, що поєднує усне слово й жестикуляцію.
+    Хоч вона занепадає відколи Могес вийшов на галактичну арену, нею охоче користуються унаті, які ніколи не підпали під культурне домінування Гегемонії.
 
-trait-language-SiikMaas-name = Siik'maas
-trait-language-SiikMaas-desc = 
-    The ancient religious tongue of the Tajara, now the most widely spoken and taught language on Adhomai.
+trait-language-SiikMaas-name = Сіік'маас
+trait-language-SiikMaas-desc = Давня релігійна мова таджар, тепер найпоширеніша й найбільш викладувана мова на Адхомаї.

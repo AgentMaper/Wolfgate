@@ -1,13 +1,13 @@
-flavor-complex-resomi = like chicken, but more exotic
+flavor-complex-resomi = як курка, але екзотичніше
 
 # MOTD: Teas
 
-flavor-complex-tea-black = rich, malty, and robust
-flavor-complex-tea-green = grassy, fresh, and slightly sweet
-flavor-complex-tea-chamomile = floral, soothing, and honey-like
-flavor-complex-tea-berry = sweet, tart, and bursting with berry notes
-flavor-complex-tea-fruit = vibrant, juicy, and medley of fruits
-flavor-complex-tea-yorkshire = hearty, bold, and full-bodied
-flavor-complex-tea-decaf-black = classic, but without the kick, still flavorful
-flavor-complex-tea-syndie = watery, synthetic and like coffee
-flavor-complex-coffee-decaf = coffee, but missing something... a little flat and disappointing
+flavor-complex-tea-black = насичений, солодовий і міцний
+flavor-complex-tea-green = трав'яний, свіжий і трохи солодкий
+flavor-complex-tea-chamomile = квітковий, заспокійливий і медовий
+flavor-complex-tea-berry = солодкий, терпкий і сповнений ягідних нот
+flavor-complex-tea-fruit = яскравий, соковитий, суміш фруктів
+flavor-complex-tea-yorkshire = ситний, сміливий і повнотілий
+flavor-complex-tea-decaf-black = класичний, але без бадьорості, все ще ароматний
+flavor-complex-tea-syndie = водянистий, синтетичний і схожий на каву
+flavor-complex-coffee-decaf = кава, але чогось бракує... трохи пласка й розчаровує

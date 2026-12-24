@@ -1,23 +1,22 @@
 # Ammo Loader
-ammo-loader-flush-verb = Flush
-ammo-loader-eject-verb = Eject contents
-ammo-loader-insert-success = Ammunition inserted.
-ammo-loader-not-anchored = The loader must be anchored to flush!
-ammo-loader-empty = The loader is empty!
-ammo-loader-flushed = Ammo flushed!
-ammo-loader-no-artillery = No ship artillery linked to this loader.
-ammo-loader-transfer-failed = Failed to transfer ammunition to any linked ship artillery.
-ammo-loader-insert-fail = Loader is full.
+ammo-loader-flush-verb = Промити
+ammo-loader-eject-verb = Викинути вміст
+ammo-loader-insert-success = Боєприпаси вставлено.
+ammo-loader-not-anchored = Завантажувач потрібно закріпити, щоб скинути!
+ammo-loader-empty = Завантажувач порожній!
+ammo-loader-flushed = Боєприпаси скинуто!
+ammo-loader-no-artillery = З цим завантажувачем не з'єднано жодної корабельної артилерії.
+ammo-loader-transfer-failed = Не вдалося передати боєприпаси до жодної з'єднаної корабельної артилерії.
+ammo-loader-insert-fail = Завантажувач повний.
 
 # Artillery Flush Verbs
-ammo-loader-flush-to-artillery-with-ammo-and-id = Flush to { $artillery } ({ $ammo }/{ $capacity }) [{ $id }]
-ammo-loader-flushed-to-artillery = Ammunition flushed to { $artillery }!
-ammo-loader-transfer-failed-to-artillery = Failed to transfer ammunition to { $artillery }!
+ammo-loader-flush-to-artillery-with-ammo-and-id = Скинути до { $artillery } ({ $ammo }/{ $capacity }) [{ $id }]
+ammo-loader-flushed-to-artillery = Боєприпаси скинуто до { $artillery }!
+ammo-loader-transfer-failed-to-artillery = Не вдалося передати боєприпаси до { $artillery }!
 
 # Device Link Ports
-signal-port-name-ammo-loader-load = Load Ammo
-signal-port-description-ammo-loader-load = Transfers loaded ammunition to linked ship artillery.
+signal-port-name-ammo-loader-load = Завантажити боєприпаси
+signal-port-description-ammo-loader-load = Передає завантажені боєприпаси до з'єднаної корабельної артилерії.
 
-signal-port-name-space-artillery-load = Receive Ammo
-signal-port-description-space-artillery-load = Receives ammunition from a linked loader.
-
+signal-port-name-space-artillery-load = Отримати боєприпаси
+signal-port-description-space-artillery-load = Отримує боєприпаси від з'єднаного завантажувача.

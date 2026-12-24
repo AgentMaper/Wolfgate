@@ -1,13 +1,13 @@
-ce-zlevel-falling-popup = {$name} falls from above.
+ce-zlevel-falling-popup = {$name} падає згори.
 
-ce-zlevel-look-up-fail = There is a ceiling above you. You cannot look up.
+ce-zlevel-look-up-fail = Над тобою стеля. Ти не можеш подивитися вгору.
 
-ce-zlevel-voice-from-up = {$name} (from above)
-ce-zlevel-voice-from-down = {$name} (from below)
+ce-zlevel-voice-from-up = {$name} (згори)
+ce-zlevel-voice-from-down = {$name} (знизу)
 
-ce-zgrid-connector-examine-anchoring = [color=cyan]It is currently locked to a grid on the level above.[/color]
+ce-zgrid-connector-examine-anchoring = [color=cyan]Зараз прикріплено до сітки на рівні вище.[/color]
 
-ce-soft-paws = You land nimbly on your feet.
-ce-soft-paws-too-high = You try to land on your feet, but the fall is too far!
+ce-soft-paws = Ти вправно приземляєшся на ноги.
+ce-soft-paws-too-high = Ти намагаєшся приземлитися на ноги, але падіння надто високе!
 
-ce-zflyer-notflying = You need to be flying for that!
+ce-zflyer-notflying = Для цього потрібно летіти!

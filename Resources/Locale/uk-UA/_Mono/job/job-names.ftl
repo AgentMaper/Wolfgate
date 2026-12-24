@@ -1,41 +1,41 @@
 # MARK: USSP
-job-name-ussp-commissar = USSP Commissar
-job-name-ussp-sergeant = USSP Serzhant
-job-name-ussp-rifleman = USSP Rifleman
-job-supervisors-ussp-highcomm = the Nova Cygni command.
-job-supervisors-ussp-commissars = the Commissar
-job-supervisors-ussp-sergeant = the Serzhants
+job-name-ussp-commissar = Комісар USSP
+job-name-ussp-sergeant = Сержант USSP
+job-name-ussp-rifleman = Стрілець USSP
+job-supervisors-ussp-highcomm = командування Nova Cygni.
+job-supervisors-ussp-commissars = Комісар
+job-supervisors-ussp-sergeant = Сержанти
 
 # MARK: CAELESTINUS
-job-name-md-medic = Emergency Responder
-job-name-caelestinus-worker = Caelestinus Worker
+job-name-md-medic = Екстрений рятувальник
+job-name-caelestinus-worker = Робітник Caelestinus
 
 # MARK: TSF
-job-name-tsf-engineer = TSFMC Engineer
-job-name-tsf-borg = TSFMC Cyborg
-job-name-tsf-civilian = TSF Contractor
+job-name-tsf-engineer = Інженер TSFMC
+job-name-tsf-borg = Кіборг TSFMC
+job-name-tsf-civilian = Підрядник TSF
 
 # MARK: PDV
-job-name-pdv-borg = PDV Cyborg
-job-name-pdv-civilian = PDV Freeman
-job-name-pdv-ambassador = Dynasty Ambassador
-job-name-pdv-prince = Dynasty Prince
+job-name-pdv-borg = Кіборг PDV
+job-name-pdv-civilian = Вільна людина PDV
+job-name-pdv-ambassador = Посол Династії
+job-name-pdv-prince = Принц Династії
 
 # MARK: Viper Group
-job-name-vg-infanteer = VG Infanteer
-job-name-vg-lieutenant = VG Lieutenant
-job-name-vg-commander = VG Commander
+job-name-vg-infanteer = Піхотинець VG
+job-name-vg-lieutenant = Лейтенант VG
+job-name-vg-commander = Командир VG
 
 # MARK: MMC
-job-name-mmc-liason = MMC Corporate Liason
-job-name-mmc-security = MMC Corporate Security
-job-name-mmc-employee = MMC Employee
-job-supervisors-mmc-highcomm = the Mieyo Corporate Board
-job-supervisors-mmc-liason = the Corporate Liason
+job-name-mmc-liason = Корпоративний посередник MMC
+job-name-mmc-security = Корпоративна охорона MMC
+job-name-mmc-employee = Працівник MMC
+job-supervisors-mmc-highcomm = корпоративну раду Mieyo
+job-supervisors-mmc-liason = корпоративного посередника
 
 # MARK: UNDERGROUND BLACK MARKET
-job-name-fugitive = Fugitive
-job-name-godfather = Godfather
+job-name-fugitive = Утікач
+job-name-godfather = Хрещений батько
 
 # MARK: CROCUS
-job-name-crocus-dockworker = Jianghui Dockworker
+job-name-crocus-dockworker = Докер Цзянхуей

@@ -1,11 +1,10 @@
-uplink-night-vision-name = Night Vision Goggles
-uplink-night-vision-desc = They allow you to see in the dark, while looking like normal sunglasses!
+uplink-night-vision-name = Окуляри нічного бачення
+uplink-night-vision-desc = Дозволяють бачити в темряві, а виглядають як звичайні сонячні окуляри!
 
-uplink-thermal-vision-name = Thermal Vision Goggles
-uplink-thermal-vision-desc = They allow you to see living creatures regardless of obstacles, while looking like normal sunglasses!
+uplink-thermal-vision-name = Окуляри теплового бачення
+uplink-thermal-vision-desc = Дозволяють бачити живих істот крізь перешкоди, а виглядають як звичайні сонячні окуляри!
 
-uplink-betrayal-knife-name = Betrayal Knife
-uplink-betrayal-knife-desc =
-    Betrayal knife allows the user to blink a short distance, knocking down people in a small radius around blink position.
-    Deals significant damage when target is lying down or facing away from you.
-    Use it in your hand to toggle blink mode.
+uplink-betrayal-knife-name = Ніж зради
+uplink-betrayal-knife-desc = Ніж зради дозволяє власнику стрибати на коротку відстань, збиваючи з ніг людей у невеликому радіусі навколо місця стрибка.
+    Завдає значних ушкоджень, коли ціль лежить або відвернута від тебе.
+    Використай його в руці, щоб перемкнути режим стрибка.

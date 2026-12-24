@@ -1,80 +1,80 @@
-reagent-name-icecream-caramel = caramel ice cream
-reagent-desc-icecream-caramel = Sweet, salty, and creamy!
+reagent-name-icecream-caramel = карамельне морозиво
+reagent-desc-icecream-caramel = Солодке, солоне й вершкове!
 
-reagent-name-chopped-nuts = chopped nuts
-reagent-desc-chopped-nuts = Delicious nuts packed with protien. Much more mixable.
+reagent-name-chopped-nuts = подрібнені горіхи
+reagent-desc-chopped-nuts = Смачні горіхи, багаті на білок. Набагато краще змішуються.
 
-reagent-name-icecream-apple-caramel = apple caramel ice cream
-reagent-desc-icecream-apple-caramel = Nothing goes together like caramel, apples, and ice cream.
+reagent-name-icecream-apple-caramel = яблучно-карамельне морозиво
+reagent-desc-icecream-apple-caramel = Ніщо не поєднується так, як карамель, яблука й морозиво.
 
-reagent-name-icecream-caramel-fudge = caramel fudge ice cream
-reagent-desc-icecream-caramel-fudge = A deep, rich flavor with caramel to lighten it up!
+reagent-name-icecream-caramel-fudge = карамельно-фаджове морозиво
+reagent-desc-icecream-caramel-fudge = Глибокий насичений смак із карамеллю для легкості!
 
-reagent-name-icecream-cherry = cherry ice cream
-reagent-desc-icecream-cherry = Just as sweet as strawberry!
+reagent-name-icecream-cherry = вишневе морозиво
+reagent-desc-icecream-cherry = Таке ж солодке, як полуничне!
 
-reagent-name-icecream-chocolate = chocolate ice cream
-reagent-desc-icecream-chocolate = A classic staple only few can enjoy.
+reagent-name-icecream-chocolate = шоколадне морозиво
+reagent-desc-icecream-chocolate = Класика, яку можуть дозволити собі небагато.
 
-reagent-name-icecream-cobbler = berry cobbler ice cream
-reagent-desc-icecream-cobbler = It's a cobbler that got crammed into ice cream which is crammed into a glass.
+reagent-name-icecream-cobbler = морозиво з ягідним крамблом
+reagent-desc-icecream-cobbler = Це крамбл, запханий у морозиво, яке запхали в склянку.
 
-reagent-name-icecream-coffee = coffee ice cream
-reagent-desc-icecream-coffee = A cold pick-me-up.
+reagent-name-icecream-coffee = кавове морозиво
+reagent-desc-icecream-coffee = Холодна бадьорість.
 
-reagent-name-icecream-cookiedough = cookie dough ice cream
-reagent-desc-icecream-cookiedough = A chunky ice cream covered in edible cookie dough!
+reagent-name-icecream-cookiedough = морозиво з тістом для печива
+reagent-desc-icecream-cookiedough = Грудкувате морозиво, вкрите їстівним тістом для печива!
 
-reagent-name-icecream-greentea = green tea ice cream
-reagent-desc-icecream-greentea = A refreshing and soothing dessert.
+reagent-name-icecream-greentea = морозиво із зеленого чаю
+reagent-desc-icecream-greentea = Освіжаючий і заспокійливий десерт.
 
-reagent-name-icecream-mint = mint ice cream
-reagent-desc-icecream-mint = Based on the classic mint ice cream with faux chocolate.
+reagent-name-icecream-mint = м'ятне морозиво
+reagent-desc-icecream-mint = На основі класичного м'ятного морозива зі штучним шоколадом.
 
-reagent-name-icecream-neapolitan = neapolitan Ice Cream
-reagent-desc-icecream-neapolitan = An ice cream so simple no one knows its true origins.
+reagent-name-icecream-neapolitan = неаполітанське морозиво
+reagent-desc-icecream-neapolitan = Настільки просте морозиво, що ніхто не знає його справжнього походження.
 
-reagent-name-icecream-pistachio = pistachio ice cream
-reagent-desc-icecream-pistachio = For the real ice cream nuts.
+reagent-name-icecream-pistachio = фісташкове морозиво
+reagent-desc-icecream-pistachio = Для справжніх фанатів морозива.
 
-reagent-name-icecream-rockyroad = rocky road ice cream
-reagent-desc-icecream-rockyroad = It's an ice cream with a rough texture and rich flavor.
+reagent-name-icecream-rockyroad = морозиво «рокі-роуд»
+reagent-desc-icecream-rockyroad = Морозиво з грубою текстурою й насиченим смаком.
 
-reagent-name-icecream-tower = tower of ice cream
-reagent-desc-icecream-tower = Babel has met its match.
+reagent-name-icecream-tower = вежа з морозива
+reagent-desc-icecream-tower = Вавилон зустрів рівного собі.
 
-reagent-name-icecream-vegan = vegan ice cream
-reagent-desc-icecream-vegan = A soy-based ice cream with no animal products.
+reagent-name-icecream-vegan = веганське морозиво
+reagent-desc-icecream-vegan = Морозиво на соєвій основі без тваринних продуктів.
 
-reagent-name-icecream-watermelon = watermelon ice cream
-reagent-desc-icecream-watermelon = The taste of a refreshing Summer in one glass.
+reagent-name-icecream-watermelon = кавунове морозиво
+reagent-desc-icecream-watermelon = Смак освіжаючого літа в одній склянці.
 
-reagent-name-sherbet-rainbow = rainbow sherbet
-reagent-desc-sherbet-rainbow = The titan of sherbets.
+reagent-name-sherbet-rainbow = веселковий шербет
+reagent-desc-sherbet-rainbow = Титан серед шербетів.
 
-reagent-name-sherbet-lemon = lemon sherbet
-reagent-desc-sherbet-lemon = The classic sweet, tart, and sour fruit now really cold.
+reagent-name-sherbet-lemon = лимонний шербет
+reagent-desc-sherbet-lemon = Класичний солодкий, терпкий і кислий фрукт, тепер по-справжньому холодний.
 
-reagent-name-sherbet-lime = lime sherbet
-reagent-desc-sherbet-lime = Lemon sherbert's little brother.
+reagent-name-sherbet-lime = лаймовий шербет
+reagent-desc-sherbet-lime = Молодший брат лимонного шербету.
 
-reagent-name-sherbet-orange = orange sherbet
-reagent-desc-sherbet-orange = Orange you glad its sherbet?
+reagent-name-sherbet-orange = апельсиновий шербет
+reagent-desc-sherbet-orange = Апельсин, і ти радий, що це шербет?
 
-reagent-name-sherbet-pineapple = pineapple sherbet
-reagent-desc-sherbet-pineapple = Not only does it look like a vaction, it taste like it too.
+reagent-name-sherbet-pineapple = ананасовий шербет
+reagent-desc-sherbet-pineapple = Виглядає як відпустка й на смак такий самий.
 
-reagent-name-sherbet-raspberry = raspberry sherbert
-reagent-desc-sherbet-raspberry = Give them the old razzle dazzle!
+reagent-name-sherbet-raspberry = малиновий шербет
+reagent-desc-sherbet-raspberry = Дай їм стару добру раzzle dazzle!
 
-reagent-name-slush-blue-raspberry = blue raspberry slush
-reagent-desc-slush-blue-raspberry = You can feel your teeth chattering.
+reagent-name-slush-blue-raspberry = синій малиновий смузі
+reagent-desc-slush-blue-raspberry = Ти відчуваєш, як цокотяться зуби.
 
-reagent-name-slush-cherry = cherry slush
-reagent-desc-slush-cherry = While it's rumored to be red, it's typically white.
+reagent-name-slush-cherry = вишневий смузі
+reagent-desc-slush-cherry = Хоч ходять чутки, що він червоний, зазвичай він білий.
 
-reagent-name-slush-cola = cola slush
-reagent-desc-slush-cola = Space cola in the form of a brain freeze.
+reagent-name-slush-cola = коловий смузі
+reagent-desc-slush-cola = Космічна кола у формі заморожування мозку.
 
-reagent-name-tropical-sunday = tropical sunday
-reagent-desc-tropical-sunday = Kick back and relax.
+reagent-name-tropical-sunday = тропічна неділя
+reagent-desc-tropical-sunday = Розслабся й відпочинь.

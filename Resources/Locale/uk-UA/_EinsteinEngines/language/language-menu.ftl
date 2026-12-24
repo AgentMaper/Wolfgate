@@ -1,6 +1,6 @@
 # Touching for REUSE Headers
-language-menu-window-title = Language Menu
-language-menu-current-language = Current Language: {$language}
-language-menu-description-header = Description
+language-menu-window-title = Меню мов
+language-menu-current-language = Поточна мова: {$language}
+language-menu-description-header = Опис
 # WOLFGATE(TitleScreen): title case
-ui-options-function-open-language-menu = Open Language Menu
+ui-options-function-open-language-menu = Відкрити меню мов

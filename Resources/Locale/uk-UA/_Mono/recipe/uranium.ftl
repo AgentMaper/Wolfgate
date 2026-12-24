@@ -1,8 +1,8 @@
-recipe-uranium-processing-name = uranium processing
-recipe-uranium-processing-description = Seperate fissile isotopes from uranium ingots. High probability of producing depleted uranium.
+recipe-uranium-processing-name = переробка урану
+recipe-uranium-processing-description = Відокрем подільні ізотопи від уранових зливків. Висока ймовірність отримати збіднений уран.
 
-recipe-uranium-processing-advanced-name = plasma enriched uranium processing
-recipe-uranium-processing-advanced-description = Use a mixture of uranium and plasma to produce fissile uranium with a higher probability.
+recipe-uranium-processing-advanced-name = переробка урану, збагаченого плазмою
+recipe-uranium-processing-advanced-description = Використай суміш урану й плазми, щоб отримати подільний уран із вищою ймовірністю.
 
-recipe-uranium-reprocessing-name = uranium re-processing
-recipe-uranium-reprocessing-description = Use depleted uranium to produce unfiltered uranium.
+recipe-uranium-reprocessing-name = повторна переробка урану
+recipe-uranium-reprocessing-description = Використай збіднений уран, щоб отримати неочищений уран.

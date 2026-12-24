@@ -1,5 +1,5 @@
-salvage-biome-mod-mono-desert = Desert
+salvage-biome-mod-mono-desert = Пустеля
 
 # todo - get a better name than "desert planet" lmao
-shuttle-destination-desert-planet = Desert Planet
-shuttle-destination-crocus = Crocus
+shuttle-destination-desert-planet = Пустельна планета
+shuttle-destination-crocus = Крокус

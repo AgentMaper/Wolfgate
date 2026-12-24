@@ -1,16 +1,16 @@
 # Below: Department name - should match department.ID, may collide with upstream definitions
-department-PMC = Private Military Contractors
+department-PMC = Приватні військові підрядники
 
-department-UnionOfSovietSocialistPlanets = Union of Soviet Socialist Planets
-department-UnionOfSovietSocialistPlanets-description = Serve the glorious Union in space against TSFMC and PDV forces.
+department-UnionOfSovietSocialistPlanets = Союз Радянських Соціалістичних Планет
+department-UnionOfSovietSocialistPlanets-description = Служи славному Союзу в космосі проти сил TSFMC і PDV.
 
-department-MieyoManufacturingConcern = Mieyo Manufacturing Concern
-department-MieyoManufacturingConcern-description = Work under the MMC industrial conglomerate, and make as much as you can for the company.
+department-MieyoManufacturingConcern = Концерн Mieyo Manufacturing
+department-MieyoManufacturingConcern-description = Працюй під промисловим конгломератом MMC і зароби для компанії якнайбільше.
 
-department-CrocusJobs = Crocus Jobs
-department-CrocusJobs-description = Roles found in the Crocus mode. These won't show up in normal modes.
+department-CrocusJobs = Роботи Крокуса
+department-CrocusJobs-description = Ролі, що зустрічаються в режимі «Крокус». Вони не з'являться у звичайних режимах.
 
-department-Medical = Medical Dispatch
+department-Medical = Медична диспетчерська
 department-Viper = Viper Group
 
 # WOLFGATE(Underground) START: retire the Underground department description

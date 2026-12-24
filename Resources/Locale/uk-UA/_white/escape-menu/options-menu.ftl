@@ -1,5 +1,5 @@
 # WOLFGATE(TitleScreen): title case
-ui-options-function-auto-get-up = Automatically Get Up After Falling
-ui-options-log-in-chat = Log Actions in the Chat
-ui-options-coalesce-identical-messages = Coalesce Identical Messages in Chat
-ui-options-detailed-examine = Show Detailed Examine Text
+ui-options-function-auto-get-up = Автоматично вставати після падіння
+ui-options-log-in-chat = Записувати дії в чат
+ui-options-coalesce-identical-messages = Об'єднувати однакові повідомлення в чаті
+ui-options-detailed-examine = Показувати детальний текст огляду

@@ -1,3 +1,3 @@
 # WOLFGATE(Species): ported from HardLight
-marking-VulpEarSpaniel = Vulpkanin Spaniel
-marking-VulpEarSpaniel-spaniel = Spaniel Ears
+marking-VulpEarSpaniel = Вульпканін-спанієль
+marking-VulpEarSpaniel-spaniel = Вуха спанієля

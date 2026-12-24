@@ -1,12 +1,12 @@
 # Mechs
 
-uplink-mech-teleporter-heavy-name = Heavy Mech teleporter
-uplink-mech-teleporter-heavy-desc = Contains a heavily armored mech with an integrated chainsword, Ultra AC-2, LBX AC 10 "Scattershot", BRM-6 Missile Rack and P-X Tesla Cannon.
+uplink-mech-teleporter-heavy-name = Телепортер важкого меха
+uplink-mech-teleporter-heavy-desc = Містить важкоброньованого меха з інтегрованою ланцюговою пилою, Ultra AC-2, LBX AC 10 «Scattershot», пусковою установкою BRM-6 і тесла-гарматою P-X.
 
-uplink-mech-teleporter-assault-name = Assault Mech teleporter
-uplink-mech-teleporter-assault-desc = Contains a lightly armored mech with an integrated chainsword, LBX AC 10 "Scattershot", SRM-8 Light Missile Rack and P-X Tesla Cannon.
+uplink-mech-teleporter-assault-name = Телепортер штурмового меха
+uplink-mech-teleporter-assault-desc = Містить легкоброньованого меха з інтегрованою ланцюговою пилою, LBX AC 10 «Scattershot», легкою пусковою установкою SRM-8 і тесла-гарматою P-X.
 
 # Cybersun Stealth
 
-uplink-hardsuit-cybersun-stealth-name = Stealth Hardsuit
-uplink-hardsuit-cybersun-stealth-desc = One of the Sultan's own blueprints. Slightly slower and less armor than the default hardsuits, but it slowly camouflages itself with its environment like a chameleon.
+uplink-hardsuit-cybersun-stealth-name = Маскувальний важкий скафандр
+uplink-hardsuit-cybersun-stealth-desc = Один із власних креслеників Султана. Трохи повільніший і з меншою бронею за стандартні важкі скафандри, але повільно маскується під довкілля, як хамелеон.

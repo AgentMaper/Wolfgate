@@ -1,5 +1,5 @@
-research-technology-medical-defense = Medical Control Gear
-research-technology-honk-weapons = Bananium Weapons
-research-technology-modsuits = Modular Technologies
-research-technology-smart-weaponry = Smart Weaponry
-research-technology-radio-music-communication = Radio Music Communications
+research-technology-medical-defense = Медичне контрольне спорядження
+research-technology-honk-weapons = Бананієва зброя
+research-technology-modsuits = Модульні технології
+research-technology-smart-weaponry = Розумна зброя
+research-technology-radio-music-communication = Радіомузична комунікація

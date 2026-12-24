@@ -1,4 +1,4 @@
-pdv-heretic-identified = The Sultanate has identified {$heretic} as a heretic. The Vanguard will receive {$reward} DC if they are executed and the body sent to the Sultanate via the data exchange pallet.
+pdv-heretic-identified = Султанат визначив {$heretic} єретиком. Авангард отримає {$reward} DC, якщо їх стратять, а тіло відправлять Султанату через обмінний піддон даних.
 
-pdv-heretic-console-description = [color=gray]This individual is a known heretic and we wish to deal with them ourselves. Send them to us via the data exchange pallet.[/color]
+pdv-heretic-console-description = [color=gray]Ця особа — відомий єретик, і ми хочемо розібратися з нею самі. Відправ її нам через обмінний піддон даних.[/color]
 pdv-heretic-console-entry = [color=orange]{$item}[/color]

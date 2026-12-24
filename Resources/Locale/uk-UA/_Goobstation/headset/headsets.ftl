@@ -1,1 +1,1 @@
-chat-radio-radioshow = Broadcasting
+chat-radio-radioshow = Трансляція

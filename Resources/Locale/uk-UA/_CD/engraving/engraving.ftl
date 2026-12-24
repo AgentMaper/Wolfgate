@@ -1,7 +1,7 @@
-﻿engraving-verb-engrave = Engrave
-engraving-popup-ui-message = Description
+﻿engraving-verb-engrave = Гравіювати
+engraving-popup-ui-message = Опис
 
 # Frontier: generic engraving messages
-engraving-generic-no-message = There isn't anything engraved on {THE($object)}.
-engraving-generic-has-message = There's a message engraved on {THE($object)}. It reads: {$message}
-engraving-generic-succeed = You successfully engrave {THE($object)} with your message.
+engraving-generic-no-message = На {THE($object)} нічого не вигравіювано.
+engraving-generic-has-message = На {THE($object)} є вигравіюване повідомлення: {$message}
+engraving-generic-succeed = Ти успішно вигравіював повідомлення на {THE($object)}.

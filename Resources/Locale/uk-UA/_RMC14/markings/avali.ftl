@@ -1,3 +1,3 @@
 # WOLFGATE(Species): ported from HardLight
-marking-AvaliTailBaseAnimated = (Animated) Avali Tail
-marking-AvaliTailBaseAnimated-avali_tail_wag = Animated Tail
+marking-AvaliTailBaseAnimated = (Анімований) Хвіст авалі
+marking-AvaliTailBaseAnimated-avali_tail_wag = Анімований хвіст

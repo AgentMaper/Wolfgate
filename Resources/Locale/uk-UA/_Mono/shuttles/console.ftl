@@ -1,7 +1,7 @@
-shuttle-console-autopilot-button = Autopilot
-shuttle-console-autopilot-popup-done = Autopilot Arrived
+shuttle-console-autopilot-button = Автопілот
+shuttle-console-autopilot-popup-done = Автопілот прибув
 
-shuttle-console-button-azimuth = Toggle Azimuth Style
-shuttle-console-button-rotation = Toggle View Rotation
-shuttle-console-button-anchor = Toggle View Anchor
-shuttle-console-button-reset = Reset View
+shuttle-console-button-azimuth = Перемкнути стиль азимута
+shuttle-console-button-rotation = Перемкнути обертання виду
+shuttle-console-button-anchor = Перемкнути прив'язку виду
+shuttle-console-button-reset = Скинути вид

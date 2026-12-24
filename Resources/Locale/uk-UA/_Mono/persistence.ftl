@@ -1,1 +1,1 @@
-persistence-round-end-items-saved = One or more items you were holding have been saved to your character. Check the Persistence tab in character creation for more information.
+persistence-round-end-items-saved = Один або кілька предметів, які ти тримав, збережено для твого персонажа. Переглянь вкладку «Сталість» у створенні персонажа.

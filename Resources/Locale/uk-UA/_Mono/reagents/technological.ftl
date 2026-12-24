@@ -1,9 +1,9 @@
 # WOLFGATE(Synthetics): named apart from the nanites that repair a Synth
-reagent-name-nanite-fuel = nanite fuel
-reagent-desc-nanite-fuel = Fuel for nanite applicators. It is poisonous to drink and repairs nobody.
+reagent-name-nanite-fuel = паливо для нанітів
+reagent-desc-nanite-fuel = Паливо для аплікаторів нанітів. Отруйне для пиття й нікого не лікує.
 
-reagent-name-superconductant = superconductant
-reagent-desc-superconductant = Despite its name it's actually not a superconductor and is instead just copper oxide, but nonetheless a useful component in high-speed electronics.
+reagent-name-superconductant = суперпровідник
+reagent-desc-superconductant = Попри назву, це насправді не надпровідник, а лише оксид міді, але корисний компонент у швидкісній електроніці.
 
-reagent-name-lithiumhydroxide = lithium hydroxide
-reagent-desc-lithiumhydroxide = A compound formed after a volatile reaction between lithium and water. Useful for many economy things, like high-quality ceramics and cathodes.
+reagent-name-lithiumhydroxide = гідроксид літію
+reagent-desc-lithiumhydroxide = Сполука, що утворюється після бурхливої реакції літію з водою. Корисна для багатьох економічних речей, як-от якісна кераміка й катоди.

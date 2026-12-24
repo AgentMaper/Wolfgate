@@ -1,5 +1,5 @@
-﻿ui-options-tab-extra = Extra
-ui-options-general-forknotice = Note: These settings are fork-specific and might not apply on other servers.
+﻿ui-options-tab-extra = Додатково
+ui-options-general-forknotice = Примітка: ці налаштування специфічні для цього сервера й можуть не діяти на інших.
 
 # WOLFGATE(TitleScreen): title case
-ui-options-no-filters = Disable Species Vision Filters
+ui-options-no-filters = Вимкнути фільтри зору за видами

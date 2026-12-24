@@ -1,2 +1,2 @@
-reagent-name-angobitters = angobitters
-reagent-desc-angobitters = An herbal bitters making use of angostura bark, often used to flavor drinks.
+reagent-name-angobitters = ангобітерс
+reagent-desc-angobitters = Трав'яний бітер на корі ангостури, часто використовується для аромату напоїв.

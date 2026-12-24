@@ -1,28 +1,28 @@
 ### TSFMC/TSFN fixed ranks
 
 tsf-marsoc = WS.MARSOC
-tsf-infantry = Rfl.
+tsf-infantry = Стр.
 
 ## TSFMC loadout ranks
 
-tsf-e1 = Pvt.
-tsf-e2 = PFC.
-tsf-e3 = LCpl.
-tsf-e4 = Cpl.
-tsf-e5 = Sgt.
-tsf-e6 = SSgt.
-tsf-e7 = GySgt.
-tsf-e8 = MSgt.
+tsf-e1 = Солд.
+tsf-e2 = Ст.солд.
+tsf-e3 = Мл.капр.
+tsf-e4 = Капр.
+tsf-e5 = Серж.
+tsf-e6 = Ст.серж.
+tsf-e7 = Голов.серж.
+tsf-e8 = Майстер-серж.
 # WOLFGATE(StationRoles) START: a second E-8 choice
-wg-tsf-e8-first-sergeant = 1stSgt.
+wg-tsf-e8-first-sergeant = 1-й серж.
 # WOLFGATE END
 
-tsf-o1 = 2LT.
-tsf-o2 = 1LT.
-tsf-o3 = Cpt.
-tsf-o4 = Maj.
-tsf-o5 = LtCol.
-tsf-o6 = Col.
+tsf-o1 = Мол.лейт.
+tsf-o2 = Лейт.
+tsf-o3 = Кап.
+tsf-o4 = Майор
+tsf-o5 = Підполк.
+tsf-o6 = Полк.
 
 ## TSFN loadout ranks
 # These are used for engineers
@@ -53,49 +53,49 @@ tsfn-e9-cn = HJ9-SHJ
 pdv-rahkshan = Rhk.
 pdv-denasvar = Dns.
 pdv-asvaran = Asv.
-pdv-vizier = Grand Vizier
-pdv-tarkhan = PDRV Tarkhan
+pdv-vizier = Великий візир
+pdv-tarkhan = Тархан PDRV
 
 #PDV Adminroles
-pdv-ambassador = Ambassador
-pdv-prince = Prince
+pdv-ambassador = Посол
+pdv-prince = Принц
 
 ### USSP loadout ranks
 
 ### Rifleman Ranks
-ussp-or1 = Ryad.
-ussp-or2 = Efr.
+ussp-or1 = Ряд.
+ussp-or2 = Єфр.
 
 ### Shared Rifle/Serzhant (Corporal Equivalent)
-ussp-or3 = MlSrz.
+ussp-or3 = Мл.серж.
 
 ### Serzhant Ranks
-ussp-or4 = Srz.
-ussp-or5 = StSrz.
-ussp-or6 = Sts.
+ussp-or4 = Серж.
+ussp-or5 = Ст.серж.
+ussp-or6 = Старш.
 
 ### Comissar Ranks
-ussp-cm1 = Pol.
-ussp-cm2 = StPol.
-ussp-cm3 = BKom.
+ussp-cm1 = Полк.
+ussp-cm2 = Ст.полк.
+ussp-cm3 = Бриг.ком.
 
 
 
 ### VG ranks
-vg-infanteer = Inf.
-vg-lieutenant = Lt.
-vg-commander = Commander
+vg-infanteer = Піх.
+vg-lieutenant = Лейт.
+vg-commander = Командир
 
 ### MMC ranks
-mmc-employee = Employee
-mmc-security = Corporate Security
-mmc-asset-security = Asset Security
-mmc-asset-security-senior = Senior Asset Security
-mmc-liason = Corporate Liason
+mmc-employee = Працівник
+mmc-security = Корпоративна охорона
+mmc-asset-security = Охорона активів
+mmc-asset-security-senior = Старша охорона активів
+mmc-liason = Корпоративний посередник
 
 ### CC/MD ranks
-cc-judge = Jdg.
+cc-judge = Суд.
 cc-stc = STC
-cc-overseer = Overseer
-md-doc = Director Of Care
-md-medic = ER.
+cc-overseer = Наглядач
+md-doc = Директор опіки
+md-medic = ЕР.

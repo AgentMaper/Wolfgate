@@ -1,3 +1,3 @@
 # WOLFGATE(Wolfmed): ported from Onyx for Wolfmed.
-alerts-broken-bones-name = Broken bones
-alerts-broken-bones-desc = You have one or more broken bones. Get medical attention as soon as possible.
+alerts-broken-bones-name = Зламані кістки
+alerts-broken-bones-desc = У тебе одна або кілька зламаних кісток. Якнайшвидше звернися по медичну допомогу.

@@ -1,19 +1,19 @@
-claws-lizard-declawed = Their claws are ripped out.
+claws-lizard-declawed = Їхні кігті вирвані.
 
-claws-lizard-tiny = You can barely see their claws.
-claws-lizard-small = They have small claws.
-claws-lizard-medium = They have medium-sized claws.
-claws-lizard-big = They have long claws.
-claws-lizard-huge = Their claws are abnormally long.
+claws-lizard-tiny = Ти ледве бачиш їхні кігті.
+claws-lizard-small = У них малі кігті.
+claws-lizard-medium = У них середні кігті.
+claws-lizard-big = У них довгі кігті.
+claws-lizard-huge = Їхні кігті ненормально довгі.
 
-clawed-shoot-fail = You can't fit claws in the trigger guard
+clawed-shoot-fail = Ти не можеш вставити кігті в запобіжну скобу
 
-declaw-success = Your claws are ripped out!
-declaw-item-drop = You feel sharp pain in your fingertips!
+declaw-success = Твої кігті вирвано!
+declaw-item-drop = Ти відчуваєш різкий біль у кінчиках пальців!
 
-has-no-claws-popup = They don't have any claws
-claws-too-short-popup = Their claws are too short
-claws-clipping-doafter = You start clipping their nails
+has-no-claws-popup = У них немає кігтів
+claws-too-short-popup = Їхні кігті занадто короткі
+claws-clipping-doafter = Ти починаєш підстригати їм нігті
 
-claws-clipping-success = You feel how your claws became shorter
-claws-growth = You feel how your claws became longer...
+claws-clipping-success = Ти відчуваєш, як твої кігті стали коротшими
+claws-growth = Ти відчуваєш, як твої кігті стали довшими...

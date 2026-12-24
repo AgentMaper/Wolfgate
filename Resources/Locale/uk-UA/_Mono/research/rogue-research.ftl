@@ -1,36 +1,36 @@
-research-discipline-rogue-weaponry = PDV Arsenal
-research-discipline-rogue-gear = PDV Gear
-research-discipline-rogue-equipment = PDV Equipment
-research-discipline-rogue-shipyard = PDV Heavy Industry
+research-discipline-rogue-weaponry = Арсенал PDV
+research-discipline-rogue-gear = Спорядження PDV
+research-discipline-rogue-equipment = Обладнання PDV
+research-discipline-rogue-shipyard = Важка промисловість PDV
 
-research-technology-rogue-basic-equipment = Basic PDV Equipment
-research-technology-rogue-advanced-equipment = Advanced PDV Equipment
-research-technology-rogue-experimental-equipment = Experimental PDV Equipment
+research-technology-rogue-basic-equipment = Базове обладнання PDV
+research-technology-rogue-advanced-equipment = Просунуте обладнання PDV
+research-technology-rogue-experimental-equipment = Експериментальне обладнання PDV
 
 # T1 rogue
-research-technology-rogue-jaws = Advanced Jaws of Life
-research-technology-rogue-basic-guns = Basic Ballistics
-research-technology-rogue-thermals = Thermal Imaging
-research-technology-pdv-basic-module = PDV Basic Cyborg Module Development
-research-technology-pdv-ias = PDV Cardiorespiratory Bionics
-research-technology-rogue-tier-one-vouchers = PDV Grade 1 Shipyard Production
+research-technology-rogue-jaws = Просунуті щелепи життя
+research-technology-rogue-basic-guns = Базова балістика
+research-technology-rogue-thermals = Тепловізійне зображення
+research-technology-pdv-basic-module = Розробка базового модуля кіборга PDV
+research-technology-pdv-ias = Кардіореспіраторна біоніка PDV
+research-technology-rogue-tier-one-vouchers = Виробництво кораблів PDV, клас 1
 
 # T2 rogue
-research-technology-rogue-advanced-guns = Anti-Tank Weaponry
-research-technology-rogue-hypospray = Rapid Reagent Administration
-research-technology-rogue-emag = Portable Hacking Procedures
-research-technology-rogue-advanced-melee-weapon = Advanced Melee Weaponization
-research-technology-rogue-subsonic = Subsonic Firearm Ammunition
-research-technology-rogue-saintie-voucher = PDV Saintie Procurement LPC
-research-technology-rogue-motley-anne-voucher = PDV Motley Anne Procurement LPC
-research-technology-rogue-motley-anne-fighters = PDV Motley Anne's Drones
-research-technology-rogue-tier-two-vouchers = PDV Grade 2 Shipyard Production
+research-technology-rogue-advanced-guns = Протитанкова зброя
+research-technology-rogue-hypospray = Швидке введення реагентів
+research-technology-rogue-emag = Портативні процедури злому
+research-technology-rogue-advanced-melee-weapon = Просунута бойова зброя ближнього бою
+research-technology-rogue-subsonic = Дозвукові боєприпаси
+research-technology-rogue-saintie-voucher = LPC закупівлі Saintie PDV
+research-technology-rogue-motley-anne-voucher = LPC закупівлі Motley Anne PDV
+research-technology-rogue-motley-anne-fighters = Дрони Motley Anne PDV
+research-technology-rogue-tier-two-vouchers = Виробництво кораблів PDV, клас 2
 
 # T3 rogue
-research-technology-rogue-tier-three-vouchers = PDV Grade 3 Shipyard Production
-research-technology-rogue-prowler-voucher = Stealthcraft Technologies
-research-technology-rogue-hf-sword = Weaponised Resonance Technology
-research-technology-rogue-syndicate-tacsuits = Metamaterial Fibers
-research-technology-pdv-advanced-module = PDV Advanced Cyborg Module Development
-research-technology-rogue-heavy-weapons = Heavy Ballistic Ammunition
-research-technology-PDV-large-explosives= PDV Hardbombs
+research-technology-rogue-tier-three-vouchers = Виробництво кораблів PDV, клас 3
+research-technology-rogue-prowler-voucher = Технології малопомітних кораблів
+research-technology-rogue-hf-sword = Технологія збройного резонансу
+research-technology-rogue-syndicate-tacsuits = Метаматеріальні волокна
+research-technology-pdv-advanced-module = Розробка просунутого модуля кіборга PDV
+research-technology-rogue-heavy-weapons = Важкі балістичні боєприпаси
+research-technology-PDV-large-explosives = Важкі бомби PDV

@@ -1,37 +1,37 @@
 ## Controls menu
 
-ui-options-function-toggle-standing = Toggle Standing
+ui-options-function-toggle-standing = Перемкнути стояння
 
 # WOLFGATE(TitleScreen): title case
-ui-options-function-target-left-hand = Target Left Hand
-ui-options-function-target-right-hand = Target Right Hand
-ui-options-function-target-left-foot = Target Left Foot
-ui-options-function-target-right-foot = Target Right Foot
+ui-options-function-target-left-hand = Ціль — ліва кисть
+ui-options-function-target-right-hand = Ціль — права кисть
+ui-options-function-target-left-foot = Ціль — ліва ступня
+ui-options-function-target-right-foot = Ціль — права ступня
 
 # WOLFGATE(TitleScreen): title case
-ui-options-function-smart-equip-pocket1 = Smart-Equip to 1st Pocket
-ui-options-function-smart-equip-pocket2 = Smart-Equip to 2nd Pocket
-ui-options-function-smart-equip-suit-storage = Smart-Equip to Shoulder
-ui-options-function-smart-equip-id = Smart-Equip to PDA Slot
-ui-options-function-smart-equip-shoes = Smart-Equip to Boots
-ui-options-function-smart-equip-outer-clothing = Smart-Equip to Armor Storage
+ui-options-function-smart-equip-pocket1 = Розумне спорядження в 1-шу кишеню
+ui-options-function-smart-equip-pocket2 = Розумне спорядження в 2-гу кишеню
+ui-options-function-smart-equip-suit-storage = Розумне спорядження на плече
+ui-options-function-smart-equip-id = Розумне спорядження в слот КПК
+ui-options-function-smart-equip-shoes = Розумне спорядження у взуття
+ui-options-function-smart-equip-outer-clothing = Розумне спорядження в сховище броні
 
 # WOLFGATE(TitleScreen): title case
-ui-options-function-equip-backpack = Quick-Equip to Backpack
-ui-options-function-equip-belt = Quick-Equip to Belt
-ui-options-function-equip-suit-storage = Quick-Equip to Shoulder
-ui-options-function-equip-pocket1 = Quick-Equip to 1st Pocket
-ui-options-function-equip-pocket2 = Quick-Equip to 2nd Pocket
-ui-options-function-equip-id = Quick-Equip to PDA Slot
-ui-options-function-equip-wallet = Quick-Equip to Wallet
+ui-options-function-equip-backpack = Швидко спорядити рюкзак
+ui-options-function-equip-belt = Швидко спорядити пояс
+ui-options-function-equip-suit-storage = Швидко спорядити на плече
+ui-options-function-equip-pocket1 = Швидко спорядити 1-шу кишеню
+ui-options-function-equip-pocket2 = Швидко спорядити 2-гу кишеню
+ui-options-function-equip-id = Швидко спорядити слот КПК
+ui-options-function-equip-wallet = Швидко спорядити гаманця
 
 # WOLFGATE(TitleScreen): title case
-ui-options-function-open-pocket1 = Open 1st Pocket
-ui-options-function-open-pocket2 = Open 2nd Pocket
-ui-options-function-open-suit-storage = Open Shoulder Storage
-ui-options-function-open-outer-clothing = Open Armor Storage
+ui-options-function-open-pocket1 = Відкрити 1-шу кишеню
+ui-options-function-open-pocket2 = Відкрити 2-гу кишеню
+ui-options-function-open-suit-storage = Відкрити сховище на плечі
+ui-options-function-open-outer-clothing = Відкрити сховище броні
 
 # WOLFGATE(TitleScreen): title case
-ui-options-general-area-echo = Area Echo
-ui-options-area-echo-enabled = Apply Echo to Audio in Large Open Spaces
-ui-options-area-echo-highres = Use Improved but Slower Calculations for Echoes, If Enabled
+ui-options-general-area-echo = Відлуння місцевості
+ui-options-area-echo-enabled = Застосовувати відлуння до звуку у великих відкритих просторах
+ui-options-area-echo-highres = Використовувати кращі, але повільніші розрахунки відлуння, якщо ввімкнено

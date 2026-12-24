@@ -1,1 +1,1 @@
-flavor-complex-pomegranate = like pomegranates
+flavor-complex-pomegranate = як гранат

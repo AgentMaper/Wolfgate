@@ -6,34 +6,34 @@ guide-entry-shipyard-takeaway = Takeaway
 guide-entry-shipyard-ruby = Ruby
 guide-entry-shipyard-motley-anne = Motley Anne
 guide-entry-shipyard-fenrir = Fenrir
-guide-entry-shipyard-nfr = INSFC NFR Operation Manual
+guide-entry-shipyard-nfr = Інструкція з експлуатації INSFC NFR
 
 # Gunnery Guides
-guide-entry-gunnery = Ship Gunnery
-guide-entry-ballistics = Kinetic
-guide-entry-energy = Energy
-guide-entry-missiles = Missiles
+guide-entry-gunnery = Корабельна артилерія
+guide-entry-ballistics = Кінетична
+guide-entry-energy = Енергетична
+guide-entry-missiles = Ракети
 
 # Generic guides
-guide-entry-misc = Miscellaneous
+guide-entry-misc = Різне
 
-guide-entry-fentanyl = Fentanyl Production
-guide-entry-letoferol = Letoferol & Chimeras
-guide-entry-asakim = Asakim
-guide-entry-radios = Broadband & Shortband
-guide-entry-gridclaimer = Claiming Debris
-guide-entry-armorexplanation = Armor Mechanics
+guide-entry-fentanyl = Виробництво фентанілу
+guide-entry-letoferol = Летоферол і химери
+guide-entry-asakim = Асакім
+guide-entry-radios = Широкий і короткий діапазон
+guide-entry-gridclaimer = Заявлення уламків
+guide-entry-armorexplanation = Механіка броні
 
 # Rules
 # WOLFGATE: was Monolith Rules
-guide-entry-monolith-rules = Wolfgate Rules
+guide-entry-monolith-rules = Правила Wolfgate
 
 # Creatures
-guide-entry-creatures = Creatures of the Sector
-guide-entry-cortical-borer = Cortical Borer
-guide-entry-xenoborgs = Xenoborgs
+guide-entry-creatures = Істоти сектора
+guide-entry-cortical-borer = Кірковий бур
+guide-entry-xenoborgs = Ксеноборги
 # Mechs
-guide-entry-mechs = Mechs
-guide-entry-s1mechs = Series 1 Mechs
-guide-entry-s2mechs = Series 2 Mechs
-guide-entry-s4mechs = Series 4 Mechs
+guide-entry-mechs = Мехи
+guide-entry-s1mechs = Мехи серії 1
+guide-entry-s2mechs = Мехи серії 2
+guide-entry-s4mechs = Мехи серії 4

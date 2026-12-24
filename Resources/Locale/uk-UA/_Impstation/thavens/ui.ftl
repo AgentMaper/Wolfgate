@@ -4,17 +4,17 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-moods-ui-menu-title = Your Moods
-moods-ui-shared-mood = Shared
-thaven-moods-update-notify = You feel a shift in your moods!
+moods-ui-menu-title = Твої настрої
+moods-ui-shared-mood = Спільний
+thaven-moods-update-notify = Ти відчуваєш зміну своїх настроїв!
 
-thaven-moods-ui-verb = Edit Moods
-thaven-moods-admin-ui-title = Edit Moods
-thaven-moods-admin-ui-new-mood = New Mood
-thaven-moods-admin-ui-save = Save
-thaven-mood-admin-ui-move-up = Move Up
-thaven-mood-admin-ui-move-down = Move Down
-thaven-mood-admin-ui-delete = Delete
+thaven-moods-ui-verb = Редагувати настрої
+thaven-moods-admin-ui-title = Редагувати настрої
+thaven-moods-admin-ui-new-mood = Новий настрій
+thaven-moods-admin-ui-save = Зберегти
+thaven-mood-admin-ui-move-up = Втрутити вгору
+thaven-mood-admin-ui-move-down = Втрутити вниз
+thaven-mood-admin-ui-delete = Видалити
 
-admin-trick-add-random-mood-description = Add a random mood to this entity.
-admin-trick-give-moods-description = Give this entity moods.
+admin-trick-add-random-mood-description = Додати випадковий настрій цій сутності.
+admin-trick-give-moods-description = Дати цій сутності настрої.

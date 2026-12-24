@@ -1,21 +1,21 @@
-chat-emote-name-spin = Spin
-chat-emote-name-jump = Jump
-chat-emote-name-flip = Do a flip
-chat-emote-msg-spin = spins!
-chat-emote-msg-jump = jumps!
-chat-emote-msg-flip = does a flip!
+chat-emote-name-spin = Крутитися
+chat-emote-name-jump = Стрибати
+chat-emote-name-flip = Зробити сальто
+chat-emote-msg-spin = крутиться!
+chat-emote-msg-jump = стрибає!
+chat-emote-msg-flip = робить сальто!
 
 
 # Names
-chat-emote-name-trill = Trill
-chat-emote-name-warble = Warble
-chat-emote-name-wurble = Wurble
-chat-emote-name-mars = Mars
-chat-emote-name-bagawk = Bagawk
+chat-emote-name-trill = Трель
+chat-emote-name-warble = Трель голосом
+chat-emote-name-wurble = Вурчання
+chat-emote-name-mars = Мурр
+chat-emote-name-bagawk = Баґавк
 
 # Message
-chat-emote-msg-trill = trills!
-chat-emote-msg-warble = warbles!
-chat-emote-msg-wurble = wurbles!
-chat-emote-msg-mars = mars.
-chat-emote-msg-bagawk = bagawks!
+chat-emote-msg-trill = виводить трель!
+chat-emote-msg-warble = переливається голосом!
+chat-emote-msg-wurble = вурчить!
+chat-emote-msg-mars = мурчить.
+chat-emote-msg-bagawk = кричить «баґавк»!

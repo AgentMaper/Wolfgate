@@ -1,20 +1,20 @@
-marking-ScarsVoxRoadrashLeftHead-roadrash_l_head = Road Rash (Left)
-marking-ScarsVoxRoadrashLeftHead = Road Rash (Left)
+marking-ScarsVoxRoadrashLeftHead-roadrash_l_head = Дорожня садина (ліва)
+marking-ScarsVoxRoadrashLeftHead = Дорожня садина (ліва)
 
-marking-ScarsVoxRoadrashRightHead-roadrash_r_head = Road Rash (Right)
-marking-ScarsVoxRoadrashRightHead = Road Rash (Right)
+marking-ScarsVoxRoadrashRightHead-roadrash_r_head = Дорожня садина (права)
+marking-ScarsVoxRoadrashRightHead = Дорожня садина (права)
 
-marking-ScarsVoxBigslashLeftHead-bigslash_l_head = Big Slash (Left)
-marking-ScarsVoxBigslashLeftHead = Big Slash (Left)
+marking-ScarsVoxBigslashLeftHead-bigslash_l_head = Великий поріз (лівий)
+marking-ScarsVoxBigslashLeftHead = Великий поріз (лівий)
 
-marking-ScarsVoxBigslashRightHead-roadrash_r_head = Big Slash (Right)
-marking-ScarsVoxBigslashRightHead = Big Slash (Right)
+marking-ScarsVoxBigslashRightHead-roadrash_r_head = Великий поріз (правий)
+marking-ScarsVoxBigslashRightHead = Великий поріз (правий)
 
-marking-ScarsVoxSlashLeftHead-slash_l_head = Slash (Left)
-marking-ScarsVoxSlashLeftHead = Slash (Left)
+marking-ScarsVoxSlashLeftHead-slash_l_head = Поріз (лівий)
+marking-ScarsVoxSlashLeftHead = Поріз (лівий)
 
-marking-ScarsVoxSlashRightHead-slash_r_head = Slash (Right)
-marking-ScarsVoxSlashRightHead = Slash (Right)
+marking-ScarsVoxSlashRightHead-slash_r_head = Поріз (правий)
+marking-ScarsVoxSlashRightHead = Поріз (правий)
 
-marking-ScarsVoxClawTorso-claw_torso = Claw Scar
-marking-ScarsVoxClawTorso = Claw Scar
+marking-ScarsVoxClawTorso-claw_torso = Шрам від кігтів
+marking-ScarsVoxClawTorso = Шрам від кігтів

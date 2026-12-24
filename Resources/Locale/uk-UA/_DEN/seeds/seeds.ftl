@@ -1,2 +1,2 @@
-seeds-pomegranate-name = pomegranate
-seeds-pomegranate-display-name = pomegranate tree
+seeds-pomegranate-name = гранат
+seeds-pomegranate-display-name = гранатове дерево

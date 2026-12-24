@@ -1,5 +1,5 @@
 # WOLFGATE: Everdream hair port
 
-marking-eve = Eve
-marking-impish_short = Impish (Short)
-marking-remilia = Remilia
+marking-eve = Єва
+marking-impish_short = Бесшабашна (коротка)
+marking-remilia = Ремілія

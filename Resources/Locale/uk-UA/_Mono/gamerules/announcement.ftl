@@ -1,6 +1,6 @@
-gamerule-portstrike-announce-announcement = Total War has been declared by TSFMC and PDV High Command. Strikes on major military bases have been authorized. Civilians are advised to avoid them.
-gamerule-portstrike-announce-sender = Colossus Diplomatic High Command
+gamerule-portstrike-announce-announcement = TSFMC і PDV High Command оголосили тотальну війну. Удари по великих військових базах дозволено. Цивільним радять їх уникати.
+gamerule-portstrike-announce-sender = Дипломатичне вище командування Колоса
 
-gamerule-crocus-announce-start-announcement = An official state of emergency has been declared for Jianghui and it's surrounding areas. Civilians are urged to seek shelter or evacuation.
-gamerule-crocus-announce-10min-announcement = Troop deployment confirmed. Jianghui and the surrounding area should be considered an active warzone until further notice is provided.
-gamerule-crocus-announce-sender = Jianghui PA System
+gamerule-crocus-announce-start-announcement = Для Цзянхуей та околиць оголошено офіційний надзвичайний стан. Цивільних закликають шукати укриття або евакуацію.
+gamerule-crocus-announce-10min-announcement = Розгортання військ підтверджено. Цзянхуей та околиці слід вважати активною зоною бойових дій до подальшого повідомлення.
+gamerule-crocus-announce-sender = Гучномовець Цзянхуей

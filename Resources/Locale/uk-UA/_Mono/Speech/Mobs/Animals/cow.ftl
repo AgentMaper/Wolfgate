@@ -1,41 +1,41 @@
-cow-eating-1 = Mmm... grass.
-cow-eating-2 = Nom nom nom.
-cow-eating-3 = More food?
-cow-eating-4 = Tastes green. Moo.
-cow-eating-5 = Mmm... yummy.
+cow-eating-1 = Ммм... трава.
+cow-eating-2 = Ням-ням-ням.
+cow-eating-3 = Ще їжі?
+cow-eating-4 = На смак зелене. Му.
+cow-eating-5 = Ммм... смачно.
 
-cow-drinking-1 = Slurp slurp.
-cow-drinking-2 = Mmm... wet.
-cow-drinking-3 = Water good.
-cow-drinking-4 = Moo... thirsty.
-cow-drinking-5 = More water?
+cow-drinking-1 = Сьорб-сьорб.
+cow-drinking-2 = Ммм... мокре.
+cow-drinking-3 = Вода добра.
+cow-drinking-4 = Му... хочу пити.
+cow-drinking-5 = Ще води?
 
-cow-critical-1 = Moo... hurt...
-cow-critical-2 = Where... grass?
-cow-critical-3 = Sleepy...
-cow-critical-4 = Help... moo...
-cow-critical-5 = No... feel good...
+cow-critical-1 = Му... боляче...
+cow-critical-2 = Де... трава?
+cow-critical-3 = Спати хочеться...
+cow-critical-4 = Допоможіть... му...
+cow-critical-5 = Погано... почуваюся...
 
-cow-dead-1 = Bye... moo...
-cow-dead-2 = Want... grass...
-cow-dead-3 = So... sleepy...
-cow-dead-4 = Moo...?
-cow-dead-5 = No more... food...
+cow-dead-1 = Бувай... му...
+cow-dead-2 = Хочу... трави...
+cow-dead-3 = Так... спати хочеться...
+cow-dead-4 = Му...?
+cow-dead-5 = Більше... не треба... їжі...
 
-cow-revived-1 = Moo! Not sleepy!
-cow-revived-2 = Huh? Food time?
-cow-revived-3 = Moo! I'm back!
-cow-revived-4 = Where grass?
-cow-revived-5 = Nap over?
+cow-revived-1 = Му! Не хочу спати!
+cow-revived-2 = А? Час їсти?
+cow-revived-3 = Му! Я повернулася!
+cow-revived-4 = Де трава?
+cow-revived-5 = Сон закінчився?
 
-cow-examined-1 = Moo?
-cow-examined-2 = Got grass?
-cow-examined-3 = Huh?
-cow-examined-4 = You smell funny.
-cow-examined-5 = Moooo!
+cow-examined-1 = Му?
+cow-examined-2 = Маєш траву?
+cow-examined-3 = А?
+cow-examined-4 = Ти дивно пахнеш.
+cow-examined-5 = Муууу!
 
-cow-ghost-examined-1 = Moo?
-cow-ghost-examined-2 = You see grass?
-cow-ghost-examined-3 = Huh? Floaty person?
-cow-ghost-examined-4 = Moo... spooky.
-cow-ghost-examined-5 = Got hay?
+cow-ghost-examined-1 = Му?
+cow-ghost-examined-2 = Бачиш траву?
+cow-ghost-examined-3 = А? Літаюча людина?
+cow-ghost-examined-4 = Му... моторошно.
+cow-ghost-examined-5 = Сіно є?

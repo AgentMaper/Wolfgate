@@ -1,34 +1,34 @@
-research-discipline-tsfmc-weaponry = TSFMC Arsenal
-research-discipline-tsfmc-gear = TSFMC Gear
-research-discipline-tsfmc-equipment = TSFMC Equipment
-research-discipline-tsfmc-shipyard = TSFMC Heavy Industry
+research-discipline-tsfmc-weaponry = Арсенал TSFMC
+research-discipline-tsfmc-gear = Спорядження TSFMC
+research-discipline-tsfmc-equipment = Обладнання TSFMC
+research-discipline-tsfmc-shipyard = Важка промисловість TSFMC
 
-research-technology-tsfmc-basic-equipment = Basic TSFMC Equipment
-research-technology-tsfmc-advanced-equipment = Advanced TSFMC Equipment
-research-technology-tsfmc-experimental-equipment = Experimental TSFMC Equipment
-research-technology-tsfmc-mopp-equipment = Chemical Protection Gear
+research-technology-tsfmc-basic-equipment = Базове обладнання TSFMC
+research-technology-tsfmc-advanced-equipment = Просунуте обладнання TSFMC
+research-technology-tsfmc-experimental-equipment = Експериментальне обладнання TSFMC
+research-technology-tsfmc-mopp-equipment = Хімічний захист
 
 # T1 TSFMC
-research-technology-tsfmc-guns = Standard Ballistics Production
-research-technology-tsfmc-forensics = Forensics Analysis Devices
-research-technology-tsfmc-portable-recharger = Portable Recharger
-research-technology-tsfmc-motion-detector = Biosignature IFF Technology
-research-technology-tsfmc-basic-module = TSFMC Basic Cyborg Module Developpment
-research-technology-tsfmc-tier-one-vouchers = Grade 1 Shipyard Production
+research-technology-tsfmc-guns = Стандартне балістичне виробництво
+research-technology-tsfmc-forensics = Пристрої криміналістичного аналізу
+research-technology-tsfmc-portable-recharger = Портативний зарядний пристрій
+research-technology-tsfmc-motion-detector = Технологія IFF біосигнатур
+research-technology-tsfmc-basic-module = Розробка базового модуля кіборга TSFMC
+research-technology-tsfmc-tier-one-vouchers = Виробництво кораблів, клас 1
 
 # T2 TSFMC
-research-technology-tsfmc-advanced-weapons = Advanced Portable Weapons Technology
-research-technology-tsfmc-nanofoam = Nanomaterial Growth
-research-technology-tsfmc-eshield = Energy Shielding
-research-technology-tsfmc-advanced-meds = Reconstructive Technologies
-research-technology-tsfmc-tier-two-vouchers = Grade 2 Shipyard Production
+research-technology-tsfmc-advanced-weapons = Просунуті технології портативної зброї
+research-technology-tsfmc-nanofoam = Ріст наноматеріалів
+research-technology-tsfmc-eshield = Енергетичний щит
+research-technology-tsfmc-advanced-meds = Реконструктивні технології
+research-technology-tsfmc-tier-two-vouchers = Виробництво кораблів, клас 2
 
 # T3 TSFMC
-research-technology-tsfmc-tier-three-vouchers = Grade 3 Shipyard Production
-research-technology-tsfmc-super-weapons = State-of-the-art Weapons Manufacturing
-research-technology-tsfmc-super-ballistics = Weapon Modernization
-research-technology-tsfmc-synthalloy = Experimental Material Science
-research-technology-tsfmc-advanced-module = TSFMC Advanced Cyborg Module Developpment
-research-technology-tsfmc-sandevistan = TSFMC Sandevistan Reverse Engineering
-research-technology-tsfmc-shunt = TSFMC Blacksite Cybernetics
-research-technology-tsfmc-large-explosives = TSFMC Hardbombs
+research-technology-tsfmc-tier-three-vouchers = Виробництво кораблів, клас 3
+research-technology-tsfmc-super-weapons = Передове виробництво зброї
+research-technology-tsfmc-super-ballistics = Модернізація зброї
+research-technology-tsfmc-synthalloy = Експериментальне матеріалознавство
+research-technology-tsfmc-advanced-module = Розробка просунутого модуля кіборга TSFMC
+research-technology-tsfmc-sandevistan = Зворотна розробка Sandevistan TSFMC
+research-technology-tsfmc-shunt = Кібернетика чорного об'єкта TSFMC
+research-technology-tsfmc-large-explosives = Важкі бомби TSFMC

@@ -1,164 +1,164 @@
-marking-ChitinidAntennasDefault-default = Antennae
-marking-ChitinidAntennasDefault = Antennae (Default)
+marking-ChitinidAntennasDefault-default = Антени
+marking-ChitinidAntennasDefault = Антени (стандартні)
 
-marking-ChitinidAntennasCurly-curly = Antennae
-marking-ChitinidAntennasCurly = Antennae (Curly)
+marking-ChitinidAntennasCurly-curly = Антени
+marking-ChitinidAntennasCurly = Антени (кучеряві)
 
-marking-ChitinidAntennasGray-gray = Antennae
-marking-ChitinidAntennasGray = Antennae (Gray)
+marking-ChitinidAntennasGray-gray = Антени
+marking-ChitinidAntennasGray = Антени (сірі)
 
-marking-ChitinidAntennasSlick-slick = Antennae
-marking-ChitinidAntennasSlick = Antennae (Slick)
+marking-ChitinidAntennasSlick-slick = Антени
+marking-ChitinidAntennasSlick = Антени (гладенькі)
 
-marking-ChitinidAntennasShort-short = Antennae
-marking-ChitinidAntennasShort = Antennae (short)
+marking-ChitinidAntennasShort-short = Антени
+marking-ChitinidAntennasShort = Антени (короткі)
 
-marking-ChitinidAntennasLong-long = Antennae
-marking-ChitinidAntennasLong = Antennae (Long)
+marking-ChitinidAntennasLong-long = Антени
+marking-ChitinidAntennasLong = Антени (довгі)
 
-marking-ChitinidAntennasBee-bee = Antennae
-marking-ChitinidAntennasBee = Antennae (Bee)
+marking-ChitinidAntennasBee-bee = Антени
+marking-ChitinidAntennasBee = Антени (бджолині)
 
-marking-ChitinidAntennasFirefly-firefly_primary = Primary
-marking-ChitinidAntennasFirefly-firefly_secondary = Secondary
-marking-ChitinidAntennasFirefly = Antennae (Firefly)
+marking-ChitinidAntennasFirefly-firefly_primary = Основний
+marking-ChitinidAntennasFirefly-firefly_secondary = Додатковий
+marking-ChitinidAntennasFirefly = Антени (світлячкові)
 
-marking-ChitinidAntennasRadar-radar = Antennae
-marking-ChitinidAntennasRadar = Antennae (Radar)
+marking-ChitinidAntennasRadar-radar = Антени
+marking-ChitinidAntennasRadar = Антени (радарні)
 
-marking-ChitinidAntennasSpeed-speed = Antennae
-marking-ChitinidAntennasSpeed = Antennae (Speed)
-
-
-
-marking-ChitinidWingsDefault-default = Wing
-marking-ChitinidWingsDefault = Tail (Default)
-
-marking-ChitinidWingsSmooth-smooth = Wing
-marking-ChitinidWingsSmooth = Tail (Smooth)
-
-marking-ChitinidWingsHoneypot-honeypot_primary = Primary
-marking-ChitinidWingsHoneypot-honeypot_secondary = Secondary
-marking-ChitinidWingsHoneypot = Tail (Honeypot)
-
-marking-ChitinidWingsStubby-stubby = Wing
-marking-ChitinidWingsStubby = Tail (Stubby)
-
-marking-ChitinidWingsBee-bee_primary = Primary
-marking-ChitinidWingsBee-bee_secondary = Secondary
-marking-ChitinidWingsBee = Tail (Bee)
-
-marking-ChitinidWingsFirefly-firefly_primary = Primary
-marking-ChitinidWingsFirefly-firefly_secondary = Secondary
-marking-ChitinidWingsFirefly = Tail (Firefly)
+marking-ChitinidAntennasSpeed-speed = Антени
+marking-ChitinidAntennasSpeed = Антени (швидкісні)
 
 
 
-marking-ChitinidChestCharred-charred_chest = Chest
-marking-ChitinidChestCharred = Chitinid Chest (Charred)
+marking-ChitinidWingsDefault-default = Крило
+marking-ChitinidWingsDefault = Хвіст (стандартний)
 
-marking-ChitinidHeadCharred-charred_head = Head
-marking-ChitinidHeadCharred = Chitinid Head (Charred)
+marking-ChitinidWingsSmooth-smooth = Крило
+marking-ChitinidWingsSmooth = Хвіст (гладкий)
 
-marking-ChitinidLLegCharred-charred_l_leg =  Left Leg
-marking-ChitinidLLegCharred = Chitinid Left Leg (Charred)
+marking-ChitinidWingsHoneypot-honeypot_primary = Основний
+marking-ChitinidWingsHoneypot-honeypot_secondary = Додатковий
+marking-ChitinidWingsHoneypot = Хвіст (медовий)
 
-marking-ChitinidRLegCharred-charred_r_leg = Right Leg
-marking-ChitinidRLegCharred = Chitinid Right Leg (Charred)
+marking-ChitinidWingsStubby-stubby = Крило
+marking-ChitinidWingsStubby = Хвіст (короткий)
 
-marking-ChitinidLArmCharred-charred_l_arm = Left Arm
-marking-ChitinidLArmCharred = Chitinid Left Arm (Charred)
+marking-ChitinidWingsBee-bee_primary = Основний
+marking-ChitinidWingsBee-bee_secondary = Додатковий
+marking-ChitinidWingsBee = Хвіст (бджолиний)
 
-marking-ChitinidRArmCharred-charred_r_arm = Right Arm
-marking-ChitinidRArmCharred = Chitinid Right Arm (Charred)
-
-
-
-marking-ChitinidChestPlated-plated_chest = Chest
-marking-ChitinidChestPlated = Chitinid Chest (Plated)
-
-marking-ChitinidLArmPlated-plated_l_arm = Left Arm
-marking-ChitinidLArmPlated = Chitinid Left Arm (Plated)
-
-marking-ChitinidRArmPlated-plated_r_arm = Right Arm
-marking-ChitinidRArmPlated = Chitinid Right Arm (Plated)
+marking-ChitinidWingsFirefly-firefly_primary = Основний
+marking-ChitinidWingsFirefly-firefly_secondary = Додатковий
+marking-ChitinidWingsFirefly = Хвіст (світлячковий)
 
 
 
-marking-ChitinidChestStripes-stripes_chest = Chest
-marking-ChitinidChestStripes = Chitinid Chest (Stripes)
+marking-ChitinidChestCharred-charred_chest = Груди
+marking-ChitinidChestCharred = Груди хітиніда (обгорілі)
 
-marking-ChitinidHeadStripes-stripes_head = Head
-marking-ChitinidHeadStripes = Chitinid Head (Stripes)
+marking-ChitinidHeadCharred-charred_head = Голова
+marking-ChitinidHeadCharred = Голова хітиніда (обгорілі)
 
-marking-ChitinidLLegStripes-stripes_l_leg = Left Leg
-marking-ChitinidLLegStripes = Chitinid Left Leg (Stripes)
+marking-ChitinidLLegCharred-charred_l_leg =  Ліва нога
+marking-ChitinidLLegCharred = Ліва нога хітиніда (обгорілі)
 
-marking-ChitinidRLegStripes-stripes_r_leg = Right Leg
-marking-ChitinidRLegStripes = Chitinid Right Leg (Stripes)
+marking-ChitinidRLegCharred-charred_r_leg = Права нога
+marking-ChitinidRLegCharred = Права нога хітиніда (обгорілі)
 
-marking-ChitinidLArmStripes-stripes_l_arm = Left Arm
-marking-ChitinidLArmStripes = Chitinid Left Arm (Stripes)
+marking-ChitinidLArmCharred-charred_l_arm = Ліва рука
+marking-ChitinidLArmCharred = Ліва рука хітиніда (обгорілі)
 
-marking-ChitinidRArmStripes-stripes_r_arm = Right Arm
-marking-ChitinidRArmStripes = Chitinid Right Arm (Stripes)
-
-
-
-marking-ChitinidChestRadiant-radiant_chest = Chest
-marking-ChitinidChestRadiant = Chitinid Chest (Radiant)
-
-marking-ChitinidHeadRadiant-radiant_head = Head
-marking-ChitinidHeadRadiant = Chitinid Head (Radiant)
-
-marking-ChitinidLLegRadiant-radiant_l_leg = Left Leg
-marking-ChitinidLLegRadiant = Chitinid Left Leg (Radiant)
-
-marking-ChitinidRLegRadiant-radiant_r_leg = Right Leg
-marking-ChitinidRLegRadiant = Chitinid Right Leg (Radiant)
-
-marking-ChitinidLArmRadiant-radiant_l_arm = Left Arm
-marking-ChitinidLArmRadiant = Chitinid Left Arm (Radiant)
-
-marking-ChitinidRArmRadiant-radiant_r_arm = Right Arm
-marking-ChitinidRArmRadiant = Chitinid Right Arm (Radiant)
+marking-ChitinidRArmCharred-charred_r_arm = Права рука
+marking-ChitinidRArmCharred = Права рука хітиніда (обгорілі)
 
 
 
-marking-ChitinidChestToxic-toxic_chest = Chest
-marking-ChitinidChestToxic = Chitinid Chest (Toxic)
+marking-ChitinidChestPlated-plated_chest = Груди
+marking-ChitinidChestPlated = Груди хітиніда (пластинчасті)
 
-marking-ChitinidHeadToxic-toxic_head = Head 
-marking-ChitinidHeadToxic = Chitinid Head (Toxic)
+marking-ChitinidLArmPlated-plated_l_arm = Ліва рука
+marking-ChitinidLArmPlated = Ліва рука хітиніда (пластинчасті)
 
-marking-ChitinidLLegToxic-toxic_l_leg = Left Leg
-marking-ChitinidLLegToxic = Chitinid Left Leg (Toxic)
-
-marking-ChitinidRLegToxic-toxic_r_leg = Right Leg
-marking-ChitinidRLegToxic = Chitinid Right Leg (Toxic)
-
-marking-ChitinidLArmToxic-toxic_l_arm = Left Arm
-marking-ChitinidLArmToxic = Chitinid Left Arm (Toxic)
-
-marking-ChitinidRArmToxic-toxic_r_arm = Right Arm
-marking-ChitinidRArmToxic = Chitinid Right Arm (Toxic)
+marking-ChitinidRArmPlated-plated_r_arm = Права рука
+marking-ChitinidRArmPlated = Права рука хітиніда (пластинчасті)
 
 
 
-marking-ChitinidChestSpotted-spotted_chest = Chest
-marking-ChitinidChestSpotted = Chitinid Chest (Spotted)
+marking-ChitinidChestStripes-stripes_chest = Груди
+marking-ChitinidChestStripes = Груди хітиніда (смуги)
 
-marking-ChitinidHeadSpotted-spotted_head = Head
-marking-ChitinidHeadSpotted = Chitinid Head (Spotted)
+marking-ChitinidHeadStripes-stripes_head = Голова
+marking-ChitinidHeadStripes = Голова хітиніда (смуги)
 
-marking-ChitinidLLegSpotted-spotted_l_leg = Left Leg
-marking-ChitinidLLegSpotted = Chitinid Left Leg (Spotted)
+marking-ChitinidLLegStripes-stripes_l_leg = Ліва нога
+marking-ChitinidLLegStripes = Ліва нога хітиніда (смуги)
 
-marking-ChitinidRLegSpotted-spotted_r_leg = Right Leg
-marking-ChitinidRLegSpotted = Chitinid Right Leg (Spotted)
+marking-ChitinidRLegStripes-stripes_r_leg = Права нога
+marking-ChitinidRLegStripes = Права нога хітиніда (смуги)
 
-marking-ChitinidLArmSpotted-spotted_l_arm = Left Arm
-marking-ChitinidLArmSpotted = Chitinid Left Arm (Spotted)
+marking-ChitinidLArmStripes-stripes_l_arm = Ліва рука
+marking-ChitinidLArmStripes = Ліва рука хітиніда (смуги)
 
-marking-ChitinidRArmSpotted-spotted_r_arm = Right Arm
-marking-ChitinidRArmSpotted = Chitinid Right Arm (Spotted)
+marking-ChitinidRArmStripes-stripes_r_arm = Права рука
+marking-ChitinidRArmStripes = Права рука хітиніда (смуги)
+
+
+
+marking-ChitinidChestRadiant-radiant_chest = Груди
+marking-ChitinidChestRadiant = Груди хітиніда (сяйні)
+
+marking-ChitinidHeadRadiant-radiant_head = Голова
+marking-ChitinidHeadRadiant = Голова хітиніда (сяйні)
+
+marking-ChitinidLLegRadiant-radiant_l_leg = Ліва нога
+marking-ChitinidLLegRadiant = Ліва нога хітиніда (сяйні)
+
+marking-ChitinidRLegRadiant-radiant_r_leg = Права нога
+marking-ChitinidRLegRadiant = Права нога хітиніда (сяйні)
+
+marking-ChitinidLArmRadiant-radiant_l_arm = Ліва рука
+marking-ChitinidLArmRadiant = Ліва рука хітиніда (сяйні)
+
+marking-ChitinidRArmRadiant-radiant_r_arm = Права рука
+marking-ChitinidRArmRadiant = Права рука хітиніда (сяйні)
+
+
+
+marking-ChitinidChestToxic-toxic_chest = Груди
+marking-ChitinidChestToxic = Груди хітиніда (токсичні)
+
+marking-ChitinidHeadToxic-toxic_head = Голова
+marking-ChitinidHeadToxic = Голова хітиніда (токсичні)
+
+marking-ChitinidLLegToxic-toxic_l_leg = Ліва нога
+marking-ChitinidLLegToxic = Ліва нога хітиніда (токсичні)
+
+marking-ChitinidRLegToxic-toxic_r_leg = Права нога
+marking-ChitinidRLegToxic = Права нога хітиніда (токсичні)
+
+marking-ChitinidLArmToxic-toxic_l_arm = Ліва рука
+marking-ChitinidLArmToxic = Ліва рука хітиніда (токсичні)
+
+marking-ChitinidRArmToxic-toxic_r_arm = Права рука
+marking-ChitinidRArmToxic = Права рука хітиніда (токсичні)
+
+
+
+marking-ChitinidChestSpotted-spotted_chest = Груди
+marking-ChitinidChestSpotted = Груди хітиніда (Spotted)
+
+marking-ChitinidHeadSpotted-spotted_head = Голова
+marking-ChitinidHeadSpotted = Голова хітиніда (Spotted)
+
+marking-ChitinidLLegSpotted-spotted_l_leg = Ліва нога
+marking-ChitinidLLegSpotted = Ліва нога хітиніда (Spotted)
+
+marking-ChitinidRLegSpotted-spotted_r_leg = Права нога
+marking-ChitinidRLegSpotted = Права нога хітиніда (Spotted)
+
+marking-ChitinidLArmSpotted-spotted_l_arm = Ліва рука
+marking-ChitinidLArmSpotted = Ліва рука хітиніда (Spotted)
+
+marking-ChitinidRArmSpotted-spotted_r_arm = Права рука
+marking-ChitinidRArmSpotted = Права рука хітиніда (Spotted)

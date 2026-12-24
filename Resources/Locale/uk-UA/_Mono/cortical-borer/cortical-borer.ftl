@@ -1,27 +1,27 @@
 
 ## Infest Messages
-cortical-borer-has-host = You already have a host.
-cortical-borer-host-already-infested = {THE($target)} is already infested.
-cortical-borer-invalid-host = {THE($target)} is not a valid host.
-cortical-borer-face-covered = {THE($target)}'s face is covered.
-cortical-borer-headless = {THE($target)} does not have a head!
-cortical-borer-start-infest = You begin to crawl into {THE($target)}.
+cortical-borer-has-host = У тебе вже є носій.
+cortical-borer-host-already-infested = {THE($target)} вже заражений.
+cortical-borer-invalid-host = {THE($target)} не є дійсним носієм.
+cortical-borer-face-covered = Обличчя {THE($target)} закрите.
+cortical-borer-headless = У {THE($target)} немає голови!
+cortical-borer-start-infest = Ти починаєш заповзати в {THE($target)}.
 
 ## Generic messages
-cortical-borer-no-host = You do not have a host.
-cortical-borer-dead-host = Your host is dead.
-cortical-borer-not-enough-chem = You do not have enough chemicals.
-cortical-borer-not-enough-chem-storage = You cannot hold enough chemicals.
-cortical-borer-sugar-block = You taste something sweet.
+cortical-borer-no-host = У тебе немає носія.
+cortical-borer-dead-host = Твій носій мертвий.
+cortical-borer-not-enough-chem = У тебе недостатньо хімікатів.
+cortical-borer-not-enough-chem-storage = Ти не можеш вмістити достатньо хімікатів.
+cortical-borer-sugar-block = Ти відчуваєш солодкий смак.
 
 ## Control messages
-cortical-borer-already-control = You are already controlling your host.
-cortical-borer-vomit = {$name} vomits out a {$egg}!
+cortical-borer-already-control = Ти вже контролюєш свого носія.
+cortical-borer-vomit = {$name} виблював {$egg}!
 
 ## UI
-cortical-borer-dispenser-window-cost = {$cost} chemicals
+cortical-borer-dispenser-window-cost = {$cost} хімікатів
 # WOLFGATE(CorticalBorer): the ghost role's text is in _WG/CorticalBorer/cortical-borer.ftl
 
 ## Examine Text
-infested-control-examined = You have [color=#d842fc]{$timeremaining}[/color] seconds left controlling this body.
-cortical-borer-self-examine = You have [color=#d842fc]{$chempoints}[/color] chemicals.
+infested-control-examined = У тебе залишилося [color=#d842fc]{$timeremaining}[/color] секунд контролю над цим тілом.
+cortical-borer-self-examine = У тебе [color=#d842fc]{$chempoints}[/color] хімікатів.

@@ -1,5 +1,5 @@
-language-Squeakish-name = Squeakish
-language-Squeakish-description = The language of the Rodentia, made up of a series of chirps and squeaks.
+language-Squeakish-name = Писклива
+language-Squeakish-description = Мова родини гризунів, що складається з низки цвірінькань і писку.
 
 # WOLFGATE(Species): Scratch's strings live in _WG/Species, where Avali share it
 # language-Scratch-name = Scratch

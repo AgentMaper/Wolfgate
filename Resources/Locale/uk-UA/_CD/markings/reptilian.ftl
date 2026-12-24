@@ -1,13 +1,13 @@
 # WOLFGATE(Species): ported from HardLight
-marking-LizardTailSnake = Snake Tail
-marking-LizardTailSnake-tail_snake_primary = Primary color
-marking-LizardTailSnake-tail_snake_secondary = Under Tone color
-marking-LizardTailSnakeDual = Snake Tail (Dual)
-marking-LizardTailSnakeDual-tail_snake_primary = Primary color
-marking-LizardTailSnakeDual-tail_snake_secondary = End color
-marking-LizardTailSnakeStripe = Snake Tail (Striped)
-marking-LizardTailSnakeStripe-tail_snake_primary = Primary color
-marking-LizardTailSnakeStripe-tail_snake_secondary = Stripes color
-marking-LizardTailSnakeUnder = Snake Tail (Under)
-marking-LizardTailSnakeUnder-tail_snake_primary = Primary color
-marking-LizardTailSnakeUnder-tail_snake_secondary = Under Tone color
+marking-LizardTailSnake = Зміїний хвіст
+marking-LizardTailSnake-tail_snake_primary = Основний колір
+marking-LizardTailSnake-tail_snake_secondary = Колір підтону
+marking-LizardTailSnakeDual = Зміїний хвіст (подвійний)
+marking-LizardTailSnakeDual-tail_snake_primary = Основний колір
+marking-LizardTailSnakeDual-tail_snake_secondary = Колір кінчика
+marking-LizardTailSnakeStripe = Зміїний хвіст (смугастий)
+marking-LizardTailSnakeStripe-tail_snake_primary = Основний колір
+marking-LizardTailSnakeStripe-tail_snake_secondary = Колір смуг
+marking-LizardTailSnakeUnder = Зміїний хвіст (нижній)
+marking-LizardTailSnakeUnder-tail_snake_primary = Основний колір
+marking-LizardTailSnakeUnder-tail_snake_secondary = Колір підтону

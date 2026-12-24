@@ -1,4 +1,4 @@
 # WOLFGATE(Species): ported from HardLight
-marking-LizardChestDragonwings = Draconic Wings
-marking-LizardChestDragonwings-body_dragonwings = Draconic Wings
-marking-LizardChestDragonwings-body_dragonwings_membrane = Draconic Wings Membrane
+marking-LizardChestDragonwings = Драконячі крила
+marking-LizardChestDragonwings-body_dragonwings = Драконячі крила
+marking-LizardChestDragonwings-body_dragonwings_membrane = Перетинка драконячих крил

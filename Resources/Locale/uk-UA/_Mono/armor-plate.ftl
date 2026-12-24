@@ -1,42 +1,39 @@
-armor-plate-break = Your {$plateName} has shattered!
-armor-plate-examine-with-plate = Has a [color=yellow]{$plateName}[/color] installed. Durability: [color={$durabilityColor}]{$percent}%[/color]
-armor-plate-examine-with-plate-simple = Has a [color=yellow]{$plateName}[/color] installed.
-armor-plate-examine-no-plate = No armor plate installed.
-armor-plate-examine-no-storage = No storage compartment for armor plates.
+armor-plate-break = Твоя {$plateName} розбилася!
+armor-plate-examine-with-plate = Встановлено [color=yellow]{$plateName}[/color]. Міцність: [color={$durabilityColor}]{$percent}%[/color]
+armor-plate-examine-with-plate-simple = Встановлено [color=yellow]{$plateName}[/color].
+armor-plate-examine-no-plate = Бронеплиту не встановлено.
+armor-plate-examine-no-storage = Немає відсіку для бронеплит.
 
-armor-plate-examinable-verb-text = Plate attributes
-armor-plate-examinable-verb-message = Examine protection and durability characteristics.
+armor-plate-examinable-verb-text = Характеристики плити
+armor-plate-examinable-verb-message = Оглянути захисні характеристики й міцність.
 
-armor-plate-attributes-examine = This armor plate:
-armor-plate-initial-durability = Is rated for [color=yellow]{ $durability }[/color] standard units of damage.
+armor-plate-attributes-examine = Ця бронеплита:
+armor-plate-initial-durability = Розрахована на [color=yellow]{ $durability }[/color] стандартних одиниць шкоди.
 
-armor-plate-item-durability = Durability: [color={$durabilityColor}]{$percent}%[/color]
+armor-plate-item-durability = Міцність: [color={$durabilityColor}]{$percent}%[/color]
 
-armor-plate-gait-speed = speed
-armor-plate-gait-walk = walking speed
-armor-plate-gait-sprint = running speed
+armor-plate-gait-speed = швидкість
+armor-plate-gait-walk = швидкість ходьби
+armor-plate-gait-sprint = швидкість бігу
 
-armor-plate-speed-display =
-    { $stringClause ->
-         [1] Increases your {$gait} by [color=yellow]{$speedPercent}%[/color].
-         [-1] Decreases your {$gait} by [color=yellow]{$speedPercent}%[/color].
-        *[other] Shouldn't be have this speed clause!
+armor-plate-speed-display = { $stringClause ->
+         [1] Збільшує твою {$gait} на [color=yellow]{$speedPercent}%[/color].
+         [-1] Зменшує твою {$gait} на [color=yellow]{$speedPercent}%[/color].
+        *[other] Не повинно бути цієї умови швидкості!
     }
 
-armor-plate-ratios-display =
-    { $stringClause ->
-        [1] [color=cyan]Absorbs[/color] [color=yellow]{$ratioPercent}%[/color] of [color=yellow]{$dmgType}[/color]
-        [-1] [color=fuchsia]Amplifies[/color] [color=yellow]{$dmgType}[/color] by [color=yellow]{$ratioPercent}%[/color]
-        [0] Does not affect [color=yellow]{$dmgType}[/color]
-       *[other] {$dmgType} shouldn't have this absorption clause!
+armor-plate-ratios-display = { $stringClause ->
+        [1] [color=cyan]Поглинає[/color] [color=yellow]{$ratioPercent}%[/color] [color=yellow]{$dmgType}[/color]
+        [-1] [color=fuchsia]Підсилює[/color] [color=yellow]{$dmgType}[/color] на [color=yellow]{$ratioPercent}%[/color]
+        [0] Не впливає на [color=yellow]{$dmgType}[/color]
+       *[other] {$dmgType} не повинен мати цієї умови поглинання!
     }
 
-armor-plate-multiplier-display = and deducts [color=yellow]{$multiplier}%[/color] of raw damage value from durability.
-armor-plate-multiplier-none = and does not damage the plate.
+armor-plate-multiplier-display = і знімає [color=yellow]{$multiplier}%[/color] від базової шкоди з міцності.
+armor-plate-multiplier-none = і не пошкоджує плиту.
 
-armor-plate-stamina-source-absorb = [color=cyan]Absorbed[/color]
-armor-plate-stamina-concat = and
-armor-plate-stamina-source-amplified = [color=fuchsia]Amplified[/color]
-armor-plate-stamina-source-raw = [color=red]All Oncoming[/color]
-armor-plate-stamina-value = Inflicts [color=yellow]{$multiplier}%[/color] of {$sources} damage as stamina damage.
-
+armor-plate-stamina-source-absorb = [color=cyan]Поглинуто[/color]
+armor-plate-stamina-concat = та
+armor-plate-stamina-source-amplified = [color=fuchsia]Підсилено[/color]
+armor-plate-stamina-source-raw = [color=red]Усю вхідну[/color]
+armor-plate-stamina-value = Завдає [color=yellow]{$multiplier}%[/color] від {$sources} шкоди як шкоду витривалості.

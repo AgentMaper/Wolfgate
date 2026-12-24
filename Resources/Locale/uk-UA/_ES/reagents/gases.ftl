@@ -1,2 +1,2 @@
-es-reagent-name-smoke = smoke
-es-reagent-desc-smoke = Created when flammable material is burnt. Inhalation is extremely dangerous.
+es-reagent-name-smoke = дим
+es-reagent-desc-smoke = Утворюється під час горіння легкозаймистих матеріалів. Вдихання надзвичайно небезпечне.

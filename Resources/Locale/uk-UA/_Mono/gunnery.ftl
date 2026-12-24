@@ -1,13 +1,13 @@
-gunnery-window-title = Gunnery Control
-gunnery-window-disconnected = DISCONNECTED
-gunnery-window-connected = CONNECTED
-gunnery-select-all = Select All
-gunnery-unselect-all = Unselect All
-gunnery-guns = Guns
+gunnery-window-title = Керування озброєнням
+gunnery-window-disconnected = ВІД'ЄДНАНО
+gunnery-window-connected = З'ЄДНАНО
+gunnery-select-all = Обрати все
+gunnery-unselect-all = Скасувати вибір
+gunnery-guns = Гармати
 gunnery-gun-select = {$name}
 gunnery-gun-select-ammo = {$name}: {$ammo}
 
-gunnery-server-examine-detail = The server is using [color={$valueColor}]{$usedProcessingPower}/{$processingPower}[/color] of its processing power.
-gunnery-server-examine-pacifist-grid = [color=crimson]The grid it's anchored to can't use ship weapons![/color]
+gunnery-server-examine-detail = Сервер використовує [color={$valueColor}]{$usedProcessingPower}/{$processingPower}[/color] своєї обчислювальної потужності.
+gunnery-server-examine-pacifist-grid = [color=crimson]Сітка, до якої він прикріплений, не може використовувати корабельну зброю![/color]
 
-gunnery-hardpoint-examine-detail = It requires a [color={$sizeColor}]{$size}[/color] [color={$typeColor}]{$type}[/color] hardpoint under it to function.
+gunnery-hardpoint-examine-detail = Для роботи потрібна точка кріплення [color={$sizeColor}]{$size}[/color] [color={$typeColor}]{$type}[/color] під ним.

@@ -1,94 +1,94 @@
-marking-HarpyWingDefaultHuescale = Basic Wings (Huescale)
-marking-HarpyWingDefaultHuescale-huescale_harpy = Wings
+marking-HarpyWingDefaultHuescale = Прості крила (кольорові)
+marking-HarpyWingDefaultHuescale-huescale_harpy = Крила
 
-marking-HarpyWingDefaultWhitescale = Basic Wings (Whitescale)
-marking-HarpyWingDefaultWhitescale-whitescale_harpy = Wings
+marking-HarpyWingDefaultWhitescale = Прості крила (білі)
+marking-HarpyWingDefaultWhitescale-whitescale_harpy = Крила
 
-marking-HarpyWingFoldedHuescale = Folded Wings (Huescale)
-marking-HarpyWingFoldedHuescale-huescale_harpy_folded = Wings
+marking-HarpyWingFoldedHuescale = Складені крила (кольорові)
+marking-HarpyWingFoldedHuescale-huescale_harpy_folded = Крила
 
-marking-HarpyWingFoldedWhitescale = Folded Wings (Whitescale)
-marking-HarpyWingFoldedWhitescale-whitescale_harpy_folded = Wings
+marking-HarpyWingFoldedWhitescale = Складені крила (білі)
+marking-HarpyWingFoldedWhitescale-whitescale_harpy_folded = Крила
 
-marking-HarpyWingOwlHuescale = Owl Wings (Huescale)
-marking-HarpyWingOwlHuescale-huescale_harpy_wing_owl = Wings
+marking-HarpyWingOwlHuescale = Совині крила (кольорові)
+marking-HarpyWingOwlHuescale-huescale_harpy_wing_owl = Крила
 
-marking-HarpyWingOwlWhitescale = Owl Wings (Whitescale)
-marking-HarpyWingOwlWhitescale-whitescale_harpy_wing_owl = Wings
+marking-HarpyWingOwlWhitescale = Совині крила (білі)
+marking-HarpyWingOwlWhitescale-whitescale_harpy_wing_owl = Крила
 
-marking-HarpyWingClassic = Classic Wings
-marking-HarpyWingClassic-classic_harpy = Wings
+marking-HarpyWingClassic = Класичні крила
+marking-HarpyWingClassic-classic_harpy = Крила
 
-marking-HarpyWing2ToneClassic = Classic Two Tone Wings
-marking-HarpyWing2ToneClassic-harpy_2tone_1 = Top Half
-marking-HarpyWing2ToneClassic-harpy_2tone_2 = Bottom Half
+marking-HarpyWing2ToneClassic = Класичні двоколірні крила
+marking-HarpyWing2ToneClassic-harpy_2tone_1 = Верхня половина
+marking-HarpyWing2ToneClassic-harpy_2tone_2 = Нижня половина
 
-marking-HarpyWing3ToneClassic = Classic Three Tone Wings
-marking-HarpyWing3ToneClassic-harpy_3tone_1 = Top Third
-marking-HarpyWing3ToneClassic-harpy_3tone_2 = Middle Third
-marking-HarpyWing3ToneClassic-harpy_3tone_3 = Bottom Third
+marking-HarpyWing3ToneClassic = Класичні триколірні крила
+marking-HarpyWing3ToneClassic-harpy_3tone_1 = Верхня третина
+marking-HarpyWing3ToneClassic-harpy_3tone_2 = Середня третина
+marking-HarpyWing3ToneClassic-harpy_3tone_3 = Нижня третина
 
-marking-HarpyWingSpeckledClassic = Speckled Classic Wings
-marking-HarpyWingSpeckledClassic-harpy_speckled_1 = Main
-marking-HarpyWingSpeckledClassic-harpy_speckled_2 = Speckles
+marking-HarpyWingSpeckledClassic = Класичні крила в цятку
+marking-HarpyWingSpeckledClassic-harpy_speckled_1 = Основа
+marking-HarpyWingSpeckledClassic-harpy_speckled_2 = Цятки
 
-marking-HarpyWingUndertoneClassic = Classic Wings with Undertone
-marking-HarpyWingUndertoneClassic-harpy_undertone_1 = Front
-marking-HarpyWingUndertoneClassic-harpy_undertone_2 = Back
+marking-HarpyWingUndertoneClassic = Класичні крила з підтоном
+marking-HarpyWingUndertoneClassic-harpy_undertone_1 = Перед
+marking-HarpyWingUndertoneClassic-harpy_undertone_2 = Зад
 
-marking-HarpyWingTipsClassic = Classic Wings with Feather Tips
-marking-HarpyWingTipsClassic-harpy_wingtip_1 = Main
-marking-HarpyWingTipsClassic-harpy_wingtip_2 = Feathertips
+marking-HarpyWingTipsClassic = Класичні крила з кінчиками пір'я
+marking-HarpyWingTipsClassic-harpy_wingtip_1 = Основа
+marking-HarpyWingTipsClassic-harpy_wingtip_2 = Кінчики пір'я
 
-marking-HarpyWingBat = Bat Wings (Whitescale)
-marking-HarpyWingBat-bat_wings_tone_1 = Limbs
-marking-HarpyWingBat-bat_wings_tone_2 = Membrane
+marking-HarpyWingBat = Кажанячі крила (білі)
+marking-HarpyWingBat-bat_wings_tone_1 = Кінцівки
+marking-HarpyWingBat-bat_wings_tone_2 = Перетинка
 
-marking-HarpyWingBionic = Simple Bionic Wings (Whitescale)
-marking-HarpyWingBionic-bionic_wings_tone_1 = Wings
-marking-HarpyWingBionic-bionic_wings_tone_2 = Lights (Unshaded)
+marking-HarpyWingBionic = Прості біонічні крила (білі)
+marking-HarpyWingBionic-bionic_wings_tone_1 = Крила
+marking-HarpyWingBionic-bionic_wings_tone_2 = Вогні (без затемнення)
 
-marking-HarpyEarsDefault = Feather Tufts
-marking-HarpyEarsDefault-harpy_ears_default = Tufts
+marking-HarpyEarsDefault = Пучки пір'я
+marking-HarpyEarsDefault-harpy_ears_default = Пучки
 
-marking-HarpyEarsLarge = Large Feather Tufts
-marking-HarpyEarsLarge-harpy_ears_large = Tufts
+marking-HarpyEarsLarge = Великі пучки пір'я
+marking-HarpyEarsLarge-harpy_ears_large = Пучки
 
-marking-HarpyTailPhoenix = Basic Tail
-marking-HarpyTailPhoenix-phoenix_tail = Tail
+marking-HarpyTailPhoenix = Простий хвіст
+marking-HarpyTailPhoenix-phoenix_tail = Хвіст
 
-marking-HarpyTailRooster = Rooster Tail
-marking-HarpyTailRooster-rooster_tail = Tail
+marking-HarpyTailRooster = Півнячий хвіст
+marking-HarpyTailRooster-rooster_tail = Хвіст
 
-marking-HarpyTailFinch = Finch Tail
-marking-HarpyTailFinch-finch_tail = Tail
+marking-HarpyTailFinch = Хвіст зяблика
+marking-HarpyTailFinch-finch_tail = Хвіст
 
-marking-HarpyTailForkedHuescale = Forked Tailfin (Huescale)
-marking-HarpyTailForkedHuescale-huescale_forked_tailfin = Tail
+marking-HarpyTailForkedHuescale = Роздвоєний хвіст (кольоровий)
+marking-HarpyTailForkedHuescale-huescale_forked_tailfin = Хвіст
 
-marking-HarpyTailForkedWhitescale = Forked Tailfin (Whitescale)
-marking-HarpyTailForkedWhitescale-whitescale_forked_tailfin = Tail
+marking-HarpyTailForkedWhitescale = Роздвоєний хвіст (білий)
+marking-HarpyTailForkedWhitescale-whitescale_forked_tailfin = Хвіст
 
-marking-HarpyTailPeacock = Peacock Tail
-marking-HarpyTailPeacock-peacock_tail_feathers = Feathers
-marking-HarpyTailPeacock-peacock_tail_eyes = Eyes
+marking-HarpyTailPeacock = Павичевий хвіст
+marking-HarpyTailPeacock-peacock_tail_feathers = Пір'я
+marking-HarpyTailPeacock-peacock_tail_eyes = Вічка
 
-marking-HarpyTailHaven = Haven Tail (Whitescale)
-marking-HarpyTailHaven-haven_tone_1 = Outer Feathers
-marking-HarpyTailHaven-haven_tone_2 = Inner Feathers
+marking-HarpyTailHaven = Хвіст Хейвен (білий)
+marking-HarpyTailHaven-haven_tone_1 = Зовнішнє пір'я
+marking-HarpyTailHaven-haven_tone_2 = Внутрішнє пір'я
 
-marking-HarpyTailForkedLong = Long Forked Tail (Whitescale)
-marking-HarpyTailForkedLong-forked_long = Tail
+marking-HarpyTailForkedLong = Довгий роздвоєний хвіст (білий)
+marking-HarpyTailForkedLong-forked_long = Хвіст
 
-marking-HarpyTailSwallow = Swallow Tail (Whitescale)
+marking-HarpyTailSwallow = Ластів'ячий хвіст (білий)
 
-marking-HarpyChestDefault = Wing & Groin Under-Clothes
-marking-HarpyChestDefault-upper = Wing Under-Clothes
-marking-HarpyChestDefault-lower = Groin Under-Clothes
+marking-HarpyChestDefault = Білизна для крил і паху
+marking-HarpyChestDefault-upper = Білизна під крила
+marking-HarpyChestDefault-lower = Білизна на пах
 
-marking-HarpyLegsDefault = Avian Legs
-marking-HarpyLegsDefault-thighs = Thighs
+marking-HarpyLegsDefault = Пташині ноги
+marking-HarpyLegsDefault-thighs = Стегна
 
-marking-HarpyFeetDefault = Avian Feet
-marking-HarpyFeetDefault-feet = Feet
-marking-HarpyFeetDefault-talons = Talons
+marking-HarpyFeetDefault = Пташині лапи
+marking-HarpyFeetDefault-feet = Лапи
+marking-HarpyFeetDefault-talons = Кігті

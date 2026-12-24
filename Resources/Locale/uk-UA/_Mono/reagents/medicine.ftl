@@ -1,31 +1,31 @@
-reagent-name-celoxradine = celoxradine
-reagent-desc-celoxradine = A medicine developed to help workers in industrial environments heal faster from uncommon workplace hazards. Slow but multipurpose.
+reagent-name-celoxradine = целоксрадин
+reagent-desc-celoxradine = Ліки, розроблені, щоб допомагати працівникам у промислових умовах швидше одужувати від незвичайних виробничих небезпек. Повільні, але багатоцільові.
 
-reagent-name-rhymatine = rhymatine
+reagent-name-rhymatine = риматин
 # WOLFGATE(Wolfmed): its cold and shock are toxin load on a wound host, not burns.
-reagent-desc-rhymatine = An unusual chemical for treating cellular damage, trading cellular damage for a toxin load.
+reagent-desc-rhymatine = Незвичайна хімічна речовина для лікування клітинних ушкоджень: обмінює клітинні ушкодження на токсичне навантаження.
 
-reagent-name-mesotaxinide = mesotaxinide
-reagent-desc-mesotaxinide = A refined chemical from Ambuzol+ capable of healing large amounts of toxin damage easily. It can dissolve Latoferol-based lifeforms easily. Capable of reverting natural Letoferol mutations.
+reagent-name-mesotaxinide = мезотаксинід
+reagent-desc-mesotaxinide = Очищена хімічна речовина з Ambuzol+, здатна легко вилікувати велику кількість токсичних ушкоджень. Легко розчиняє форми життя на основі летоферолу. Здатна відкочувати природні мутації летоферолу.
 
-reagent-name-mesophenerol = mesophenerol
-reagent-desc-mesophenerol = A cheaper alternative to mesotaxinide that only reverts a natural chimera infection, and purges a system of Letoferol.
+reagent-name-mesophenerol = мезофенерол
+reagent-desc-mesophenerol = Дешевша альтернатива мезотаксиніду, яка лише відкочує природну інфекцію химери й очищає систему від летоферолу.
 
-reagent-name-letoferol = letoferol
-reagent-desc-letoferol = A highly illegal bioweapon developed as a refined form of Romerol. Turns the user into more than just a mindless zombie. The usage of this is considered a violation of humanoid rights everywhere.
+reagent-name-letoferol = летоферол
+reagent-desc-letoferol = Вкрай незаконна біозброя, розроблена як очищена форма Ромеролу. Перетворює користувача на дещо більше, ніж просто безмозглого зомбі. Використання цього вважається порушенням прав гуманоїдів усюди.
 
-reagent-name-nat-letoferol = natural Letoferol
-reagent-desc-nat-letoferol = A version of letoferol produced by organic means. Its much more refined, and its effects require Mesotaxinide or Mesophenerol to revert. It takes more to convert someone than regular Letoferol.
+reagent-name-nat-letoferol = природний летоферол
+reagent-desc-nat-letoferol = Версія летоферолу, вироблена органічним шляхом. Вона набагато очищеніша, і для скасування її дії потрібні мезотаксинід або мезофенерол. Щоб перетворити когось, потрібно більше, ніж зі звичайним летоферолом.
 
-reagent-name-protoletoferol = protoletoferol
-reagent-desc-protoletoferol = Letoferol neutralized via electrolysis. Used as a precursor for the chemicals to cure it. Its too dead to do anything to you now.
+reagent-name-protoletoferol = протолетоферол
+reagent-desc-protoletoferol = Летоферол, нейтралізований електролізом. Використовується як прекурсор для хімікатів, що лікують його. Він надто мертвий, щоб тепер щось із тобою зробити.
 
-reagent-name-peranol = peranol
+reagent-name-peranol = пера́нол
 # WOLFGATE: dropped a removed species from the description
-reagent-desc-peranol = A more stable version of Leporazine, reducing the body temperature and healing heat burns.
+reagent-desc-peranol = Стабільніша версія Лепорозину: знижує температуру тіла й лікує теплові опіки.
 
-reagent-name-phenoxzine = phenoxzine
-reagent-desc-phenoxzine = A biochemical designed to promote the rapid growth of claws, including Reptilian claws.
+reagent-name-phenoxzine = феноксзин
+reagent-desc-phenoxzine = Біохімікат, розроблений для прискорення росту кігтів, включно з кігтями рептилій.
 
-reagent-name-meroxzine = meroxzine
-reagent-desc-meroxzine = A biochemical which halts all natural claw growth, including Reptilian claws.
+reagent-name-meroxzine = мероксзин
+reagent-desc-meroxzine = Біохімікат, що зупиняє будь-який природний ріст кігтів, включно з кігтями рептилій.

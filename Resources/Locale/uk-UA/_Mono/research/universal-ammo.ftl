@@ -1,1 +1,1 @@
-research-technology-universal-ap-rip = RIP Ammunition
+research-technology-universal-ap-rip = Боєприпаси RIP

@@ -1,3 +1,3 @@
-rechargeable-blocking-discharged = It is [color=red]discharged[/color].
-rechargeable-blocking-remaining-time = Time left to charge: [color=green]{ $remainingTime }[/color] seconds.
-rechargeable-blocking-remaining-time-popup = { $remainingTime } seconds left to charge.
+rechargeable-blocking-discharged = Він [color=red]розряджений[/color].
+rechargeable-blocking-remaining-time = Час до заряджання: [color=green]{ $remainingTime }[/color] с.
+rechargeable-blocking-remaining-time-popup = Залишилось { $remainingTime } с до заряджання.

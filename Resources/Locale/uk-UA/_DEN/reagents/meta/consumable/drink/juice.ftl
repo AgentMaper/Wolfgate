@@ -1,2 +1,2 @@
-reagent-name-juice-pomegranate = pomegranate juice
-reagent-desc-juice-pomegranate = The sweet and tart juice of pomegranates. Bold and intense.
+reagent-name-juice-pomegranate = гранатовий сік
+reagent-desc-juice-pomegranate = Солодкий і терпкий сік граната. Насичений та яскравий.

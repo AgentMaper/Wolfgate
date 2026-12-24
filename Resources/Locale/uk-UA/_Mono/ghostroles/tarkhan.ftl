@@ -1,8 +1,4 @@
-ghost-role-information-tarkhan-leader-name = PDV Tarkhan Leader
-ghost-role-information-tarkhan-operative-name = PDV Tarkhan
-ghost-role-information-tarkhan-description = A member of the Vangaurd's elite operatives.
-ghost-role-information-tarkhan-rules = You are a member of the [color=orange][bold]PDV[/bold][/color]. You should generally not seek to harm your fellow faction members or their ships.
-                                             As a member of the [color=orange][bold]PDV Tarkhans[/bold][/color], you only take orders from [color=orange][bold]PDV high command[/bold][/color].
-                                             You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                             You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                             You are absolutely [color=red]NOT[/color] allowed to remember the name, appearance, etc. of your previous character.
+ghost-role-information-tarkhan-leader-name = Лідер тарханів PDV
+ghost-role-information-tarkhan-operative-name = Тархан PDV
+ghost-role-information-tarkhan-description = Член елітних оперативників Авангарду.
+ghost-role-information-tarkhan-rules = Ти член [color=orange][bold]PDV[/bold][/color]. Тобі зазвичай не слід прагнути шкодити своїм соратникам чи їхнім кораблям. Як член [color=orange][bold]тарханів PDV[/bold][/color], ти підкоряєшся лише [color=orange][bold]вищому командуванню PDV[/bold][/color]. Ти не пам'ятаєш свого попереднього життя й нічого, що дізнався привидом. Тобі дозволено пам'ятати загальні знання про гру, як-от готувати чи користуватися предметами. Тобі абсолютно [color=red]НЕ[/color] дозволено пам'ятати ім'я, зовнішність тощо свого попереднього персонажа. Ти не пам'ятаєш свого попереднього життя й нічого, що дізнався привидом. Тобі дозволено пам'ятати загальні знання про гру, як-от готувати чи користуватися предметами. Тобі абсолютно [color=red]НЕ[/color] дозволено пам'ятати ім'я, зовнішність тощо свого попереднього персонажа.

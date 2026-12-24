@@ -1,6 +1,6 @@
-reagent-name-fent = fentanyl
+reagent-name-fent = фентаніл
 # WOLFGATE(WolfChem): the crystal takes 25u since Monolith's fent buff, and leftover fent explodes
-reagent-desc-fent = A highly potent opioid painkiller and narcotic. Its highly addictive, and horribly abused. When mixed with Tricordrazine at a 25:1 ratio (25u Fentanyl, 1u Tricordrazine), and heated to 310k, it is solidified, and highly valuable. Its very explosive with dylovene, and as such you can only crystallize one at a time. Each crystal gives off dylovene, so any Fentanyl short of a full 25u batch left in the beaker will detonate.
+reagent-desc-fent = Дуже потужний опіоїдний знеболювач і наркотик. Вкрай залежний, і його жахливо зловживають. У суміші з Трикордразином у співвідношенні 25:1 (25u фентанілу, 1u Трикордразину) й нагріванні до 310K він твердне й стає вкрай цінним. Він дуже вибухонебезпечний із диловеном, тож кристалізувати можна лише по одному. Кожен кристал виділяє диловен, тож будь-який фентаніл, менший за повну партію 25u, залишений у склянці, вибухне.
 
-reagent-name-gestalzitine = Gestalzitine
-reagent-desc-gestalzitine = An anomalous chemical, not naturally found. It is a highly effective sedative, apparently directly manipulating cerebral functions to force the metabolizer into a dream-like state.
+reagent-name-gestalzitine = гештальзитин
+reagent-desc-gestalzitine = Аномальна хімічна речовина, що не зустрічається в природі. Це високоефективний седатив, який, схоже, безпосередньо керує мозковими функціями, змушуючи метаболізатора зануритися в сонний стан.

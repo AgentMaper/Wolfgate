@@ -1,5 +1,5 @@
-drone-control-no-grid = no grid
-drone-control-out-of-range = Out of range
+drone-control-no-grid = немає сітки
+drone-control-out-of-range = Поза зоною дії
 
-drone-control-autolink = Autolink
-drone-control-autolinked = Linked {$count} drones.
+drone-control-autolink = Автозв'язок
+drone-control-autolinked = Під'єднано дронів: {$count}.

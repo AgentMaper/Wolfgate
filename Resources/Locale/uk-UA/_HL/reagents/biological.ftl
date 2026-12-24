@@ -1,3 +1,3 @@
 # WOLFGATE(Species): ported from HardLight
-reagent-name-synth-blood = synth blood
-reagent-desc-synth-blood = Dark fullerene-rich blood used by Synths to move repair nanites through their bodies.
+reagent-name-synth-blood = кров синта
+reagent-desc-synth-blood = Темна кров, багата на фулерени, яку синт використовує для перенесення нанороботів-ремонтників тілом.

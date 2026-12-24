@@ -1,9 +1,9 @@
-chat-emote-name-scree = Scree
-chat-emote-name-call = Call
-chat-emote-name-squawk = Squawk
-chat-emote-name-resomichirp = Chirp
+chat-emote-name-scree = Вереск
+chat-emote-name-call = Поклик
+chat-emote-name-squawk = Крик
+chat-emote-name-resomichirp = Цвірінькання
 
-chat-emote-msg-scree = screes
-chat-emote-msg-call = calls
-chat-emote-msg-squawk = squawks
-chat-emote-msg-resomichirp = chirps
+chat-emote-msg-scree = верещить
+chat-emote-msg-call = покликає
+chat-emote-msg-squawk = кричить
+chat-emote-msg-resomichirp = цвірінькає

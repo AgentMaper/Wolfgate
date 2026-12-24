@@ -1,101 +1,100 @@
-trait-bogan-accent-name = Bogan accent
-trait-bogan-accent-desc = Oi! You speaking like a Yowie!
+trait-bogan-accent-name = Акцент боганів
+trait-bogan-accent-desc = Ой! Агов! Ти говориш як йові!
 
 # Physical
-trait-prybar-prosthetics-name = Prybar Prosthetics
-trait-prybar-prosthetics-desc = Your arms have been reinforced with steel and hydraulics. You can force your way out of some unpleasant situations. This trait makes you vulnerable to EMPs.
+trait-prybar-prosthetics-name = Протези-ломики
+trait-prybar-prosthetics-desc = Твої руки підсилено сталлю та гідравлікою. Ти можеш вирватися з деяких неприємних ситуацій. Ця риса робить тебе вразливим до ЕМІ.
 
-trait-vigor-name = Vigor
-trait-vigor-desc = Whether by pure determination, fitness, or bionic augmentations, your endurance is enhanced.
+trait-vigor-name = Бадьорість
+trait-vigor-desc = Хоч завдяки чистій рішучості, хоч фізичній формі, хоч біонічним покращенням, твоя витривалість підвищена.
 
-trait-lethargy-name = Lethargy
-trait-lethargy-desc = You become tired faster than others, making you more vulnerable to exhaustion and fatigue.
-    Your stamina is decreased by 15 points.
-    Your stamina regen per second is decreased by 0.6 points.
-    Stamina regen now starts 3.75 seconds after taking stamina damage, instead of 3 seconds.
+trait-lethargy-name = Млявість
+trait-lethargy-desc = Ти втомлюєшся швидше за інших, тому більш схильний до виснаження й перевтоми.
+    Твою витривалість зменшено на 15 пунктів.
+    Твоє відновлення витривалості за секунду зменшено на 0,6 пункту.
+    Відновлення витривалості тепер починається через 3,75 секунди після отримання шкоди витривалості, а не через 3 секунди.
 
-trait-glass-jaw-name = Glass Jaw
-trait-glass-jaw-desc = Your body is more fragile than others, resulting in a greater susceptibility to critical injuries. Your damage threshold for becoming Critical is decreased by 10 points.
+trait-glass-jaw-name = Скляна щелепа
+trait-glass-jaw-desc = Твоє тіло крихкіше за інших, тому ти більш схильний до критичних травм. Твій поріг шкоди для переходу в критичний стан зменшено на 10 пунктів.
 
-trait-tenacity-name = Tenacity
-trait-tenacity-desc = Whether it be through raw grit, willpower, or subtle bionic augmentations, you are hardier than others. Your damage threshold for becoming Critical is increased by 5 points.
+trait-tenacity-name = Завзятість
+trait-tenacity-desc = Хоч через грубу витримку, хоч силу волі, хоч тонкі біонічні покращення, ти міцніший за інших. Твій поріг шкоди для переходу в критичний стан підвищено на 5 пунктів.
 
-trait-will-to-live-name = Will To Live
-trait-will-to-live-desc = You have an unusually strong "will to live", and will resist death more than others.
-    Your damage threshold for becoming Dead is increased by 10 points.
+trait-will-to-live-name = Воля до життя
+trait-will-to-live-desc = У тебе незвично сильна «воля до життя», і ти опираєшся смерті довше за інших.
+    Твій поріг шкоди для переходу в стан смерті підвищено на 10 пунктів.
 
-trait-will-to-die-name = Will To Die
-trait-will-to-die-desc = You have an unusually weak "will to live", and will succumb to injuries sooner than others.
-    Your damage threshold for becoming Dead is decreased by 15 points.
+trait-will-to-die-name = Воля до смерті
+trait-will-to-die-desc = У тебе незвично слабка «воля до життя», і ти здаєшся травмам швидше за інших.
+    Твій поріг шкоди для переходу в стан смерті зменшено на 15 пунктів.
 
-trait-thieving-name = Thieving
-trait-thieving-desc = You are deft with your hands, and talented at convincing people of their belongings. You can identify pocketed items and steal 50% faster.
+trait-thieving-name = Крадійство
+trait-thieving-desc = Ти вправний руками й умієш переконувати людей віддавати свої речі. Ти розпізнаєш предмети в кишенях і крадеш на 50% швидше.
 
-trait-bionic-legs-name = Bionic Legs
-trait-bionic-legs-desc = One or more of your limbs have been replaced with an expensive, state of the art bionic. It could be either one made of highly realistic synthflesh,
-     or a more obvious metal limb. This limb provides enhanced speed to it's user, allowing you to run away from situations faster or get to a place faster.
-     This trait makes you vulnerable to EMPs.
+trait-bionic-legs-name = Біонічні ноги
+trait-bionic-legs-desc = Одну або кілька твоїх кінцівок замінено дорогою біонічною кінцівкою найновішого зразка. Це може бути кінцівка з дуже реалістичної синтетичної плоті або помітніша металева кінцівка. Вона дає власнику підвищену швидкість: ти можеш швидше тікати з небезпечних ситуацій або швидше діставатися кудись.
+     Ця риса робить тебе вразливим до ЕМІ.
 
-trait-osteogenesis-imperfecta-name = Osteogenesis Imperfecta
-trait-osteogenesis-imperfecta-desc = Also known as "brittle bone disease", people with this genetic disorder have bones that are easily broken, often simply by moving. This trait reduces your threshold for critical injury by 50 points.
+trait-osteogenesis-imperfecta-name = Недосконалий остеогенез
+trait-osteogenesis-imperfecta-desc = Також відомий як «хвороба крихких кісток». У людей із цим генетичним розладом кістки легко ламаються, часто просто від руху. Ця риса зменшує твій поріг критичної травми на 50 пунктів.
 
-trait-hemophilia-name = Hemophilia
-trait-hemophilia-desc = Your body's ability to form blood clots is impaired. You bleed for roughly twice as long, and you bruise more easily, taking 10% more Blunt damage.
+trait-hemophilia-name = Гемофілія
+trait-hemophilia-desc = Здатність твого тіла утворювати згустки крові порушена. Ти кровоточиш приблизно вдвічі довше і легше отримуєш синці, отримуючи на 10% більше тупої шкоди.
 
-trait-voracious-name = Voracious
-trait-voracious-desc = Nothing gets between you and your food. Your endless consumption of food and drinks is twice as fast.
+trait-voracious-name = Ненажерливий
+trait-voracious-desc = Між тобою і їжею ніщо не стане. Твоє нескінченне споживання їжі та напоїв вдвічі швидше.
 
 # WOLFGATE(Traits): renamed due to misspelling (Spinarette) - not changing the internal name to avoid the trait being deselected on existing characters
-trait-bionic-spinarette-name = Bionic Spinneret
-trait-bionic-spinarette-desc = This vatgrown organ--trademarked and patented by the Quark Corporation--is marketed as a highly utilitarian enhancement, and sold in clinics all across known space. It consists of a module that is traditionally implanted right below the wrist, which absorbs bodily lipids to convert into all-natural silk. A small opening in the palm allows the user to 'spin' this thread.
+trait-bionic-spinarette-name = Біонічний прядильник
+trait-bionic-spinarette-desc = Цей вирощений у чаші орган — із торговою маркою та патентом Quark Corporation — продають як надзвичайно утилітарне покращення в клініках по всьому відомому космосу. Він складається з модуля, який зазвичай вживлюють одразу під зап'ястям; модуль поглинає ліпіди тіла й перетворює їх на цілком природну шовкову нитку. Невеликий отвір у долоні дає змогу власнику «прясти» цю нитку.
 
-trait-feeble-name = Feeble
-trait-feeble-desc = Your body responds poorly to injuries, making damage affect your movement more severely. For most species, this trait causes you to move 30% slower at 45 damage, and 54% slower at 65 damage.
+trait-feeble-name = Кволий
+trait-feeble-desc = Твоє тіло погано реагує на травми, тому шкода сильніше впливає на твій рух. Для більшості видів ця риса сповільнює твій рух на 30% при 45 шкоди й на 54% при 65 шкоди.
 
-trait-trap-avoider-name = Trap Avoider
-trait-trap-avoider-desc = You possess a preternatural sense of traps, and will unconsciously avoid them. You will never trigger floor traps, such as land mines, tripwires, mouse traps (if you're small enough), etc.
+trait-trap-avoider-name = Оминач пасток
+trait-trap-avoider-desc = У тебе надприродне чуття пасток, і ти несвідомо їх оминаєш. Ти ніколи не наступиш на підлогову пастку: міну, розтяжку, мишоловку (якщо ти достатньо малий) тощо.
 
-trait-self-aware-name = Self-Aware
-trait-self-aware-desc = You possess a keen intuition of your body and senses. You can accurately examine the severity of your wounds and burns like a health analyzer, and can gauge if you have toxin or airloss damage.
+trait-self-aware-name = Самосвідомий
+trait-self-aware-desc = У тебе гостра інтуїція щодо власного тіла й відчуттів. Ти можеш точно оцінити тяжкість своїх ран і опіків, як аналізатор здоров'я, і визначити, чи маєш токсичну шкоду або нестачу повітря.
 
-trait-liquor-lifeline-name = Liquor Lifeline
-trait-liquor-lifeline-desc = Forget the doctor, just hit the bar for your "ethanol prescription"! Your liver is replaced with a sturdy dwarven one. With enough alcohol in your blood it slowly heals Brute damage, and it never poisons you or makes you vomit as your old one did.
+trait-liquor-lifeline-name = Рятівна чарка
+trait-liquor-lifeline-desc = Забудь про лікаря, просто зайди в бар по свій «рецепт на етанол»! Твою печінку замінено міцною дворфською. Коли в крові достатньо алкоголю, він повільно лікує механічні ушкодження й ніколи не отруює тебе та не змушує блювати, як стара.
 
-trait-redshirt-name = Redshirt
-trait-redshirt-desc = "They said this air would be breathable. Get in, get out again, and no one gets hurt. Something is pulling me up the hill. I look down in my red shirt. I look down in my red shirt." Reduces your damage threshold for becoming Dead by 100 points.
+trait-redshirt-name = Червона сорочка
+trait-redshirt-desc = «Казали, що це повітря можна дихати. Зайшов, вийшов — і ніхто не постраждав. Щось тягне мене вгору на пагорб. Я дивлюся вниз на свою червону сорочку. Я дивлюся вниз на свою червону сорочку». Зменшує твій поріг шкоди для переходу в стан смерті на 100 пунктів.
 
-trait-striking-calluses-name = Striking Calluses
-trait-striking-calluses-desc = An iconic enhancement from the world of cyber-enhanced martial arts. Bony dermal deposits (or hard plastic shells for prosthetics) reinforce your knuckles. Increases your unarmed strike base damage by 2, but provides no benefit to armed melee.
+trait-striking-calluses-name = Ударні мозолі
+trait-striking-calluses-desc = Класичне покращення зі світу кібернетично підсилених бойових мистецтв. Кістяні нарости на шкірі (або тверді пластикові оболонки для протезів) зміцнюють твої кісточки. Базова шкода твого удару без зброї зростає на 2, але для ближнього бою зі зброєю це не дає користі.
 
-trait-steadfast-name = Steadfast
-trait-steadfast-desc = When others would buckle from the weight of your injuries, you still march forward unrelentingly. For most species, this reduces your movement slow: 30% at 60 damage becomes 17% at 70 damage, and 50% at 80 damage becomes 30% at 90 damage.
+trait-steadfast-name = Стійкий
+trait-steadfast-desc = Коли інші згинаються під вагою своїх травм, ти все одно невпинно йдеш уперед. Для більшості видів це зменшує сповільнення руху: 30% при 60 шкоди стають 17% при 70 шкоди, а 50% при 80 шкоди стають 30% при 90 шкоди.
 
-trait-dermal-armor-name = Dermal Armor
-trait-dermal-armor-desc = Your skin has been replaced with a flexible, yet sturdy, hard-polymer shell wrapped in a layer of synthetic flesh. Provides 3.5 flat reduction to Blunt, Slash, and Piercing damage, but you take 25% more Shock damage.
+trait-dermal-armor-name = Шкіряна броня
+trait-dermal-armor-desc = Твою шкіру замінено гнучкою, але міцною оболонкою з твердого полімеру, вкритою шаром синтетичної плоті. Дає 3,5 одиниці фіксованого зменшення тупої, ріжучої та колючої шкоди, але ти отримуєш на 25% більше шокової шкоди.
 
-trait-ironman-name = Ironman
-trait-ironman-desc = You live strictly on hard cash. You can't withdraw from your bank account, but you start the shift with a Baeg Voucher to make your way.
+trait-ironman-name = Залізна людина
+trait-ironman-desc = Ти живеш виключно на готівку. Ти не можеш знімати гроші з банківського рахунку, але починаєш зміну з ваучером Baeg, щоб дати собі раду.
 
-trait-temperature-tolerance-name = Temperature Tolerance
-trait-temperature-tolerance-desc = You have a notable tolerance for lower temperatures. You can stand for extended periods in conditions just below freezing, like a walk-in fridge or the sunlit slopes of Glacier. It adds to fur and warm clothes.
+trait-temperature-tolerance-name = Термостійкість
+trait-temperature-tolerance-desc = У тебе помітна витривалість до низьких температур. Ти можеш довго стояти в умовах трохи нижче нуля, як-от у холодильній камері чи на сонячних схилах Глейшера. Це додається до хутра й теплого одягу.
 
-trait-alcohol-tolerance-name = Alcohol Tolerance
-trait-alcohol-tolerance-desc = Your body shrugs off the visual effects of booze. Drinks blur your vision far less, but this does not affect alcohol poisoning or how drunk you become.
+trait-alcohol-tolerance-name = Стійкість до алкоголю
+trait-alcohol-tolerance-desc = Твоє тіло легко відкидає візуальні ефекти спиртного. Напої значно менше розмивають твій зір, але це не впливає на алкогольне отруєння чи те, наскільки ти п'янієш.
 
-trait-platelet-factories-name = Platelet Factories
-trait-platelet-factories-desc = Your body has been augmented with a series of bio-tailored organs that enhance long-term survivability. These organs attempt to keep you alive even in the face of advanced trauma, all the way up until—but not including—death. Your natural healing slowly repairs burn and brute damage types.
+trait-platelet-factories-name = Фабрики тромбоцитів
+trait-platelet-factories-desc = Твоє тіло доповнено низкою біоінженерних органів, що підвищують тривалу виживаність. Ці органи намагаються тримати тебе живим навіть при важких травмах — аж до смерті, але не включно з нею. Твоє природне зцілення повільно відновлює опіки та механічні ушкодження.
 
-trait-nanite-repair-drones-name = Nanite Repair Drones
-trait-nanite-repair-drones-desc = Your Chassis has Nanite Repair Drones coursing through it that respond to physical trauma. While not as quick as manual repair, these will cut down significantly on day to day maintainance.
+trait-nanite-repair-drones-name = Наноремонтні дрони
+trait-nanite-repair-drones-desc = Твоїм корпусом течуть наноремонтні дрони, які реагують на фізичні травми. Хоч вони не такі швидкі, як ручний ремонт, але значно скорочують щоденне обслуговування.
 
-trait-hardened-lymphocytes-name = Hardened Lymphocytes
-trait-hardened-lymphocytes-desc = Your marrow has been treated with melanocyte-hardened stem cells that abate harm from radiation exposure. Effective up to 1 rad; suitable for light salvage and mining operations.
+trait-hardened-lymphocytes-name = Зміцнені лімфоцити
+trait-hardened-lymphocytes-desc = Твій кістковий мозок оброблено стовбуровими клітинами, зміцненими меланоцитами, які зменшують шкоду від радіації. Ефективно до 1 рад; підходить для легкої рятувальної та гірничої роботи.
 
-trait-helmsmanship-name = Helmsmanship
-trait-helmsmanship-desc = Engines and stabilizers rumble in harmony under your yoke. Ships under your control turn and accelerate 10% faster.
+trait-helmsmanship-name = Мистецтво стернового
+trait-helmsmanship-desc = Двигуни та стабілізатори гуркочуть у злагоді під твоїм стерном. Кораблі під твоїм керуванням повертають і розганяються на 10% швидше.
 
-trait-heretic-name = Heretic
+trait-heretic-name = Єретик
 # WOLFGATE(LoreBook) START: heresy now means the Choir's song
 # trait-heretic-desc = You've wronged the Phaethon Dynasty, or at the very least the Sultanate thinks you have. You are liable (50% chance) to be marked for death by the Sultanate and hunted down by the PDV as a result.
-trait-heretic-desc = You've wronged the Phaethon Dynasty, or at least the Sultanate thinks you have, perhaps by listening too long to a song you shouldn't have heard. You are liable (50% chance) to be marked for death by the Sultanate and hunted down by the PDV as a result.
+trait-heretic-desc = Ти завинив перед династією Фаетон — або принаймні султанат так вважає, можливо, через те, що надто довго слухав пісню, яку тобі не варто було чути. Через це тебе можуть (імовірність 50%) позначити до знищення за наказом султанату, і ПДВ тебе вполює.
 # WOLFGATE END

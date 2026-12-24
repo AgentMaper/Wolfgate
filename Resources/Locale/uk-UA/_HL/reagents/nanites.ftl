@@ -1,3 +1,3 @@
 ﻿# WOLFGATE(Species): ported from HardLight
-reagent-name-nanites = nanites
-reagent-desc-nanites = Nanites responsible for re-shaping the body as instructed by Synth blueprints, for repairs or otherwise. Extremely lethal to non-Synths.
+reagent-name-nanites = наніти
+reagent-desc-nanites = Наніти, що перебудовують тіло за кресленнями синта для ремонту чи інших цілей. Надзвичайно смертельні для не-синтів.

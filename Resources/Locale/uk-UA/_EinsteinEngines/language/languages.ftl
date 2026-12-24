@@ -1,202 +1,177 @@
-language-Universal-name = Universal
-language-Universal-description = What are you?
+language-Universal-name = Універсальна
+language-Universal-description = Що ти таке?
 
-language-Psychomantic-name = Psychomantic
-language-Psychomantic-description = Pure meaning, free from the tyranny of primative words and gestures.
+language-Psychomantic-name = Психоматична
+language-Psychomantic-description = Чистий смисл, вільний від тиранії примітивних слів і жестів.
 
-language-Bubblish-name = Bubblish
-language-Bubblish-description = The language of Slimes. Being a mixture of bubbling noises and pops it's very difficult to speak for humans without the use of mechanical aids.
+language-Bubblish-name = Бульбашкова
+language-Bubblish-description = Мова слизів. Суміш булькання й лопання, говорити нею людям дуже важко без механічних пристроїв.
 
-language-RootSpeak-name = Rootspeak
-language-RootSpeak-description = The strange whistling-style language spoken by the Diona.
+language-RootSpeak-name = Мова коренів
+language-RootSpeak-description = Дивна мова-свист, якою розмовляють діони.
 
-language-Nekomimetic-name = Nekomimetic
-language-Nekomimetic-description = To the casual observer, this language is an incomprehensible mess of broken Japanese. To the Felinids and Felionoids, it's somehow comprehensible.
+language-Nekomimetic-name = Некоміметична
+language-Nekomimetic-description = Для звичайного спостерігача ця мова — незрозуміла мішанина ламаної японської. Для фелінідів і феліоноїдів вона чомусь зрозуміла.
 
-language-Draconic-name = Draconic
-language-Draconic-description =
-    The common language of reptillians - composed of sibilant hisses and rattles.
+language-Draconic-name = Драконічна
+language-Draconic-description = Спільна мова рептилій — складається зі свистячих шипінь і тріскоту.
 
-language-Azaziba-name = Azaziba
-language-Azaziba-description =
-    An archaic form of Draconic, now spoken by... you're not entirely sure, actually?
+language-Azaziba-name = Азазіба
+language-Azaziba-description = Архаїчна форма драконічної, тепер нею говорять... ти насправді не цілком певен.
 
-language-SolCommon-name = Sol common
+language-SolCommon-name = Спільна Сола
 # WOLFGATE(LoreBook): the UN name; was "Trans-Solar Federation"
-language-SolCommon-description =
-    With its roots in Mandarin Chinese - Common evolved as the official language of the United Nations Trans-Solar Federation - with officials working to tie it together with a common tongue.
-    It's spoken by state officials, the armed forces, by those who either feel a sense of national pride in the Federation or otherwise fell sway to the culture.
+language-SolCommon-description = Маючи коріння в мандаринській китайській, Спільна розвинулася як офіційна мова Транссолярної Федерації Об'єднаних Націй, а чиновники працювали над тим, щоб об'єднати її спільною говіркою.
+    Нею говорять державні чиновники, збройні сили та ті, хто відчуває національну гордість за Федерацію або піддався впливу культури.
 
-language-NovuNederic-name = Novu-Nederic
-language-NovuNederic-description =
-    Once the language of seafarers and merchants, now the voice of spacers, terraformers, and pioneers - and great enjoyers of agriculture.
-    Spoken in the New-Netherlands, this direct and pragmatic trade language carries the sharp consonants and clipped vowels of its old-world roots.
-    Built on centuries of seafaring, land reclamation, and commerce, it thrives among those who shape entire worlds — just as their ancestors shaped the land from the sea.
+language-NovuNederic-name = Нову-недерійська
+language-NovuNederic-description = Колись мова мореплавців і купців, тепер голос космонавтів, тераформерів і піонерів — а також великих шанувальників землеробства.
+    Нею говорять у Новій Нідерландах; ця пряма й прагматична торгова мова несе різкі приголосні та обірвані голосні своїх старих коренів.
+    Побудована на століттях мореплавства, осушення земель і торгівлі, вона процвітає серед тих, хто формує цілі світи — як їхні предки формували землю з моря.
 
-language-NovaCygniBasic-name = Nova-Cygni Basic
-language-NovaCygniBasic-description =
-    A long split dialect of Sol Common, over the years it has turned into the language of the USSP.
-    To an outsider it sounds similar, but compared to Sol Common it sounds like gibberish.
+language-NovaCygniBasic-name = Базовий Нова-Цигні
+language-NovaCygniBasic-description = Давно відокремлений діалект Спільної Сола, з роками він перетворився на мову USSP.
+    Для стороннього він звучить схоже, але порівняно зі Спільною Сола звучить як нісенітниця.
 
-language-TauCetiBasic-name = Andromeda Standard
-language-TauCetiBasic-description =
-    Established shortly after humans had colonized their local cluster, the andromeda standard has evolved rapidly with each discovery of an alien species. Changing to allow more diverse,
-    and a wider range of words and sounds that can be spoken by every known species. Unfortunately, this makes it almost impossible to learn if you didn't grow up surrounded by it, and learning it from a young age.
+language-TauCetiBasic-name = Стандарт Андромеди
+language-TauCetiBasic-description = Створений незабаром після того, як люди колонізували свій місцевий кластер, Стандарт Андромеди швидко розвивався з кожним відкриттям чужого виду. Він змінювався, щоб вмістити різноманітніші слова й звуки, які можуть вимовляти всі відомі види. На жаль, через це його майже неможливо вивчити, якщо ти не виріс серед нього й не вчив із раннього віку.
 
-language-Tradeband-name = Tradeband
-language-Tradeband-description =
-    Descended from latin and romance languages of old Earth - Tradeband remains the main tongue of the upper class of humanity.
-    The language sounds elegant and well structured to most ears. It remains in popular use with traders - diplomats - and those seeking to hold onto a piece of a romantic past.
+language-Tradeband-name = Торгова
+language-Tradeband-description = Походить від латини й романських мов старої Землі — Торгова залишається головною мовою вищого класу людства.
+    Для більшості вух мова звучить елегантно й добре структуровано. Вона популярна серед торговців, дипломатів і тих, хто прагне зберегти часточку романтичного минулого.
 
-language-Freespeak-name = Asher
-language-Freespeak-description =
-    A rarely heard language outside of the colossus sector, developed over time through isolation from the main systems and lost colonies abandoned to die on this edge of civilized space.
-    Usually equated to slurred speach, relying more on tone to have the words mean something.
+language-Freespeak-name = Ешер
+language-Freespeak-description = Рідко почута поза сектором Колос мова, що розвинулася через ізоляцію від головних систем і загублені колонії, покинуті вмирати на краю цивілізованого космосу.
+    Зазвичай її прирівнюють до невиразного мовлення, де сенс слів більше залежить від тону.
 
 # Mono - edited to remove mentions of elyran republic, or whatever it was
-language-Elyran-name = Elyran Standard
-language-Elyran-description =
-    Constructed using elements of Farsi - Arabic - and Turkish.
-    Influence from all three of these languages can be seen throughout its grammar and vocabulary.
+language-Elyran-name = Елірійський стандарт
+language-Elyran-description = Створений з елементів фарсі, арабської та турецької.
+    Вплив усіх трьох мов видно в його граматиці й словнику.
 
-language-Canilunzt-name = Canilunzt
-language-Canilunzt-description =
-    The guttural language spoken and utilized by the inhabitants of the Vazzend system,
-    composed of growls, barks, yaps, and heavy utilization of ears and tail movements. Vulpkanin speak this language with ease.
+language-Canilunzt-name = Канілунцт
+language-Canilunzt-description = Гортанна мова, якою користуються мешканці системи Ваззенд; складається з гарчання, гавкоту, тявкання й активного використання рухів вух і хвоста. Вульпканіни говорять нею легко.
 
-language-Moffic-name = Moffic
-language-Moffic-description = The language of the mothpeople borders on complete unintelligibility.
+language-Moffic-name = Молійська
+language-Moffic-description = Мова молі-людей межує з повною незрозумілістю.
 
-language-RobotTalk-name = RobotTalk
-language-RobotTalk-description = A language consisting of harsh binary chirps, whistles, hisses, and whines. Organic tongues cannot speak it without aid from special translators.
+language-RobotTalk-name = Роботоговірка
+language-RobotTalk-description = Мова з різких двійкових цвірінькань, свистів, шипіння й скиглення. Органічні язики не можуть нею говорити без допомоги спеціальних перекладачів.
 
-language-Calcic-name = Calcic
-language-Calcic-description = The bone-rattling language of Skeletons and Plasmamen. It sounds like a harmonic trousle of bones with a humerus tone, sans any off-tune ribbing.
+language-Calcic-name = Кальцієва
+language-Calcic-description = Мова скелетів і плазмолюдей, від якої трясуться кістки. Звучить як гармонійне кістяне торохтіння з гомеричним тоном, без фальшивого реберного жарту.
 
 # Tau-Ceti Basic Sign Language - Removed prefix for better readability.
-language-Sign-name = Sign Language
-language-Sign-description =
-    Tau-Ceti Basic Sign Language.
-    TCB-SL for short, this sign language is prevalent among mute and deaf people.
+language-Sign-name = Мова жестів
+language-Sign-description = Базовий жестовий Tau-Ceti.
+    Скорочено TCB-SL; ця жестова мова поширена серед німих і глухих людей.
 
-language-Marish-name = Marish
-language-Marish-description =  A language spoken only by Shadowkin, one that is unable to be replicated by normal tongues.
+language-Marish-name = Марійська
+language-Marish-description = Мова, якою говорять лише тіньові, її не здатні відтворити звичайні язики.
 
-language-ValyrianStandard-name = Valyrian Standard
+language-ValyrianStandard-name = Валірійський стандарт
 # WOLFGATE(LoreBook): the UN name; was "Trans-Solar Federation"
-language-ValyrianStandard-description =
-    A language descended from eastern european languages of old earth - Valyrian Standard is the commonly spoken tongue of Harpies brought up on their homeworld of Valyrian 4b
-    It is rarely spoken outside of the worlds of its native speakers, and has in modern times been supplanted by the 'Conlangs of the United Nations Trans-Solar Federation.
-    Its speakers are those who wish to uphold the traditions and beliefs of ancient peoples from before the colonial era.
+language-ValyrianStandard-description = Мова, що походить від східноєвропейських мов старої Землі — Валірійський стандарт є поширеною говіркою гарпій, вирощених на їхньому рідному світі Валірія 4б.
+    Нею рідко говорять поза світами її носіїв, і вона в наші дні була витіснена штучними мовами Транссолярної Федерації Об'єднаних Націй.
+    Її носії — ті, хто прагне зберігати традиції й вірування давніх народів до колоніальної ери.
 
-language-Chittin-name = Chittin
-language-Chittin-description =
-    A language consisting of clicks, buzzes, and some variety of harsh insect sounds.
-    Most of what makes up their speech comes from their antennae, making it a near-impossible language for those without to learn.
+language-Chittin-name = Чіттін
+language-Chittin-description = Мова з клацань, дзижчання й кількох різновидів різких комашиних звуків.
+    Більшість їхнього мовлення походить від антен, тому її майже неможливо вивчити тим, у кого їх немає.
 
-language-Xeeplian-name = Xeeplian
-language-Xeeplian-description =
-    Our language is highly advanced, efficient and to the point.
-    We have taken a liking to mimic some of the inferior lifeforms' babbling in the further pursuit of Our goals.
+language-Xeeplian-name = Ксіпліанська
+language-Xeeplian-description = Наша мова надзвичайно розвинена, ефективна й по суті.
+    Нам сподобалось імітувати белькотіння деяких нижчих форм життя для подальшого досягнення Наших цілей.
 
 # Animal Languages
 
-language-Cat-name = Cat
-language-Cat-description = Meow
+language-Cat-name = Котяча
+language-Cat-description = Мяу
 
-language-Deer-name = Deer
-language-Deer-description = Ni!
+language-Deer-name = Оленяча
+language-Deer-description = Ні!
 
-language-Dog-name = Dog
-language-Dog-description = Bark!
+language-Dog-name = Собача
+language-Dog-description = Гав!
 
-language-Fox-name = Fox
-language-Fox-description = Yeeps!
+language-Fox-name = Лисяча
+language-Fox-description = Ііпс!
 
-language-Xeno-name = Xeno
-language-Xeno-description = Sssss!
+language-Xeno-name = Ксено
+language-Xeno-description = Ссссс!
 
-language-Monkey-name = Monkey
-language-Monkey-description = Oooook!
+language-Monkey-name = Мавпяча
+language-Monkey-description = Ооооок!
 
-language-Mouse-name = Mouse
-language-Mouse-description = Squeeek!
+language-Mouse-name = Мишача
+language-Mouse-description = Пііісь!
 
-language-Chicken-name = Chicken
-language-Chicken-description = Coot!
+language-Chicken-name = Куряча
+language-Chicken-description = Кооот!
 
-language-Duck-name = Duck
-language-Duck-description = Quack!
+language-Duck-name = Качина
+language-Duck-description = Кря!
 
-language-Cow-name = Cow
-language-Cow-description = Moooo!
+language-Cow-name = Коров'яча
+language-Cow-description = Муууу!
 
-language-Sheep-name = Sheep
-language-Sheep-description = Baaah!
+language-Sheep-name = Овеча
+language-Sheep-description = Беее!
 
-language-Kangaroo-name = Kangaroo
-language-Kangaroo-description = Chuu!
+language-Kangaroo-name = Кенгуряча
+language-Kangaroo-description = Чуу!
 
-language-Pig-name = Pig
-language-Pig-description = Oink!
+language-Pig-name = Свиняча
+language-Pig-description = Хрю!
 
-language-Crab-name = Crab
-language-Crab-description = Click!
+language-Crab-name = Краб'яча
+language-Crab-description = Клац!
 
-language-Kobold-name = Kobold
-language-Kobold-description = Hiss!
+language-Kobold-name = Кобольдова
+language-Kobold-description = Шшш!
 
-language-Hissing-name = Hissing
-language-Hissing-description = Hiss!
+language-Hissing-name = Шипіння
+language-Hissing-description = Шшш!
 
-language-Eldritch-name = Eldritch
-language-Eldritch-description =
-    A language that is considered to be long forgotten - now the only speakers of this profaned tongue of screeches and
-    mumbles are the followers of an ancient God of Blood.
+language-Eldritch-name = Ельдрічна
+language-Eldritch-description = Мова, яку вважають давно забутою — тепер єдиними носіями цієї оскверненої говірки вереску й бурмотіння є послідовники давнього Бога Крові.
 
-language-Penguin-name = Penguin
-language-Penguin-description = Bwaap!
+language-Penguin-name = Пінгвіняча
+language-Penguin-description = Бваап!
 
-language-DroneTalk-name = Drone
-language-DroneTalk-description = Incomprehensible to most non-drones!
+language-DroneTalk-name = Дрон
+language-DroneTalk-description = Незрозуміла більшості не-дронів!
 
 # Tajaran and Shadow stuffs
-language-SiikMaas-name = Siik'maas
-language-SiikMaas-description =
-    The ancient religious tongue of the Tajara, now the most widely spoken and taught language on Adhomai.
+language-SiikMaas-name = Сіік'маас
+language-SiikMaas-description = Давня релігійна мова таджар, тепер найпоширеніша й найбільш викладувана мова на Адхомаї.
 
-language-NalRasan-name = Nal'rasan
-language-NalRasan-description =
-    A body-language-heavy dialect created by M'sai hunters for stealth, later adopted by rebels for covert communication during the Great War.
+language-NalRasan-name = Нал'расан
+language-NalRasan-description = Діалект із сильною опорою на мову тіла, створений мисливцями М'сай для скритності, згодом прийнятий повстанцями для таємного спілкування під час Великої війни.
 
-language-SiikTajr-name = Siik'tajr
-language-SiikTajr-description =
-    A revolutionary language blending Siik'maas and Nal'rasan, designed for secrecy during the overthrow of the plutocracy and used heavily in the Great War.
+language-SiikTajr-name = Сіік'таджр
+language-SiikTajr-description = Революційна мова, що поєднує Сіік'маас і Нал'расан, створена для таємності під час повалення плутократії й широко вживана у Великій війні.
 
-language-YaSsa-name = Ya'ssa
-language-YaSsa-description =
-    A refined Siik'maas dialect once spoken by Njarir nobility, revived by the New Kingdom of Adhomai after centuries of disuse.
+language-YaSsa-name = Я'сса
+language-YaSsa-description = Витончений діалект Сіік'маас, яким колись говорила знать н'ярір, відроджений Новим Королівством Адхомаї після століть невживання.
 
-language-Delvahii-name = Delvahii
-language-Delvahii-description =
-    A Zhan-Khazan language tied to Ma'take worship, still used in religious rites and favored by farmers resisting government control.
+language-Delvahii-name = Дельвахії
+language-Delvahii-description = Мова жан-казанів, пов'язана з поклонінням Ма'тейк, досі використовується в релігійних обрядах і популярна серед фермерів, що чинять опір державному контролю.
 
-language-Shadowmind-name = Shadowmind
-language-Shadowmind-description =
-    A language spoken by the shadowlings. Not much is known about it, except that Thralls can understand it.
-language-Qiilour-name = Qiilour
-language-Qiilour-description =
-    The native and principal language of the Xelthia, Qiilour is spoken by nearly all members of their species to some degree. It is a refined fusion of several ancient tongues—such as Telenarii, Voskarn, and Old Xelthec—each now lost to history.
+language-Shadowmind-name = Тіньовий розум
+language-Shadowmind-description = Мова, якою говорять тіньовики. Про неї відомо небагато, окрім того, що раби здатні її розуміти.
+language-Qiilour-name = Квілур
+language-Qiilour-description = Рідна й основна мова кселтії, Квілур тією чи іншою мірою знають майже всі представники їхнього виду. Це витончене поєднання кількох давніх мов — таких як Теленарії, Воскарн і Стара Кселтека, — кожна з яких тепер втрачена для історії.
 
 # Languages Added here by Mono
 
-language-Blob-name = Blob
-language-Blob-description = The language spoken by blobs! Glorp!
+language-Blob-name = Блоб
+language-Blob-description = Мова, якою говорять блоби! Глорп!
 
 # Ported from Floofstation:
 
-language-NewKinPidgin-name = Ka'rakk
-language-NewKinPidgin-description = A debased dialect cobbled together by lower-caste Vox, mangled beyond recognition.
-    While a primitive and clumsy attempt resulting in a dull, simplified mockery of their true language,
-    higher-caste Vox can still discern meaning within the crude approximations.
-    It sounds like chaotic shrieking to everyone else.
+language-NewKinPidgin-name = Ка'ракк
+language-NewKinPidgin-description = Спрощений діалект, зліплений нижчими кастами воксів і спотворений до невпізнаваності.
+    Хоч це й примітивна незграбна спроба, що дає тьмяну спрощену пародію на їхню справжню мову,
+    вищі касти воксів усе ще розуміють сенс у грубих наближеннях.
+    Для всіх інших це звучить як хаотичний вереск.

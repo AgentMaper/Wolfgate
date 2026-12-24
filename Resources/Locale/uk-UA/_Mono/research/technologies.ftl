@@ -1,23 +1,23 @@
-research-technology-merc-armement-simple = Simple Mercenary Weaponry Production
-research-technology-merc-armement-advanced = Advanced Mercenary Weaponry Production
+research-technology-merc-armement-simple = Виробництво простої зброї найманців
+research-technology-merc-armement-advanced = Виробництво просунутої зброї найманців
 
-research-technology-printable-explosives = Printable Prepared Explosives
+research-technology-printable-explosives = Друковані готові вибухівки
 
-research-technology-ullmanpulse-adv = U.I. Advanced Energy Weapon Production
-research-technology-ullmanpulse-high-end = U.I. High End Weapon Production
-research-technology-ullmansmart-magnum = U.I. MK5 Smart Magnum Production
-research-technology-ullmanplasma-blade = U.I. Exotic Melee
-research-technology-ullmansuits-basic = U.I. Basic Hardsuits
-research-technology-ullmansuits-high-end = U.I. High End Hardsuit
+research-technology-ullmanpulse-adv = Виробництво просунутої енергетичної зброї U.I.
+research-technology-ullmanpulse-high-end = Виробництво зброї високого класу U.I.
+research-technology-ullmansmart-magnum = Виробництво U.I. MK5 Smart Magnum
+research-technology-ullmanplasma-blade = Екзотична зброя ближнього бою U.I.
+research-technology-ullmansuits-basic = Базові скафандри U.I.
+research-technology-ullmansuits-high-end = Скафандр високого класу U.I.
 
-research-technology-advanced-melee-combat-options = Advanced Melee Combat Options
+research-technology-advanced-melee-combat-options = Просунуті варіанти бою ближнього бою
 
-research-technology-mechs-base = Base Mech Production
-research-technology-mechs-combat = Combat Mech Production
+research-technology-mechs-base = Базове виробництво мехів
+research-technology-mechs-combat = Виробництво бойових мехів
 
-research-technology-basic-economy = Basic Industrial Processing
-research-technology-uranium-processing-advanced = Advanced Uranium Processing
+research-technology-basic-economy = Базова промислова переробка
+research-technology-uranium-processing-advanced = Просунута переробка урану
 
-research-technology-processing-advanced = Advanced Material Processing
+research-technology-processing-advanced = Просунута переробка матеріалів
 
-research-technology-drones-1 = Drone Research 1
+research-technology-drones-1 = Дослідження дронів 1

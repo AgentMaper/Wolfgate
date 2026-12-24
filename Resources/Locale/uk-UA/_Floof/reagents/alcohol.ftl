@@ -1,56 +1,56 @@
-reagent-name-appleberryfizz = appleberry fizz
-reagent-desc-appleberryfizz = A sweet, delightful little drink.
+reagent-name-appleberryfizz = яблучно-ягідний фіз
+reagent-desc-appleberryfizz = Солодкий, чудовий напій.
 
-reagent-name-calicosunrise = calico sunrise
-reagent-desc-calicosunrise = A sweet, fruity beverage that feels like watching the sun rise up over the horizon.
+reagent-name-calicosunrise = строкатий світанок
+reagent-desc-calicosunrise = Солодкий фруктовий напій, що нагадує схід сонця над горизонтом.
 
-reagent-name-darkoasis = dark oasis
-reagent-desc-darkoasis = The darker it looks the sweeter it tastes.
+reagent-name-darkoasis = темна оаза
+reagent-desc-darkoasis = Чим темніший вигляд, тим солодший смак.
 
-reagent-name-deadmansdraught = dead man's draught
-reagent-desc-deadmansdraught = One of those everything-at-the-bar blends, something that will make some of the strongest stomachs turn.
+reagent-name-deadmansdraught = напій мерця
+reagent-desc-deadmansdraught = Суміш усього, що є в барі, від якої навіть найміцніші шлунки перевертаються.
 
-reagent-name-dirtywastelander = dirty wastelander
-reagent-desc-dirtywastelander = The last option for some tired people trapped out on the wasteland planets.
+reagent-name-dirtywastelander = брудний пустельник
+reagent-desc-dirtywastelander = Останній варіант для втомлених людей, застряглих на пустельних планетах.
 
-reagent-name-dragonsbreath = dragon's breath
-reagent-desc-dragonsbreath = A picante drink, burning all the way down like taking a breath of pure plasma fire.
+reagent-name-dragonsbreath = подих дракона
+reagent-desc-dragonsbreath = Пряний напій, що пече до самого низу, наче подих чистого плазмового вогню.
 
-reagent-name-grandnavy = grand navy
-reagent-desc-grandnavy = The inventor of this drink said they came from the place called 'The War Seas', maybe they were going crazy.
+reagent-name-grandnavy = великий флот
+reagent-desc-grandnavy = Винахідник цього напою казав, що прибув із місця під назвою «Моря війни»; може, він божеволів.
 
-reagent-name-koboldkooler = kobold kooler
-reagent-desc-koboldkooler = A cool, soothing drink for the cold-blooded amongst the crew.
+reagent-name-koboldkooler = охолоджувач для кобольдів
+reagent-desc-koboldkooler = Прохолодний заспокійливий напій для холоднокровних членів екіпажу.
 
-reagent-name-lemonpopsicle = lemon popsicle
-reagent-desc-lemonpopsicle = An on-the-wagon cocktail, for those who just adore sour things. It is tradition to rim the glass with citric acid.
+reagent-name-lemonpopsicle = лимонне морозиво
+reagent-desc-lemonpopsicle = Безалкогольний коктейль для тих, хто обожнює кисленьке. Традиційно край келиха обробляють лимонною кислотою.
 
-reagent-name-mossbloodshot = moss' blood shot
-reagent-desc-mossbloodshot = A usual drink of a particular crewmate, well-known for its sweetness
+reagent-name-mossbloodshot = кров моху
+reagent-desc-mossbloodshot = Звичайний напій одного конкретного члена екіпажу, відомий своєю солодкістю.
 
-reagent-name-numberone = number one
-reagent-desc-numberone = The perfect drink to help ensure that YOU stay on top of your game this shift! (And get heart disease).
+reagent-name-numberone = номер один
+reagent-desc-numberone = Ідеальний напій, щоб ТИ був на висоті цієї зміни! (І заробив хворобу серця).
 
-reagent-name-opsshine = ops' shine
-reagent-desc-opsshine = A drink made for the slime personnel on board. Not meeting the criteria may include a trip to the Medical Bay.
+reagent-name-opsshine = самогон оперативників
+reagent-desc-opsshine = Напій, створений для слизових співробітників на борту. Невідповідність критеріям може обернутися походом до медичного відсіку.
 
-reagent-name-pomonade = pomonade
-reagent-desc-pomonade = A spin on a classic lemonade, with a sweeter side.
+reagent-name-pomonade = поронад
+reagent-desc-pomonade = Варіація класичного лимонаду, але солодша.
 
-reagent-name-pompassion = pom passion
-reagent-desc-pompassion = An incredibly fruity drink, the smell so strong it could be a perfume.
+reagent-name-pompassion = вом-пристрасть
+reagent-desc-pompassion = Надзвичайно фруктовий напій, аромат якого міг би бути парфумами.
 
-reagent-name-prairieoyster = prairie oyster
-reagent-desc-prairieoyster = A supposed hangover cure traditional among space cowboys. Best consumed with your nose plugged and your face towards the ceiling.
+reagent-name-prairieoyster = прерійна устриця
+reagent-desc-prairieoyster = Нібито засіб від похмілля, традиційний серед космічних ковбоїв. Найкраще пити, затиснувши носа й дивлячись у стелю.
 
-reagent-name-prisonwine = prison wine
-reagent-desc-prisonwine = A quickly thrown together mixture of grapes and sugar in water. Probably wouldn't actually turn into wine, but you can put it in your loo nonetheless.
+reagent-name-prisonwine = тюремне вино
+reagent-desc-prisonwine = Швидка суміш винограду й цукру у воді. Напевно, воно не стане вином, але все одно його можна вилити в унітаз.
 
-reagent-name-triplecitrus = triple citrus
-reagent-desc-triplecitrus = Triple the citrus, triple the fun.
+reagent-name-triplecitrus = потрійний цитрус
+reagent-desc-triplecitrus = Потрійний цитрус — потрійне задоволення.
 
-reagent-name-voltage = voltage
-reagent-desc-voltage = A strong, electric drink, overloading the senses in both sweetness and strength.
+reagent-name-voltage = напруга
+reagent-desc-voltage = Міцний електричний напій, що перевантажує почуття і солодкістю, і фортецею.
 
-reagent-name-wakeupjuice = wake up juice
-reagent-desc-wakeupjuice = A drink that'll bring your cloudy mind right back to the thinking about the future.
+reagent-name-wakeupjuice = сік пробудження
+reagent-desc-wakeupjuice = Напій, що поверне твій затуманений розум до думок про майбутнє.

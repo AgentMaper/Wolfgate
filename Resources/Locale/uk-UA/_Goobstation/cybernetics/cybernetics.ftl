@@ -1,6 +1,6 @@
-paired-extendable-hand-busy = Your hand must be free in order to extend this.
+paired-extendable-hand-busy = Твоя рука має бути вільною, щоб це висунути.
 
-mantis-blade-disabled-emp = The mantis blade is disabled by a EMP and is not responding.
-mantis-blade-arm-examine = [color=red]This arm contains an illegal cyberware that allows the user to extend a mantis blade from it.[/color]
+mantis-blade-disabled-emp = Лезо богомола вимкнене ЕМІ й не реагує.
+mantis-blade-arm-examine = [color=red]Ця рука містить нелегальну кібернетику, яка дозволяє власнику висунути з неї лезо богомола.[/color]
 
-sandevistan-recharging = Sandevistan cooling down: {$time} seconds remaining.
+sandevistan-recharging = Сандевістан охолоджується: залишилось {$time} секунд.

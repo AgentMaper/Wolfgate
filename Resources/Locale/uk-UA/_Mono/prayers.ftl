@@ -1,7 +1,7 @@
 
-prayer-chat-notify-high = REQUEST
+prayer-chat-notify-high = ЗАПИТ
 
 
-prayer-verbs-request = Request
+prayer-verbs-request = Запит
 
-prayer-popup-notify-request-sent = You left a voicemail message for High Command...
+prayer-popup-notify-request-sent = Ти залишив голосове повідомлення для вищого командування...

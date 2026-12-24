@@ -1,2 +1,2 @@
-fibers-modular = modular
-fibers-classified = classified
+fibers-modular = модульне
+fibers-classified = засекречене

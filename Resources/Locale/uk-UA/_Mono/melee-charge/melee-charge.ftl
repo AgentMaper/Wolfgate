@@ -1,2 +1,2 @@
-melee-charge-weakened = Looks like it's [color=red]weaker[/color] for now
-melee-charge-remaining-cooldown = { $remainingCooldown } seconds left to charge.
+melee-charge-weakened = Схоже, наразі він [color=red]слабший[/color]
+melee-charge-remaining-cooldown = { $remainingCooldown } секунд до заряду.

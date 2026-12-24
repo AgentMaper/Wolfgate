@@ -1,2 +1,2 @@
 # WOLFGATE(Species): ported from HardLight
-marking-HumanHairOmbreAlternate = Ombre (Alt)
+marking-HumanHairOmbreAlternate = Омбре (альт)

@@ -1,14 +1,14 @@
-user-action-control-nothing = Nothing to display here yet.
-user-action-control-tab-status = Status
-user-action-control-tab-emote = Emotes
-user-action-control-tab-verbs = Verbs
-user-action-control-tab-actions = Actions
-user-action-control-tab-config = Config
+user-action-control-nothing = Тут поки нічого показувати.
+user-action-control-tab-status = Стан
+user-action-control-tab-emote = Емоції
+user-action-control-tab-verbs = Дії
+user-action-control-tab-actions = Дії
+user-action-control-tab-config = Налаштування
 
-ui-config-menu-disconnect = Disconnect
-ui-config-menu-quit = Quit
-ui-config-menu-options = Options
-ui-config-menu-crafting = Crafting
-ui-config-menu-admin = Admin
-ui-config-menu-sandbox = Sandbox
+ui-config-menu-disconnect = Від'єднатися
+ui-config-menu-quit = Вийти
+ui-config-menu-options = Параметри
+ui-config-menu-crafting = Крафт
+ui-config-menu-admin = Адмін
+ui-config-menu-sandbox = Пісочниця
 ui-config-menu-ahelp = AHelp

@@ -1,5 +1,5 @@
 # WOLFGATE(Species): ported from HardLight
-marking-ThavenCheekBarbels = Cheek Barbels
-marking-ThavenCheekBarbels-cheek_barbels = Cheek Barbels
-marking-ThavenEyebrowBarbels = Eyebrow Barbels
-marking-ThavenEyebrowBarbels-eyebrow_barbels = Eyebrow Barbels
+marking-ThavenCheekBarbels = Щічні вусики
+marking-ThavenCheekBarbels-cheek_barbels = Щічні вусики
+marking-ThavenEyebrowBarbels = Надбрівні вусики
+marking-ThavenEyebrowBarbels-eyebrow_barbels = Надбрівні вусики

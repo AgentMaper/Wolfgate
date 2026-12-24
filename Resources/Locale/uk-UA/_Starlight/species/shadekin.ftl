@@ -1,21 +1,21 @@
 # WOLFGATE(Species): ported from HardLight
-alerts-shadekin-name = Light Exposure
-alerts-shadekin-desc = How much light is around you.
+alerts-shadekin-name = Освітленість
+alerts-shadekin-desc = Скільки світла навколо тебе.
 
 # WOLFGATE(Species): the dark heals nothing without a trait
-shadekin-alert-0 = [color=green]Light Exposure: Darkness...[/color]
-                    The darkness is nice... its like home...
-shadekin-alert-1 = [color=green]Light Exposure: Low[/color]
-shadekin-alert-2 = [color=green]Light Exposure: Annoying[/color]
-                    The light is annoying in this place...
-shadekin-alert-3 = [color=green]Light Exposure: High[/color]
-                    too many lights... too many! i feel exausted...
-shadekin-alert-4 = [color=green]Light Exposure:[/color] [color=red]EXTREME[/color]
-                    LIGHTS... I NEED DARKNESS! its burns!
+shadekin-alert-0 = [color=green]Освітленість: Темрява...[/color]
+                    Темрява приємна... вона як дім...
+shadekin-alert-1 = [color=green]Освітленість: Низька[/color]
+shadekin-alert-2 = [color=green]Освітленість: Дратівлива[/color]
+                    Світло дратує в цьому місці...
+shadekin-alert-3 = [color=green]Освітленість: Висока[/color]
+                    занадто багато світла... занадто! я виснажений...
+shadekin-alert-4 = [color=green]Освітленість:[/color] [color=red]ЕКСТРЕМАЛЬНА[/color]
+                    СВІТЛО... МЕНІ ПОТРІБНА ТЕМРЯВА! воно пече!
 
-shadekin-portal-owner = This is your portal.
-shadekin-portal-destroy = [color=red]Destroy Portal[/color]
+shadekin-portal-owner = Це твій портал.
+shadekin-portal-destroy = [color=red]Знищити портал[/color]
 
-shadekin-fail-generic = You cant use your energy!
-phase-fail-generic = You can't phase!
-shadekin-shunt = Something resonates with your bones and brings you to your knees.
+shadekin-fail-generic = Ти не можеш використати свою енергію!
+phase-fail-generic = Ти не можеш фазуватися!
+shadekin-shunt = Щось резонує з твоїми кістками і ставить тебе на коліна.

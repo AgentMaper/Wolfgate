@@ -1,4 +1,4 @@
 # WOLFGATE(Species): ported from HardLight
-species-name-synth = Synth
-synth-battery-low = Warning! Internal batteries low! Seek nearby charging points!
-synth-battery-dead = Warning! Internal batteries depleted! Seek the nearest charging point!
+species-name-synth = Синт
+synth-battery-low = Попередження! Внутрішні батареї розряджаються! Знайди найближчу точку заряджання!
+synth-battery-dead = Попередження! Внутрішні батареї розряджені! Знайди найближчу точку заряджання!

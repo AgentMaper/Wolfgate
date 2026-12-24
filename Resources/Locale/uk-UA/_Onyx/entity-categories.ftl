@@ -1,2 +1,2 @@
 # WOLFGATE(Wolfmed)
-entity-category-name-status-effects = Status Effects
+entity-category-name-status-effects = Ефекти стану

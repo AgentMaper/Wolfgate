@@ -1,78 +1,78 @@
-mono-tips-dataset-1 = If you're on fire, you can click the alert on the right of your screen to stop, drop, and roll.
-mono-tips-dataset-2 = You can view and edit all keybindings used in-game at any time through the Options menu.
-mono-tips-dataset-3 = You can access the in-game guidebook through the escape menu, or by pressing Numpad 0 by default.
-mono-tips-dataset-4 = Some entities ingame have guidebook entries associated with them, which you can view by examining the entity and clicking the question mark icon.
-mono-tips-dataset-5 = Artifacts have the ability to gain permanent effects for some triggered nodes, including becoming an intercom or an extremely efficient generator.
-mono-tips-dataset-6 = You can avoid slipping on most puddles by walking. However, some strong chemicals like space lube will slip people anyway.
-mono-tips-dataset-7 = Some plants, such as galaxy thistle, can be ground up into extremely useful and potent medicines.
-mono-tips-dataset-8 = Mopping up puddles and draining them into other containers conserves the reagents found in the puddle.
-mono-tips-dataset-9 = Floor drains rapidly consume reagent found in puddles around them--including blood.
-mono-tips-dataset-10 = Cognizine, a hard to manufacture chemical, makes most creatures sentient when they are injected with it.
-mono-tips-dataset-11 = Fire extinguishers can be loaded with any reagent in the game.
-mono-tips-dataset-12 = Some reagents, like chlorine trifluoride, have unique effects when applied by touch, such as through a spray bottle or foam.
-mono-tips-dataset-13 = Remember to touch grass in between playing Space Station 14 every once in a while.
-mono-tips-dataset-14 = You can use the Activate in World keybind, E by default, to interact with objects while your hands are full, or without picking them up.
-mono-tips-dataset-15 = Common sense goes a long way to avoiding conflict.
-mono-tips-dataset-16 = Every other player in game is a human being as well.
-mono-tips-dataset-17 = Chemicals don't react while inside the ChemMaster's buffer.
-mono-tips-dataset-18 = You can drop items from your hand by pressing Q by default.
-mono-tips-dataset-19 = You can hold SPACE by default to slow the movement of the shuttle when piloting, to allow for precise movements--or even coming to a complete stop.
-mono-tips-dataset-20 = Everyone starts with a survival box, which contains exceptionally useful tools like a mass scanner, an oxygen canister, flares, and emergency medipens containing epinephrine and tranexamic acid.
+mono-tips-dataset-1 = Якщо ти гориш, натисни попередження праворуч на екрані, щоб зупинитися, впасти й перекотитися.
+mono-tips-dataset-2 = Ти можеш будь-коли переглянути й змінити всі прив'язки клавіш у меню «Параметри».
+mono-tips-dataset-3 = Ти можеш відкрити ігровий довідник через меню виходу або натиснувши Numpad 0 за замовчуванням.
+mono-tips-dataset-4 = Деякі об'єкти в грі мають запис у довіднику; його можна побачити, оглянувши об'єкт і натиснувши значок із знаком питання.
+mono-tips-dataset-5 = Артефакти можуть набувати постійних ефектів для деяких активованих вузлів, зокрема ставати рацією або вкрай ефективним генератором.
+mono-tips-dataset-6 = Ти можеш не ковзати на більшості калюж, якщо йдеш. Але деякі сильні хімікати, як-от космічна змазка, все одно збивають людей із ніг.
+mono-tips-dataset-7 = Деякі рослини, як-от галактичний будяк, можна змолоти в надзвичайно корисні й сильні ліки.
+mono-tips-dataset-8 = Витирання калюж і переливання їх в інші ємності зберігає реагенти з калюжі.
+mono-tips-dataset-9 = Підлогові зливні отвори швидко споживають реагенти з калюж навколо — зокрема кров.
+mono-tips-dataset-10 = Когнізин — хімікат, який важко виготовити, — робить більшість істот розумними, коли їм його вколюють.
+mono-tips-dataset-11 = Вогнегасники можна заправляти будь-яким реагентом у грі.
+mono-tips-dataset-12 = Деякі реагенти, як-от трифторид хлору, мають унікальні ефекти при контакті, наприклад через обприскувач або піну.
+mono-tips-dataset-13 = Не забувай іноді торкатися трави між іграми в Space Station 14.
+mono-tips-dataset-14 = Ти можеш використовувати прив'язку «Активувати у світі», за замовчуванням E, щоб взаємодіяти з об'єктами з повними руками або не піднімаючи їх.
+mono-tips-dataset-15 = Здоровий глузд сильно допомагає уникати конфліктів.
+mono-tips-dataset-16 = Кожен інший гравець у грі — теж людина.
+mono-tips-dataset-17 = Хімікати не реагують, поки лежать у буфері ChemMaster.
+mono-tips-dataset-18 = Ти можеш викинути предмет із руки, натиснувши Q за замовчуванням.
+mono-tips-dataset-19 = Ти можеш утримувати SPACE за замовчуванням, щоб сповільнити рух шатла під час керування — для точних маневрів або навіть повної зупинки.
+mono-tips-dataset-20 = Усі починають із коробкою виживання, у якій є вкрай корисні інструменти: сканер мас, кисневий балон, фаєри та екстрені медипени з епінефрином і транексамовою кислотою.
 
-mono-tips-dataset-21 = You can add labels to any item, including food or pill canisters, using a hand labeller.
-mono-tips-dataset-22 = Make sure to check the statistics of armor by shift-clicking it and inspecting it. Different armor patterns have different levels of protection!
-mono-tips-dataset-23 = As a ghost, you can use the Verb Menu to orbit around and follow any entity in game automatically.
+mono-tips-dataset-21 = Ти можеш наклеювати етикетки на будь-який предмет, зокрема їжу чи банки з таблетками, за допомогою ручного етикетатора.
+mono-tips-dataset-22 = Обов'язково переглядай характеристики броні, клікнувши на неї із затиснутим Shift і оглядаючи її. Різні зразки броні мають різний рівень захисту!
+mono-tips-dataset-23 = Будучи привидом, ти можеш використовувати меню дій, щоб обертатися навколо будь-якого об'єкта в грі й автоматично слідувати за ним.
 
-mono-tips-dataset-24 = You can examine your headset to see which radio channels you have available and how to speak in them.
-mono-tips-dataset-25 = If you ever get stranded in space without a jetpack, throwing items or shooting a weapon can be used in a pinch to get you back on a grid.
+mono-tips-dataset-24 = Ти можеш оглянути свою гарнітуру, щоб побачити доступні радіоканали й як у них говорити.
+mono-tips-dataset-25 = Якщо ти застряг у космосі без ранця-двигуна, кидання предметів або постріл зі зброї в безвиході може допомогти повернутися на сітку.
 
-mono-tips-dataset-26 = Grappling hooks can be used to to propel yourself when latched onto wrecks, asteroids, or ships. They can also be very useful for staying with a moving ship!
+mono-tips-dataset-26 = Гаки можна використовувати, щоб підтягуватися, зачепившись за уламки, астероїди чи кораблі. Вони також дуже корисні, щоб не відставати від рухомого корабля!
 
-mono-tips-dataset-27 = You can mutate and crossbreed plants together to create more potent produce that also has higher yields.
-mono-tips-dataset-28 = Spice your gimmicks up! Doing the same thing over and over again can become very boring.
+mono-tips-dataset-27 = Ти можеш мутувати й схрещувати рослини, щоб отримати міцніший врожай із більшим виходом.
+mono-tips-dataset-28 = Різноманіть свої витівки! Робити одне й те саме знову й знову стає дуже нудно.
 
-mono-tips-dataset-29 = You can sneak reagents into most foodstuffs, like poisons or medicine.
+mono-tips-dataset-29 = Ти можеш підмішати реагенти в більшість страв, як-от отруту чи ліки.
 
-mono-tips-dataset-30 = When running with a squad, communicate and coordinate with your fellow allies using the radio. Communication wins wars.
-mono-tips-dataset-31 = You can repair cracked windows by using a lit welding tool on them while not in combat mode.
-mono-tips-dataset-32 = You can electrify grilles by placing powered cables beneath them. Just be aware that insulated gloves are very common.
+mono-tips-dataset-30 = Працюючи в загоні, спілкуйся й координуйся з товаришами по рації. Спілкування виграє війни.
+mono-tips-dataset-31 = Ти можеш полагодити тріснуті вікна, використовуючи запалений зварювальний інструмент, коли не в режимі бою.
+mono-tips-dataset-32 = Ти можеш подати струм на решітки, проклавши під ними кабелі під напругою. Тільки пам'ятай, що ізольовані рукавички дуже поширені.
 
-mono-tips-dataset-33 = Plasma and Uranium glass structures are stronger than plain glass, and are more effective at blocking radiation.
+mono-tips-dataset-33 = Структури з плазмового й уранового скла міцніші за звичайне скло й краще блокують радіацію.
 
-mono-tips-dataset-34 = When researching artifacts, you can try random things on an artifact while the scanner is on cooldown to speed up the point extraction process significantly.
-mono-tips-dataset-35 = Most machines can be upgraded with more advanced parts, enabling extremely fast and efficient function.
-mono-tips-dataset-36 = Be careful not to overdose on chemicals.
-mono-tips-dataset-37 = Don't underestimate cryo pods! They heal almost every type of damage, making them very useful when you need to heal someone really hurt in a pinch. Be careful putting when lizards in, however.
+mono-tips-dataset-34 = Досліджуючи артефакти, ти можеш пробувати випадкові дії на артефакті, поки сканер перезавантажується, щоб значно пришвидшити добування очок.
+mono-tips-dataset-35 = Більшість машин можна покращити складнішими деталями, що дає вкрай швидку й ефективну роботу.
+mono-tips-dataset-36 = Стеж, щоб не перебрати дозу хімікатів.
+mono-tips-dataset-37 = Не недооцінюй кріокапсули! Вони лікують майже всі види шкоди, тому дуже корисні, коли треба швидко вилікувати тяжко пораненого. Але обережно, кладучи туди ящірів.
 
-mono-tips-dataset-38 = Don't be afraid to ask for help, whether from your peers in character, through LOOC, or from admins!
-mono-tips-dataset-39 = You'll quickly lose your interest in the game if you play to win and kill. If you find yourself doing this, take a step back and talk to people--it's a much better experience!
+mono-tips-dataset-38 = Не бійся просити про допомогу — від колег у грі, через LOOC або від адміністраторів!
+mono-tips-dataset-39 = Ти швидко втратиш інтерес до гри, якщо граєш на перемогу й убивство. Якщо ти так робиш, зроби крок назад і поговори з людьми — це набагато кращий досвід!
 
-mono-tips-dataset-40 = We were all new once, be patient and guide new players, especially those playing intern roles, in the right direction.
+mono-tips-dataset-40 = Усі колись були новачками; будь терплячим і підказуй новим гравцям, особливо тим, хто грає стажерів, правильний напрям.
 
-mono-tips-dataset-41 = All forms of toxin damage are fairly difficult to treat, and usually involve the use of chemicals or other inconvenient methods. You can use this to your advantage in combat.
+mono-tips-dataset-41 = Усі види токсичної шкоди досить важко лікувати, і зазвичай для цього потрібні хімікати або інші незручні способи. У бою ти можеш використати це на свою користь.
 
-mono-tips-dataset-42 = You can mix napalm and phlog to create an incendiary mixture effective against chimera.
+mono-tips-dataset-42 = Ти можеш змішати напалм і флог, щоб отримати запальну суміш, ефективну проти хімер.
 
-mono-tips-dataset-43 = Speed is almost everything in combat. Using hardsuits just for their armor is usually a terrible idea unless the resistances it provides are geared towards combat, or you're not planning to go head-first into the fray.
+mono-tips-dataset-43 = Швидкість — майже все в бою. Використовувати важкі костюми лише заради броні зазвичай погана ідея, якщо їхній опір не спрямований на бій або ти не збираєшся кидатися в бій із головою.
 
-mono-tips-dataset-44 = You can drag other players onto yourself to open the strip menu, allowing you to remove their equipment or force them to wear something. Note that exosuits or helmets will block your access to the clothing beneath them, and that certain items take longer to strip or put on than others.
-mono-tips-dataset-45 = You can climb onto furniture like lathes, tables and SMESs by dragging yourself onto one.
-mono-tips-dataset-46 = You can move an item out of the way by dragging it, and then holding CTRL + right click and moving your mouse into the direction you want it to go.
+mono-tips-dataset-44 = Ти можеш перетягнути інших гравців на себе, щоб відкрити меню роздягання й зняти їхнє спорядження або змусити щось одягнути. Пам'ятай, що екзокостюми й шоломи блокують доступ до одягу під ними, а деякі речі знімаються й одягаються довше за інші.
+mono-tips-dataset-45 = Ти можеш залізти на меблі, як-от токарні верстати, столи й СМЕС, перетягнувши себе на них.
+mono-tips-dataset-46 = Ти можеш прибрати предмет з дороги, перетягнувши його, а потім затиснувши CTRL + правий клік і повівши мишею в потрібний бік.
 
-mono-tips-dataset-47 = Fire can spread to other players through touch! Be careful around flaming bodies or large crowds with people on fire in them.
+mono-tips-dataset-47 = Вогонь може передаватися іншим гравцям через дотик! Будь обережний біля палаючих тіл або великих натовпів, у яких хтось горить.
 
-mono-tips-dataset-48 = Burn damage, such as that from a welding tool or lightbulb, can be used to cauterize wounds and stop bleeding.
-mono-tips-dataset-49 = Bleeding is no joke! If you've been shot or acquired any other major injury, make sure to treat it quickly.
-mono-tips-dataset-50 = In an emergency, you can butcher most clothing items with a sharp object to get cloth, which can be crafted into gauze.
+mono-tips-dataset-48 = Шкоду від опіків, наприклад від зварювального інструмента чи лампочки, можна використати, щоб припекти рани й зупинити кровотечу.
+mono-tips-dataset-49 = Кровотеча — не жарт! Якщо в тебе стріляли або ти отримав іншу серйозну травму, швидко її лікуй.
+mono-tips-dataset-50 = У надзвичайній ситуації ти можеш порізати більшість одягу гострим предметом, щоб отримати тканину, з якої можна зробити марлю.
 
-mono-tips-dataset-51 = You can click on the names of items to pick them up in the right click menu, instead of hovering over the item and then selecting pick up.
-mono-tips-dataset-52 = Space Station 14 is open source! If there's a change you want to make, or a simple item you want to add, then try contributing to the game. It's not as hard as you'd think it is.
+mono-tips-dataset-51 = Ти можеш клікнути на назву предмета в контекстному меню правої кнопки, щоб підняти його, замість того щоб наводити на предмет і вибирати «Підняти».
+mono-tips-dataset-52 = Space Station 14 — відкритий код! Якщо хочеш щось змінити або додати простий предмет, спробуй зробити внесок у гру. Це не так важко, як здається.
 
-mono-tips-dataset-53 = There is a chemical metabolism limit that limits the amount of reagents of a certain type you can digest at once. Certain species have higher metabolism limits, such as slimes.
-mono-tips-dataset-54 = Welding without proper eye protection can cause eye damage, which must be cured with oculine.
+mono-tips-dataset-53 = Існує ліміт метаболізму хімікатів, який обмежує кількість реагентів певного типу, що ти можеш засвоїти за раз. Деякі види мають вищий ліміт метаболізму, наприклад слайми.
+mono-tips-dataset-54 = Зварювання без належного захисту очей може пошкодити очі; лікують це окуліном.
 
-mono-tips-dataset-55 = You can weld glass shards into glass sheets.
-mono-tips-dataset-56 = By right clicking on a player, and then clicking the heart icon, you can quickly examine them to check for injuries or how badly they're bleeding. You can also do this to yourself.
+mono-tips-dataset-55 = Ти можеш зварити уламки скла в скляні листи.
+mono-tips-dataset-56 = Клікнувши правою кнопкою на гравця, а потім на значок серця, ти можеш швидко оглянути його, щоб перевірити травми й наскільки сильно він кровоточить. Це можна зробити й із собою.
 
-mono-tips-dataset-57 = You can tell if an area with firelocks up is spaced by looking to see if the firelocks have lights beside them.
-mono-tips-dataset-58 = Instead of picking it up, you can alt-click food to eat it. This also works for mice and other creatures without hands.
+mono-tips-dataset-57 = Ти можеш визначити, чи затоплено область із зачиненими пожежними дверима, подивившись, чи горять біля дверей ліхтарі.
+mono-tips-dataset-58 = Замість того щоб піднімати їжу, ти можеш клікнути на неї з затиснутим Alt, щоб з'їсти. Це також працює для мишей та інших істот без рук.
