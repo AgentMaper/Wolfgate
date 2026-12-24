@@ -1,0 +1,19 @@
+wg-poi-mechanic-greeting = Shop's open. What are you driving?
+wg-poi-mechanic-farewell = Go easy on the suspension out there.
+wg-poi-mechanic-prompt-repair = Can you fix my ride?
+wg-poi-mechanic-response-repair = Let me take a look.
+wg-poi-mechanic-prompt-shop = What have you got for sale?
+wg-poi-mechanic-response-shop = Delivery beacons, repair boxes and a few tools.
+wg-poi-mechanic-prompt-beacon = How do the beacons work?
+wg-poi-mechanic-response-beacon = Set the beacon down in a clear spot and stand back. Your ride arrives in ten seconds, keys included.
+
+wg-poi-innkeeper-greeting = Come in, sit down. Have you eaten?
+wg-poi-innkeeper-farewell = See you next time you're passing through.
+wg-poi-innkeeper-prompt-shop = What's on the menu?
+wg-poi-innkeeper-response-shop = Stew, pies, cold drinks. We sell spare parts too.
+wg-poi-innkeeper-prompt-pay = What do you take?
+wg-poi-innkeeper-response-pay = We take cash. I'll give you half the medical price for a liver or kidney on the counter, with change in cash.
+wg-poi-innkeeper-prompt-room = Got a room for the night?
+wg-poi-innkeeper-response-room = Through the back, down the hall. Lock up when you turn in. Some of the regulars get the doors mixed up.
+wg-poi-innkeeper-prompt-stew = What's in the stew?
+wg-poi-innkeeper-response-stew = Try a spoonful. See if you can guess.

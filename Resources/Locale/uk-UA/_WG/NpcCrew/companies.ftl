@@ -1,0 +1,1 @@
+wg-company-ashfall-reavers-description = Miners, deserters and debtors make up the Ashfall Reavers. They raid freighters in the Colossus sector and sell the cargo from hidden docks in the ash belts. Both navies fire on Reavers on sight.
