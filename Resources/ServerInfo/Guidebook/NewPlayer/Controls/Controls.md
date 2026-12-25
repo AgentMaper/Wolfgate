@@ -1,60 +1,59 @@
-# Controls
+  # Керування
 
-<Box>You can change your keybinds at any time here:</Box>
-<Box Orientation="Vertical"><CommandButton Text="ui-options-tab-controls" Command="options 2"/></Box>
+  <Box>Ви можете змінити свої прив'язки клавіш будь-коли тут:</Box>
+  <Box Orientation="Vertical"><CommandButton Text="ui-options-tab-controls" Command="options 2"/></Box>
 
-## Movement
-You can move around the game world by using [color=yellow]**[keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"]**[/color].
-When holding down [color=yellow]**[keybind="Walk"]**[/color], you'll walk, stopping you from slipping on the ground.
+  ## Рух
+  Ви можете рухатися ігровим світом за допомогою [color=yellow]**[keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"]**[/color].
+  Тримаючи [color=yellow]**[keybind="Walk"]**[/color], ви будете ходити, що не дасть вам ковзати по землі.
 
-You can switch walking to a [color=cyan]toggle[/color] in the controls menu.
+  Ви можете перемкнути ходьбу на [color=cyan]перемикач[/color] у меню керування.
 
-[color=cyan]Pulling[/color] objects is done with [color=yellow]**[keybind="TryPullObject"]**[/color].
-While pulling, you can drag an object to your mouse cursor using [color=yellow]**[keybind="MovePulledObject"]**[/color].
-Pressing [color=yellow]**[keybind="ReleasePulledObject"]**[/color] releases the item you are currently dragging.
+  [color=cyan]Тягнення[/color] предметів виконується за допомогою [color=yellow]**[keybind="TryPullObject"]**[/color].
+  Під час тягнення ви можете перетягнути предмет до курсора миші за допомогою [color=yellow]**[keybind="MovePulledObject"]**[/color].
+  Натискання [color=yellow]**[keybind="ReleasePulledObject"]**[/color] відпускає предмет, що ви зараз тягнете.
 
-You may find yourself in a situation with [color=#EB2D3A]**low gravity.**[/color]
-This will cause your character to drift around when moving.
-When off-station, you will be unable to control your direction.
-**Throwing objects** or **spraying a fire-extinguisher** can help propel yourself while in this state.
+  Ви можете опинитися в ситуації з [color=#EB2D3A]**низькою гравітацією.**[/color]
+  Це змусить вашого персонажа дрейфувати при русі.
+  Поза станцією ви не зможете контролювати напрямок.
+  **Кидання предметів** або **розпилення вогнегасника** може допомогти просуватися в цьому стані.
 
-## Interactions
-General interactions are done with [color=yellow]**[keybind="Use"]**[/color].
-These are **context-sensitive** and are affected by the item in your active hand.
-You can also use [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color] to perform **alternate interactions**.
+  ## Взаємодії
+  Загальні взаємодії виконуються за допомогою [color=yellow]**[keybind="Use"]**[/color].
+  Вони **контекстно-залежні** і залежать від предмета у вашій активній руці.
+  Ви також можете використовувати [color=yellow]**[keybind="AltActivateItemInWorld"]**[/color] для виконання **альтернативних взаємодій**.
 
-To perform [color=cyan]basic interactions[/color], use [color=yellow]**[keybind="ActivateItemInWorld"]**[/color].
-This is like **interacting with nothing in hand**.
-Pressing [color=yellow]**[keybind="ActivateItemInHand"]**[/color] has the same effect with the currently held item.
-It's most used for performing basic interaction while holding something, such as opening a door when your hands are full.
+  Для виконання [color=cyan]базових взаємодій[/color] використовуйте [color=yellow]**[keybind="ActivateItemInWorld"]**[/color].
+  Це схоже на **взаємодію з порожньою рукою**.
+  Натискання [color=yellow]**[keybind="ActivateItemInHand"]**[/color] має той самий ефект з предметом у руці.
+  Це найчастіше використовується для базової взаємодії, поки ви щось тримаєте, наприклад відкриття дверей, коли руки зайняті.
 
-Hovering over an entity and pressing [color=yellow]**[keybind="UIRightClick"/]**[/color] brings up the [color=cyan]context menu[/color].
-This not only allows you to sort through large piles of items, but also to perform **additional interactions.**
+  Наведення на об'єкт і натискання [color=yellow]**[keybind="UIRightClick"/]**[/color] викликає [color=cyan]контекстне меню[/color].
+  Це не лише дозволяє сортувати великі купи предметів, але й виконувати **додаткові взаємодії.**
 
-[color=cyan]Examining[/color] things is done with [color=yellow]**[keybind="ExamineEntity"]**[/color], which brings up a window with the object's name, a small description, and any other relevant details.
-*Examining things around you can help you learn what they do and what properties they have*.
+  [color=cyan]Огляд[/color] речей виконується за допомогою [color=yellow]**[keybind="ExamineEntity"]**[/color], що викликає вікно з назвою об'єкта, коротким описом і будь-якими іншими релевантними деталями.
+  *Огляд речей навколо вас може допомогти дізнатися, що вони роблять і які властивості мають*.
 
-## Hands
-Using [color=yellow]**[keybind="Use"]**[/color] on items in the world will pick them up and put them into your active hand.
-You can swap which hand is currently active using [color=yellow]**[keybind="SwapHands"]**[/color].
+  ## Руки
+  Використання [color=yellow]**[keybind="Use"]**[/color] на предметах у світі підбирає їх і кладе в активну руку.
+  Ви можете поміняти активну руку за допомогою [color=yellow]**[keybind="SwapHands"]**[/color].
 
-You can [color=cyan]drop[/color] the item you are holding using [color=yellow]**[keybind="Drop"]**[/color] or alternatively [color=cyan]throw it[/color] to your cursor with [color=yellow]**[keybind="ThrowItemInHand"]**[/color].
+  Ви можете [color=cyan]кинути[/color] предмет, що тримаєте, за допомогою [color=yellow]**[keybind="Drop"]**[/color], або альтернативно [color=cyan]кинути його[/color] до курсора за допомогою [color=yellow]**[keybind="ThrowItemInHand"]**[/color].
 
-## Inventory
-You can [color=cyan]open[/color] you inventory using [color=yellow]**[keybind="OpenInventoryMenu"]**[/color].
-Each slot on your HUD can be filled with an appropriate **item** or **piece of clothing**.
+  ## Інвентар
+  Ви можете [color=cyan]відкрити[/color] свій інвентар за допомогою [color=yellow]**[keybind="OpenInventoryMenu"]**[/color].
+  Кожен слот на вашому HUD можна заповнити відповідним **предметом** або **частиною одягу**.
 
-Two of the slots on the hotbar correspond to your **bag and belt**.
-You can open them using [color=yellow]**[keybind="ActivateItemInWorld"]**[/color] on them or by clicking the icon in the **bottom-right**.
+  Два слоти на гарячій панелі відповідають вашим **сумці і поясу**.
+  Ви можете відкрити їх за допомогою [color=yellow]**[keybind="ActivateItemInWorld"]**[/color] на них або клікнувши іконку в **правому нижньому куті**.
 
-Pressing [color=yellow]**[keybind="MoveStoredItem"]**[/color] will [color=cyan]take an item out[/color] of the bag.
-Holding it down will let you [color=cyan]drag[/color] the item to a different spot.
-While dragging, pressing [color=yellow]**[keybind="RotateStoredItem"]**[/color] will [color=cyan]rotate[/color] the item.
+  Натискання [color=yellow]**[keybind="MoveStoredItem"]**[/color] [color=cyan]витягне предмет[/color] з сумки.
+  Тримання його дозволить [color=cyan]перетягнути[/color] предмет на інше місце.
+  Під час перетягування натискання [color=yellow]**[keybind="RotateStoredItem"]**[/color] [color=cyan]поверне[/color] предмет.
 
-You can still do all regular interactions with items in your bag, including [color=cyan]examining[/color] and opening the [color=cyan]context menu[/color].
+  Ви все ще можете робити всі звичайні взаємодії з предметами в сумці, включно з [color=cyan]оглядом[/color] і відкриттям [color=cyan]контекстного меню[/color].
 
-## Camera
-The camera can [color=cyan]zoom[/color] in and out with [color=yellow]**[keybind="ZoomIn"]**[/color] and [color=yellow]**[keybind="ZoomOut"]**[/color] and can be reset with [color=yellow]**[keybind="ResetZoom"]**[/color].
-Similarly, you can [color=cyan]rotate[/color] it left and right with [color=yellow]**[keybind="CameraRotateLeft"]**[/color] and [color=yellow]**[keybind="CameraRotateRight"]**[/color].
-You can recenter it to the grid's rotation using [color=yellow]**[keybind="CameraReset"]**[/color].
-
+  ## Камера
+  Камера може [color=cyan]наближати і віддаляти[/color] за допомогою [color=yellow]**[keybind="ZoomIn"]**[/color] і [color=yellow]**[keybind="ZoomOut"]**[/color] і може бути скинута за допомогою [color=yellow]**[keybind="ResetZoom"]**[/color].
+  Так само ви можете [color=cyan]повертати[/color] її вліво і вправо за допомогою [color=yellow]**[keybind="CameraRotateLeft"]**[/color] і [color=yellow]**[keybind="CameraRotateRight"]**[/color].
+  Ви можете повернути її до обертання сітки за допомогою [color=yellow]**[keybind="CameraReset"]**[/color].
