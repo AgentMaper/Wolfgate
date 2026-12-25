@@ -1,166 +1,129 @@
-  # Onis
+  # Оні
 
   <Box>
     <GuideEntityEmbed Entity="MobOniDummy" Caption=""/>
   </Box>
 
-  Large, horned people that come in a variety of colors. Guns are not for them. Oni train their weight from childhood and fight with two empty hands, a school and a breath. You see their strength in where people end up.
+  Великі, рогаті люди, що бувають різних кольорів. Зброя не для них. Оні тренують свою вагу з дитинства і б'ються двома порожніми руками, школою і подихом. Їхню силу видно там, де опиняються люди.
 
-  ## Diet
-  - Nothing special.
+  ## Раціон
+  - Нічого особливого.
 
-  ## Benefits
-  - Takes 15% less Blunt, Slash and Piercing damage.
-  - Deals 10% more damage in melee, fists included.
-  - Due to their weight, they can easily carry any other morphotypes. They shove and pull no better than anyone else.
-  - A quarter more stamina than Humans, and it recovers a little faster out of a fight.
-  - They have an easier time prying open doors, taking around 40% less time than other species.
+  ## Переваги
+  - Отримують на 15% менше тупої, різаної і проникаючої шкоди.
+  - Завдають на 10% більше шкоди в ближньому бою, включно з кулаками.
+  - Завдяки своїй вазі вони можуть легко носити будь-який інший морфотип. Вони штовхають і тягнуть не краще за інших.
+  - На чверть більше витривалості, ніж у людей, і вона відновлюється трохи швидше поза боєм.
+  - Їм легше відкривати двері, що займає приблизно на 40% менше часу, ніж іншим видам.
 
-  ## Drawbacks
-  - They catch their breath slower in a melee fight.
-  - Their accuracy with guns is terrible.
-  - They are harder to carry.
-  - They are bigger than Humans, making them easier to hit.
+  ## Недоліки
+  - Вони відновлюють подих повільніше в ближньому бою.
+  - Їхня влучність зі зброєю жахлива.
+  - Їх важче носити.
+  - Вони більші за людей, що робить їх легшими для влучання.
 
-  ## Feats of Strength
+  ## Подвиги сили
 
-  All three are on the right-click menu. You have to be on your feet, with your hands free. With a crate on your shoulder or
-  a door on your back you can't punch, shove or grab anyone.
+  Усі три в меню ПКМ. Ви маєте стояти на ногах, з вільними руками. З ящиком на плечі або дверима на спині ви не можете бити, штовхати чи хапати когось.
 
-  [bold]Shoulder a crate.[/bold] Heave a closed crate or locker onto your shoulder and walk over railings and rubble with it.
+  **Завантажити ящик на плече.** Підніміть закритий ящик або шафку на плече і пройдіть по поручнях і завалах з ним.
+  - Це займає 3 секунди і обидві руки. Ви йдете зі швидкістю 60% і втомлюєтеся, приблизно хвилину з повної витривалості.
+  - Киньте його, щоб поставити перед собою, або клікніть на підлогу поруч, щоб обрати місце.
+  - Поштовх, сильний удар або падіння збиває його. Портали і люки транспорту залишають його позаду.
+  - Ви не можете підняти той, що відкритий, закріплений, дуже важкий, є частиною контракту або оптового замовлення, або з кимось усередині.
 
-  - It takes 3 seconds and both hands. You walk at 60% speed and tire, for about a minute from full stamina.
-  - Drop it to put it down in front of you, or click the floor next to you to choose the spot.
-  - A shove, a hard hit or a fall knocks it off. Portals and vehicle hatches leave it behind.
-  - You can't lift one that is open, anchored, very heavy, or part of a contract or bulk order, or one with somebody in it.
+  **Нести на одній руці.** Хтось приблизно людського розміру вміщується на одній руці, що залишає вашу іншу руку вільною. Ви йдете на 10% повільніше, ніж з обома.
 
-  [bold]Carry on One Arm.[/bold] Someone of about human size fits on one arm, which keeps your other hand free. You walk
-  10% slower than with both.
+  **Тримати двері.** Пролізьте під пожежним щитом або знеструмленим шлюзом і тримайте його, поки інші пробігають.
+  - Це займає 2 секунди і обидві руки, і ви тримаєте приблизно 40 секунд. Потім вашим рукам потрібно 20 секунд відпочинку.
+  - Зробіть крок з прорізу, щоб відпустити. Поштовх теж припиняє. Двері, що ви підняли, знову опускаються.
+  - Ви маєте стояти прямо перед ними. Якщо шлюз у тому ж дверному прорізі закритий, відкрийте його спочатку.
+  - Шлюзи з живленням, болти, зварювання і вибухові двері для вас занадто.
+  - Повітря йде повз вас.
 
-  [bold]Hold a door.[/bold] Get under a fire shutter or an airlock without power and hold it up while the others run through.
+  ## Порожні руки
 
-  - It takes 2 seconds and both hands, and you last about 40 seconds. Then your arms need 20 seconds of rest.
-  - Step out of the gap to let go. A shove ends it too. A door you raised comes down again.
-  - You have to stand right in front of it. If an airlock is shut in the same doorway, get that open first.
-  - Powered airlocks, bolts, welds and blast doors are too much for you.
-  - The air goes out past you.
+  Усе тут вимагає обидві руки порожніми і бойовий режим увімкненим. Удар завдає 11, і ваша стійка коштує не більше однієї зі зброєю.
+  Клавіша атаки (U) перемикає Порожні руки і дві школи, що ви знаєте. Нову стійку потрібна секунда, щоб встановитися. Потім кільце на підлозі показує всім, яка вона, і ваш важкий удар робить те, чого вчить школа.
 
-  ## Empty Hands
+  - **Порожні руки**, без кільця: поштовх, як для будь-кого.
+  - **Гора**, трикутник: поштовх долонею. Він відсуває когось на 2 клітинки, стійка чи ні, і нікому не шкодить. Вас не можуть штовхнути, і ви не можете ухилитися. Щоб перемогти, відійдіть убік.
+  - **Ріка**, хвиля: парируйте легкий удар і ви ловите руку. Ваш важкий удар потім кидає того, кого ви тримаєте, на 3 клітинки в напрямку, куди ви дивитеся. Вони приземляються на спину, і щось тверде на шляху шкодить. Щоб перемогти, використовуйте важкі удари або взагалі не махайте.
+  - **Дзвін**, подвійне коло: повільний удар обома кулаками. Він вдвічі швидше виснажує стійку і не може бути відведений, але завдає половину шкоди тілу. Щоб перемогти, вдарте до того, як клин досягне виїмки.
 
-  Everything here takes both hands empty and combat mode on. A punch does 11, and your guard costs no more than one with a weapon.
+  Оберіть ваші дві під «Школи Оні» в рисах. Якщо не обрали жодної, ви знаєте Гору і Ріку.
 
-  The attack mode key ([bold]U[/bold]) goes round Plain Hands and the two schools you know. A new stance takes a second to settle. Then a ring on the floor shows everyone which it is, and your heavy attack does what the school teaches.
+  Ніхто не може бути штовхнутий, кинутий або інакше переміщений двічі за 6 секунд. Хтось, хто не в бою, штовхається лише на одну клітинку з дороги. Ви не можете рухати того, хто закований у кайданки, спить, сильно поранений або в чиїйсь хватці.
 
-  - [bold]Plain Hands[/bold], no ring: a shove, as for anyone.
-  - [bold]Mountain[/bold], a triangle: a palm push. It walks someone back 2 tiles, guard or no guard, and hurts nobody. You can't be shoved, and you can't dodge. To beat it, step aside.
-  - [bold]River[/bold], a wave: parry a light attack and you catch the arm. Your heavy attack then throws whoever you hold 3 tiles, the way you face. They land on their back, and something solid in the way hurts. To beat it, use heavy attacks, or don't swing at all.
-  - [bold]Bell[/bold], a double circle: a slow blow with both fists. It drains a guard twice as fast and can't be turned aside, but does half damage to a body. To beat it, hit before the wedge reaches its notch.
+  ## Ката
 
-  Pick your two under Oni Schools in the traits. If you pick none, you know Mountain and River.
+  Три рухи в правильному порядку, не більше 4 секунд між ними, і третій стає чимось іншим. Крапка над вашою головою загоряється для кожного кроку, тож інші бачать, що йде.
 
-  Nobody can be pushed, thrown or otherwise moved twice in 6 seconds. Someone who isn't in a fight is only pushed one tile out of the way. You can't move anyone who is cuffed, asleep, badly hurt or in someone else's grip.
+  - **Прибрати.** Легкий, легкий, потім важкий удар з відкритою шафкою або ящиком за ними. Вони всередині. Вони можуть відкрити її через секунду.
+  - **Змінити місця.** Легкий, ухил, легкий. Ви міняєтеся позиціями.
+  - **Повісити пальто.** Парирувати, легкий, потім важкий удар зі стіною за ними. Вони висять за комір 3 секунди. Вони можуть стріляти і тримати стійку, а натискання клавіш руху спускає їх швидше. Це не працює в Ріці, де парирування вже їх спіймало.
+  - **Підмітати.** Важкий удар школи, легкий, ухил. Усі, хто стоїть близько без стійки, сідають на секунду.
 
-  ## Kata
+  Останній крок коштує 15 витривалості і не завдає шкоди. Парирування, ухил, що вислизає від вашого удару, або надто довга пауза очищають крапки. Та сама ката не працює на тій самій особі двічі за 30 секунд.
 
-  Three moves in the right order, no more than 4 seconds apart, and the third becomes something else. A dot over your head lights up for each step, so others see it coming.
+  Ви знаєте три. Оберіть їх під «Ката Оні» в рисах. Якщо не обрали жодної, ви знаєте Прибрати, Змінити місця і Підмітати.
 
-  - [bold]Put Away.[/bold] Light, light, then heavy attack with an open locker or crate behind them. In they go. They can push it open after a second.
-  - [bold]Change Places.[/bold] Light, dodge, light. You swap spots.
-  - [bold]Hang Up the Coat.[/bold] Parry, light, then heavy attack with a wall behind them. They hang by the collar for 3 seconds. They can still shoot and guard, and tapping the movement keys gets them down sooner. It doesn't work in River, where the parry already caught them.
-  - [bold]Sweep.[/bold] A school's heavy attack, light, dodge. Everyone standing close by without a guard up sits down for a second.
+  ## Подих
 
-  The last step costs 15 stamina and does no damage. A parry, a dodge that slips your blow or too long a pause clears the dots. The same kata doesn't work on the same person twice in 30 seconds.
+  **Сидіти нерухомо** схрестивши ноги. Кожні 8 секунд ви збираєте подих, до трьох, і кожен горить як маленьке полум'я над вашими плечима. Удар, поштовх або крок припиняє. Ви не збираєте жодного, коли п'яні, і вони згасають через 10 хвилин. Будь-хто, хто залишається поруч з вами хвилину, припиняє тремтіти і заїкатися.
 
-  You know three. Pick them under Oni Kata in the traits. If you pick none, you know Put Away, Change Places and Sweep.
+  - **Відпустити подих:** на ногах жоден удар не може зламати ваш наступний важкий удар. На підлозі ви піднімаєтеся одразу. Раз на 6 секунд.
+  - **Громовий плеск** гасить вогонь і очищає дим у межах 3 клітинок.
 
-  ## Breath
+  Якщо ви бачите три полум'я, тримайте дистанцію, або не дайте їм сісти знову.
 
-  [bold]Sit Still[/bold] sits you down cross-legged. Every 8 seconds you gather a breath, up to three, and each burns as a small flame over your shoulders. A hit, a shove or a step ends it. You gather none while drunk, and they fade after 10 minutes. Whoever stays beside you for a minute stops shaking and stuttering.
+  ## Роги і долоні
 
-  - [bold]Let a Breath Go:[/bold] on your feet, no hit can break your next heavy attack. On the floor, you are up at once. Once every 6 seconds.
-  - [bold]Thunder Clap:[/bold] blows out fires and clears smoke within 3 tiles.
+  - **Спочатку роги.** Опустіть голову на секунду і рушайте до 7 клітинок прямо вперед. Перший боєць у червоній смузі їде з вами на рогах до її кінця. Це коштує 30 витривалості.
+    - Ухил вислизає від цього. Так само крок зі смуги.
+    - Зі стіною в кінці ваші роги застряють на 3 секунди, і ви відкриті для кожного удару. Хтось за вами може тримати вас там ще 2 секунди.
+  - **Між двома долонями.** Натисніть стійку в останній момент важкого удару зі зброєю, і ви ловите лезо. Тепер ви обидва клікаєте якомога швидше до 3 секунд. Хто залишає бойовий режим або лягає, програє. Якщо ви виграєте, зброя ваша, і друге натискання кидає її за вас.
+    - Занадто рано — лише стійка, а фінт карає за це. Занадто пізно — і удар приземляється.
+    - Це коштує 15 витривалості, і ви можете спробувати знову через 10 секунд. Енергетичне лезо обпікає руки.
+  - **П'яний кулак.** Остання школа відкривається, коли ви справді п'яні саке з вашої гарбузи. Ваш важкий удар показує два клини і приземляється в той, де є кільця. Ваші ухилення дрейфують. Ухиліться, стоячи нерухомо, щоб впасти, і ваш наступний клік спотикає найближчого.
+  - **Стійте за мною.** Поки ви тримаєте стійку, найближча особа в межах клітинки за вами прикрита від ударів спереду, зі зброєю в руці чи без. Ви платите витривалістю за кожен удар. Це не зупиняє куль, і не прикриває тварин або будь-кого, з ким ви обмінялися ударами за останню хвилину.
 
-  If you see three flames, keep your distance, or don't let them sit down again.
+  ## Речі, що ви робите
 
-  ## Horns and Palms
+  Шукайте дерев'яний канабо і бойовий лук у меню крафту. Лише Оні може їх зробити або взяти обома руками. З одним у руці ваші школи і ката мусять чекати.
 
-  [bold]Horns First.[/bold] Lower your head for a second and charge up to 7 tiles straight ahead. The first fighter in the red lane rides along on your horns to the end of it. It costs 30 stamina.
+  - Канабо бере 4 дошки. Використайте 5 сталі на ньому, потім 2 пластику, щоб він бив сильніше. Він поміщається на спині і в жодну сумку.
+  - Бойовий лук бере 15 дошок і 5 тканини. Він натягується повільно, стріляє прямо і робить будь-яку стрілу набагато сильнішою.
 
-  - A dodge slips it. So does stepping out of the lane.
-  - With a wall at the end your horns are stuck for 3 seconds, and you are open to every blow. Someone behind you can hold you there 2 seconds longer.
+  ## Хороша компанія
 
-  [bold]Between Two Palms.[/bold] Tap guard in the last moment of a heavy attack with a weapon, and you catch the blade. Now you both click as fast as you can for up to 3 seconds. Whoever leaves combat mode or lies down loses. If you win, the weapon is yours, and a second tap tosses it behind you.
+  - **Саке-гарбуза.** Оберіть її під дрібнички в вашому спорядженні. Саке, що залишилося в ній, смакує краще протягом зміни.
+    - Справді п'яні на ньому, ви відчуваєте менше болю, як від знеболювальної пігулки. Пігулка зверху нічого не додає. Ваша влучність стає вдвічі гіршою, і кожен удар коштує більше. Коли воно виходить, ви не ловите подих у бою 3 хвилини.
+    - Тримайте її і клікніть ПКМ на когось, щоб налити їм чашку. Залишайтеся близько і мирно хвилину. Протягом 30 хвилин після цього кожен із вас відчуває, коли інший падає.
+  - **Викликати.** Клікніть ПКМ на когось поруч, щоб викликати на армрестлінг. Тримайте кнопку миші, щоб утримати хватку в зеленій смузі. Це втомлює вас обох, і переможець отримує трохи комфорту. Потім ви обидва чекаєте 10 хвилин до наступного.
+  - **Скликати бенкет.** Скличте його поруч зі столом, раз на 30 хвилин. Протягом 3 хвилин домашні страви, завершені в межах 4 клітинок, тривають наполовину довше, для до 6 гостей. Ви маєте завершити дві страви самі, і тоді ви на 10% повільніші 5 хвилин.
 
-  - Too early is only a guard, and a feint punishes that. Too late, and the blow lands.
-  - It costs 15 stamina, and you can try again after 10 seconds. An energy blade burns your hands.
+  ## Для вашого екіпажу
 
-  [bold]Drunken Fist.[/bold] A last school opens when you are really drunk on sake from your gourd. Your heavy attack shows two wedges and lands in the one with rings in it. Your dodges drift. Dodge while you stand still to fall flat, and your next click trips whoever is closest.
+  Усі поруч бачать, що це йде. Хто б не брав участь, ви включно, не може битися, стріляти чи використовувати будь-що тим часом.
 
-  [bold]Stand behind me.[/bold] While you hold guard, the nearest person within a tile behind you is covered from blows in front of you, with a weapon in hand or without. You pay stamina for every blow. If your guard breaks, you are both open. It doesn't stop bullets, and it doesn't cover animals or anyone you traded blows with in the last minute.
-
-  ## With a Gun
-
-  [bold]Plant Feet.[/bold] With a long gun in both hands, plant your feet to bring its kick down from four times to one and a half.
-
-  - It takes 1.5 seconds, and 1 second to get up. You can't walk, guard, dodge or swing, you turn slowly, and you only fire where you face.
-  - A shove or a heavy attack breaks it, and then you have to wait 10 seconds.
-  - Right-click someone beside you with a long gun to offer your shoulder. Their gun kicks half as much, and they can't walk.
-  - A machine gun in both hands slows you half as much as others.
-
-  ## Things You Make
-
-  Look for the wooden kanabo and the war bow in the crafting menu. Only an Oni can make them or take them in both hands. With one in hand, your schools and kata have to wait.
-
-  - The kanabo takes 4 planks. Use 5 steel on it, then 2 plasteel, to make it hit harder. It fits on your back and in no bag.
-  - The war bow takes 15 planks and 5 cloth. It draws slowly, shoots straight and makes any arrow hit much harder.
-
-  ## Good Company
-
-  [bold]Sake gourd.[/bold] Pick it under trinkets in your loadout. Sake left in it tastes better through the shift.
-
-  - Really drunk on it, you feel less pain, as much as from an analgesic pill. A pill on top adds nothing. Your aim gets twice as bad and every swing costs more. When it wears off, you catch no breath in a fight for 3 minutes.
-  - Hold it and right-click someone to pour them a cup. Stay close and peaceful for a minute. For 30 minutes after that, each of you feels it when the other goes down.
-
-  [bold]Call them out.[/bold] Right-click someone beside you to challenge them to arm wrestle. Hold the mouse button to keep your grip in the green band. It tires you both, and the winner gets a little comfort. Then the two of you wait 10 minutes for the next one.
-
-  [bold]Call a Feast.[/bold] Call it beside a table, once every 30 minutes. For 3 minutes, home-cooked dishes finished within 4 tiles last half as long again, for up to 6 guests. You have to finish two dishes yourself, and then you are 10% slower for 5 minutes.
-
-  ## For Your Crew
-
-  Everyone near sees these coming. Whoever takes part, you included, can't fight, shoot or use anything meanwhile.
-
-  [bold]Hold on to Me.[/bold] Take hold of the deck with both hands, which takes a second. Up to three people beside you click you and hang on.
-
-  - A crash, a jump or rushing air then moves none of you. It hurts as much as ever.
-  - Each jolt costs 15 stamina for you and for everyone who hangs on. When you have none left, a breath pays for one. After that you all go.
-  - They let go with a click on their alert, you with the action or yours. A shove makes you lose your grip.
-
-  [bold]The Ring.[/bold] Right-click someone to draw a ring on the floor and call them into it. Anyone can call an Oni too. Pick what the loser owes: a ride around the room, a drink, or a title the winner chooses.
-
-  - You bow, a bell rings, and for up to 90 seconds blows between you two cost stamina and leave no wounds. Step out, fall or run dry and you lose.
-  - Both of you need empty hands, boxing gloves or shinai. Against anyone but another Oni you keep one hand behind your back: light attacks only, no shoves, no schools and no kata.
-  - Everything else is as real as ever. A blow, a shot or a push from anyone outside, a stun, a real weapon in hand or horns end the bout, and nobody has lost it.
-  - The loser can refuse to pay. Then people see that for 10 minutes. A title lasts 10 minutes too, and its wearer can put it down.
-  - The same two wait 10 minutes for the next one.
-
-  [bold]Throw Me.[/bold] Offer someone beside you a throw, or let them ask you. When both agree you lift them in 2 seconds. Hold the right mouse button to aim for a second, and let go.
-
-  - They fly up to 10 tiles over tables, railings and people, never through walls or doors. A dotted line shows everyone where they land.
-  - It costs a breath, or 40 stamina without one. A shove or a heavy attack on you makes you drop them.
-  - Over open space the line is red, and they have to agree once more. They are told whether their suit is sealed and their air is on.
-  - They can't shoot until a second after they land, and can fly again after a minute. Nobody flies with someone or a crate on them.
-
-  [bold]The Door Comes Too.[/bold] Right-click an airlock without power, bolts or welds and tear the door out. It takes 6 seconds, a breath and 30 stamina, and the whole deck hears it.
-
-  - The door stops blows and shots from the front until it has taken 200 damage, disablers and batons too. Lasers wear it down faster. You walk at half speed, and it swings round slowly.
-  - Your right mouse button shoves whoever stands in front of you back a tile.
-  - Drop it and it stands as low cover. You shoot over it from right behind. Thrown things pass over it.
-  - The frame stands open until the door is back. You or anyone beside it puts it back in 10 seconds, or makes a new one from 5 steel.
-  - Docking ports, double doors, blast doors and protected stations are out of bounds.
-
-  [bold]Hands Across the Gap.[/bold] Stand on the edge of your ship and take hold of another that lies still beside it, no more than 2.5 tiles off. For up to 45 seconds you are the docking clamp.
-
-  - People click you, or your hand on the other hull, and are across in a second. A crate they drag comes along if there is room. People have to click for themselves, so nobody goes over in your arms, on your back or in what you drag.
-  - It costs 3 stamina a second, and more while the ships pull apart. From full stamina that is about 40 seconds.
-  - A touch of the engines on either ship breaks your grip. Then you have 4 seconds to go with the other one. No Oni can take hold of either again for 30 seconds.
-  - It opens no doors, and at least one of the two ships has to be small. Stations and depots are out of bounds.
+  - **Тримайтеся за мене.** Візьміться за палубу обома руками, що займає секунду. До трьох людей поруч клікають вас і тримаються.
+    - Аварія, стрибок або потік повітря тоді не рухає жодного з вас. Це шкодить як і раніше.
+    - Кожен поштовх коштує 15 витривалості для вас і для кожного, хто тримається. Коли у вас не залишається, подих платить за один. Після цього ви всі йдете.
+    - Вони відпускають кліком на своє попередження, ви — дією або вашим. Поштовх змушує вас втратити хватку.
+  - **Ринг.** Клікніть ПКМ на когось, щоб намалювати кільце на підлозі і викликати його в нього. Будь-хто може викликати Оні теж. Оберіть, що програвець винен: поїздку навколо кімнати, напій або титул, що переможець обирає.
+    - Ви вклоняєтеся, дзвін дзвонить, і протягом до 90 секунд удари між вами двома коштують витривалість і не залишають ран. Вийдіть, впадіть або вичерпайтеся — і ви програли.
+    - Вам обом потрібні порожні руки, боксерські рукавички або сінай. Проти будь-кого, крім іншого Оні, ви тримаєте одну руку за спиною: лише легкі удари, без поштовхів, без шкіл і без ката.
+    - Усе інше таке реальне, як і завжди. Удар, постріл або поштовх від будь-кого зовні, оглушення, справжня зброя в руці або роги припиняють бій, і ніхто його не програв.
+    - Програвець може відмовитися платити. Тоді люди бачать це 10 хвилин. Титул триває 10 хвилин теж, і його носій може покласти його.
+    - Ті самі двоє чекають 10 хвилин до наступного.
+  - **Киньте мене.** Запропонуйте комусь поруч кидок, або дозвольте їм попросити вас. Коли обидва погоджуються, ви піднімаєте їх за 2 секунди. Тримайте праву кнопку миші, щоб прицілитися на секунду, і відпустіть.
+    - Вони летять до 10 клітинок через столи, поручні і людей, ніколи крізь стіни чи двері. Пунктирна лінія показує всім, де вони приземляться.
+    - Це коштує подих, або 40 витривалості без нього. Поштовх або важкий удар по вам змушує вас упустити їх.
+    - Над відкритим простором лінія червона, і вони мають погодитися ще раз. Їм кажуть, чи запечатаний їхній костюм і чи увімкнене повітря.
+    - Вони не можуть стріляти, поки секунда після приземлення, і можуть летіти знову через хвилину. Ніхто не летить з кимось або ящиком на собі.
+  - **Двері теж.** Клікніть ПКМ на знеструмлений шлюз без болтів і зварювання і вирвіть двері. Це займає 6 секунд, подих і 30 витривалості, і вся палуба це чує.
+    - Двері зупиняють удари і постріли спереду, поки не отримають 200 шкоди, дезінтегратори і кийки теж. Лазери зношують їх швидше. Ви йдете з половиною швидкості, і вони повільно розгойдуються.
+    - Ваша права кнопка миші штовхає того, хто стоїть перед вами, на клітинку назад.
+    - Киньте їх, і вони стоять як низьке укриття. Ви або будь-хто поруч ставить їх назад за 10 секунд, або робить нові з 5 сталі.
+    - Стикові порти, подвійні двері, вибухові двері і захищені станції поза межами.
