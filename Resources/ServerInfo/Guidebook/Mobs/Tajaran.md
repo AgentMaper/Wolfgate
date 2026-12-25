@@ -1,59 +1,59 @@
-  # Tajaran
+  # Таджарани
 
   <Box>
     <GuideEntityEmbed Entity="MobTajaran" Caption=""/>
   </Box>
 
-  Tajara are a species of omnivorous, bipedal humanoids with features strongly resembling Terran felines.
-  Their most distinguishing traits include a layer of fur, large ears atop their heads, and a tail that aids in balance.
-  They hail from the icy moon of [color=turquoise]Ahdomai[/color], only relatively recently making their debut on the galactic stage.
-  Originally a clan-centric society, Tajara endured centuries of dictatorial rule.
-  Following a civil war, their government fractured, and power returned to the clans, where it remains to this day.
+  Таджарани — вид усеїдних, двоногих гуманоїдів з рисами, що сильно нагадують земних котячих.
+  Їхні найбільш відмінні риси включають шар хутра, великі вуха на верхівці голови і хвіст, що допомагає в балансі.
+  Вони походять з крижаного місяця [color=turquoise]Ахдомай[/color], лише відносно недавно дебютувавши на галактичній сцені.
+  Спочатку кланоцентричне суспільство, Таджарани пережили століття диктаторського правління.
+  Після громадянської війни їхній уряд розпався, і влада повернулася до кланів, де залишається й досі.
 
-  ## Mechanics
+  ## Механіка
 
-  Their eyes are adapted to the dark, letting them [color=#1e90ff]toggle night vision[/color].
+  Їхні очі пристосовані до темряви, дозволяючи їм [color=#1e90ff]перемикати нічний зір[/color].
 
-  Their layer of fur gives them [color=#1e90ff]resistance to Cold[/color], at the cost of [color=#ec3a3a]taking more Heat damage[/color] from fire and hot environments.
+  Їхній шар хутра дає їм [color=#1e90ff]стійкість до холоду[/color], ціною [color=#ec3a3a]отримання більше шкоди від тепла[/color] від вогню і гарячих середовищ.
 
-  They use their claws for unarmed attacks, dealing [color=#ec3a3a]Slashing[/color] damage.
+  Вони використовують кігті для атак без зброї, завдаючи [color=#ec3a3a]різаної[/color] шкоди.
 
-  They can eat raw meat, but [color=#ec3a3a]get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic)[/color].
+  Вони можуть їсти сире м'ясо, але [color=#ec3a3a]отруюються Теоброміном (Шоколад, Чай, Кава) і Аліумом (Цибуля, Часник)[/color].
 
-  Tajara burn through energy quickly. They [color=#ec3a3a]have a smaller stamina pool and recover it more slowly[/color], and they [color=#ec3a3a]get hungry about 16% faster[/color].
+  Таджарани швидко спалюють енергію. Вони [color=#ec3a3a]мають менший запас витривалості і відновлюють її повільніше[/color], а також [color=#ec3a3a]голодують приблизно на 16% швидше[/color].
 
-  Thanks to their innate agility, they [color=#1e90ff]take reduced damage from impacts or falls[/color], and their soft feet allow them to [color=#1e90ff]walk shoeless without making noise[/color].
+  Завдяки вродженій спритності вони [color=#1e90ff]отримують зменшену шкоду від ударів або падінь[/color], а їхні м'які лапи дозволяють їм [color=#1e90ff]ходити без взуття, не видаючи шуму[/color].
 
-  They [color=#1e90ff]sprint 5% faster[/color] than humans; they walk at normal speed.
+  Вони [color=#1e90ff]спринтують на 5% швидше[/color] за людей; ходять зі звичайною швидкістю.
 
-<!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  They tread lightly enough that [color=#1e90ff]mines, mousetraps and other floor traps don't go off under them[/color], and they don't slip on wet floors. This works in any footwear. Xenonid eggs and resin traps still work on them. They can't buy the sole sensors augment.
+  <!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  Вони ступають настільки легко, що [color=#1e90ff]міни, мишоловки та інші підлогові пастки не спрацьовують під ними[/color], і вони не ковзають на мокрій підлозі. Це працює в будь-якому взутті. Яйця ксенонідів і смоляні пастки все ще працюють на них. Вони не можуть купити аугмент сенсорів підошви.
 
-  ## Soft Paws
+  ## М'які лапи
 
-  This species lands softer when dropping from high altitudes. (In layman's terms, they have a higher distance where falling does not hurt or stun them.)
+  Цей вид приземляється м'якше при падінні з великої висоти. (В термінах леймана, у них більша відстань, з якої падіння не шкодить і не оглушує.)
 
-  ## A Cat's Own Eyes
+  ## Очі кота
 
-  Your night vision covers the whole screen in pale silver. The free quirk [color=#1e90ff]Golden Night Eyes[/color] makes it gold. It shows no more of the dark than night vision goggles do.
+  Ваш нічний зір покриває весь екран блідим сріблом. Вільна особливість [color=#1e90ff]Золоті нічні очі[/color] робить його золотим. Він показує не більше темряви, ніж окуляри нічного зору.
 
-  While it is on, [color=#ec3a3a]your eyes shine when someone else's light falls on you[/color], and anyone in plain sight within 8 tiles in front of you can see two bright points. You see them too, so you know when you show. Your own flashlight doesn't set them off. Dark glasses, a visor or a full mask hide them. A mask pulled down doesn't. [color=#ec3a3a]A flash also blinds you half as long again[/color] while it is on.
+  Поки він увімкнений, [color=#ec3a3a]ваші очі світяться, коли світло когось іншого падає на вас[/color], і будь-хто в прямій видимості в межах 8 клітинок перед вами може бачити дві яскраві точки. Ви бачите їх теж, тож знаєте, коли показуєтеся. Ваш власний ліхтарик їх не вмикає. Темні окуляри, візор або повна маска приховують їх. Маска, опущена вниз, не приховує. [color=#ec3a3a]Спалах також засліплює вас удвічі довше[/color], поки він увімкнений.
 
-  ## Caravan Signs
+  ## Знаки каравану
 
-  Right-click a wall, a rock or a shut door next to you and open **Scratch a Sign**. There are five: safe water, danger, good trade, sleep here and keep away. Each takes 4 seconds. You can have five at a time, and a sixth fades your oldest.
+  Клікніть ПКМ на стіну, камінь або закриті двері поруч і відкрийте **Подряпати знак**. Є п'ять: безпечна вода, небезпека, хороший товар, спати тут і триматися подалі. Кожен займає 4 секунди. Ви можете мати п'ять за раз, і шостий стирає найстаріший.
 
-  Everyone sees the scratches, and every sign looks the same. You, other Tajarans and anyone who has learned to speak a Tajaran language can read them up close, but a translator can't: what the sign says, how long ago it was left, and the maker's clan name if they chose to leave it. The last word of your name is your clan name. Signs are unsigned until you turn that on in the same menu, and while your face is covered.
+  Усі бачать подряпини, і кожен знак виглядає однаково. Ви, інші Таджарани і будь-хто, хто вивчив говорити Таджаранською мовою, можуть прочитати їх упритул, але перекладач не може: що знак каже, як давно його залишили, і назву клану автора, якщо він вирішив її залишити. Останнє слово вашого імені — ваше прізвище клану. Знаки не підписані, поки ви не увімкнете це в тому ж меню, і поки ваше обличчя прикрите.
 
-  Soap, a mop or a rag takes a sign off with a click, once there is nothing else there to clean. With a welder in hand, right-click it. A ship holds 6 signs at most, and only 2 of yours.
+  Мило, швабра або ганчірка знімають знак кліком, коли там більше нічого чистити. Зі зварювачем у руці клікніть ПКМ на нього. Корабель тримає 6 знаків максимум, і лише 2 ваші.
 
-  ## Guest Tea
+  ## Гостьовий чай
 
-  Caravan tea is salted, milky and smoky, and it doesn't poison you as ordinary tea does. See [Brewing](WGBrewing) for how to make it.
+  Чай каравану солоний, молочний і копчений, і не отруює вас, як звичайний чай. Див. [Заварювання](WGBrewing), як його робити.
 
-  Pour a cup, hold it out with **Offer**, and let someone take it. If they drink from it with you near, they are your guest. You both gain comfort, and for the rest of the round other Tajarans who look closely at them can see whose tea they drank. A covered face hides that. You can have one new guest every 5 minutes.
+  Налийте чашку, тримайте її з **Пропозицією**, і дайте комусь взяти. Якщо вони п'ють з неї, коли ви поруч, вони ваш гість. Ви обидва отримуєте комфорт, і до кінця раунду інші Таджарани, що подивляться уважно на них, можуть бачити, чий чай вони п'ють. Прикрите обличчя приховує це. Ви можете мати одного нового гостя кожні 5 хвилин.
 
-  ## Snow and Sand Bath
+  ## Снігова і піщана ванна
 
-  Use **Roll in the Dust** on a planet's snow, sand or ash. You drop and roll for 8 seconds. Your fur comes out dry, and fresh blood comes off it, but not off your clothes. In snow you also cool down if you were running hot, but never below your normal temperature.
+  Використайте **Перекотитися в пилу** на снігу, піску чи попелі планети. Ви падаєте і котитеся 8 секунд. Ваше хутро виходить сухим, і свіжа кров сходить з нього, але не з вашого одягу. У снігу ви також охолоджуєтеся, якщо були розігріті бігом, але ніколи не нижче вашої нормальної температури.
 
-  It is no wash. Dried blood, acid, anything else mixed into the blood, your scent and any prints or DNA stay. The ground shows where you rolled, and you look dusted for a minute. You can't do it in a pressure suit, and you have to wait 5 minutes between baths.
+  Це не миття. Висохла кров, кислота, будь-що інше, змішане з кров'ю, ваш запах і будь-які відбитки чи ДНК залишаються. Ґрунт показує, де ви котилися, і ви виглядаєте запиленим хвилину. Ви не можете робити це в скафандрі тиску, і між ваннами 5 хвилин.

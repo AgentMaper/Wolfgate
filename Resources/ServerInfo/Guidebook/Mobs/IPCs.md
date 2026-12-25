@@ -1,88 +1,89 @@
   # I.P.C.
   <GuideEntityEmbed Entity="MobIPCDummy" Caption="I.P.C."/>
-  An IPC (short for Integrated Positronic Chassis) is a type of sentient robot and is considered an [color=yellow]independent individual[/color], meaning [color=red]they are not guided by any laws of robotics[/color]. IPCs cannot be hacked by Emags because they do not have to follow any predefined directives in their system. [color=red]IPCs are silicon-based beings, so medicine does nothing for them.[/color] They are repaired with tools, and any medic can learn how from [Synths and You](WGSynthsAndYou).
+  IPC (скорочено від Integrated Positronic Chassis) — це тип розумного робота і вважається [color=yellow]незалежною особистістю[/color], тобто [color=red]ними не керують жодні закони робототехніки[/color]. IPC не можна зламати Emag'ом, оскільки їм не потрібно дотримуватися жодних заздалегідь визначених директив у системі. [color=red]IPC є кремнієвими істотами, тож медицина їм не допомагає.[/color] Їх ремонтують інструментами, і будь-який медик може навчитися цьому з [Synths and You](WGSynthsAndYou).
 
   <Box>
-    <GuideEntityEmbed Entity="PositronicBrain" Caption="Positronic Brain"/>
+    <GuideEntityEmbed Entity="PositronicBrain" Caption="Позитронний мозок"/>
   </Box>
-  Like borgs, IPCs have a positronic brain as their processing source. However, unlike them, IPCs can't be assembled. "It's cheaper to create a shell that obeys you than one that doesn't! \*wink\*"
+  Як і борги, IPC мають позитронний мозок як джерело обробки. Однак, на відміну від них, IPC не можна зібрати. «Дешевше створити оболонку, що підкоряється вам, ніж ту, що не підкоряється! \*підморгування\*»
 
-  ## Recharging an IPC
+  ## Зарядка IPC
    <Box>
-    <GuideEntityEmbed Entity="APCBasic" Caption="APC Terminal"/>
-    <GuideEntityEmbed Entity="BorgCharger" Caption="Borg Charger"/>
-    <GuideEntityEmbed Entity="PowerCellMedium" Caption="Power Cell"/>
+    <GuideEntityEmbed Entity="APCBasic" Caption="Термінал APC"/>
+    <GuideEntityEmbed Entity="BorgCharger" Caption="Зарядник борга"/>
+    <GuideEntityEmbed Entity="PowerCellMedium" Caption="Елемент живлення"/>
   </Box>
-  IPCs can be recharged in three different ways:
+  IPC можна заряджати трьома способами:
 
-  APC Terminal: IPCs can use APC terminals to recharge. Press [color=yellow]Alt + left click[/color] on a terminal as many times as needed to fully recharge.
+  Термінал APC: IPC можуть використовувати термінали APC для зарядки. Натисніть [color=yellow]Alt + лівий клік[/color] на термінал стільки разів, скільки потрібно для повної зарядки.
 
-  Borg Rechargers: IPCs can use borg rechargers to recharge. Always prioritize the ones outside of the Sci area to avoid headaches.
+  Зарядники боргів: IPC можуть використовувати зарядники боргів для зарядки. Завжди віддавайте пріоритет тим, що поза науковою зоною, щоб уникнути головного болю.
 
-  Power Cell: IPCs have an internal power cell that is their battery. They can simply swap it out by opening the hatch and manually replacing it.
+  Елемент живлення: IPC мають внутрішній елемент живлення, що є їхньою батареєю. Вони можуть просто замінити його, відкривши люк і вручну замінивши.
 
-  ## Integrated Radio
+  ## Вбудоване радіо
   <Box>
-    <GuideEntityEmbed Entity="EncryptionKeyScience" Caption="Encryption key"/>
+    <GuideEntityEmbed Entity="EncryptionKeyScience" Caption="Ключ шифрування"/>
   </Box>
 
-  IPCs do **not** use external radios because they already have one built in. They only need to get an encryption key from a radio. By clicking on an IPC with a [color=yellow]wire cutter[/color], you can remove their keys.
-  You can find new keys around the station or remove one from a sector radio using a [color=yellow]screwdriver[/color].
+  IPC **не** використовують зовнішні радіо, оскільки вони вже мають вбудоване. Їм потрібно лише отримати ключ шифрування від радіо. Клікнувши на IPC [color=yellow]кусачками[/color], ви можете видалити їхні ключі.
+  Ви можете знайти нові ключі на станції або видалити один із секторного радіо за допомогою [color=yellow]викрутки[/color].
 
-  Shortband ([color=#CC6633]:d[/color]) is built in. It needs no key and stays when your keys are cut out, but it only reaches radios nearby.
+  Короткохвильовий ([color=#CC6633]:d[/color]) вбудований. Він не потребує ключа і залишається, коли ваші ключі вирізані, але досягає лише найближчих радіо.
 
-  So is Trinary ([color=#1fb0ff]:\][/color]), the machines' own channel, which reaches everywhere.
+  Так само і Тернарний ([color=#1fb0ff]:\][/color]) — власний канал машин, що досягає скрізь.
 
-  ## Your Chassis
-  The [color=yellow]Chassis panel[/color] action shows all your parts and components, with the controls for them. It works even while you are downed. [Synths and You](WGSynthsAndYou) explains the rest of it.
+  ## Корпус
+  Дія [color=yellow]Панель корпусу[/color] показує всі ваші частини і компоненти з керуванням ними. Вона працює навіть у стані поранення. [Synths and You](WGSynthsAndYou) пояснює решту.
 
-  - [color=yellow]Low power:[/color] with an empty or missing power cell you stay awake, but you crawl and only one arm works. Right-click yourself to route power to the other arm. A charged cell puts everything back to normal.
-  - [color=yellow]Loose limbs:[/color] your limbs come off more easily than flesh ones, but they never rot. Click a limb on your body to put it back. It stays slow and clumsy until its joint is repaired with a cable coil.
-  - [color=yellow]Isolating a limb:[/color] the panel can cut the servos and sensors in an arm, hand, leg or foot. The limb stops hurting and stops working until you restore it. Damage to it still counts.
-  - [color=yellow]Overclocking:[/color] you move about a quarter faster, but you drain power several times as fast and heat up. Keep it on and you throw sparks and short out your limbs. It won't start on low power.
+  - [color=yellow]Низьке живлення:[/color] з порожнім або відсутнім елементом живлення ви залишаєтеся при свідомості, але повзаєте і працює лише одна рука. Клікніть ПКМ на себе, щоб спрямувати живлення на іншу руку. Заряджений елемент повертає все до норми.
+  - [color=yellow]Розхитані кінцівки:[/color] ваші кінцівки від'єднуються легше за м'ясні, але ніколи не гниют. Клікніть на кінцівку на вашому тілі, щоб поставити її назад. Вона залишається повільною і незграбною, поки її суглоб не відремонтують котушкою кабелю.
+  - [color=yellow]Ізоляція кінцівки:[/color] панель може відключити сервоприводи і сенсори в руці, кисті, нозі або ступні. Кінцівка перестає боліти і працювати, поки ви її не відновите. Шкода по ній все одно рахується.
+  - [color=yellow]Розгін:[/color] ви рухаєтеся приблизно на чверть швидше, але витрачаєте живлення в кілька разів швидше і нагріваєтеся. Залиште його увімкненим, і ви почнете іскрити і закорочувати кінцівки. Він не запуститься при низькому живленні.
 
-  ## Chassis Fittings
+  ## Обладнання корпусу
 
-  Your chest holds a [color=yellow]spare bay[/color] for one cyborg module, an [color=yellow]energy coil[/color] you fill at an APC and spend by touch, and a [color=yellow]converter[/color] that breaks scrap down and prints simple things. They run on your power cell and are on the FITTINGS tab of the chassis panel. The [Synth page](Synth) explains all three. The converter is no stomach: you still don't eat.
+  У грудях є [color=yellow]запасний відсік[/color] для одного модуля кіборга, [color=yellow]енергетична котушка[/color], яку ви заряджаєте від APC і витрачаєте дотиком, та [color=yellow]конвертер[/color], який переробляє брухт і друкує прості речі. Вони живляться від вашого елемента живлення й розташовані на вкладці обладнання панелі корпусу. [Сторінка синтів](Synth) пояснює всі три. Конвертер — не шлунок: ви все ще не їсте.
 
-  Your positronic brain also runs programs, such as one that repeats a job on everything beside you. They add to your draw while they run. You start with [color=yellow]Brownout[/color], which saves power while you stay still. They are on the same tab and page.
+  Ваш позитронний мозок також запускає програми, наприклад ту, що повторює роботу на всьому поруч із вами. Під час роботи вони збільшують витрати заряду. Ви починаєте з програми [color=yellow]Brownout[/color], яка заощаджує енергію, поки ви стоїте нерухомо. Вони на тій самій вкладці та сторінці.
 
-  ## Plugging Into a Ship
+  ## Підключення до корабля
 
-  With leave from a ship's owner, you can buckle into a chair beside the helm, right-click the helm and [color=yellow]plug in[/color] to work the ship's doors, air and lights through its cameras. It takes 0.35 charge a second on top of your own draw, so a standard cell lasts 12 minutes. The Synth page explains the rest.
+  З дозволу власника корабля ви можете пристебнутися до крісла біля штурвала, клікнути ПКМ на штурвалі й [color=yellow]підключитися[/color], щоб керувати дверима, атмосферою та освітленням корабля через його камери. Це витрачає додаткові 0,35 заряду за секунду, тож стандартного елемента вистачає на 12 хвилин. Сторінка синтів пояснює решту.
 
-  ## Moving Into an AI Core
+  ## Перехід до ядра ШІ
 
-  You can leave your body and become the AI of an empty core: right-click it and pick [color=yellow]Move Into the Core[/color]. Your body stays behind, helpless and using charge. [Machine Systems](WGMachineSystems) explains the rest.
+  Ви можете покинути своє тіло та стати ШІ порожнього ядра: клікніть на ньому ПКМ та оберіть [color=yellow]Перейти до ядра[/color]. Ваше тіло залишається безпорадним і продовжує витрачати заряд. [Машинні системи](WGMachineSystems) пояснюють решту.
 
-  ## Repairing
+  ## Ремонт
   <Box HorizontalAlignment="Stretch">
-    <GuideEntityEmbed Entity="WelderIndustrialAdvanced" Caption="Welder"/>
-    Welders can be used to repair [color=yellow]Brute[/color] damage.
-  </Box>
-  <Box HorizontalAlignment="Stretch">
-    <GuideEntityEmbed Entity="CableApcStack" Caption="Cables (any type)"/>
-    Cables can be used to repair [color=yellow]electrical burns[/color].
+    <GuideEntityEmbed Entity="WelderIndustrialAdvanced" Caption="Зварювач"/>
+    Зварювачі можна використовувати для ремонту [color=yellow]ушкоджень від ударів[/color].
   </Box>
   <Box HorizontalAlignment="Stretch">
-    <GuideEntityEmbed Entity="WGOrganRadCollector" Caption="Radiation Collector"/>
-    [color=yellow]Radiation[/color] fills a collector in the torso. When it is full, open the chassis bay, pull it out and let it vent for about a minute.
+    <GuideEntityEmbed Entity="CableApcStack" Caption="Кабелі (будь-якого типу)"/>
+    Кабелі можна використовувати для ремонту [color=yellow]електричних опіків[/color].
   </Box>
   <Box HorizontalAlignment="Stretch">
-    <GuideEntityEmbed Entity="SheetGlass" Caption="Glass Sheets (any type)"/>
-    Glass Sheets can be used to repair [color=yellow]Blindness[/color].
+    <GuideEntityEmbed Entity="WGOrganRadCollector" Caption="Збирач радіації"/>
+    [color=yellow]Радіація[/color] заповнює збирач у торсі. Коли він повний, відкрийте відсік корпусу, вийміть його і дайте вентилюватися приблизно хвилину.
   </Box>
   <Box HorizontalAlignment="Stretch">
-    In the event an IPC dies, after being fully repaired, it should be restarted using the [color=yellow]"Reboot"[/color] button (located by right-clicking).
+    <GuideEntityEmbed Entity="SheetGlass" Caption="Аркуші скла (будь-якого типу)"/>
+    Аркуші скла можна використовувати для ремонту [color=yellow]сліпоти[/color].
+  </Box>
+  <Box HorizontalAlignment="Stretch">
+    У разі смерті IPC, після повного ремонту, його слід перезапустити за допомогою кнопки [color=yellow]«Перезавантажити»[/color] (розташована при ПКМ).
 
-    [color=red]NEVER ELECTROCUTE AN IPC with a defibrillator or in any other way while it is dead, as this will cause the battery to discharge energy rays outward![/color]
+    [color=red]НІКОЛИ НЕ ЕЛЕКТРОКУЙТЕ IPC дефібрилятором або будь-яким іншим способом, поки він мертвий, оскільки це спричинить розрядження енергії батареї назовні![/color]
   </Box>
 
-  ## Screen
+  ## Екран
 
-<!-- WOLFGATE(RaceIpc): what only an IPC can do -->  - [color=yellow]Change Screen:[/color] put another face on your screen from a wheel, once every 3 seconds. Your head needs a screen. While you reboot, run low on charge or shut down, the screen shows that by itself, and you can't turn it off. A dark screen gets lighter for it. A helmet hides it.
-  - [color=yellow]Your own screen:[/color] open the Screen tab in the character creator and tick Make My Own Screen. Draw its shape, pick what it is made of and give each mood a face. Change Screen then has moods too, and a laugh, a cry, a scream or a growl shows for a few seconds by itself. It needs one of the seven monitor heads, or a custom body with a part marked as Screen. A helmet that closes over your face hides it.
+<!-- WOLFGATE(RaceIpc): що може робити лише IPC -->  - [color=yellow]Змінити екран:[/color] поставте інше обличчя на ваш екран з колеса, раз на 3 секунди. Ваша голова потребує екрана. Поки ви перезавантажуєтеся, маєте низький заряд або вимкнені, екран показує це сам по собі, і ви не можете його вимкнути. Темний екран світлішає для цього. Шолом приховує його.
 
-  ## Shared Machine Systems
+  - [color=yellow]Власний екран:[/color] відкрийте вкладку «Екран» у редакторі персонажа та позначте «Створити власний екран». Намалюйте його форму, оберіть матеріал і створіть обличчя для кожного настрою. «Змінити екран» тоді також має настрої, а сміх, плач, крик чи рик показуються кілька секунд автоматично. Потрібна одна із семи голів-моніторів або користувацьке тіло з частиною, позначеною як екран. Шолом, який закриває обличчя, приховує його.
 
-  You can give a reading, offer someone a line on your radio, keep a service record and fit limb kits from the seven chassis makers. Synths and Protogens can too, so all of it is on one page: [Machine Systems](WGMachineSystems).
+  ## Спільні машинні системи
+
+  Ви можете давати показання, пропонувати комусь лінію на вашому радіо, вести службовий запис і встановлювати набори кінцівок від семи виробників корпусів. Синти і Протогени також можуть, тож усе це на одній сторінці: [Machine Systems](WGMachineSystems).

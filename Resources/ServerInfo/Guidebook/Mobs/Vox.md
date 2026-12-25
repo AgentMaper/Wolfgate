@@ -1,60 +1,56 @@
-  # Vox
+  # Вокси
 
   <Box>
     <GuideEntityEmbed Entity="MobVox" Caption=""/>
   </Box>
 
-  [color=#ffa500]Warning! This species is not recommended for new players due to their fatal allergy to oxygen![/color]
+  [color=#ffa500]Увага! Цей вид не рекомендується для нових гравців через їхню смертельну алергію на кисень![/color]
 
-  Vox breathe nitrogen, and [color=#ffa500] oxygen is toxic to them.[/color]
-  Unfortunately, space stations tend to be full of oxygen,
-  so Vox must use an internal nitrogen supply at almost all times to avoid fatal exposure.
+  Вокси дихають азотом, і [color=#ffa500]кисень для них токсичний[/color]. На жаль, космічні станції, як правило, повні кисню, тож Воксам доводиться майже завжди використовувати внутрішній запас азоту, щоб уникнути смертельного впливу.
 
-  Vox always spawn wearing working nitrogen internals equipment.
-  A spare breathing mask and an emergency nitrogen canister is provided in their survival box.
+  Вокси завжди з'являються в робочому обладнанні внутрішньої подачі азоту. Запасна дихальна маска і аварійний балон азоту надаються в їхньому наборі виживання.
 
-  In addition to regular foods, Vox can also eat various snack packaging, banana peels, eggshells, and raw meat without any ill effects. They also like to drink welding fuel.
+  На додаток до звичайної їжі, Вокси також можуть їсти різне пакування снеків, бананову шкірку, яєчну шкаралупу і сире м'ясо без будь-яких побічних ефектів. Вони також люблять пити зварювальне паливо.
 
-  Vox [color=#1e90ff]slowly recover from low levels of poison damage[/color] on their own,
-  so long as they are careful not to exceed 20 poison damage.
-  This allows them to endure breathing station air for up to thirty seconds at a time without lasting damage,
-  letting them quickly eat, drink, take oral medication, and so on.
-  A thirty second oxygen exposure takes them two minutes to recover from.
-  If their health does not seem to improve within a minute of oxygen exposure, they should seek medical attention.
+  Вокси [color=#1e90ff]повільно відновлюються від низьких рівнів отруйної шкоди[/color] самостійно, якщо обережні не перевищити 20 отруйної шкоди.
+  Це дозволяє їм витримувати дихання повітрям станції до тридцяти секунд за раз без тривалої шкоди,
+  дозволяючи швидко їсти, пити, приймати пероральні ліки тощо.
+  Тридцять секунд впливу кисню потребують двох хвилин для відновлення.
+  Якщо їхнє здоров'я не покращується протягом хвилини після впливу кисню, їм слід звернутися за медичною допомогою.
 
-  Vox deal Slash damage with their unarmed attack.
+  Вокси завдають різаної шкоди своєю атакою без зброї.
 
-  Besides poison, Vox slowly heal small wounds by themselves: Heat damage by about 4 points a minute, and Blunt, Slash and Piercing damage by 1 to 2 points a minute each.
-  All of this, poison included, works only while they are neither critical nor dead, and stops while their total damage is 20 or more.
+  Окрім отрути, Вокси повільно зцілюють невеликі рани самі: шкоду від тепла приблизно 4 очки за хвилину, а тупу, різану і проникаючу — по 1-2 очки за хвилину кожну.
+  Усе це, включно з отрутою, працює лише, коли вони не в критичному стані і не мертві, і припиняється, коли їхня загальна шкода 20 або більше.
 
-  ## Shutting Your Throat
+  ## Затиснути горло
 
-  Use **Shut Throat** and you stop breathing for up to 90 seconds. Oxygen can't hurt you meanwhile, so you can take the mask off, sit down with people, eat and drink. You can only whisper until you open it again. An alert shows the time left, and a click on it opens your throat early.
+  Використайте **Затиснути горло**, і ви припиняєте дихати до 90 секунд. Кисень не може вам шкодити тим часом, тож ви можете зняти маску, сісти з людьми, їсти і пити. Ви можете лише шепотіти, поки знову не відкриєте його. Попередження показує залишок часу, і клік на ньому відкриває горло раніше.
 
-  Running or fighting uses it up twice as fast. You get 1 second back for every 3 you breathe nitrogen. Run out, and you gasp in whatever is around you. [color=#ffa500]It doesn't help against vacuum, heat or anything on your skin.[/color]
+  Біг або бійка витрачають його вдвічі швидше. Ви отримуєте 1 секунду назад за кожні 3, що дихаєте азот. Якщо вичерпається, ви ковтаєте що є навколо. [color=#ffa500]Це не допомагає проти вакууму, тепла чи будь-чого на вашій шкірі.[/color]
 
-  Under water it holds your breath for the same 90 seconds, in place of the breath every swimmer holds. Shut your throat before you dive: what you have already held comes off. If you open it down there without a tank, you start to drown.
+  Під водою він тримає ваш вдих ті самі 90 секунд, замість вдиху, що тримає кожен плавець. Затисніть горло перед пірнанням: те, що ви вже тримаєте, зникає. Якщо відкриєте його там без балона, почнете тонути.
 
-  ## Tapping a Hull
+  ## Постукування по корпусу
 
-  Use **Tap the Hull** on a wall or a shut door, standing straight in front of it with a free hand. Keep still for 3 seconds and you learn what is right behind it: solid, open space, or a room with air, thin air or none. You also feel if it is freezing or burning hot.
+  Використайте **Постукати по корпусу** на стіну або закриті двері, стоячи прямо перед нею з вільною рукою. Залишайтеся нерухомими 3 секунди, і ви дізнаєтеся, що саме за нею: суцільне, відкритий простір, або кімната з повітрям, розрідженим повітрям чи без нього. Ви також відчуваєте, чи вона крижана або пекуче гаряча.
 
-  Everyone within 7 tiles hears the knock, on both sides. The echo doesn't tell you what gas it is, or if anyone is in there. You can knock every 5 seconds.
+  Усі в межах 7 клітинок чують стук, з обох боків. Відлуння не каже, який це газ, і чи є там хтось. Ви можете стукати кожні 5 секунд.
 
-  ## Your Cortical Stack
+  ## Ваш кортикальний стек
 
-  Your brain is a stack that keeps the last five lines spoken aloud near you in your final minute. Whispers and radio aren't kept. Someone who takes the stack out by surgery can hold it and press it, and you are asked if they may listen. If you say no, don't answer in 30 seconds or have left, it stays silent.
+  Ваш мозок — це стек, що зберігає останні п'ять рядків, вимовлених вголос поблизу вас, у вашій останній хвилині. Шепіт і радіо не зберігаються. Хтось, хто виймає стек хірургічно, може тримати його і натиснути, і вас запитують, чи можна слухати. Якщо ви скажете ні, не відповісте за 30 секунд або пішли, він залишається мовчазним.
 
-  It plays once for each finder, and only in languages they know. It forgets everything when you are revived or cloned, or when it goes into another body.
+  Він відтворюється раз для кожного, хто знайде його, і лише мовами, що вони знають. Він забуває все, коли вас реанімують або клонують, або коли він переходить в інше тіло.
 
-  ## A Nest
+  ## Гніздо
 
-  The flatpack vendors sell a **nitrogen nest kit**. Lay it in a sealed room of up to 60 tiles with power and unpack it with a wrench. It sets out a vent, a scrubber and two canisters on two tiles by two. Then shut the doors and use the packed alarm on a wall of that room, inside or outside. The machines start once it has power.
+  Вендори планшетів продають **набір гнізда азоту**. Покладіть його в закриту кімнату до 60 клітинок з живленням і розпакуйте ключем. Він встановлює вентиляцію, скруббер і два балони по дві клітинки на дві. Потім закрийте двері і використайте пакований сигналізатор на стіні тієї кімнати, всередині або зовні. Машини запускаються, коли є живлення.
 
-  [color=#ffa500]Everyone else needs a mask in there, and the alarm says so.[/color] It is amber when the air is good for you and red when it isn't. The machines stop when the alarm is gone or has no power, and while a door is open. If you unwrench one, link it to the alarm again with a multitool.
+  [color=#ffa500]Усім іншим там потрібна маска, і сигналізатор каже про це.[/color] Він бурштиновий, коли повітря добре для вас, і червоний, коли ні. Машини зупиняються, коли сигналізатор зник або без живлення, і поки двері відкриті. Якщо ви відкрутили один, з'єднайте його з сигналізатором знову мультитулом.
 
-  ## Tokens of Debt
+  ## Жетони боргу
 
-  Hold steel and use **Scratch a Token** to scratch a favour you owe into one sheet, in up to 60 letters. The token shows your name, the favour and the day. Give it to whoever you owe. Nothing forces you to pay.
+  Тримайте сталь і використайте **Подряпати жетон**, щоб подряпати послугу, яку ви винні, на один аркуш, до 60 літер. Жетон показує ваше ім'я, послугу і день. Дайте його тому, кому ви винні. Ніщо не змушує вас платити.
 
-  When the favour is done, take the token back, hold it, uncover your mouth and choose **Bite in Half** from the right-click menu. You can give three tokens a round until you settle one, and lost or stored ones count too. A token keeps in a safety deposit box, and the same character can still settle it in a later round.
+  Коли послуга виконана, заберіть жетон назад, тримайте його, відкрийте рот і оберіть **Відкусити навпіл** з меню ПКМ. Ви можете давати три жетони за раунд, поки не врегулюєте один, і втрачені або збережені теж рахуються. Жетон зберігається в сейфі депозиту, і той самий персонаж може врегулювати його в пізнішому раунді.

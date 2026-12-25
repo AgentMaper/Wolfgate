@@ -1,47 +1,47 @@
-  # Humans
+  # Люди
 
   <Box>
     <GuideEntityEmbed Entity="MobHumanDummy" Caption=""/>
   </Box>
 
-  Depending on who you ask, humans are either unremarkable or the universal standard to which everything else is compared.
-  Humans have no strengths or weaknesses of body. What they have is quick hands and an easy way with other people.
+  Залежно від того, кого ви запитаєте, люди або непримітні, або універсальний стандарт, з яким порівнюють усе інше.
+  Люди не мають ні сил, ні слабкостей тіла. Те, що вони мають — це спритні руки і легкий підхід до інших людей.
 
-  ## Into the Rhythm
+  ## У ритмі
 
-  Keep to one kind of job, such as building, repairs, welding, hauling or digging, and each one goes faster than the last.
-  An icon shows how far in you are.
+  Дотримуйтеся одного виду роботи, такого як будівництво, ремонт, зварювання, перенесення або копання, і кожна наступна йтиме швидше за попередню.
+  Значок показує, наскільки ви просунулися.
 
-  - The first job is [color=#1e90ff]15% shorter[/color], then 19%, 23% and 27% from the fourth on.
-  - Another kind of job starts you over. So does a minute without that job, or getting hurt.
-  - Reloading, stripping, cuffing, prying, hacking, cutting cables, unanchoring and treating people stay at 15%.
-    So does any work on a door or a gun.
-  - The bonus is in your hands. With one hand you get about half of it.
-  - Oni have the same hands but no rhythm. All their timed jobs are 19% shorter.
+  - Перша робота [color=#1e90ff]на 15% коротша[/color], потім 19%, 23% і 27% з четвертої і далі.
+  - Інший вид роботи починає вас знову. Так само хвилина без цієї роботи або отримання шкоди.
+  - Перезаряджання, роздягання, кайданки, зламування, хакання, різання кабелів, відкріплення і лікування людей залишаються на 15%.
+    Так само будь-яка робота з дверима або зброєю.
+  - Бонус у ваших руках. Однією рукою ви отримуєте приблизно половину від нього.
+  - Оні мають такі самі руки, але без ритму. Усі їхні роботи з таймером на 19% коротші.
 
-  ## Lend a Hand
+  ## Подати руку
 
-  Right-click someone near you and choose [bold]Lend a Hand[/bold]. If they agree, their next job takes 25% less time, or
-  35% less if they are another race.
+  Клікніть ПКМ на когось поруч і оберіть [bold]Подати руку[/bold]. Якщо вони погоджуються, їхня наступна робота займає на 25% менше часу, або
+  на 35% менше, якщо це інша раса.
 
-  - You need an empty hand. You can't do anything else until the job is done.
-  - Stay where you are. They can walk about within reach of you until they start, for up to a minute.
-  - Moving, getting hurt or being disarmed stops it, and the rest of the job goes at their own speed.
-  - It doesn't work on guns, cuffs, searches or doors. With every speed bonus together, a job never goes below half its normal time.
+  - Вам потрібна порожня рука. Ви не можете робити нічого іншого, поки робота не завершена.
+  - Залишайтеся на місці. Вони можуть ходити в межах досяжності від вас, поки не почнуть, до хвилини.
+  - Рух, отримання шкоди або роззброєння зупиняє це, і решта роботи йде з їхньою власною швидкістю.
+  - Це не працює зі зброєю, кайданками, обшуками або дверима. З усіма бонусами до швидкості разом робота ніколи не опускається нижче половини нормального часу.
 
-  ## A Few Words
+  ## Кілька слів
 
-  Ask someone to teach you the language they were born to. After three lessons you understand it for the rest of the round,
-  but you can't speak it.
+  Попросіть когось навчити вас мови, з якою вони народилися. Після трьох уроків ви розумієте її до кінця раунду,
+  але не можете на ній говорити.
 
-  - A lesson takes 30 seconds. You both stand still, within 2 tiles.
-  - The next lesson can start 5 minutes after the last.
-  - One language a round, and only those sold as a trait. It stays with you, not with the body you had.
-  - You can't ask someone whose face is hidden.
+  - Урок займає 30 секунд. Ви обидва стоїте нерухомо, в межах 2 клітинок.
+  - Наступний урок може початися через 5 хвилин після попереднього.
+  - Одна мова за раунд, і лише ті, що продаються як риса. Вона залишається з вами, а не з тілом, яке ви мали.
+  - Ви не можете попросити когось, чиє обличчя приховане.
 
-  ## Greetings
+  ## Привітання
 
-  Every race has its own way to greet people, on the right-click menu. You can also greet someone the way their people do.
-  They can click the icon they get to greet you back the same way. You can greet the same person once every 5 minutes.
-  If either of you hides their face, all you can do is wave.
+  Кожна раса має свій спосіб привітати людей, у меню ПКМ. Ви також можете привітати когось так, як це роблять його люди.
+  Вони можуть натиснути на значок, що отримали, щоб привітати вас у відповідь так само. Ви можете привітати одну і ту ж особу раз на 5 хвилин.
+  Якщо хтось із вас приховує обличчя, все, що ви можете зробити — помахати рукою.
 

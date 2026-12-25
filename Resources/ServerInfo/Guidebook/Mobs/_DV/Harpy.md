@@ -1,76 +1,76 @@
-  # Harpies
+  # Гарпії
 
   <Box>
     <GuideEntityEmbed Entity="MobHarpyDummy" Caption=""/>
   </Box>
 
-  An avian humanoid species with colorful feathered wings and tails that can mimic almost any sound.
+  Вид гуманоїдів-птахів з барвистими пір'яними крилами і хвостами, що можуть наслідувати майже будь-який звук.
 
-  When exposed to low quality air, they will begin to visibly gasp, and eventually start choking.
-  When this happens, a Harpy should either move away from sources of bad air, stand on top of a scrubber for a few seconds, or take a few breaths from a pure oxygen tank to restore their blood-oxygen levels.
+  При впливі низькоякісного повітря вони починають візуально задихатися і зрештою кашляти.
+  Коли це трапляється, Гарпії слід або відійти від джерел поганого повітря, постояти на скруббері кілька секунд, або зробити кілька вдихів з балона чистого кисню, щоб відновити рівень кисню в крові.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
+  - Можуть їсти сире м'ясо.
 
-  ## Benefits
+  ## Переваги
 
-  - Somewhat smaller than Humans, although not as small as Felinids
-  - Uses their talons to deal Piercing damage
-  - Can imitate around 70% of the game's sound library through a huge list of voice emotes
-  - They can "Sing" midis by imitating instruments. Right click yourself to select an instrument
-<!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  - Mines, mousetraps and other floor traps don't go off under them, and they don't slip on wet floors. This works in any footwear. Xenonid eggs and resin traps still work on them. They can't buy the sole sensors augment.
+  - Трохи менші за людей, хоча не такі малі, як Фелініди.
+  - Використовують хвости для проникаючої шкоди.
+  - Можуть наслідувати близько 70% звукової бібліотеки гри через величезний список голосових емоцій.
+  - Вони можуть «Співати», наслідуючи інструменти. Клікніть ПКМ на себе, щоб обрати інструмент.
+  <!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  - Міни, мишоловки та інші підлогові пастки не спрацьовують під ними, і вони не ковзають на мокрій підлозі. Це працює в будь-якому взутті. Яйця ксенонідів і смоляні пастки все ще працюють на них. Вони не можуть купити аугмент сенсорів підошви.
 
-  ## Special
+  ## Особливе
 
-  - Comes with the Ultraviolet Vision trait by default. This can be disabled via accessibility options.
-  - While singing, musical notes appear floating around their head.
+  - Мають рису Ультрафіолетового зору за замовчуванням. Це можна вимкнути через налаштування доступності.
+  - Під час співу музичні ноти з'являються, плаваючи навколо їхньої голови.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - Takes 10% more Blunt and Slash damage.
-  - Extreme low density, Harpies are lighter than even Felinids, and weigh half as much as a Human.
+  - Отримують на 10% більше тупої і різаної шкоди.
+  - Мають екстремально низьку щільність, Гарпії легші навіть за Фелінідів і важать половину людини.
 
-  ## Flight
+  ## Політ
 
-  This species is capable of flight on planets and other areas with altitude. Read the Flight entry for more information.
+  Цей вид здатний літати на планетах і в інших місцях з висотою. Детальніше читайте в розділі «Політ».
 
-  ## Up on a Perch
+  ## На сідалі
 
-  While you fly, right-click a locker, a closet, a vending machine or a boulder next to you and choose Land on Top. It needs a planet's open sky over it, or an open level in a building.
+  Поки ви летите, клікніть ПКМ на шафці, шафі, торговому автоматі чи валуні поруч і оберіть «Приземлитися зверху». Над ним має бути відкрите небо планети або відкритий рівень будівлі.
 
-  - You catch your breath up there at the usual rate. You can talk, sing, look around and fire a one-handed gun. You can't walk, swing, throw or fire a two-handed gun, and you are no harder to hit.
-  - Toggle flight takes off again at once. A movement key gets you down on the side you came from. You can't land from over water or lava unless you just flew over a safe floor next to the perch.
-  - A hit of 5 damage or a shove knocks you off, and you lie there for 2 seconds. Anyone can shake you off in 2 seconds too.
+  - Ви відновлюєте дихання там зі звичайною швидкістю. Можете говорити, співати, роздивлятися та стріляти з одноручної зброї. Не можете ходити, завдавати ударів, кидати предмети чи стріляти з дворучної зброї; влучити у вас так само легко.
+  - Перемикання польоту одразу піднімає вас у повітря. Клавіша руху спускає вас з того боку, звідки ви прилетіли. Не можна сісти з-понад води чи лави, якщо ви щойно не пролітали над безпечною підлогою поряд із сідалом.
+  - Удар із 5 одиницями шкоди або поштовх збиває вас, і ви лежите 2 секунди. Будь-хто також може струсити вас за 2 секунди.
 
-  ## Learning Sounds
+  ## Вивчення звуків
 
-  Right-click something that makes a noise and choose Learn Its Sound. Listen next to it for 3 seconds and you can make that sound for the rest of the round.
+  Клікніть ПКМ на чомусь, що видає звук, і оберіть «Вивчити його звук». Послухайте поруч із ним 3 секунди, і до кінця раунду ви зможете відтворювати цей звук.
 
-  - Airlocks, vending machines, kitchen machines, kettles, toilets, bells, horns and most tame animals can be learned. Guns, bombs, alarms, announcements and xenonids can't.
-  - You hold 6 sounds. Right-click yourself to make one or to forget one.
-  - You can make one every 5 seconds, and your voice emotes share that wait. Everyone within 3 tiles sees that it was you, and you can't do it muted or gagged.
+  - Можна вивчити звуки шлюзів, торгових автоматів, кухонного обладнання, чайників, туалетів, дзвіночків, гудків і більшості приручених тварин. Не можна вивчити звуки зброї, бомб, сигналізації, оголошень та ксенонідів.
+  - Ви зберігаєте 6 звуків. Клікніть ПКМ на собі, щоб відтворити чи забути один із них.
+  - Можете відтворювати один звук раз на 5 секунд; голосові емоції мають спільний із цим час очікування. Усі в межах 3 клітинок бачать, що це були ви. Не можна робити це, якщо ви позбавлені голосу або із заткнутим ротом.
 
-  ## Say It Back
+  ## Повторити сказане
 
-  The Say It Back action repeats the last thing someone near you said, in their voice.
+  Дія «Повторити сказане» повторює останні слова людини поруч її голосом.
 
-  - It has to be a line of up to 80 characters, said aloud within 7 tiles in the last 2 minutes, in a language you understand, with no wall between you. Whispers and radio don't count.
-  - Chat shows it under the name you speak with, and says that you repeat someone. It never says who. Radios and recorders don't pick it up.
-  - You can repeat a line once, and wait 30 seconds before the next.
+  - Це має бути репліка до 80 символів, вимовлена вголос у межах 7 клітинок за останні 2 хвилини мовою, яку ви розумієте, без стіни між вами. Шепіт і радіо не зараховуються.
+  - Чат показує репліку під іменем, з яким ви говорите, і вказує, що ви когось повторюєте. Але не вказує, кого саме. Радіо та записувальні пристрої її не вловлюють.
+  - Репліку можна повторити один раз, а до наступної потрібно чекати 30 секунд.
 
-  ## Riding the Wind
+  ## Осідлати вітер
 
-  Use Ride the Wind while you fly in a storm's wind. Rain alone doesn't blow hard enough.
+  Використайте «Осідлати вітер», коли летите під час шторму. Самого дощу недостатньо для сильного вітру.
 
-  - Hovering costs no stamina while it holds you, but you don't get any back.
-  - You drift with the wind at up to half of walking speed, and have to fly against it to stay put.
-  - It needs open sky, no hardsuit or heavy outer clothing, and nobody in your arms. It lets go of you if you fall asleep, are cuffed, carried or pulled. Any hit ends the flight, and lightning can find you.
+  - Зависання не витрачає витривалість, поки вітер вас тримає, але вона й не відновлюється.
+  - Ви дрейфуєте за вітром зі швидкістю до половини швидкості ходьби; щоб залишитися на місці, треба летіти проти нього.
+  - Потрібне відкрите небо, без гермокостюма, важкого верхнього одягу й нікого на руках. Вітер відпускає вас, якщо ви заснете, вас закують у кайданки, понесуть або потягнуть. Будь-який удар припиняє політ, і у вас може влучити блискавка.
 
-  ## Lullaby
+  ## Колискова
 
-  Play a song, keep your hands empty, right-click someone who lies down within 2 tiles and choose Sing Them a Lullaby. They have to agree.
+  Зіграйте пісню, тримайте руки порожніми, клікніть ПКМ на тому, хто лежить у межах 2 клітинок, й оберіть «Заспівати колискову». Він має погодитися.
 
-  - The song takes a fifth off their pain while it lasts. It heals nothing, and the pain comes back when it ends.
-  - After 10 seconds they can click to fall asleep. Any hit wakes them.
-  - It ends if either of you moves or is hit, or if you stop playing, pick something up or start something else.
+  - Поки триває пісня, вона зменшує його біль на п'яту частину. Вона нічого не лікує, а біль повертається після завершення.
+  - Через 10 секунд він може натиснути, щоб заснути. Будь-який удар будить його.
+  - Дія припиняється, якщо хтось із вас рухається чи отримує удар, або якщо ви припиняєте грати, берете щось у руки чи починаєте щось інше.

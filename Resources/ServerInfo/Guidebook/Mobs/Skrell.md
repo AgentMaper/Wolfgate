@@ -1,124 +1,124 @@
-  # Skrell
+  # Скрелли
 
   <Box>
     <GuideEntityEmbed Entity="RMCMobSkrell" Caption=""/>
   </Box>
 
-  Skrell are a species of amphibious, anura/cephalopod-like humanoids known for their distinctive appearance and advanced technology. They have a unique physiology that allows them to thrive in aquatic environments and possess a natural resistance to cold and heat.
-  \*NOTE: Skrell are considered adults at 120 years of age and can live up to 500 years.\*
+  Скрелли — вид земноводних, гуманоїдів, схожих на жаб/кальмарів, відомих своїм характерним виглядом і розвиненою технологією. Вони мають унікальну фізіологію, що дозволяє їм процвітати в водному середовищі і природну стійкість до холоду і тепла.
+  *ПРИМІТКА: Скрелли вважаються дорослими у 120 років і можуть жити до 500 років.*
 
-  ## Racial Features
+  ## Расові риси
 
-  - Receive [color=#ffa500]10% more blunt and 5% more slashing damage[/color] while receiving [color=#1e90ff]20% less cold and heat damage[/color].
-  - Due to the wide range of aquatic worlds Skrell reside on, they can handle extreme temperatures.
-  - Skrellian bodies secrete a special mucus to keep their skin moist, granting them [color=#1e90ff]resistance to burns from weapons[/color]. It doesn't help once their body overheats, and then the heat hurts them as much as it hurts a human.
-  - Hold [color=#1e90ff]half as much water again[/color] as other species, and lose it [color=#ffa500]a third faster[/color] than a human.
-  - Instead of teeth, Skrell have hardened gums. They can eat raw meat safely.
-  - Take about [color=#1e90ff]a quarter of the pressure damage[/color] a human does.
-  - Are a naturally psionic species. What they can do with it is further down on this page.
-  - Possess limited facial muscles, relying on head-tail movements, vocalization, and various other body movements to express themselves.
-  - Are a single-gender species, though they may present as masculine or feminine to better blend in with other species.
+  - Отримують [color=#ffa500]на 10% більше тупої і на 5% більше різаної шкоди[/color], отримуючи [color=#1e90ff]на 20% менше шкоди від холоду і тепла[/color].
+  - Завдяки широкому діапазону водних світів, на яких Скрелли проживають, вони можуть витримувати екстремальні температури.
+  - Тіло Скреллів виділяє спеціальний слиз, що підтримує шкіру вологою, надаючи їм [color=#1e90ff]стійкість до опіків від зброї[/color]. Це не допомагає, коли тіло перегрівається, і тоді тепло шкодить їм так само, як людині.
+  - Утримують [color=#1e90ff]на 50% більше води[/color], ніж інші види, і втрачають її [color=#ffa500]на третину швидше[/color] за людину.
+  - Замість зубів Скрелли мають затверділі ясна. Вони можуть безпечно їсти сире м'ясо.
+  - Отримують приблизно [color=#1e90ff]чверть шкоди від тиску[/color], що отримує людина.
+  - Є природно псіонічним видом. Що вони можуть робити завдяки цьому, описано нижче.
+  - Мають обмежену міміку, покладаючись на рухи голови і хвоста, вокалізацію та різні інші рухи тіла для вираження себе.
+  - Це вид з однією статтю, хоча вони можуть подавати себе як чоловік або жінка, щоб краще зливатися з іншими видами.
 
-  ## The Long Breath
+  ## Довге дихання
 
-  Use **Long Breath** and you need no air for up to 90 seconds. Nothing in the air gets into your lungs meanwhile, smoke and gas included. An alert shows the time left, and a click on it lets you breathe again. You suffocate no faster than a human does.
+  Використайте **Довге дихання**, і вам не потрібне повітря до 90 секунд. Ніщо з повітря не потрапляє у ваші легені тим часом, включно з димом і газом. Попередження показує залишок часу, і клік на ньому дозволяє знову дихати. Ви задихаєтеся не швидше за людину.
 
-  Running uses it up twice as fast, and [color=#ffa500]you can't speak while you hold it[/color]. Sign language still works. Afterwards you are slow for 5 seconds, and you need full lungs before the next one: an empty breath takes 60 seconds of good air to come back. It doesn't help against pressure, cold or anything on your skin.
+  Біг витрачає його вдвічі швидше, і [color=#ffa500]ви не можете говорити, поки тримаєте його[/color]. Мова жестів все ще працює. Після цього ви повільні 5 секунд, і вам потрібні повні легені перед наступним: порожній вдих повертається 60 секунд хорошого повітря. Це не допомагає проти тиску, холоду чи будь-чого на вашій шкірі.
 
-  Under water it takes the place of the breath every swimmer holds. Start it before you dive, as what you have already held comes off. Let it go down there without a tank and you start to drown.
+  Під водою він займає місце вдиху, що тримає кожен плавець. Починайте його перед пірнанням, бо те, що ви вже тримаєте, зникає. Дайте йому вичерпатися там без балона, і ви почнете тонути.
 
-  ## Skrellian and Head-Tails
+  ## Скрелли і головохвости
 
-  You speak **Skrellian** as well as Bubblish and Andromeda Standard. To anyone else it is warbles and long vowels. Start a line with ^skr to use it once. Translators for it come from the same places as the others.
+  Ви говорите **Скрелліан** так само, як Бабблфіш і Андомеда Стандарт. Для всіх інших це булькання і довгі голосні. Почніть рядок із ^skr, щоб використати його раз. Перекладачі для нього надходять з тих самих місць, що й інші.
 
-  Your face doesn't show much, so your head-tails do. The emote wheel has five gestures that everyone can read: curl them when amused, droop them when sad, lift them when curious, wrap them when worried, and flick them when impatient.
+  Ваше обличчя не показує багато, тож це роблять ваші головохвости. Колесо емоцій має п'ять жестів, що кожен може прочитати: загорніть їх, коли весело, опустіть, коли сумно, підніміть, коли цікаво, обгорніть, коли стурбовано, і киньте, коли нетерпляче.
 
-  ## A Life of Study
+  ## Життя навчання
 
-  Under Quirks in the character creator you can pick one field you spent a century on: medicine, stars, plants and beasts, machines, or history. It costs no points.
+  У розділі «Особливості» редактора персонажа можна обрати одну галузь, якій ви присвятили століття: медицина, зорі, рослини і тварини, машини або історія. Це не коштує очок.
 
-  In a round, right-click something in your field within 2 tiles and choose **Look Closely**. After 3 seconds you get a short note about it. A doctor reads the names of the wounds that show, and clothing still hides the rest. A historian's note can open the lore book at the right page. The notes never give numbers. For those you need a scanner.
+  У раунді клікніть ПКМ на щось у вашій галузі в межах 2 клітинок і оберіть **Роздивитися уважно**. Через 3 секунди ви отримаєте коротку нотатку про це. Лікар читає назви ран, що показуються, а одяг все ще приховує решту. Нотатка історика може відкрити книгу лору на потрібній сторінці. Нотатки ніколи не дають чисел. Для цього вам потрібен сканер.
 
-  ## A Patient Tutor
+  ## Терплячий наставник
 
-  You can teach anyone, whatever their race, to understand a language. Sit down within 2 tiles of each other, right-click them and choose one under **Teach a Language**. They click an alert to agree. It takes 10 minutes in all, and you can talk or trade meanwhile. If one of you gets up, only the minute you were in is lost. If they can't take the lesson, only they are told why.
+  Ви можете навчити будь-кого, будь-якої раси, розуміти мову. Сядьте в межах 2 клітинок один від одного, клікніть ПКМ на них і оберіть одну під **Навчити мові**. Вони клікають попередження, щоб погодитися. Це займає 10 хвилин усього, і ви можете говорити або торгувати їжею тим часом. Якщо хтось із вас встане, втрачається лише хвилина, у якій ви були. Якщо вони не можуть взяти урок, лише їм кажуть чому.
 
-  You can teach Skrellian, Bubblish and any language you took as a trait. Your pupil understands it until the round ends and never learns to speak it. You have one pupil at a time, and each player can learn one language a round.
+  Ви можете навчити Скрелліан, Бабблфіш і будь-яку мову, що ви взяли як рису. Ваш учень розуміє її до кінця раунду і ніколи не вчиться на ній говорити. У вас один учень за раз, і кожен гравець може вивчити одну мову за раунд.
 
-  ## The Long Chronicle
+  ## Довга хроніка
 
-  A saved Skrell character starts each round with their **long chronicle**, and it holds what they wrote in earlier rounds. Open it to write this shift's page, up to 400 characters. You get one page a round and can't change it later. The book keeps the last 50.
+  Збережений персонаж Скрелла починає кожен раунд зі своєю **довгою хронікою**, і вона містить те, що він писав у попередніх раундах. Відкрийте її, щоб написати сторінку цієї зміни, до 400 символів. Ви отримуєте одну сторінку за раунд і не можете змінити її пізніше. Книга зберігає останні 50.
 
-  Once the page is written, hold the book and use it on someone to ask them to sign. They see what the page says and click an alert to agree. The name in the book is the one others see them by at that moment. You can ask one person at a time, and if they don't sign you can ask again after 45 seconds. **Read Aloud** says a page out loud in your own voice.
+  Коли сторінка написана, тримайте книгу і використайте її на комусь, щоб попросити підписати. Вони бачать, що каже сторінка, і клікають попередження, щоб погодитися. Ім'я в книзі — те, як інші бачать їх у той момент. Ви можете просити одну особу за раз, і якщо вони не підписують, можете запитати знову через 45 секунд. **Прочитати вголос** каже сторінку вголос вашим власним голосом.
 
-  Anyone who picks up the book can read it. If it is lost or burned, you have a new copy with the same pages next round. Staff can read and remove pages.
+  Будь-хто, хто підбере книгу, може її прочитати. Якщо її втрачено або спалено, наступного раунду у вас нова копія з тими самими сторінками. Персонал може читати і видаляти сторінки.
 
-  ## The Deep Well
+  ## Глибока криниця
 
-  You hold half as much water again as anyone else. After a long drink it takes about an hour and a half until the first thirst warning. Heat hurts you no more than it hurts a human once your body overheats, and you sweat and shiver as they do. You still take [color=#ffa500]10% more blunt and 5% more slashing damage[/color].
+  Ви утримуєте на 50% більше води, ніж інші. Після тривалого пиття до першого попередження про спрагу минає приблизно півтори години. Коли ваше тіло перегрівається, тепло шкодить вам не більше, ніж людині, і ви пітнієте та тремтите так само. Ви все ще отримуєте [color=#ffa500]на 10% більше тупої і на 5% більше різаної шкоди[/color].
 
-  The powers below are paid for with that water. [color=#ffa500]Once the thirst alert shows, none of them works[/color] and any you are holding ends, so drink before you set out. They are also refused while you are cuffed, asleep, drugged, drunk or down.
+  Здібності нижче витрачають цю воду. [color=#ffa500]Щойно з'являється попередження про спрагу, жодна з них не працює[/color], а будь-яка активна припиняється, тож випийте перед виходом. Вони також недоступні, коли ви в кайданках, спите, під дією наркотиків, п'яні чи лежите непритомні.
 
-  ## The Quiet Circle
+  ## Тихе коло
 
-  Use **The Quiet Circle** on someone you can touch to ask whether they want to join minds. They click an alert to agree. Up to three people can be in your circle, and all of you speak to each other without a sound: start a line with +q. The meaning comes across, so you don't need a language in common.
+  Використайте **Тихе коло** на тому, до кого можете доторкнутися, щоб запропонувати об'єднати свідомості. Він натискає попередження, щоб погодитися. До трьох людей можуть бути у вашому колі, і всі ви спілкуєтеся без звуку: починайте рядок із +q. Передається сенс, тож спільна мова не потрібна.
 
-  It works without air or radio, and nobody else can listen in. Everyone has to be on the same ship or ground as you and within 100 tiles of you. Each person costs [color=#ffa500]30 water, and then 3 a minute[/color].
+  Це працює без повітря чи радіо, і ніхто інший не може підслухати. Усі мають бути на тому самому кораблі чи поверхні, що й ви, та в межах 100 клітинок від вас. Кожна людина коштує [color=#ffa500]30 одиниць води, а потім 3 за хвилину[/color].
 
-  Anyone can leave with a click on their alert. Use the action on one of them to let them go, or on yourself to end it. Someone who is cuffed, asleep or drugged drops out, and if that is you, it is over for all. When one of you is knocked out, [color=#ffa500]everyone in the circle is 30% slower for 4 seconds[/color]. Someone who can't speak at all can't speak this way either.
+  Будь-хто може вийти, натиснувши своє попередження. Використайте дію на одному з учасників, щоб відпустити його, або на собі, щоб завершити коло. Той, хто в кайданках, заснув чи під дією наркотиків, вибуває; якщо це ви, коло завершується для всіх. Коли хтось із вас непритомніє, [color=#ffa500]усі в колі рухаються на 30% повільніше протягом 4 секунд[/color]. Хто зовсім не може говорити, не може говорити й так.
 
-  ## Second Skin
+  ## Друга шкіра
 
-  Use **Second Skin** on yourself or on someone you can touch to spread a thick, clear mucus. It takes 2 seconds on yourself. Someone else has to agree first, and then it takes 4. A coat costs [color=#ffa500]120 water[/color] and lasts 3 minutes, and you can make one every 5 minutes.
+  Використайте **Другу шкіру** на собі чи на тому, до кого можете доторкнутися, щоб нанести густий прозорий слиз. На собі це займає 2 секунди. Інша людина спершу має погодитися, після чого це займає 4 секунди. Покриття коштує [color=#ffa500]120 одиниць води[/color], діє 3 хвилини і доступне раз на 5 хвилин.
 
-  It takes 25% off blunt and slashing damage until it has soaked up 60, and flames on you die about twice as fast. Nobody can drag or lift you by hand while you are on your feet. Anyone can see the wet shine.
+  Воно зменшує тупу та різану шкоду на 25%, доки не поглине 60 одиниць, а полум'я на вас гасне приблизно вдвічі швидше. Ніхто не може тягнути чи піднімати вас руками, поки ви стоїте. Усі бачать вологий блиск.
 
-  It does nothing against bullets or lasers, and [color=#ffa500]electric shocks hurt 50% more[/color]. Armor, a hardsuit or any suit made for space rubs it off at once, and soap or a shower washes it off. Cuffs still go on, and someone who is down, bound or stunned can be dragged as usual.
+  Воно не захищає від куль чи лазерів, а [color=#ffa500]удари струмом завдають на 50% більше шкоди[/color]. Броня, гермокостюм або будь-який космічний костюм миттєво стирають його, а мило чи душ змивають. Кайданки все ще можна надягти; того, хто лежить, зв'язаний чи оглушений, можна тягнути як завжди.
 
-  ## Hold the Mind
+  ## Утримати свідомість
 
-  Use **Hold the Mind** on someone who is down to lay a hand on their head. While you hold on, their brain runs out of air at a fifth of the usual speed, even in vacuum or with ruined lungs. Start a line with +q and the two of you can speak, even if they are out cold.
+  Використайте **Утримати свідомість** на тому, хто лежить безпорадний, щоб покласти руку на його голову. Поки ви тримаєтеся, мозок витрачає запас повітря вп'ятеро повільніше, навіть у вакуумі чи з пошкодженими легенями. Почніть рядок із +q, і ви обоє зможете говорити, навіть якщо він непритомний.
 
-  Stay within 1.5 tiles, walk, and keep one hand free. Others can treat or carry them meanwhile. It costs [color=#ffa500]60 water a minute[/color] and lasts up to 5 minutes, and then you have to rest for 5 minutes. A shove makes you let go.
+  Залишайтеся в межах 1,5 клітинок, ходіть і тримайте одну руку вільною. Інші тим часом можуть лікувати чи переносити його. Це коштує [color=#ffa500]60 одиниць води за хвилину[/color] та триває до 5 хвилин, після чого треба відпочити 5 хвилин. Поштовх змушує вас відпустити.
 
-  It heals nothing, starts no heart and does nothing for the dead or for machines. It doesn't add to CPR: the better of the two counts. [color=#ffa500]If they die in your hold[/color], you collapse for 15 seconds and shake and stutter for 5 minutes.
+  Це нічого не лікує, не запускає серце й не діє на мертвих або машин. Ефект не складається із СЛР: діє кращий із двох. [color=#ffa500]Якщо людина помирає, поки ви її тримаєте[/color], ви падаєте на 15 секунд, а потім тремтите й заїкаєтеся 5 хвилин.
 
-  ## Last Thoughts
+  ## Останні думки
 
-  Use **Last Thoughts** on someone who died less than 15 minutes ago to hear what is left in their head. You kneel by them for 15 seconds with a bare hand on their head, so take your gloves off. It costs [color=#ffa500]100 water[/color], and each death can be heard once.
+  Використайте **Останні думки** на тому, хто помер менш ніж 15 хвилин тому, щоб почути те, що залишилося в його голові. Ви стаєте навколішки біля нього на 15 секунд, поклавши голу руку на голову, тож зніміть рукавички. Це коштує [color=#ffa500]100 одиниць води[/color]; кожну смерть можна почути лише один раз.
 
-  You hear up to five lines they said or heard in the last minute before they went down, and you feel what killed them. You never learn who spoke, only whether the voice was low, high or metallic. Nothing from a radio is left, nothing they were too far away to hear, and no words of a language they didn't know.
+  Ви чуєте до п'яти реплік, які загиблий сказав чи почув за останню хвилину до того, як упав, і відчуваєте, що його вбило. Ви не дізнаєтеся, хто говорив, лише чи голос був низьким, високим або металевим. Нічого з радіо, з надто далекої відстані або мовою, якої він не знав, не лишається.
 
-  The pain is yours for 10 seconds, and it leaves [color=#ffa500]15 Drift[/color] in your own head. Without the head or the brain there is nothing to hear. Only you hear it, so what you tell the others is your word.
+  Ви відчуваєте його біль 10 секунд, а у вашій голові залишається [color=#ffa500]15 одиниць Drift[/color]. Без голови або мозку нічого не почути. Лише ви це чуєте, тож інші мають вірити вашим словам.
 
-  ## The Still Point
+  ## Точка спокою
 
-  In the Coda, being near you steadies people as three calm crewmates would. You don't have to do anything for that.
+  У Коді ваша присутність заспокоює інших так само, як троє спокійних членів екіпажу. Для цього нічого робити не потрібно.
 
-  Use **The Still Point** to sit down and hold more of it off. Everyone within 8 tiles, you included, feels half the Drift, and the false voices and shapes come less often. It costs [color=#ffa500]20 water a minute[/color]. You can't fight or use tools meanwhile, and it ends when you move.
+  Використайте **Точку спокою**, щоб сісти й стримувати більше впливу. Усі в межах 8 клітинок, включно з вами, відчувають удвічі менше Drift, а хибні голоси та постаті з'являються рідше. Це коштує [color=#ffa500]20 одиниць води за хвилину[/color]. Ви не можете битися чи використовувати інструменти, а рух припиняє дію.
 
-  What you keep off others gathers in your own head, [color=#ffa500]3 Drift a minute[/color]. Past 50 you can't hold it until your head has cleared, and sleep clears it faster. It does nothing for the ship's own Drift, the rot in its hull, what hunts out there or the Choir's offer.
+  Те, що ви стримуєте для інших, накопичується у вашій голові: [color=#ffa500]3 одиниці Drift за хвилину[/color]. Понад 50 ви не зможете його стримувати, доки голова не проясниться; сон пришвидшує очищення. Це не впливає на Drift самого корабля, гниття його корпусу, істот, що полюють там, або пропозицію Хору.
 
-  ## Hear the Relic
+  ## Почути реліквію
 
-  Right-click an alien artifact you can touch. Under **Listen to a Sealed Part** you choose one of the parts that could open next. After 20 seconds you feel its nature: kind, cruel, burning, generous, restless or strange. You never learn what exactly it does. It costs [color=#ffa500]40 water[/color].
+  Клікніть ПКМ на чужопланетному артефакті, до якого можете доторкнутися. У пункті **Прислухатися до запечатаної частини** оберіть одну з частин, що може відкритися наступною. Через 20 секунд ви відчуєте її природу: добру, жорстоку, пекучу, щедру, неспокійну чи дивну. Ви ніколи не дізнаєтеся, що саме вона робить. Це коштує [color=#ffa500]40 одиниць води[/color].
 
-  Under **Answer a Lock** you choose a part and give its lock what it waits for with your mind alone. It takes 5 seconds and [color=#ffa500]150 water[/color], and you have to wait 10 minutes before the next. It counts for that one lock. If a deep part needs others as well, someone still has to do them by hand in time.
+  У пункті **Відповісти замку** оберіть частину й дайте її замку те, чого він чекає, самою лише думкою. Це займає 5 секунд і [color=#ffa500]150 одиниць води[/color], а наступного разу потрібно чекати 10 хвилин. Це зараховується лише для одного замка. Якщо глибша частина потребує також інших замків, хтось має вчасно активувати їх вручну.
 
-  A part opened this way gives [color=#ffa500]25% less research[/color]. You are the one standing next to it, so listen first. An artifact that can't be opened where it stands stays shut for you too.
+  Частина, відкрита в такий спосіб, дає [color=#ffa500]на 25% менше досліджень[/color]. Біля неї стоїте саме ви, тож спершу прислухайтеся. Артефакт, який неможливо відкрити там, де він стоїть, залишиться закритим і для вас.
 
-  ## The Shared Dream
+  ## Спільний сон
 
-  Use **The Shared Dream** to fall asleep and open a garden, for [color=#ffa500]60 water[/color]. Up to six people who sleep within 5 tiles of you see an alert and can click it to step in. All of you walk and talk there, make flowers open and sit under the tree. Every player who comes for the first time in a round leaves something that grows, so the garden is fuller each time you open it.
+  Використайте **Спільний сон**, щоб заснути й відкрити сад за [color=#ffa500]60 одиниць води[/color]. До шести людей, які сплять у межах 5 клітинок від вас, бачать попередження і можуть натиснути його, щоб увійти. Усі ви ходите й говорите там, розпускаєте квіти та сидите під деревом. Кожен гравець, який завітав уперше за раунд, залишає щось, що росте, тож сад стає повнішим щоразу, коли ви його відкриваєте.
 
-  A small light hangs over everyone who dreams, so others can see it. [color=#ffa500]Your bodies lie where they are, and anyone can get at them[/color]. A hand on the shoulder, any damage, cuffs, being dragged or being carried takes that person back at once. It ends for everyone when you wake. Nobody can step in while they are held or drugged asleep, and no dream holds in the Coda.
+  Над кожним, хто бачить сон, висить маленький вогник, тож інші можуть його побачити. [color=#ffa500]Ваші тіла лежать там, де були, і будь-хто може до них дістатися[/color]. Дотик до плеча, будь-яка шкода, кайданки, перетягування чи перенесення одразу повертають цю людину. Коли ви прокидаєтеся, сон завершується для всіх. Ніхто не може увійти, поки його утримують чи приспали наркотиками, і жоден сон не тримається в Коді.
 
-  Nothing can be carried in or out, and nobody can be hurt there. Whoever stays for ten minutes wakes rested: stamina comes back 15% faster for 20 minutes, once an hour.
+  Нічого не можна принести туди чи винести звідти; там ніхто не може постраждати. Той, хто залишається на десять хвилин, прокидається відпочилим: витривалість відновлюється на 15% швидше протягом 20 хвилин, раз на годину.
 
-  ## Centuries Deep
+  ## Глибина століть
 
-  The first time in a round that you live through something worth remembering, you gain an **insight**. A light shows around you when it happens, so others see it too. Join minds with someone, bring a dying person back to their feet, set foot on a planet, see the Coda, hear a relic, dream with a guest: there are 14 kinds in all.
+  Коли вперше за раунд ви переживаєте щось варте пам'яті, отримуєте **осяяння**. Навколо вас з'являється світло, тож інші теж це бачать. Об'єднайте свідомість із кимось, допоможіть помираючій людині встати на ноги, ступіть на планету, побачте Коду, почуйте реліквію, побачте сон із гостем: загалом є 14 видів.
 
-  Every third insight lets you deepen a power. Use **Centuries Deep** to see your insights and choose. A power can reach a quarter further, cost a quarter less water or take in one more person, depending on which it is. Second Skin only gets a shorter wait. You can deepen each power [color=#ffa500]twice at most[/color].
+  Кожне третє осяяння дозволяє поглибити здібність. Використайте **Глибину століть**, щоб побачити осяяння й обрати. Здібність може досягати на чверть далі, коштувати на чверть менше води чи охоплювати ще одну людину, залежно від неї. Друга шкіра лише отримує менший час очікування. Кожну здібність можна поглибити [color=#ffa500]щонайбільше двічі[/color].
 
-  All of it is gone when the round ends. After 10 hours played as a Skrell you start each round with one deepening, and after 40 hours with two.
+  Усе це зникає наприкінці раунду. Після 10 годин гри за Скрелла ви починаєте кожен раунд з одним поглибленням, після 40 годин — із двома.
