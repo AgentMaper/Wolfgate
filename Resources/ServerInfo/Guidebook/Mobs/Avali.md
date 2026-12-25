@@ -1,76 +1,76 @@
-  # Avali
+  # Авалі
 
   <Box>
     <GuideEntityEmbed Entity="MobAvali" Caption=""/>
   </Box>
  
-  [color=#ffa500]Warning! This species is not recommended for new players due to major gameplay changes![/color]
+  [color=#ffa500]Увага! Цей вид не рекомендується для нових гравців через великі зміни в геймплеї![/color]
 
-  Avali are a species of ammonia-based intelligent bird/raptor people. Due to this odd combination, and the fact that they are carnivores, many refer to them as "Space Raptors". Their unique biology allows them to deal exceedingly well with the cold, and is capable of basic flight in no to low gravity environments.
+  Авалі — вид розумних птахів/рапторів на основі аміаку. Через цю дивну комбінацію, а також те, що вони є хижаками, багато хто називає їх «Космічними рапторами». Їхня унікальна біологія дозволяє їм надзвичайно добре переносити холод, і вони здатні до базового польоту в середовищах з нульовою або низькою гравітацією.
 
-  ## Racial Features
+  ## Расові риси
 
-  - Receive [color=#ffa500]50% more fire damage[/color] and [color=#1e90ff]50% less cold damage[/color].
-  - Can stand in temperatures of up to [color=#1e90ff]-50c before taking cold damage[/color].
-  - Deal [color=red]6.25[/color] slashing damage with claws.
-  - Can fly in Zero-G.
-  - [color=#ffbc48]Nanite Technology![/color] Can encase themselves in a [color=#ffbc48]Nanite Shell[/color] for up to a minute. It holds their bleeding and slowly mends wounds, but they can't move in it and it does not soften a hit.
-  - Get hungry about two thirds faster than a human, stay fed!
-  - Can eat raw meat and organs, on top of everything a human eats.
-  - Heal airloss from Ammonia and Amoxla but..
-  - ..Saline, Dex and Dex+ is lethal to you. Remember to remind doctors about it!
+  - Отримують [color=#ffa500]на 50% більше шкоди від вогню[/color] і [color=#1e90ff]на 50% менше шкоди від холоду[/color].
+  - Можуть стояти при температурі до [color=#1e90ff]-50°C перед отриманням шкоди від холоду[/color].
+  - Завдають [color=red]6.25[/color] шкоди різанням кігтями.
+  - Можуть літати в нульовій гравітації.
+  - [color=#ffbc48]Наніт-технологія![/color] Можуть укласти себе в [color=#ffbc48]Наніт-оболонку[/color] на хвилину. Вона стримує кровотечу і повільно лікує рани, але вони не можуть рухатися в ній, і вона не пом'якшує удар.
+  - Голодують приблизно на дві третини швидше за людину, тримайте їх ситими!
+  - Можуть їсти сире м'ясо і органи, на додаток до всього, що їдять люди.
+  - Зцілюють втрату повітря від Аміаку і Амоксли, але..
+  - ..Солоний розчин, Декс і Декс+ смертельні для них. Пам'ятайте нагадувати лікарям про це!
 
-  ## Feathers
+  ## Пір'я
   <Box>
     <GuideEntityEmbed Entity="AvaliFeather" Caption=""/>
   </Box>
-  Use the context menu to [color=#1e90ff]preen your own or another Avali's feathers[/color]. Preening takes five seconds and stops if you move or take damage. Avali have up to three feathers available, regrowing one every two and a half minutes after the last feather was removed.
-  A brute injury can tear out a bloody feather and grant three seconds of [color=#1e90ff]adrenaline[/color], temporarily ignoring injury slowdown. Shed feathers keep their owner's color and DNA. They can be used as quills or worn in the head or ear slot.
+  Використайте контекстне меню, щоб [color=#1e90ff]почистити власне або пір'я іншого авалі[/color]. Чистка займає п'ять секунд і припиняється, якщо ви рухаєтеся або отримуєте шкоду. Авалі мають до трьох пір'їн, що відростають по одній кожні дві з половиною хвилини після видалення останньої.
+  Ушкодження тупим може вирвати закривавлене пір'я і надати три секунди [color=#1e90ff]адреналіну[/color], тимчасово ігноруючи уповільнення від поранень. Скинуте пір'я зберігає колір і ДНК власника. Його можна використовувати як пера або носити у слоті голови чи вуха.
 
-  ## Flight
+  ## Політ
 
-  This species is capable of flight on planets and other areas with altitude. Read the Flight entry for more information.
+  Цей вид здатний літати на планетах і в інших місцях з висотою. Детальніше читайте в розділі «Політ».
 
-  ## Serve It Cold
+  ## Подається холодним
 
-  A finished Avali dish can be [color=#1e90ff]chilled[/color]: a minute in a fridge, in a freezer or on snow does it. It stays chilled for 3 minutes in the warm.
+  Готову страву авалі можна [color=#1e90ff]охолодити[/color]: хвилина в холодильнику, морозильнику або на снігу робить це. Вона залишається охолодженою 3 хвилини в теплі.
 
-  - Eaten chilled, it keeps your body near 15 below for 5 minutes, even in a warm room. That is where your blood recovers, as long as you have protein in you.
-  - It takes the place of any other meal, and the next meal ends it.
-  - Anyone who isn't an Avali gets brain freeze and walks slowly for 3 seconds.
+  - З'їдена охолодженою, вона тримає ваше тіло приблизно на 15 нижче протягом 5 хвилин, навіть у теплій кімнаті. Це те місце, де відновлюється ваша кров, якщо у вас є білок.
+  - Вона замінює будь-яку іншу страву, і наступна страва припиняє її дію.
+  - Будь-хто, хто не є авалі, отримає «заморожування мозку» і буде повільно ходити 3 секунди.
 
-  ## Room for One More
+  ## Місце для ще одного
 
-  Pick someone up and use your Nanite Shell to take them in with you. Their bleeding is held for as long as the shell lasts.
+  Підніміть когось і використайте вашу Наніт-оболонку, щоб взяти їх із собою. Їхня кровотеча стримується, поки оболонка діє.
 
-  - Someone awake has to accept. Use the action again to go in alone.
-  - It uses your whole shell, and it only mends you. It is cold inside for anyone who isn't an Avali.
-  - A hit of more than 20 damage breaks it for both of you.
-  - Nobody can be taken into a shell within 10 minutes of leaving one.
-  - Your guest can walk out at any time. Anyone can pull out an unconscious one in 5 seconds.
+  - Свідома особа має погодитися. Використайте дію знову, щоб увійти самому.
+  - Вона використовує всю вашу оболонку і лікує лише вас. Всередині холодно для будь-кого, хто не є авалі.
+  - Удар понад 20 шкоди руйнує її для обох.
+  - Ніхто не може бути взятий в оболонку протягом 10 хвилин після виходу з неї.
+  - Ваш гість може вийти будь-коли. Будь-хто може витягнути непритомного за 5 секунд.
 
-  ## Pack Braid
+  ## Коса зграї
 
-  Lay out preened feathers from two to four people, then use cloth or cable on one of them to weave a [bold]pack braid[/bold]. Everyone whose feather goes in has to be within 3 tiles and agree. You can wear it on your neck or head.
+  Розкладіть почищене пір'я від двох до чотирьох людей, потім використайте тканину або кабель на одному з них, щоб сплести [bold]косу зграї[/bold]. Кожен, чиє пір'я йде в неї, має бути в межах 3 клітинок і погодитися. Ви можете носити її на шиї або голові.
 
-  - Each feather keeps its owner's color, and the braid names everyone in it. If they share a pack name, it carries that too.
-  - Use the braid on a friend without feathers to offer them a place.
-  - It gives no bonus, and it carries everyone's DNA until it is cleaned. A blade cuts it apart.
+  - Кожне пір'я зберігає колір власника, а коса називає всіх учасників. Якщо вони мають спільне ім'я зграї, воно теж переноситься.
+  - Використайте косу на другові без пір'я, щоб запропонувати йому місце.
+  - Вона не дає бонусу і несе ДНК усіх, поки її не очистять. Клинок розрізає її навпіл.
 
-  ## The Long Glide
+  ## Довге планерування
 
-  Turn on [bold]Glide[/bold] before you jump and the fall becomes a slow slide forward. It also catches you when you tire in flight.
+  Увімкніть [bold]Планерування[/bold] перед стрибком, і падіння стане повільним ковзанням вперед. Воно також ловить вас, коли ви втомлюєтеся в польоті.
 
-  - You lose a level every 6 seconds. You can steer, but you can't stop or climb, and your hands are no use.
-  - A hit folds your wings, and you fall from where you are. So does using the action again.
-  - Hardsuits, other heavy outer clothing and people in your arms are too heavy. You can't glide while you pull someone or are pulled.
-  - It doesn't work in a fall from orbit.
-  - Water, trees and other solid things trip you as you land.
+  - Ви втрачаєте рівень кожні 6 секунд. Ви можете керувати, але не можете зупинитися або піднятися, і ваші руки непотрібні.
+  - Удар складає ваші крила, і ви падаєте звідти, де знаходитесь. Так само діє повторне використання дії.
+  - Бронескафандри, інший важкий верхній одяг і люди в ваших руках занадто важкі. Ви не можете планерувати, коли тягнете когось або вас тягнуть.
+  - Це не працює при падінні з орбіти.
+  - Вода, дерева та інші тверді речі спотикають вас при приземленні.
 
-  ## Ears Up
+  ## Вуха догори
 
-  Shut your eyes and listen. After 2 seconds, running feet, voices and machines within 8 tiles show as ripples, even around a corner. You never learn who it is.
+  Закрийте очі і слухайте. Через 2 секунди бігучі ноги, голоси і машини в межах 8 клітинок показуються як коливання, навіть за рогом. Ви ніколи не дізнаєтеся, хто це.
 
-  - You are blind and can't move while you listen. Any step ends it.
-  - Walking, whispering and signing make no ripple. Without air there is nothing to hear.
-  - A gunshot or a blast close by ends it, and deafens you for 5 seconds unless your ears are protected.
+  - Ви сліпі і не можете рухатися, поки слухаєте. Будь-який крок припиняє це.
+  - Ходьба, шепіт і жести не створюють коливань. Без повітря немає чого чути.
+  - Постріл або вибух поблизу припиняє це і оглушує вас на 5 секунд, якщо ваші вуха не захищені.
