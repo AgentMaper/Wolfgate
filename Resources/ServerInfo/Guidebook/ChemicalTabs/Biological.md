@@ -1,7 +1,7 @@
 
-# Biological
+# Біологічні
 
-These reagents include chemicals that you can get from certain materials and from living things. To get the other chemicals you have to use machines like the electrolyzer and the centrifuge.
+Ці реагенти включають хімікати, що можна отримати з певних матеріалів і живих істот. Щоб отримати інші хімікати, потрібно використовувати машини, такі як електролізер і центрифуга.
 
 <GuideReagentGroupEmbed Group="Biological"/>
 
