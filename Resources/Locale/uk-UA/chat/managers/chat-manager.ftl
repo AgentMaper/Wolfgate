@@ -91,86 +91,87 @@ chat-speech-verb-stutter = заїкається
 chat-speech-verb-name-mumble = Бурмотіння
 chat-speech-verb-mumble = бурмоче
 
-chat-speech-verb-name-arachnid = Arachnid
-chat-speech-verb-insect-1 = chitters
-chat-speech-verb-insect-2 = chirps
-chat-speech-verb-insect-3 = clicks
 
-chat-speech-verb-name-moth = Moth
-chat-speech-verb-winged-1 = flutters
-chat-speech-verb-winged-2 = flaps
-chat-speech-verb-winged-3 = buzzes
+chat-speech-verb-name-arachnid = Павукоподібний
+chat-speech-verb-insect-1 = цвірінькає
+chat-speech-verb-insect-2 = щебече
+chat-speech-verb-insect-3 = клацає
 
-chat-speech-verb-name-slime = Slime
-chat-speech-verb-slime-1 = sloshes
-chat-speech-verb-slime-2 = burbles
-chat-speech-verb-slime-3 = oozes
+chat-speech-verb-name-moth = Міль
+chat-speech-verb-winged-1 = тріпоче
+chat-speech-verb-winged-2 = лопотить
+chat-speech-verb-winged-3 = дзижчить
 
-chat-speech-verb-name-plant = Diona
-chat-speech-verb-plant-1 = rustles
-chat-speech-verb-plant-2 = sways
-chat-speech-verb-plant-3 = creaks
+chat-speech-verb-name-slime = Слиз
+chat-speech-verb-slime-1 = булькає
+chat-speech-verb-slime-2 = бурботить
+chat-speech-verb-slime-3 = сочиться
 
-chat-speech-verb-name-robotic = Robotic
-chat-speech-verb-robotic-1 = states
-chat-speech-verb-robotic-2 = beeps
-chat-speech-verb-robotic-3 = boops
+chat-speech-verb-name-plant = Діона
+chat-speech-verb-plant-1 = шелестить
+chat-speech-verb-plant-2 = хитається
+chat-speech-verb-plant-3 = скрипить
 
-chat-speech-verb-name-reptilian = Reptilian
-chat-speech-verb-reptilian-1 = hisses
-chat-speech-verb-reptilian-2 = snorts
-chat-speech-verb-reptilian-3 = huffs
+chat-speech-verb-name-robotic = Роботизований
+chat-speech-verb-robotic-1 = констатує
+chat-speech-verb-robotic-2 = біпає
+chat-speech-verb-robotic-3 = бупає
 
-chat-speech-verb-name-skeleton = Skeleton
-chat-speech-verb-skeleton-1 = rattles
-chat-speech-verb-skeleton-2 = clacks
-chat-speech-verb-skeleton-3 = gnashes
+chat-speech-verb-name-reptilian = Рептилоїд
+chat-speech-verb-reptilian-1 = шипить
+chat-speech-verb-reptilian-2 = сопе
+chat-speech-verb-reptilian-3 = пихкає
 
-chat-speech-verb-name-vox = Vox
-chat-speech-verb-vox-1 = screeches
-chat-speech-verb-vox-2 = shrieks
-chat-speech-verb-vox-3 = croaks
+chat-speech-verb-name-skeleton = Скелет
+chat-speech-verb-skeleton-1 = брязчить
+chat-speech-verb-skeleton-2 = клацає
+chat-speech-verb-skeleton-3 = скрегоче
 
-chat-speech-verb-name-canine = Canine
-chat-speech-verb-canine-1 = barks
-chat-speech-verb-canine-2 = woofs
-chat-speech-verb-canine-3 = howls
+chat-speech-verb-name-vox = Вокс
+chat-speech-verb-vox-1 = верещить
+chat-speech-verb-vox-2 = кричить
+chat-speech-verb-vox-3 = квакає
 
-chat-speech-verb-name-goat = Goat
-chat-speech-verb-goat-1 = bleats
-chat-speech-verb-goat-2 = grunts
-chat-speech-verb-goat-3 = cries
+chat-speech-verb-name-canine = Псовий
+chat-speech-verb-canine-1 = гавкає
+chat-speech-verb-canine-2 = гав
+chat-speech-verb-canine-3 = виє
 
-chat-speech-verb-name-small-mob = Mouse
-chat-speech-verb-small-mob-1 = squeaks
-chat-speech-verb-small-mob-2 = pieps
+chat-speech-verb-name-goat = Коза
+chat-speech-verb-goat-1 = блеє
+chat-speech-verb-goat-2 = хрюкає
+chat-speech-verb-goat-3 = плаче
 
-chat-speech-verb-name-large-mob = Carp
-chat-speech-verb-large-mob-1 = roars
-chat-speech-verb-large-mob-2 = growls
+chat-speech-verb-name-small-mob = Миша
+chat-speech-verb-small-mob-1 = пищить
+chat-speech-verb-small-mob-2 = піпає
 
-chat-speech-verb-name-monkey = Monkey
-chat-speech-verb-monkey-1 = chimpers
-chat-speech-verb-monkey-2 = screeches
+chat-speech-verb-name-large-mob = Карп
+chat-speech-verb-large-mob-1 = реве
+chat-speech-verb-large-mob-2 = гарчить
 
-chat-speech-verb-name-cluwne = Cluwne
+chat-speech-verb-name-monkey = Мавпа
+chat-speech-verb-monkey-1 = верещить
+chat-speech-verb-monkey-2 = кричить
 
-chat-speech-verb-name-parrot = Parrot
-chat-speech-verb-parrot-1 = squawks
-chat-speech-verb-parrot-2 = tweets
-chat-speech-verb-parrot-3 = chirps
+chat-speech-verb-name-cluwne = Клувн
 
-chat-speech-verb-cluwne-1 = giggles
-chat-speech-verb-cluwne-2 = guffaws
-chat-speech-verb-cluwne-3 = laughs
+chat-speech-verb-name-parrot = Папуга
+chat-speech-verb-parrot-1 = каркає
+chat-speech-verb-parrot-2 = щебече
+chat-speech-verb-parrot-3 = цвірінькає
 
-chat-speech-verb-name-ghost = Ghost
-chat-speech-verb-ghost-1 = complains
-chat-speech-verb-ghost-2 = breathes
-chat-speech-verb-ghost-3 = hums
-chat-speech-verb-ghost-4 = mutters
+chat-speech-verb-cluwne-1 = хихикає
+chat-speech-verb-cluwne-2 = регоче
+chat-speech-verb-cluwne-3 = сміється
 
-chat-speech-verb-name-electricity = Electricity
-chat-speech-verb-electricity-1 = crackles
-chat-speech-verb-electricity-2 = buzzes
-chat-speech-verb-electricity-3 = screeches
+chat-speech-verb-name-ghost = Привид
+chat-speech-verb-ghost-1 = скаржиться
+chat-speech-verb-ghost-2 = дихає
+chat-speech-verb-ghost-3 = гуде
+chat-speech-verb-ghost-4 = бурмоче
+
+chat-speech-verb-name-electricity = Електрика
+chat-speech-verb-electricity-1 = тріщить
+chat-speech-verb-electricity-2 = дзижчить
+chat-speech-verb-electricity-3 = верещить
