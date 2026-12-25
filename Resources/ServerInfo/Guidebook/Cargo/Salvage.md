@@ -1,12 +1,12 @@
-  # Salvage
+  # Утилізація
 
-  [color=cyan]Salvage[/color] is one of Cargo's key, but also most dangerous, sources of income. Salvage extracts money from [color=cyan]Space Debris[/color] and going on [color=cyan]Planetary Expeditions[/color].
+  [color=cyan]Утилізація[/color] — один із ключових, але й найнебезпечніших джерел доходу Вантажного відділу. Утилізація добуває гроші з [color=cyan]Космічного сміття[/color] і [color=cyan]Планетарних експедицій[/color].
 
-  While risky because of the dangers of space and alien planets, with the proper preparation and teamwork, any Salvage Team can make a lot of money for Cargo.
+  Хоча ризиковано через небезпеки космосу і чужих планет, за належної підготовки і командної роботи будь-яка команда утилізації може заробити багато грошей для Вантажного відділу.
 
-  ## Preperations
+  ## Підготовка
 
-  Before embarking on a Salvage mission, ensure you are prepared with all the required equipment. Otherwise, you will die before seeing any profits!
+  Перед вирушенням на місію утилізації переконайтеся, що ви підготовлені всім необхідним спорядженням. Інакше ви помрете, не побачивши жодного прибутку!
 
   <Box>
     <GuideEntityEmbed Entity="SuitStorageSalv"/>
@@ -14,7 +14,7 @@
     <GuideEntityEmbed Entity="VendingMachineSalvage"/>
   </Box>
 
-  Everything needed before leaving the station is provided inside Salvage's starting room. While Science can research better weapons and equipment, it is best to be equipped with something rather than nothing.
+  Усе, що потрібно перед залишенням станції, надається в стартовій кімнаті Утилізації. Хоча наука може дослідити кращу зброю і спорядження, краще бути оснащеним чимось, ніж нічим.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitSpatio"/>
@@ -22,39 +22,39 @@
     <GuideEntityEmbed Entity="VendingMachineTankDispenserEVA"/>
   </Box>
 
-  The most basic equipment you need is the EVA setup.
+  Найбазовіше спорядження, що вам потрібне, — це EVA-комплект.
 
-  - [color=cyan]Spationaut Hardsuit[/color]: This keeps you alive in space. *Remember to activate the helmet so you can breathe and turn on its built-in flashlight*.
-  - [color=cyan]Magboots[/color]: These provide you with gravity when exploring space debris while also making you slip-proof.
-  - [color=cyan]Oxygen/Nitrogen[/color]: Depending on your species, you will need [color=cyan]Nitrogen[/color] (slimes) or [color=cyan]Oxygen[/color] (every other species). The [color=cyan]Gas Tank Dispenser[/color] has all the tanks needed, so stock up. Be warned that the Salvage Shuttle doesn't always have air, so you might start asphyxiating before even getting to space
+  - [color=cyan]Космічний бронескафандр[/color]: Він тримає вас живим у космосі. *Пам'ятайте, що потрібно активувати шолом, щоб дихати, і ввімкнути вбудований ліхтарик*.
+  - [color=cyan]Магнітні черевики[/color]: Вони забезпечують вас гравітацією при дослідженні космічного сміття, а також роблять вас стійкими до ковзання.
+  - [color=cyan]Кисень/Азот[/color]: Залежно від вашого виду, вам знадобиться [color=cyan]Азот[/color] (слизаки) або [color=cyan]Кисень[/color] (усі інші види). [color=cyan]Роздавач балонів[/color] має всі потрібні балони, тож запасіться. Попередження: утилізаційний шатл не завжди має повітря, тож ви можете почати задихатися ще до виходу в космос
 
   <Box>
     <GuideEntityEmbed Entity="WeaponProtoKineticAccelerator"/>
   </Box>
 
-  All Salvage Specialists must be armed, in case they need to defend themselves from hostiles.
+  Усі фахівці з утилізації мають бути озброєні на випадок, якщо їм доведеться захищатися від ворогів.
 
-  - [color=cyan]Proto-Kinetic Accelerator[/color]: This gun has infinite ammunition, allowing you to slowly mine and fly through space.
+  - [color=cyan]Протокінетичний прискорювач[/color]: Ця зброя має нескінченні боєприпаси, дозволяючи вам повільно добувати руду і літати в космосі.
 
   <Box>
     <GuideEntityEmbed Entity="Pickaxe"/>
     <GuideEntityEmbed Entity="OreBag"/>
   </Box>
 
-  Mining (on asteroids or expeditions) requires its own basic set.
+  Добування (на астероїдах або експедиціях) потребує свого базового набору.
 
-  - [color=cyan]Pickaxe[/color]: This is required for mining at any reasonable speed when wielded. Also, it works as a melee weapon!
-  - [color=cyan]Ore Bag[/color]: When equipped with the belt, this magnetizes nearby ore and automatically picks it up for you.
+  - [color=cyan]Кирка[/color]: Це потрібно для добування з розумною швидкістю, коли ви її тримаєте. А також вона працює як зброя ближнього бою!
+  - [color=cyan]Сумка для руди[/color]: Коли ви носите її на поясі, вона намагнічує найближчу руду і автоматично підбирає її для вас.
 
   <Box>
     <GuideEntityEmbed Entity="FultonBeacon"/>
     <GuideEntityEmbed Entity="Fulton"/>
   </Box>
 
-  Before looting (space wrecks or expeditions), set up Fultons to transport large objects or dead Salvage Technicians.
+  Перед збиранням луту (космічних уламків або експедицій) встановіть Фултони для транспортування великих об'єктів або мертвих техніків утилізації.
 
-  - [color=cyan]Fulton Beacon[/color]: Unfold this to the shuttle, and all Fulton-attached objects will fly to it within 15 tiles.
-  - [color=cyan]Fulton[/color]: After linking with the Fulton Beacon, attach a Fulton to the object, and after one minute, it will fly to the Fulton Beacon.
+  - [color=cyan]Маяк Фултона[/color]: Розгорніть його на шатлі, і всі об'єкти з прикріпленим Фултоном полетять до нього в межах 15 клітинок.
+  - [color=cyan]Фултон[/color]: Після зв'язування з Маяком Фултона прикріпіть Фултон до об'єкта, і через хвилину він полетить до Маяка Фултона.
 
   <Box>
     <GuideEntityEmbed Entity="RadioHandheld"/>
@@ -62,33 +62,33 @@
     <GuideEntityEmbed Entity="ClothingBeltUtilityFilled"/>
   </Box>
 
-  Finally, there are also some helpful but not required equipment that is available to Salvage.
+  Нарешті, є також деяке корисне, але не обов'язкове спорядження, доступне для Утилізації.
 
-  - [color=cyan]Handheld Radio[/color]: This lets you communicate with other Salvage Specialists even if regular radio communications are unavailable. It is essential for Salvage coordination while in space or on expeditions.
-  - [color=cyan]Global Positioning System[/color]: This gives you an absolute position of yourself, allowing you to pinpoint your exact location. If you get lost in space, this can let you organize a rescue mission or can help you get back to the shuttle when lost on an expedition.
-  - [color=cyan]Utility Belt[/color]: This holds all the equipment you will need to loot machines and the like from space wrecks and expeditions.
+  - [color=cyan]Портативне радіо[/color]: Дозволяє спілкуватися з іншими фахівцями з утилізації, навіть якщо звичайний радіозв'язок недоступний. Необхідне для координації утилізації в космосі або на експедиціях.
+  - [color=cyan]Глобальна система позиціонування[/color]: Дає абсолютну позицію вас, дозволяючи точно визначити ваше місцезнаходження. Якщо ви заблукали в космосі, це може дозволити організувати рятувальну місію або допомогти повернутися до шатла, коли заблукали на експедиції.
+  - [color=cyan]Пояс для інструментів[/color]: Містить усе спорядження, необхідне для розбирання машин тощо з космічних уламків і експедицій.
 
-  ## Space Debris
+  ## Космічне сміття
 
-  Once prepared, it is time to go and explore the stars.
+  Підготувавшись, час досліджувати зірки.
 
-  Before immediately doing expeditions, it is good practice to start with space debris so that the crew gets used to their job.
+  Перш ніж одразу робити експедиції, добре практикуватися починати з космічного сміття, щоб екіпаж звик до своєї роботи.
 
-  [color=cyan]Space Debris[/color] is generally much safer than expeditions and provides many basic materials (such as steel, glass, etc) in short supply at the start of the shift.
+  [color=cyan]Космічне сміття[/color] загалом набагато безпечніше за експедиції і надає багато базових матеріалів (таких як сталь, скло тощо), що бувають у дефіциті на початку зміни.
 
   <Box>
     <GuideEntityEmbed Entity="SalvageMagnet"/>
   </Box>
 
-  The [color=cyan]Salvage Magnet[/color] is the machine that brings space debris into nearby space.
+  [color=cyan]Магніт утилізації[/color] — машина, що притягує космічне сміття в найближчий космос.
 
-  The Salvage Magnet provides six offers: the first 3 are [color=cyan]Asteroids[/color], and the last 3 are [color=cyan]Space Wrecks[/color]. The offers then refresh every 3 minutes until claimed, after which the space debris is brought in for the next **6 minutes**.
+  Магніт утилізації надає шість пропозицій: перші 3 — це [color=cyan]Астероїди[/color], а останні 3 — [color=cyan]Космічні уламки[/color]. Пропозиції оновлюються кожні 3 хвилини до моменту отримання, після чого космічне сміття притягується на наступні **6 хвилин**.
 
-  The Salvage Magnet provides information on the types of resources on an asteroid, which can help you decide which to prioritize based on the current needs of the station.
+  Магніт утилізації надає інформацію про типи ресурсів на астероїді, що може допомогти вам вирішити, що пріоритизувати, залежно від поточних потреб станції.
 
-  During the 6 minutes, fly to the debris, extract all profit possible, and then fly back to the station. *You will die if you don't return to the shuttle in time*!
+  Протягом 6 хвилин летіть до сміття, добудьте якомога більше прибутку, а потім летіть назад на станцію. *Ви помрете, якщо не повернетеся до шатла вчасно*!
 
-  There are two main activities that you do with the Salvage Magnet:
+  З Магнітом утилізації є дві основні діяльності:
 
   <Box>
     <GuideEntityEmbed Entity="Pickaxe"/>
@@ -96,7 +96,7 @@
     <GuideEntityEmbed Entity="OreProcessor"/>
   </Box>
 
-  - [color=cyan]Asteroid Mining[/color]: This is the safest option for money as there are no hostiles. All you need to do is fly around and mine the ore with your [color=cyan]Pickaxe[/color] and [color=cyan]Ore Bag[/color]. Once you have collected all the ore, you can refine it into materials through the [color=cyan]Ore Processor[/color].
+  - [color=cyan]Добування на астероїдах[/color]: Це найбезпечніший варіант для заробітку, оскільки немає ворогів. Все, що вам потрібно робити, — літати навколо і добувати руду вашою [color=cyan]Киркою[/color] і [color=cyan]Сумкою для руди[/color]. Зібравши всю руду, ви можете переробити її на матеріали через [color=cyan]Переробник руди[/color].
 
   <Box>
     <GuideEntityEmbed Entity="Wrench"/>
@@ -104,11 +104,11 @@
     <GuideEntityEmbed Entity="WeaponProtoKineticAccelerator"/>
   </Box>
 
-  - [color=cyan]Space Wreck Salvaging[/color]: These are slightly more dangerous as there are hostiles. Keep your distance from hostiles and shoot at them with the [color=cyan]Proto-Kinetic Accelerator[/color]. You will mainly be looting equipment and machines through [color=cyan]Wrenches[/color] and [color=cyan]Fultons[/color].
+  - [color=cyan]Утилізація космічних уламків[/color]: Це трохи небезпечніше, оскільки є вороги. Тримайте дистанцію від ворогів і стріляйте в них [color=cyan]Протокінетичним прискорювачем[/color]. Ви переважно збиратимете спорядження і машини за допомогою [color=cyan]Розвідного ключа[/color] і [color=cyan]Фултонів[/color].
 
-  ## Planetary Expeditions
+  ## Планетарні експедиції
 
-  Finally, [color=cyan]Planetary Expeditions[/color] are the most dangerous but profitable way for Salvage to make money.
+  Нарешті, [color=cyan]Планетарні експедиції[/color] — найнебезпечніший, але найприбутковіший спосіб для Утилізації заробляти гроші.
 
   <Box>
     <GuideEntityEmbed Entity="ComputerSalvageExpedition"/>
@@ -116,17 +116,16 @@
     <GuideEntityEmbed Entity="ComputerShuttle"/>
   </Box>
 
+  Спершу скористайтеся [color=cyan]Комп'ютером експедицій утилізації[/color], щоб обрати експедицію. Кожні 30 секунд місії оновлюються і надають певну інформацію, таку як [color=yellow]складність[/color] і [color=yellow]типи ворогів[/color].
 
-  First, use the [color=cyan]Salvage Expedition Computer[/color] to select an expedition. Every 30 seconds, the missions cycle and provide certain information like the [color=yellow]difficulty[/color] and [color=yellow]types of enemies[/color].
+  Зваживши варіанти, оберіть експедицію, що найкраще відповідає потребам станції і здібностям екіпажу.
 
-  After weighing your options, pick the expedition that best suits the station's needs and the crew's abilities.
+  Після отримання місії експедиції вийде [color=cyan]Диск координат[/color], що потрібно вставити в [color=cyan]Консоль шатла[/color].
 
-  Once you claim the expedition mission, a [color=cyan]Coordinates Disk[/color] will be ejected, which needs to be inserted into the [color=cyan]Shuttle Console[/color].
+  Потрапивши до Консолі шатла, перейдіть у [color=yellow]режим мапи[/color]. Потім натисніть «[color=yellow]Сканувати найближчі об'єкти[/color]». Тепер у випадаючому меню в нижньому лівому куті інтерфейсу консолі натисніть на [color=yellow]назву планети[/color]. Нарешті увімкніть [color=yellow]FTL[/color], натисніть на [color=yellow]планету на мапі[/color], і ви почнете FTL-подорож.
 
-  Once inside the Shuttle Console, switch to [color=yellow]Map mode[/color]. Then, click "[color=yellow]Scan for Nearby Objects[/color]". Now, on the drop-down menu on the bottom left of the console UI, click on [color=yellow]the planet's name[/color]. Finally, enable [color=yellow]FTL[/color], click on the [color=yellow]planet on the map[/color], and you will begin FTL travel.
+  Приземлившись на планету, у вас буде **11 хвилин**, що ви можете витратити між [color=cyan]Добуванням[/color] і [color=cyan]Збиранням луту в підземеллях[/color]
 
-  Once you have landed on the planet, you will have **11 minutes** to spend between [color=cyan]Mining[/color] and [color=cyan]Dungeon Looting[/color]
+  - [color=cyan]Добування на експедиціях[/color]: Добування під час експедицій надає доступ до широкого спектру ресурсів, але також підвищує ризик заблукати або зустріти екологічні і ворожі загрози.
 
-  - [color=cyan]Expedition Mining[/color]: Mining during expeditions provides access to a wide range of resources, but also increases the risk of getting lost or encountering environmental and hostile threats.
-
-  - [color=cyan]Dungeon Looting[/color]: Dungeon Looting is where you make the most profit. When you touch down on the planet, the direction of the dungeon will be announced over the radio. Next, break into the dungeon, kill all the hostiles, and secure any loot. [color=cyan]Fultons[/color] become especially handy as you will be transferring whole machines and anomalies. The rewards from Dungeon Looting are expensive equipment to sell and exclusive technologies, such as [color=yellow]cloning[/color]. As an addition, the corpses of the hostiles can also be used and sold!
+  - [color=cyan]Збирання луту в підземеллях[/color]: Тут ви заробляєте найбільше. При приземленні на планету напрямок до підземелля буде оголошено по радіо. Далі проникніть у підземелля, убийте всіх ворогів і захопіть будь-який лут. [color=cyan]Фултони[/color] стають особливо корисними, оскільки ви транспортуватимете цілі машини і аномалії. Нагороди за збирання луту в підземеллях — це дороге спорядження для продажу і ексклюзивні технології, такі як [color=yellow]клонування[/color]. Додатково трупи ворогів також можна використати і продати!
