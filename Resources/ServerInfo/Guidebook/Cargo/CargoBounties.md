@@ -1,20 +1,20 @@
-  # Cargo Bounties
-  While [Cargo](Cargo) can make [color=cyan]thalers[color] selling just about anything, more thalers can be made by fulfilling [color=cyan]bounties[/color] found through the Cargo Bounty Computer.
+  # Вантажні замовлення
+  Поки [Вантажний відділ](Cargo) може заробляти [color=cyan]талери[/color], продаючи майже що завгодно, більше талерів можна заробити, виконуючи [color=cyan]замовлення[/color], знайдені через Комп'ютер вантажних замовлень.
 
-  ## Starting Bounties
+  ## Початок замовлень
 
   <Box>
     <GuideEntityEmbed Entity="ComputerCargoBounty"/>
     <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
   </Box>
 
-  To start a bounty, open the bounty screen by interacting with the [color=cyan]Cargo Bounty Computer[/color]. The Cargo Bounty Computer maintains a list of all the current bounties and lets you either print out a label or skip it.
+  Щоб розпочати замовлення, відкрийте екран замовлень, взаємодіючи з [color=cyan]Комп'ютером вантажних замовлень[/color]. Комп'ютер вантажних замовлень веде список усіх поточних замовлень і дозволяє або роздрукувати етикетку, або пропустити його.
 
-  - Printing the label gives you a [color=cyan]Bounty Manifest[/color] listing the goods that need to be acquired. You can print out infinite Bounty Manifests, so ensure you are not repeating the same work as another Cargo Technician.
+  - Друк етикетки дає вам [color=cyan]Маніфест замовлення[/color] зі списком товарів, що їх потрібно отримати. Ви можете роздрукувати нескінченну кількість Маніфестів замовлення, тож переконайтеся, що ви не повторюєте ту саму роботу, що інший Вантажний технік.
 
-  - Skipping a bounty replaces that bounty with a new one, as there can only be six active bounties at any time. Skipping has a 15-minute cooldown and voids that bounty, which may anger other Cargo Technicians working on it.
+  - Пропуск замовлення замінює його новим, оскільки може бути лише шість активних замовлень одночасно. Пропуск має 15-хвилинне відновлення і анулює те замовлення, що може розлютити інших Вантажних техніків, що над ним працюють.
 
-  ## Fulfilling Bounties
+  ## Виконання замовлень
 
   <Box>
     <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
@@ -22,13 +22,13 @@
     <GuideEntityEmbed Entity="AppraisalTool"/>
   </Box>
 
-  With the [color=cyan]Bounty Manifest[/color], it is now up to you to collect the required goods. Most departments will give you what you need by asking for it with a Bounty Manifest.
+  Маючи [color=cyan]Маніфест замовлення[/color], тепер вам потрібно зібрати необхідні товари. Більшість відділів дадуть вам те, що потрібно, якщо попросите за Маніфестом замовлення.
 
-  Once you have collected the goods, return to the cargo bay and put the goods inside an empty [color=cyan]Crate[/color]. After everything is in the crate, close it, and then apply the Bounty Manifest to it.
+  Зібравши товари, поверніться до вантажного відсіку і покладіть товари в порожній [color=cyan]Ящик[/color]. Коли все буде в ящику, закрийте його, а потім наклейте на нього Маніфест замовлення.
 
-  To verify the completion of a bounty, use the [color=cyan]Appraisal Tool[/color] on it. It should say that it confirms that the bounty has been completed.
+  Щоб перевірити виконання замовлення, використайте [color=cyan]Інструмент оцінки[/color] на ньому. Має з'явитися повідомлення, що він підтверджує виконання замовлення.
 
-  ## Selling Bounties
+  ## Продаж замовлень
 
   <Box>
     <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
@@ -36,8 +36,8 @@
     <GuideEntityEmbed Entity="CargoPalletSell"/>
   </Box>
 
-  Once you have verified that you have completed the bounty, follow the same steps as selling anything else.
+  Виконавши замовлення і перевіривши його, виконайте ті самі кроки, що й при продажу будь-чого іншого.
 
-  Just transport it to the [color=cyan]Trading Station[/color], sell it, and you are done!
+  Просто транспортуйте його до [color=cyan]Торговельної станції[/color], продайте, і готово!
 
-  When you return, there should be a new bounty to take its place.
+  Коли ви повернетеся, має з'явитися нове замовлення на його місці.
