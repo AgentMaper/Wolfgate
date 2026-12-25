@@ -1,52 +1,52 @@
-# The Captains and the Clowns
-This is a guide for editing your character's appearance. Make sure you read Character Creation first.
-Upon creating your character, you may be intimidated by your vast range of options.
-  
-It's okay to make your first character [color=#a4885c]randomized[/color] and roll with it, even experienced players do it.
-Making your first character doesn't have to be precise, either. You can [color=#a4885c]wing it[/color] and see what happens.
-  
-If you'd like to be [color=#a4885c]methodical[/color], though, creating a character is easy to do one step at a time.
+  # Капітани і блазні
+  Це гайд з редагування зовнішності вашого персонажа. Спочатку прочитайте «Створення персонажа».
+  При створенні персонажа вас може вразити величезний вибір варіантів.
 
-## Choosing a Species
-Most species have minor differences, which you can read about under the [color=#a4885c]Species[/color] entry.
-However, you may find that it's easier to make your first character as a human, moth, dwarf or reptilian.
+  Нормально зробити вашого першого персонажа [color=#a4885c]випадковим[/color] і грати з ним, так роблять навіть досвідчені гравці.
+  Вашому першому персонажу не обов'язково бути точним. Ви можете [color=#a4885c]імпровізувати[/color] і подивитися, що буде.
 
-This shouldn't discourage you from getting creative with your character, though.
+  Якщо ви хочете бути [color=#a4885c]методичними[/color], створити персонажа легко, роблячи один крок за раз.
 
-This guide will assume you are creating a human, but the process is similar across all species.
+  ## Вибір виду
+  Більшість видів мають незначні відмінності, про які можна прочитати в розділі [color=#a4885c]Види[/color].
+  Однак ви можете виявити, що легше зробити першого персонажа людиною, міллю, гномом або рептиліаном.
 
-## Minor Characteristics
-These include:
-- Age (18-29 for young, 30-59 for middle-aged, 60+ for old)
-- Sex (your sprite, as seen by toggling "Show clothing")
-- Pronouns (what the game will refer to you as)
-- Skin color (may be a slider or RGB depending on species)
-- Eye color (RGB)
-- Hair color (RGB)
+  Це не має відлякувати вас від творчості з вашим персонажем.
 
-These are minor changes and have little effect on gameplay. This is what players will read when they [color=#a4885c]examine you[/color]. ("young man")
+  Цей гайд припускає, що ви створюєте людину, але процес схожий для всіх видів.
 
-## Hair and Facial Hair
-Again, you may be intimidated by the vast range of options. That's okay.
+  ## Дрібні характеристики
+  Вони включають:
+  - Вік (18-29 для молодого, 30-59 для середнього віку, 60+ для старого)
+  - Стать (ваш спрайт, як його бачать, увімкнувши «Показати одяг»)
+  - Займенники (як гра звертатиметься до вас)
+  - Колір шкіри (може бути повзунком або RGB залежно від виду)
+  - Колір очей (RGB)
+  - Колір волосся (RGB)
 
-[color=#a4885c]Take your time with it.[/color] You can skim or click through each of the options and find which one you like.
-Sometimes it's easier to set your desired hair color before looking at the options.
+  Це незначні зміни і мало впливають на ігровий процес. Це те, що гравці читатимуть, коли [color=#a4885c]оглядають вас[/color]. («молодий чоловік»)
 
-If you really can't decide, some popular haircut options include Floorlength Bedhead, Modern, Buisness, CIA or simply bald.
-Alternatively, [color=#a4885c]randomize[/color] a separate character and see what kind of haircuts they're rocking with. Suprise yourself.
+  ## Волосся і рослинність на обличчі
+  Знову ж таки, вас може вразити величезний вибір варіантів. Це нормально.
 
-Don't feel obligated to use any of these, though.
-  
-## Markings
-Markings range from [color=#a4885c]scars and snouts[/color] to [color=#a4885c]tattoos and tails[/color].
-Think of them like [color=#a4885c]accessories[/color] that are a part of your body, for giving your character some extra flair and uniqueness. They cannot be changed during the round.
+  [color=#a4885c]Не поспішайте.[/color] Ви можете переглядати або клікати крізь кожен варіант і знайти той, що вам подобається.
+  Іноді легше встановити бажаний колір волосся перед переглядом варіантів.
 
-Some species have more marking options than others. Humans are more limited in terms of markings than moths or reptilians.
+  Якщо ви справді не можете вирішити, популярні варіанти зачісок включають Довге ліжкове волосся до підлоги, Сучасну, Ділову, ЦРУ або просто лисину.
+  Альтернативно, [color=#a4885c]випадково[/color] згенеруйте окремого персонажа і подивіться, які зачіски він носить. Здивуйте себе.
 
-You can have a set number of markings in each '[color=#a4885c]category[/color]', as seen at the top. For example, reptilians can have one chest marking but two markings on the top of their heads.
-These are [color=#a4885c]cosmetic[/color] and have no effect on gameplay.
+  Не відчувайте себе зобов'язаним використовувати будь-який з них.
 
-## How to stand out
-Memorable characters are usually remembered for their personality, their deeds and their [color=#a4885c]robustness[/color], but that doesn't mean you have to be some sort of hotshot.
+  ## Позначки
+  Позначки варіюються від [color=#a4885c]шрамів і морд[/color] до [color=#a4885c]татуювань і хвостів[/color].
+  Думайте про них як про [color=#a4885c]аксесуари[/color], що є частиною вашого тіла, для додання персонажу трохи додаткового блиску і унікальності. Їх не можна змінити під час раунду.
 
-Don't sweat having a big, flashy and memorable character. Make your own story that you'll be remembered for.
+  Деякі види мають більше варіантів позначок, ніж інші. Люди мають більше обмежень щодо позначок, ніж молі або рептиліани.
+
+  Ви можете мати певну кількість позначок у кожній [color=#a4885c]категорії[/color], як видно зверху. Наприклад, рептиліани можуть мати одну позначку на грудях, але дві позначки на верхівці голови.
+  Вони [color=#a4885c]косметичні[/color] і не впливають на ігровий процес.
+
+  ## Як виділитися
+  Запам'ятовуваних персонажів зазвичай пам'ятають за їхньою особистістю, їхніми вчинками і їхньою [color=#a4885c]міцністю[/color], але це не означає, що ви маєте бути якимось вундеркіндом.
+
+  Не хвилюйтеся через великого, яскравого і запам'ятовуваного персонажа. Створіть свою власну історію, за яку вас пам'ятатимуть.
