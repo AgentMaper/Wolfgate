@@ -1,9 +1,9 @@
-  # Dwarves
+  # Гноми
 
   <Box>
     <GuideEntityEmbed Entity="MobDwarf" Caption=""/>
   </Box>
 
-  Dwarves are similar to humans in most respect, but tolerate alcohol better and are healed by it.
+  Гноми схожі на людей у більшості відношень, але краще переносять алкоголь і зцілюються ним.
 
 
