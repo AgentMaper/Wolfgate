@@ -1,49 +1,49 @@
-  # Vulpkanin
+  # Вульпканін
 
   <Box>
     <GuideEntityEmbed Entity="MobVulpkaninDummy" Caption=""/>
   </Box>
 
-  The Vulpkanin (vulp-ka-nin) are a race of humanoid canine-like beings.
+  Вульпканін (vulp-ka-nin) — раса гуманоїдних істот, схожих на псів.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сире м'ясо.
+  - Отримають отруєння від Теоброміну (Шоколад, Чай, Кава) і Аліцину (Цибуля, Часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Uses their claws to do some Slashing and Blunt damage.
-  - Their fur makes them able to withstand cold environments without the need of a coat.
+  - Використовують кігті для трохи різаної і тупої шкоди.
+  - Їхнє хутро дозволяє витримувати холодні середовища без пальта.
 
-  ## Special
+  ## Особливе
 
-  - Comes with the Deuteranopia trait by default. This can be disabled via accessibility options.
+  - Мають рису Дейтеранопії за замовчуванням. Це можна вимкнути через налаштування доступності.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - They take 10% more Heat damage.
+  - Отримують на 10% більше теплової шкоди.
 
-  ## A Sharp Nose
+  ## Гострий ніс
 
-  Right-click food, a drink, an open container, a puddle or a dead body and choose **Sniff**. You get one line about it: fresh or turning, sweet, bitter, burnt, blood, or something wrong underneath. It never names a chemical, and strong spice hides what is wrong. A body tells you roughly how long ago death came.
+  Клікніть ПКМ на їжу, напій, відкритий контейнер, калюжу або мертве тіло і оберіть **Понюхати**. Ви отримуєте один рядок про це: свіже чи таке, що псується, солодке, гірке, підгоріле, кров, або щось не те під ним. Він ніколи не називає хімікат, і сильні спеції приховують, що не так. Тіло каже вам приблизно, як давно настала смерть.
 
-  Bleach, ammonia, fuel and tear gas make you sneeze and take your nose away for a minute. Nothing here works through a mask or a sealed helmet, or while you are down or cuffed.
+  Хлор, аміак, паливо і сльозогінний газ змушують вас чхнути і забирають ніс на хвилину. Нічого тут не працює через маску або запечатаний шолом, або поки ви лежите чи закути.
 
-  ## Following a Scent
+  ## Йти по сліду
 
-  Right-click an item, a pool of blood or a body and choose **Take scent**. It takes three seconds, and if someone's scent is on it, you have it. For the next two minutes their trail shows as faint wisps on the ground within four tiles of you, stronger where it is fresh. Click the paw alert to let the scent go.
+  Клікніть ПКМ на предмет, калюжу крові або тіло і оберіть **Взяти запах**. Це займає 3 секунди, і якщо чийсь запах на ньому, він ваш. Протягом наступних двох хвилин їхній слід показується як бліді хвости на землі в межах 4 клітинок від вас, сильніші там, де він свіжіший. Клікніть на попередження, щоб відпустити запах.
 
-  A trail lasts ten minutes and never tells you whose it is. It stops where the person went out into space, showered, was scrubbed with soap or waded through water, and someone in a sealed suit or under a cloak leaves none. It ends a step short of where they are. A person whose scent you take from up close is told that you sniffed them.
+  Слід триває десять хвилин і ніколи не каже, чий він. Він зупиняється там, де людина вийшла в космос, прийняла душ, була вимита милом або пройшла крізь воду, і хтось у запечатаному костюмі або під плащем не залишає жодного. Він закінчується кроком коротше від того місця, де вони є. Людина, чий запах ви взяли зблизька, дізнається, що ви її понюхали.
 
-  ## Burying a Cache
+  ## Поховання скарбу
 
-  Stand on soft, natural ground on a planet and use **Dig**. After twelve seconds you have a hole that takes up to six small items. Use **Dig** beside it again to cover it, which takes six. Only loose soil shows. You can have one hole or cache at a time, never on a ship, a station or an expedition.
+  Станьте на м'яку природну землю на планеті і використайте **Копати**. Через 12 секунд у вас яма, що вміщує до шести малих предметів. Використайте **Копати** біля неї знову, щоб закопати, що займає 6. Лише пухкий ґрунт показується. Ви можете мати одну яму або схованку за раз, ніколи на кораблі, станції чи експедиції.
 
-  Stand still within eight tiles and you smell your own cache. **Sniff the ground** finds anyone's within five, and so can any other Vulpkanin. Anyone who looks closely sees the loose soil and can open it with a shovel. What is in it ends up on the ground. Nothing buried is kept after the round.
+  Станьте нерухомо в межах 8 клітинок і ви відчуваєте свій власний сховок. **Понюхати ґрунт** знаходить чужий у межах 5, і так може будь-який інший Вульпканін. Будь-хто, хто дивиться уважно, бачить пухкий ґрунт і може відкрити його лопатою. Що в ньому, опиняється на землі. Нічого похованого не зберігається після раунду.
 
-  ## Digging Up Truffles
+  ## Викопування трюфелів
 
-  On a planet, now and then something under the ground smells good. Stand still for a moment and pale wisps show which way it lies. Walk there, and use **Dig** when they are right by you. Five seconds later you have a truffle, a wild root, a worm or an old bone. There is one find every five minutes at most. To stop being told, right-click yourself and choose **Ignore smells underground**.
+  На планеті час від часу щось під землею пахне добре. Станьте нерухомо на мить і бліді хвости показують, куди це. Йдіть туди і використайте **Копати**, коли вони прямо біля вас. П'ять секунд потому у вас трюфель, дикий корінь, черв'як або стара кістка. Це буває раз на п'ять хвилин найбільше. Щоб припинити отримувати підказки, клікніть ПКМ на себе і оберіть **Ігнорувати підземні запахи**.
 
-  A truffle boiled in a pot with a wild root, sliced potato or sliced turnip makes [truffle stew](WGCooking).
+  Трюфель, зварений у каструлі з диким коренем, нарізаною картоплею або нарізаною ріпою, робить [трюфельне рагу](WGCooking).
