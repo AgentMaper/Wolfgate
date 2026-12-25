@@ -1,28 +1,28 @@
   
-  # Specialized Brute Chemicals
+  # Спеціалізовані хімікати від ударів
 
-  Nanotrasen's greatest scientists have synthesized three more specific brute chemicals! Each one heals a specific damage subtype.
+  Найкращі вчені Nanotrasen синтезували ще три специфічні хімікати від ударів! Кожен з них зцілює конкретний підтип шкоди.
 
-  <!-- WOLFGATE(Wolfmed): the wounds each one closes -->They close wounds too: Bruizine works on contusions, crush injuries and bruised organs, Puncturase on punctures and Lacerinol on cuts. The worst wound closes first. None of them stops a cut artery or internal bleeding.
+  <!-- WOLFGATE(Wolfmed): рани, які кожен з них закриває -->Вони також закривають рани: Бруїзин діє на забої, роздавлювання і забиті органи, Пунктураз — на проколи, а Ласеринол — на порізи. Найгірша рана закривається першою. Жоден з них не зупиняє перерізану артерію або внутрішню кровотечу.
 
   <GuideReagentEmbed Reagent="Bruizine"/>
   <GuideReagentEmbed Reagent="Puncturase"/>
   <GuideReagentEmbed Reagent="Lacerinol"/>
 
-  # Razorium
+  # Рейзоріум
 
-  [color=red]USE CAUTION[/color] when using the aforementioned specialized brute chemicals. Should one mix together with a different type of brute chemical, the resulting mixture will create a dangerous chemical known as Razorium!
+  [color=red]ВИКОРИСТОВУЙТЕ ОБЕРЕЖНО[/color] при використанні вищезгаданих спеціалізованих хімікатів від ударів. Якщо один з них змішається з іншим типом хімікату від ударів, отримана суміш створить небезпечний хімікат, відомий як Рейзоріум!
   <GuideReagentEmbed Reagent="Razorium"/>
-  To avoid this, make sure the patient is done metabolizing one brute medication before giving them another. Keep an eye on the rate their health is changing.
+  Щоб уникнути цього, переконайтеся, що пацієнт завершив метаболізм одного медикаменту від ударів, перш ніж давати інший. Слідкуйте за швидкістю зміни його здоров'я.
 
-  **Some examples of mixtures that create Razorium are as follows:**
+  **Деякі приклади сумішей, що створюють Рейзоріум:**
 
-  Bicaridine and Puncturase
+  Бікарідин і Пунктураз
 
-  Puncturase and Lacerinol
+  Пунктураз і Ласеринол
 
-  Bruizine and Bicaridine
+  Бруїзин і Бікарідин
 
-  Lacerinol and Bruizine
+  Ласеринол і Бруїзин
 
-  Please note that **any** combination of these 4 chemicals will likely mix and create Razorium! Be careful when creating these chemicals, as they contain Bicaridine. Any leftover Bicaridine will likely mix to create Razorium!
+  Зверніть увагу, що **будь-яка** комбінація цих 4 хімікатів, ймовірно, змішається і створить Рейзоріум! Будьте обережні при створенні цих хімікатів, оскільки вони містять Бікарідин. Будь-який залишок Бікарідину, ймовірно, змішається і створить Рейзоріум!
