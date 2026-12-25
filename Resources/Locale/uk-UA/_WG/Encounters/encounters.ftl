@@ -1,369 +1,366 @@
 wg-encounter-ship-name = {$vessel} {$designation}
-wg-encounter-name-convoy = Convoy {$designation}
-wg-encounter-open-space = open space
+wg-encounter-name-convoy = Конвой {$designation}
+wg-encounter-open-space = відкритий космос
 
-wg-encounter-name-patrol = TSF patrol {$designation}
-wg-encounter-name-freighter = Independent freighter {$designation}
-wg-encounter-name-tsf-transport = TSF transport {$designation}
-wg-encounter-cargo-none = no cargo
-wg-encounter-cargo-general = general cargo
-wg-encounter-cargo-food = foodstuffs
-wg-encounter-cargo-medical = medical supplies
-wg-encounter-cargo-industrial = industrial materials
-wg-encounter-cargo-parts = ship parts
-wg-encounter-cargo-munitions = munitions
-wg-encounter-cargo-arms = arms and equipment
-wg-encounter-cargo-luxury = luxury goods
-wg-encounter-cargo-salvage = salvage and scrap
-wg-encounter-announce-freight-run = This is {$name}, entering the sector with {$cargo}. We make {$stops} stops, first {$destination}. Any traffic on our lane, please keep clear.
-wg-encounter-announce-tsf-transport = All vessels, this is {$name}, a United Nations transport under escort, inbound to {$destination}. Stay outside one kilometre. You will not be warned twice.
-# $need is fuel, thrusters or none. A real call gives the ship's registered name as scanners show it, its position and what it lacks.
-wg-encounter-distress-adrift = Mayday, mayday. This is {$name}, adrift at {$x}, {$y}. { $need ->
-    [fuel] Our generators are dry and our batteries are flat. We need fuel brought aboard to get them started.
-    [thrusters] Our thrusters are wrecked. We need someone with a repair device or spare thrusters.
-   *[none] We have lost propulsion. Requesting assistance from any vessel.
+wg-encounter-name-patrol = Патруль TSF {$designation}
+wg-encounter-name-freighter = Незалежний вантажний корабель {$designation}
+wg-encounter-name-tsf-transport = Транспорт TSF {$designation}
+wg-encounter-cargo-none = без вантажу
+wg-encounter-cargo-general = загальний вантаж
+wg-encounter-cargo-food = продукти харчування
+wg-encounter-cargo-medical = медичні припаси
+wg-encounter-cargo-industrial = промислові матеріали
+wg-encounter-cargo-parts = деталі кораблів
+wg-encounter-cargo-munitions = боєприпаси
+wg-encounter-cargo-arms = зброя та спорядження
+wg-encounter-cargo-luxury = предмети розкоші
+wg-encounter-cargo-salvage = утиль і брухт
+wg-encounter-announce-freight-run = Це {$name}, входить у сектор із {$cargo}. Ми робимо {$stops} зупинок, перша — {$destination}. Весь рух по нашій смузі, будь ласка, тримайтеся осторонь.
+wg-encounter-announce-tsf-transport = Усі судна, це {$name}, транспорт ООН під конвоєм, прямує до {$destination}. Тримайтеся осторонь одного кілометра. Вас не попереджатимуть двічі.
+# $need — це паливо, двигуни або нічого. Справжній виклик дає зареєстровану назву корабля, як її показують сканери, його позицію і чого йому бракує.
+wg-encounter-distress-adrift = Mayday, mayday. Це {$name}, дрейфує на {$x}, {$y}. { $need ->
+    [fuel] Наші генератори сухі, а батареї розряджені. Нам потрібно паливо на борт, щоб запустити їх.
+    [thrusters] Наші двигуни зруйновані. Нам потрібен хтось із ремонтним пристроєм або запасними двигунами.
+   *[none] Ми втратили рух. Запитуємо допомогу в будь-якого судна.
 }
-wg-encounter-zone-warn-label = WARNING ZONE
-wg-encounter-zone-attack-label = ATTACK ZONE
-wg-encounter-zone-warn-1 = {$intruder}, you're {$distance} metres from a restricted vessel. Turn away.
-wg-encounter-zone-warn-2 = {$intruder}, clear the area or we'll open fire.
-wg-encounter-zone-warn-3 = {$intruder}, you're too close. Change course now.
-wg-encounter-zone-attack = {$intruder}, you were warned. Weapons free.
-wg-encounter-zone-unknown = Unidentified vessel
-wg-encounter-zone-identify = Unidentified ship at {$distance} metres, we can't read your IFF. Switch it on or turn back. Those were warning shots.
-wg-encounter-zone-seized = {$intruder}, your codes are invalid. Stop and identify yourself or we'll fire.
-wg-encounter-pirate-zone-warn-1 = {$intruder}, cut your engines and stay right where you are. We are coming alongside.
-wg-encounter-pirate-zone-warn-2 = {$intruder}, stop and open the hold. We're coming aboard.
-wg-encounter-pirate-zone-warn-3 = {$intruder}, we have you at {$distance} metres. Cut your engines.
-wg-encounter-pirate-zone-attack = Too slow, {$intruder}. Light them up.
-wg-encounter-name-pirates = Unidentified raiders {$designation}
-wg-encounter-name-boarders = Pirate boarders {$designation}
-wg-encounter-name-trader = Wandering trader {$designation}
-wg-encounter-name-backup = TSF patrol {$designation} under attack
-wg-encounter-announce-backup = Any vessel, any vessel, this is {$name}. We are engaged by pirate raiders and outgunned. Requesting immediate backup. The Federation pays its debts.
-wg-encounter-kill-bounty-paid = {$amount} thalers paid into your account for killing one of the {$company}.
-wg-encounter-reward-capped = You hit the {$cap} thaler hourly payout cap, so your share for {$name} was cut.
-wg-encounter-reward-paid = For your help with {$name}, {$amount} { $amount ->
-        [one] thaler has
-       *[other] thalers have
-    } been paid into your account.
-wg-encounter-reward-paid-credits = For your help with {$name}, {$amount} { $amount ->
-        [one] thaler has
-       *[other] thalers have
-    } been paid into your account and you have been issued {$credits} military credits.
-wg-encounter-reward-thanks-tsf = All vessels that answered our call: the Federation thanks you. Payment has been made.
-wg-encounter-reward-thanks-hauler = Whoever that was, thank you. We've sent what we can spare.
-wg-encounter-announce-trader = {$name} is passing through the sector, open for business to anyone who comes alongside. Small stock, low prices, no refunds.
-wg-encounter-name-ambush = Hauler {$designation} under attack
-wg-encounter-name-station-blockade = Raider blockade {$designation}
-wg-encounter-announce-station-blockade = All traffic: raiders are holding the approaches to {$origin}. Supply lines are cut and freighters are turning back. Any armed vessel able to drive them off will be paid for it.
-wg-encounter-blockade-zone-warn-1 = {$intruder}, you're {$distance} metres from us. This station is under blockade. Turn back.
-wg-encounter-blockade-zone-warn-2 = {$intruder}, this lane is closed. Come about now.
-wg-encounter-blockade-zone-warn-3 = Last warning, {$intruder}. Turn back from the blockade.
-wg-encounter-blockade-zone-attack = {$intruder} is running the blockade. Open fire!
-wg-encounter-sender-traffic = Sector traffic control
-wg-encounter-announce-freighter = {$name} is entering the sector at {$origin}, inbound to {$destination} with general cargo.
-wg-encounter-announce-ambush = Mayday, mayday, mayday. {$name}. Raiders have jumped us and we can't outrun them. Any vessel in range, we need guns out here. Please hurry.
+wg-encounter-zone-warn-label = ПОПЕРЕДЖУВАЛЬНА ЗОНА
+wg-encounter-zone-attack-label = ЗОНА АТАКИ
+wg-encounter-zone-warn-1 = {$intruder}, ви за {$distance} метрів від обмеженого судна. Відверніть.
+wg-encounter-zone-warn-2 = {$intruder}, очистіть район, інакше відкриємо вогонь.
+wg-encounter-zone-warn-3 = {$intruder}, ви надто близько. Змініть курс зараз.
+wg-encounter-zone-attack = {$intruder}, вас попереджали. Зброя вільна.
+wg-encounter-zone-unknown = Невідоме судно
+wg-encounter-zone-identify = Невідомий корабель за {$distance} метрів, ми не можемо прочитати ваш IFF. Увімкніть його або розверніться. Це були попереджувальні постріли.
+wg-encounter-zone-seized = {$intruder}, ваші коди недійсні. Зупиніться і назвіть себе, інакше стріляємо.
+wg-encounter-pirate-zone-warn-1 = {$intruder}, заглушіть двигуни і залишайтеся там, де є. Ми підійдемо бортом.
+wg-encounter-pirate-zone-warn-2 = {$intruder}, зупиніться і відкрийте трюм. Ми підіймаємося на борт.
+wg-encounter-pirate-zone-warn-3 = {$intruder}, ми маємо вас за {$distance} метрів. Заглушіть двигуни.
+wg-encounter-pirate-zone-attack = Занадто повільно, {$intruder}. Світло на вас.
+wg-encounter-name-pirates = Невідомі нападники {$designation}
+wg-encounter-name-boarders = Пірати-абордажники {$designation}
+wg-encounter-name-trader = Мандрівний торговець {$designation}
+wg-encounter-name-backup = Патруль TSF {$designation} під атакою
+wg-encounter-announce-backup = Будь-яке судно, будь-яке судно, це {$name}. Ми в бою з піратськими нападниками і переважені. Запитуємо негайне підкріплення. Федерація платить свої борги.
+wg-encounter-kill-bounty-paid = {$amount} талерів виплачено на ваш рахунок за вбивство одного з {$company}.
+wg-encounter-reward-capped = Ви досягли ліміту {$cap} талерів на годину, тому ваша частка за {$name} була скорочена.
+wg-encounter-reward-paid = За допомогу з {$name}, {$amount} { $amount ->
+        [one] талер виплачено
+       *[other] талерів виплачено
+    } на ваш рахунок.
+wg-encounter-reward-paid-credits = За допомогу з {$name}, {$amount} { $amount ->
+        [one] талер виплачено
+       *[other] талерів виплачено
+    } на ваш рахунок і вам видано {$credits} військових кредитів.
+wg-encounter-reward-thanks-tsf = Усім суднам, що відповіли на наш виклик: Федерація дякує. Виплату зроблено.
+wg-encounter-reward-thanks-hauler = Хто б це не був, дякуємо. Ми надіслали, що можемо.
+wg-encounter-announce-trader = {$name} проходить через сектор, відкритий для бізнесу для будь-кого, хто підійде бортом. Невеликий запас, низькі ціни, без повернень.
+wg-encounter-name-ambush = Вантажний корабель {$designation} під атакою
+wg-encounter-name-station-blockade = Піратська блокада {$designation}
+wg-encounter-announce-station-blockade = Увесь рух: нападники утримують підходи до {$origin}. Лінії постачання перерізано, вантажні кораблі розвертаються. Будь-яке озброєне судно, здатне їх вибити, буде за це оплачено.
+wg-encounter-blockade-zone-warn-1 = {$intruder}, ви за {$distance} метрів від нас. Ця станція під блокадою. Розверніться.
+wg-encounter-blockade-zone-warn-2 = {$intruder}, ця смуга закрита. Розверніться зараз.
+wg-encounter-blockade-zone-warn-3 = Останнє попередження, {$intruder}. Відверніть від блокади.
+wg-encounter-blockade-zone-attack = {$intruder} прориває блокаду. Відкрити вогонь!
+wg-encounter-sender-traffic = Контроль руху сектора
+wg-encounter-announce-freighter = {$name} входить у сектор з {$origin}, прямує до {$destination} із загальним вантажем.
+wg-encounter-announce-ambush = Mayday, mayday, mayday. {$name}. Нападники стрибнули на нас, і ми не можемо від них втекти. Будь-яке судно в радіусі, нам потрібна зброя тут. Будь ласка, поспішіть.
 
-wg-encounter-preset-quiet = Quiet sector
-wg-encounter-preset-standard = Standard sector
-wg-encounter-preset-dangerous = Dangerous sector
-wg-encounter-vote-title = How dangerous is the sector this round?
-wg-encounter-vote-initiator = Sector traffic control
-wg-encounter-vote-result = This round: {$preset}.
+wg-encounter-preset-quiet = Тихий сектор
+wg-encounter-preset-standard = Стандартний сектор
+wg-encounter-preset-dangerous = Небезпечний сектор
+wg-encounter-vote-title = Наскільки небезпечний сектор у цьому раунді?
+wg-encounter-vote-initiator = Контроль руху сектора
+wg-encounter-vote-result = Цей раунд: {$preset}.
 
-wg-encounter-resolution-expired = Expired
-wg-encounter-resolution-completed = Completed
-wg-encounter-resolution-decided = Decided
-wg-encounter-resolution-destroyed = Destroyed
-wg-encounter-resolution-ended = Ended
+wg-encounter-resolution-expired = Вичерпано
+wg-encounter-resolution-completed = Завершено
+wg-encounter-resolution-decided = Вирішено
+wg-encounter-resolution-destroyed = Знищено
+wg-encounter-resolution-ended = Завершено
 
-# Admin encounter window
-wg-encounter-admin-title = Encounters
-wg-encounter-admin-scheduler = Scheduler
-wg-encounter-admin-enabled = Start encounters automatically
-wg-encounter-admin-paused = Paused
-wg-encounter-admin-next = Next attempt in {$time}
-wg-encounter-admin-next-none = Not running
-wg-encounter-admin-interval = Every (seconds)
-wg-encounter-admin-to = to
-wg-encounter-admin-cap = At most running
-wg-encounter-admin-apply = Apply
-wg-encounter-admin-schedule-now = Pick one now
-wg-encounter-admin-start = Start an encounter
-wg-encounter-admin-distance = Metres north of you
-wg-encounter-admin-spawn = Start
-wg-encounter-admin-prototype-manual = {$id} (manual only)
-wg-encounter-admin-search = Search
-wg-encounter-admin-keep = Keep until ended
-wg-encounter-admin-tier-sector = Sector threat tier
-wg-encounter-admin-tier = Tier {$tier}
-wg-encounter-admin-search-hint = name, prototype, ship or state
-wg-encounter-admin-none = No encounters.
-wg-encounter-admin-none-match = Nothing matches the search.
-wg-encounter-admin-bad-input = Enter whole seconds, a cap and a distance as plain numbers.
-wg-encounter-admin-bad-settings = Intervals must be 30 to 86400 seconds with the longest not below the shortest, and the cap 0 to 10.
-wg-encounter-admin-gone = That encounter or ship no longer exists.
-wg-encounter-admin-expires = Expires in {$time}
-wg-encounter-admin-ship-gone = {$key}: gone, side {$side}
-wg-encounter-admin-teleport = Go to
-wg-encounter-admin-resolve = Resolve
-wg-encounter-admin-end = End and remove
-wg-encounter-admin-crew = Crew
-wg-encounter-admin-preset = Preset
-wg-encounter-admin-budget = Budget in use: {$cost} of {$budget}
-wg-encounter-admin-start-round = Place round-start encounters
-wg-encounter-admin-reveal = Reveal
-wg-encounter-admin-tab-encounters = Running
-wg-encounter-admin-tab-start = Start
-wg-encounter-admin-tab-scheduler = Scheduler
-wg-encounter-admin-show-resolved = Show finished encounters
-wg-encounter-admin-pick = Pick an encounter on the left.
-wg-encounter-admin-start-search-hint = prototype id
-wg-encounter-admin-prototype = Encounter
-wg-encounter-admin-tier-label = Threat
-wg-encounter-admin-prototype-running = {$label} (running)
+# Адміністративне вікно зустрічей
+wg-encounter-admin-title = Зустрічі
+wg-encounter-admin-scheduler = Планувальник
+wg-encounter-admin-enabled = Запускати зустрічі автоматично
+wg-encounter-admin-paused = На паузі
+wg-encounter-admin-next = Наступна спроба через {$time}
+wg-encounter-admin-next-none = Не працює
+wg-encounter-admin-interval = Кожні (секунди)
+wg-encounter-admin-to = до
+wg-encounter-admin-cap = Максимум одночасно
+wg-encounter-admin-apply = Застосувати
+wg-encounter-admin-schedule-now = Обрати зараз
+wg-encounter-admin-start = Запустити зустріч
+wg-encounter-admin-distance = Метрів на північ від вас
+wg-encounter-admin-spawn = Запустити
+wg-encounter-admin-prototype-manual = {$id} (лише вручну)
+wg-encounter-admin-search = Пошук
+wg-encounter-admin-keep = Зберігати до завершення
+wg-encounter-admin-tier-sector = Рівень загрози сектора
+wg-encounter-admin-tier = Рівень {$tier}
+wg-encounter-admin-search-hint = ім'я, прототип, корабель або стан
+wg-encounter-admin-none = Немає зустрічей.
+wg-encounter-admin-none-match = Нічого не відповідає пошуку.
+wg-encounter-admin-bad-input = Введіть цілі секунди, ліміт і відстань як звичайні числа.
+wg-encounter-admin-bad-settings = Інтервали мають бути від 30 до 86400 секунд, найдовший не менший за найкоротший, а ліміт — від 0 до 10.
+wg-encounter-admin-gone = Ця зустріч або корабель більше не існує.
+wg-encounter-admin-expires = Вичерпується через {$time}
+wg-encounter-admin-ship-gone = {$key}: зник, сторона {$side}
+wg-encounter-admin-teleport = Перейти до
+wg-encounter-admin-resolve = Вирішити
+wg-encounter-admin-end = Завершити і видалити
+wg-encounter-admin-crew = Екіпаж
+wg-encounter-admin-preset = Пресет
+wg-encounter-admin-budget = Бюджет у використанні: {$cost} з {$budget}
+wg-encounter-admin-start-round = Розмістити зустрічі початку раунду
+wg-encounter-admin-reveal = Показати
+wg-encounter-admin-tab-encounters = Активні
+wg-encounter-admin-tab-start = Запустити
+wg-encounter-admin-tab-scheduler = Планувальник
+wg-encounter-admin-show-resolved = Показати завершені зустрічі
+wg-encounter-admin-pick = Оберіть зустріч ліворуч.
+wg-encounter-admin-start-search-hint = id прототипу
+wg-encounter-admin-prototype = Зустріч
+wg-encounter-admin-tier-label = Загроза
+wg-encounter-admin-prototype-running = {$label} (активна)
 wg-encounter-admin-list-entry = {$rank}{$name} · {$ships} {$ships ->
-    [one] ship
-   *[other] ships
+    [one] корабель
+   *[other] кораблів
 }{$simulated ->
     [0] {""}
-   *[other] , {$simulated} simulated
+   *[other] , {$simulated} симульованих
 }{$resolved ->
-    [1] {" "}(finished)
+    [1] {" "}(завершено)
    *[other] {""}
 }
-wg-encounter-admin-detail-prototype = Prototype: {$prototype}
-wg-encounter-admin-detail-state = State: {$state}
-wg-encounter-admin-detail-age = Running {$age}
-wg-encounter-admin-detail-pinned = Kept until ended
-wg-encounter-admin-detail-threat = Threat {$threat}
-wg-encounter-admin-ships = Ships
-wg-encounter-admin-ship-line = {$key}: {$name} · {$side} · {$status} · {$crew} crew
-wg-encounter-admin-ship-status-gone = gone
-wg-encounter-admin-ship-status-building = spawning
-wg-encounter-admin-ship-status-simulated = simulated
-wg-encounter-admin-ship-status-disabled = out of the fight
-wg-encounter-admin-ship-status-real = spawned
-wg-encounter-admin-order = Give an order
-wg-encounter-admin-order-ship = Ship
-wg-encounter-admin-order-do = Order
-wg-encounter-admin-order-target = Target
-wg-encounter-admin-order-go = Do it
+wg-encounter-admin-detail-prototype = Прототип: {$prototype}
+wg-encounter-admin-detail-state = Стан: {$state}
+wg-encounter-admin-detail-age = Активна {$age}
+wg-encounter-admin-detail-pinned = Зберігається до завершення
+wg-encounter-admin-detail-threat = Загроза {$threat}
+wg-encounter-admin-ships = Кораблі
+wg-encounter-admin-ship-line = {$key}: {$name} · {$side} · {$status} · {$crew} екіпажу
+wg-encounter-admin-ship-status-gone = зник
+wg-encounter-admin-ship-status-building = створюється
+wg-encounter-admin-ship-status-simulated = симульований
+wg-encounter-admin-ship-status-disabled = поза боєм
+wg-encounter-admin-ship-status-real = створений
+wg-encounter-admin-order = Дати наказ
+wg-encounter-admin-order-ship = Корабель
+wg-encounter-admin-order-do = Наказ
+wg-encounter-admin-order-target = Ціль
+wg-encounter-admin-order-go = Виконати
 wg-encounter-admin-target = {$name} ({$players}), {$distance}
-wg-encounter-admin-target-distance = {$km} km
-wg-encounter-admin-target-elsewhere = another map
-wg-encounter-admin-target-none = No player ships
-wg-encounter-admin-order-extort = Extort
-wg-encounter-admin-order-board = Board
-wg-encounter-admin-order-attack = Attack
-wg-encounter-admin-order-follow = Follow
-wg-encounter-admin-order-cometome = Come to me
-wg-encounter-admin-order-hold = Hold position
-wg-encounter-admin-order-resume = Resume its orders
-wg-encounter-admin-order-spawnnow = Spawn now
-wg-encounter-admin-order-sendaway = Send away
-wg-encounter-admin-order-extort-hint = Goes after the target for its toll: closes in, hails and boards a ship that won't pay.
-wg-encounter-admin-order-board-hint = Runs the target down, docks and raids it.
-wg-encounter-admin-order-attack-hint = Engages the target, then holds where it ends up.
-wg-encounter-admin-order-follow-hint = Keeps station on the target, then holds.
-wg-encounter-admin-order-cometome-hint = Flies to where you are and holds there.
-wg-encounter-admin-order-hold-hint = Stops where it is.
-wg-encounter-admin-order-resume-hint = Takes up the orders it was spawned with.
-wg-encounter-admin-order-spawnnow-hint = Builds the simulated ship's hull and crew now, wherever it is.
-wg-encounter-admin-order-sendaway-hint = Wraps the encounter up: its ships jump out once nobody is aboard.
-wg-encounter-admin-order-no-target = Pick a player ship to aim the order at.
+wg-encounter-admin-target-distance = {$km} км
+wg-encounter-admin-target-elsewhere = інша карта
+wg-encounter-admin-target-none = Немає кораблів гравців
+wg-encounter-admin-order-extort = Вимагати
+wg-encounter-admin-order-board = Абордувати
+wg-encounter-admin-order-attack = Атакувати
+wg-encounter-admin-order-follow = Слідувати
+wg-encounter-admin-order-cometome = Іти до мене
+wg-encounter-admin-order-hold = Тримати позицію
+wg-encounter-admin-order-resume = Відновити накази
+wg-encounter-admin-order-spawnnow = Створити зараз
+wg-encounter-admin-order-sendaway = Відправити геть
+wg-encounter-admin-order-extort-hint = Йде за ціллю за даниною: зближується, викликає і абордує корабель, що не платить.
+wg-encounter-admin-order-board-hint = Наздоганяє ціль, стикується і грабує.
+wg-encounter-admin-order-attack-hint = Атакує ціль, потім утримує позицію.
+wg-encounter-admin-order-follow-hint = Тримається біля цілі, потім утримує позицію.
+wg-encounter-admin-order-cometome-hint = Летить туди, де ви, і тримає позицію.
+wg-encounter-admin-order-hold-hint = Зупиняється там, де є.
+wg-encounter-admin-order-resume-hint = Бере накази, з якими його створили.
+wg-encounter-admin-order-spawnnow-hint = Будує корпус і екіпаж симульованого корабля зараз, де б він не був.
+wg-encounter-admin-order-sendaway-hint = Завершує зустріч: її кораблі стрибають, коли на борту нікого немає.
+wg-encounter-admin-order-no-target = Оберіть корабель гравця, щоб спрямувати наказ.
 wg-encounter-admin-order-done = {$key}: {$order}.
-wg-encounter-admin-order-resolved = That encounter is already over.
-wg-encounter-admin-order-building = That ship is spawning; try again in a moment.
-wg-encounter-admin-order-failed = The ship could not take that order.
-wg-encounter-admin-order-not-extorter = Only an extorter can extort.
-wg-encounter-admin-order-boarding = It is boarding a ship already.
-wg-encounter-admin-order-not-hunter = Only a boarding ship can board.
-wg-encounter-admin-order-newbie = That is a new player's ship, marked (L). NPC ships don't board those.
-wg-encounter-admin-order-not-here = You need to be on the ship's map.
-wg-encounter-admin-order-not-simulated = That ship is already spawned.
+wg-encounter-admin-order-resolved = Ця зустріч уже завершена.
+wg-encounter-admin-order-building = Цей корабель створюється; спробуйте знову за мить.
+wg-encounter-admin-order-failed = Корабель не зміг виконати цей наказ.
+wg-encounter-admin-order-not-extorter = Лише вимагач може вимагати.
+wg-encounter-admin-order-boarding = Він уже абордує корабель.
+wg-encounter-admin-order-not-hunter = Лише корабель-абордажник може абордувати.
+wg-encounter-admin-order-newbie = Це корабель нового гравця, позначений (L). Кораблі NPC не абордують такі.
+wg-encounter-admin-order-not-here = Ви маєте бути на карті корабля.
+wg-encounter-admin-order-not-simulated = Цей корабель уже створений.
 
-# wg_encounter command
-cmd-wg_encounter-desc = Lists, spawns and ends encounters, and runs or pauses the encounter scheduler.
-cmd-wg_encounter-help = Usage: {$command} list | spawn <prototype> [distance] [keep|jump] [tier=N] | end <encounter> | schedule | pause | resume
-cmd-wg_encounter-hint-sub = <subcommand>
-cmd-wg_encounter-hint-prototype = <encounter prototype>
-cmd-wg_encounter-hint-distance = [metres north of you] [keep|jump]
-cmd-wg_encounter-hint-keep = [keep until ended | jump out as usual]
-cmd-wg_encounter-hint-tier = [tier=0..5, the sector threat's if left out]
-cmd-wg_encounter-hint-uid = <encounter entity>
-cmd-wg_encounter-list-line = {$uid} {$prototype} "{$name}" {$state}, {$ships} ships, origin {$x}, {$y}
-cmd-wg_encounter-list-footer = {$count} encounters.
-cmd-wg_encounter-state-active = Active
-cmd-wg_encounter-no-player = You need a body or a ghost on a map to spawn an encounter.
-cmd-wg_encounter-unknown = {$prototype} is not an encounter.
-cmd-wg_encounter-bad-distance = {$arg} is not a distance between 0 and 20000.
-cmd-wg_encounter-bad-tier = {$arg} is not a threat tier from tier=0 to tier={$max}.
-cmd-wg_encounter-spawned = Started "{$name}" as {$uid}.
-cmd-wg_encounter-spawn-failed = {$prototype} could not be started. Station encounters need a station (routes need two) on this map; otherwise the server log says which ship failed.
-cmd-wg_encounter-not-found = {$arg} is not an encounter.
-cmd-wg_encounter-ended = Ended {$uid} and removed its ships.
-cmd-wg_encounter-scheduled = The scheduler started {$uid}.
-cmd-wg_encounter-not-scheduled = The scheduler started nothing; the server log says why.
-cmd-wg_encounter-paused = Encounter scheduler paused.
-cmd-wg_encounter-resumed = Encounter scheduler resumed.
-wg-encounter-distress-attacked = Mayday, mayday! This is {$name}. We are under attack at {$x}, {$y}. Any vessel, please, we need help!
-wg-encounter-map-object = Contact: {$name}
-wg-encounter-map-object-ranked = Contact: {$name} · Threat {$threat}
-wg-encounter-threat-rank = Threat {$threat ->
-    [0] none
-    [1] one chevron
-    [2] two chevrons
-    [3] three chevrons
-    [4] one star
-    [5] two stars
-   *[other] three stars
+# команда wg_encounter
+cmd-wg_encounter-desc = Показує, створює і завершує зустрічі, а також запускає або ставить на паузу планувальник зустрічей.
+cmd-wg_encounter-help = Використання: {$command} list | spawn <прототип> [відстань] [keep|jump] [tier=N] | end <зустріч> | schedule | pause | resume
+cmd-wg_encounter-hint-sub = <підкоманда>
+cmd-wg_encounter-hint-prototype = <прототип зустрічі>
+cmd-wg_encounter-hint-distance = [метрів на північ від вас] [keep|jump]
+cmd-wg_encounter-hint-keep = [зберігати до завершення | стрибнути геть як зазвичай]
+cmd-wg_encounter-hint-tier = [tier=0..5, якщо не вказано — рівень загрози сектора]
+cmd-wg_encounter-hint-uid = <сутність зустрічі>
+cmd-wg_encounter-list-line = {$uid} {$prototype} "{$name}" {$state}, {$ships} кораблів, початок {$x}, {$y}
+cmd-wg_encounter-list-footer = {$count} зустрічей.
+cmd-wg_encounter-state-active = Активна
+cmd-wg_encounter-no-player = Потрібне тіло або привид на карті, щоб створити зустріч.
+cmd-wg_encounter-unknown = {$prototype} не є зустріччю.
+cmd-wg_encounter-bad-distance = {$arg} не є відстанню від 0 до 20000.
+cmd-wg_encounter-bad-tier = {$arg} не є рівнем загрози від tier=0 до tier={$max}.
+cmd-wg_encounter-spawned = Запущено "{$name}" як {$uid}.
+cmd-wg_encounter-spawn-failed = {$prototype} не вдалося запустити. Зустрічі станцій потребують станцію (маршрути — дві) на цій карті; інакше журнал сервера скаже, який корабель зазнав невдачі.
+cmd-wg_encounter-not-found = {$arg} не є зустріччю.
+cmd-wg_encounter-ended = Завершено {$uid} і видалено його кораблі.
+cmd-wg_encounter-scheduled = Планувальник запустив {$uid}.
+cmd-wg_encounter-not-scheduled = Планувальник нічого не запустив; журнал сервера скаже чому.
+cmd-wg_encounter-paused = Планувальник зустрічей на паузі.
+cmd-wg_encounter-resumed = Планувальник зустрічей відновлено.
+wg-encounter-distress-attacked = Mayday, mayday! Це {$name}. Ми під атакою на {$x}, {$y}. Будь-яке судно, будь ласка, нам потрібна допомога!
+wg-encounter-map-object = Контакт: {$name}
+wg-encounter-map-object-ranked = Контакт: {$name} · Загроза {$threat}
+wg-encounter-threat-rank = Загроза {$threat ->
+    [0] жодної
+    [1] одна шеврон
+    [2] два шеврони
+    [3] три шеврони
+    [4] одна зірка
+    [5] дві зірки
+   *[other] три зірки
 }
-wg-encounter-threat-retrofit = Retrofitted civilian hulls
-wg-encounter-threat-gunship = Pirate gunships
-wg-encounter-name-trader-surplus = Surplus dealer {$designation}
-wg-encounter-announce-trader-surplus = {$name} is in the sector with decommissioned military stock. Arms, kit and ammunition, priced to move. Come alongside with your hands where we can see them.
-wg-encounter-name-trader-curios = Curio dealer {$designation}
-wg-encounter-announce-trader-curios = {$name} is passing through with antiques and curiosities from estates across the frontier. One of each, and none of it will be here tomorrow.
-wg-encounter-name-trader-medic = Medical supplier {$designation}
-wg-encounter-announce-trader-medic = {$name} is in the sector with medical stock: dressings, pens, pills and clinic equipment below station prices while they last.
-wg-encounter-name-trader-shipwright = Shipwright {$designation}
-wg-encounter-announce-trader-shipwright = {$name} is in the sector with ship fittings off the slip: thrusters, gyros, drives, airlocks and the boards to run them. Come alongside and bring your refit list.
-wg-encounter-name-trader-fence = Pirate fence {$designation}
-wg-encounter-announce-trader-fence = {$name} is moving goods through the sector, no questions asked. Arms, kit and cheap contraband, and anyone who comes alongside peacefully is welcome to look.
+wg-encounter-threat-retrofit = Переобладнані цивільні корпуси
+wg-encounter-threat-gunship = Піратські канонерки
+wg-encounter-name-trader-surplus = Торговець надлишками {$designation}
+wg-encounter-announce-trader-surplus = {$name} у секторі з демілітаризованим військовим запасом. Зброя, спорядження та боєприпаси за цінами розпродажу. Підходьте бортом, руки там, де ми їх бачимо.
+wg-encounter-name-trader-curios = Торговець курйозами {$designation}
+wg-encounter-announce-trader-curios = {$name} проходить із антикваріатом і курйозами з маєтків по всьому фронтиру. По одному екземпляру, і жодного з них тут не буде завтра.
+wg-encounter-name-trader-medic = Медичний постачальник {$designation}
+wg-encounter-announce-trader-medic = {$name} у секторі з медичним запасом: пов'язки, шприци, пігулки та клінічне обладнання нижче за станційні ціни, поки є.
+wg-encounter-name-trader-shipwright = Корабельник {$designation}
+wg-encounter-announce-trader-shipwright = {$name} у секторі з корабельними фітінгами зі стапеля: двигуни, гіроскопи, приводи, шлюзи та плати для їх керування. Підходьте бортом і беріть свій список переобладнання.
+wg-encounter-name-trader-fence = Піратський паркан {$designation}
+wg-encounter-announce-trader-fence = {$name} переміщує товари через сектор, без зайвих питань. Зброя, спорядження і дешевий контрабандний товар, і будь-хто, хто підійде бортом мирно, може подивитися.
+# Більша засідка
+wg-encounter-name-ambush-large = Вантажний корабель {$designation} під атакою
+wg-encounter-announce-ambush-large = Mayday, mayday, mayday. {$name}. Два нападники загнали нас у кут, і наших гармат не вистачає. Будь-яке судно в радіусі, нам потрібна допомога зараз. Ми заплатимо, що зможемо.
+# Покинуті вантажні кораблі. Виклик дрейфу — wg-encounter-distress-adrift вище.
+wg-encounter-name-stranded = Вимкнений вантажний корабель {$designation}
+wg-encounter-reward-thanks-stranded = Знову маємо рух під нами. Хто б ви не були, дякуємо. Ми надіслали, що можемо.
+# Хибний виклик. Він робиться одразу, на загальному каналі, кораблем, що підлаштовує пастку. На відміну від справжнього, він не дає
+# зареєстрованої назви і позиції, каже лише, що привід зник, і називає клас корпусу, якого немає на сканері.
+wg-encounter-announce-false-mayday = Mayday, mayday. Це вантажний корабель класу "Брут", дрейфує і втрачає енергію. У нас не залишилося приводу. Підходьте бортом і стикуйтеся, будь-яке судно. Ми не можемо протриматися довше.
+# Оболонки мешканців
+wg-encounter-name-hulk = Покинутий корпус {$designation}
+wg-encounter-announce-hulk = Контроль руху всім суднам: {$name}, дрейфує і не зареєстрований, без живлення і без відповіді на жодному каналі. Скани показують рух на борту. Корпус незатребуваний; хто очистить його і подасть його папери, може залишити його собі.
+wg-salvage-claim-gone = Корабель, на який посилаються ці папери, зник.
+wg-salvage-claim-taken = Цей корабель уже має власника.
+wg-salvage-claim-not-aboard = Ви маєте бути на борту корабля, щоб претендувати на нього.
+wg-salvage-claim-no-card = Вам потрібна ID-картка без права власності на корабель, щоб зареєструвати корабель.
+wg-salvage-claim-failed = Реєстр не приймає претензію.
+wg-salvage-claim-done = {$ship} зареєстровано на вас.
+# Права власності зустрічей
+wg-encounter-deed-name = право власності на {$ship}
+wg-encounter-deed-gone = Корабель, на який посилається це право, зник.
+wg-encounter-deed-already = {$ship} уже постійний.
+wg-encounter-deed-done = {$ship} тепер постійний. Він ніколи не зникне.
+wg-encounter-ambush-sprung-1 = Люб'язно, що ви прийшли. Mayday не було ніколи. Заглушіть двигуни і відкрийте трюми, наші друзі вже йдуть на борт.
+wg-encounter-ambush-sprung-2 = Досить близько. Привід, до речі, справний. Зупиніться і приготуйтеся до абордування, інакше кораблі за вами відкриють вогонь.
+wg-encounter-ambush-sprung-3 = Дякуємо за відповідь. Тут ніхто не потребує рятування, крім вас. Заглушіть двигуни, ми забираємо корабель.
+wg-encounter-announce-false-mayday-large = Mayday, mayday. Це вантажний корабель класу "Олімп", дрейфує з гаснучим світлом. У нас не залишилося приводу. Підходьте бортом і стикуйтеся, будь ласка. Ми не можемо протриматися довше.
 
-# Larger ambush
-wg-encounter-name-ambush-large = Freighter {$designation} under attack
-wg-encounter-announce-ambush-large = Mayday, mayday, mayday. {$name}. Two raiders have us boxed in and our guns can't hold them off. Any vessel in range, we need help now. We will pay what we can.
+# Сутички
+wg-encounter-name-skirmish-patrol = Патруль у бою з нападниками {$designation}
+wg-encounter-announce-skirmish-patrol = Контроль руху всім суднам: {$name}. Патруль TSF загнав піратських нападників у кут, і обидві сторони ось-ось відкриють вогонь. Жодна не приймає викликів. Тримайтеся осторонь, якщо не маєте наміру приєднатися до однієї зі сторін.
+wg-encounter-name-skirmish-bands = Ворогуючі банди нападників {$designation}
+wg-encounter-announce-skirmish-bands = Контроль руху всім суднам: {$name}. Дві банди нападників знайшли одна одну у відкритому космосі і зводять старі рахунки. Жодна не приймає викликів. Тримайтеся осторонь обох, або оберіть одну.
+wg-encounter-name-skirmish-corsairs = Патруль у бою з корсарами {$designation}
+wg-encounter-announce-skirmish-corsairs = Контроль руху всім суднам: {$name}. Патруль TSF загнав екіпаж корсарів RedSail у кут у відкритому космосі. Очікуйте важкого вогню. Будь-хто, хто опиниться між ними, залишається сам.
+wg-encounter-name-skirmish-hostile = Бій у русі {$designation}
+wg-encounter-announce-skirmish-hostile = Контроль руху всім суднам: {$name}. Дві озброєні сторони б'ються у відкритому космосі, і обидві стріляють у будь-кого, хто наближається. Не наближайтеся до жодної.
+wg-encounter-reward-thanks-skirmish-tsf = Патруль TSF до суден, що стали з нами: ваша допомога відзначена і оплачена.
+wg-encounter-reward-thanks-skirmish-pirates = Ви добре б'єтеся для незнайомця. Ось ваша частка з того, що ми в них забрали.
+wg-encounter-reward-thanks-skirmish-corsairs = RedSail пам'ятає послугу. Беріть свою частку і летіть далі.
 
-# Stranded freighters. The adrift call is wg-encounter-distress-adrift above.
-wg-encounter-name-stranded = Disabled freighter {$designation}
-wg-encounter-reward-thanks-stranded = That's thrust under us again. Whoever you are, thank you. We've sent what we can spare.
+# Чорний ринок. У радіоефір виходить лише чутка, після того як хтось із ним бився.
+wg-encounter-name-blackmarket = Незареєстрований транспорт {$designation}
+wg-encounter-announce-blackmarket = Контроль руху сектора має непідтверджені повідомлення про збройний вогонь навколо {$name}, судна, якого немає в маніфесті. Що б воно не перевозило, це не ліцензовано. Тримайтеся осторонь.
+wg-encounter-blackmarket-zone-warn-1 = {$intruder}, ви за {$distance} метрів від приватного судна. Відступіть.
+wg-encounter-blackmarket-zone-warn-2 = {$intruder}, це приватна доставка. Тримайтеся осторонь.
+wg-encounter-blackmarket-zone-warn-3 = Ми не чекали гостей, {$intruder}. Рухайтеся далі.
+wg-encounter-blackmarket-zone-attack = {$intruder}, це був ваш останній шанс. Відкрити вогонь.
 
-# False mayday. It is made at once, on the common channel, by the ship that baits the trap. Unlike a real call it gives no
-# registered name and no position, says only that the drive is gone, and names a hull class that is not the one on the scanner.
-wg-encounter-announce-false-mayday = Mayday, mayday. This is a Brute-class hauler, adrift and losing power. We have no drive left. Come alongside and dock, any vessel. We can't hold out much longer.
-# Dweller hulks
-wg-encounter-name-hulk = Derelict hull {$designation}
-wg-encounter-announce-hulk = Traffic control to all vessels: {$name}, adrift and unregistered, no power and no answer on any channel. Scans show movement aboard. The hull is unclaimed; whoever clears it and files its papers may keep it.
-wg-salvage-claim-gone = The ship these papers name is gone.
-wg-salvage-claim-taken = That ship already has an owner.
-wg-salvage-claim-not-aboard = You have to be aboard the ship to claim it.
-wg-salvage-claim-no-card = You need an ID card that holds no ship deed to register the ship to.
-wg-salvage-claim-failed = The registry won't take the claim.
-wg-salvage-claim-done = {$ship} is registered to you.
-# Encounter ship deeds
-wg-encounter-deed-name = deed to {$ship}
-wg-encounter-deed-gone = The ship this deed names is gone.
-wg-encounter-deed-already = {$ship} is already permanent.
-wg-encounter-deed-done = {$ship} is now permanent. It will never despawn.
-wg-encounter-ambush-sprung-1 = Kind of you to come. There never was a mayday. Cut your engines and open your holds, our friends are already on their way in.
-wg-encounter-ambush-sprung-2 = That's close enough. Drive's fine, by the way. Shut down and stand by to be boarded, or the ships behind you open fire.
-wg-encounter-ambush-sprung-3 = Thanks for answering. Nobody here needs rescuing but you. Kill your engines, we're taking the ship.
-wg-encounter-announce-false-mayday-large = Mayday, mayday. This is an Olympus-class freighter, adrift with the lights failing. We have no drive left. Come alongside and dock, please. We can't hold out much longer.
+# Флот династії Фаєтон. Його зонні рядки нікого не називають, бо ворожі сутички використовують їх на кожному кораблі.
+wg-encounter-name-pdv-patrol = Патруль династії {$designation}
+wg-encounter-name-pdv-transport = Вантажний конвой династії {$designation}
+wg-encounter-announce-pdv-transport = Усі судна, це {$name}, вантажний конвой династії Фаєтон під конвоєм Авангарду, прямує до {$destination}. Усі судна, тримайтеся осторонь одного кілометра. Вас не попереджатимуть двічі.
+wg-encounter-pdv-zone-warn-1 = {$intruder}, це Авангард. Ви за {$distance} метрів від нашого корабля. Відверніть.
+wg-encounter-pdv-zone-warn-2 = {$intruder}, очистіть зону патруля Авангарду, інакше стріляємо.
+wg-encounter-pdv-zone-warn-3 = {$intruder}, за наказом султана, тримайтеся осторонь цього судна.
+wg-encounter-pdv-zone-attack = Авангард усім станціям, атакувати {$intruder}.
+wg-encounter-name-pdv-backup = Патруль династії {$designation} під атакою
+wg-encounter-announce-pdv-backup = Будь-яке судно, будь-яке судно, це {$name}. Бійці Федерації стрибнули на нас, і ми переважені. Запитуємо негайне підкріплення. Авангард платить свої борги, і з відсотками.
+wg-encounter-reward-thanks-pdv = Усім суднам, що відповіли на наш виклик: Авангард дякує, і султан пам'ятає. Виплату зроблено.
+wg-encounter-announce-pdv-backup-reavers = Будь-яке судно, будь-яке судно, це {$name}. Нападники-розбійники стрибнули на нас, і ми переважені. Запитуємо негайне підкріплення. Авангард платить свої борги, і з відсотками.
+wg-encounter-announce-pdv-frigate-reavers = Усі судна, усі судна, це {$name}. Банда розбійників оточила нас з усіх боків, і ми отримуємо удари швидше, ніж можемо відповідати. Будь-яке озброєне судно, атакуйте розбійників.
+wg-encounter-announce-pdv-capital-reavers = Усі судна, усі судна, це {$name}. Військова банда розбійників кинулася на нас, і наші екрани відмовляють. Будь-яке озброєне судно, атакуйте розбійників. Султан не забуває боргу.
+wg-encounter-name-skirmish-navies = Ворогуючі патрулі {$designation}
+wg-encounter-announce-skirmish-navies = Контроль руху всім суднам: {$name}. Патруль TSF і патруль династії зустрілися у відкритому космосі і ось-ось відкриють вогонь. Жоден не приймає викликів. Тримайтеся осторонь, якщо не маєте наміру приєднатися до однієї зі сторін.
+wg-encounter-name-skirmish-pdv-corsairs = Патруль династії у бою з корсарами {$designation}
+wg-encounter-announce-skirmish-pdv-corsairs = Контроль руху всім суднам: {$name}. Патруль династії спіймав екіпаж корсарів RedSail у відкритому космосі і має намір його знищити. Очікуйте важкого вогню. Будь-хто, хто опиниться між ними, залишається сам.
+wg-encounter-reward-thanks-skirmish-pdv = Патруль Авангарду до суден, що стали з нами: ваша допомога відзначена, і гаманець султана за неї заплатив.
 
-# Skirmishes
-wg-encounter-name-skirmish-patrol = Patrol engaging raiders {$designation}
-wg-encounter-announce-skirmish-patrol = Traffic control to all vessels: {$name}. A TSF patrol has run pirate raiders to ground and the two are about to trade fire. Neither is taking calls. Keep clear, unless you mean to take a side.
-wg-encounter-name-skirmish-bands = Rival raiders {$designation}
-wg-encounter-announce-skirmish-bands = Traffic control to all vessels: {$name}. Two raider bands have found each other in open space and are settling an old score. Neither is taking calls. Stay clear of both, or pick one.
-wg-encounter-name-skirmish-corsairs = Patrol engaging corsairs {$designation}
-wg-encounter-announce-skirmish-corsairs = Traffic control to all vessels: {$name}. A TSF patrol has cornered a RedSail corsair crew in open space. Expect heavy fire. Anything that gets between them is on its own.
-wg-encounter-name-skirmish-hostile = Running battle {$designation}
-wg-encounter-announce-skirmish-hostile = Traffic control to all vessels: {$name}. Two armed parties are fighting it out in open space, and both are firing on anything that comes near. Do not approach either one.
-wg-encounter-reward-thanks-skirmish-tsf = TSF patrol to the vessels that stood with us: your help is noted, and it has been paid for.
-wg-encounter-reward-thanks-skirmish-pirates = You fight well for a stranger. Here is a cut of what we took off them.
-wg-encounter-reward-thanks-skirmish-corsairs = RedSail remembers a favour. Take your share and fly on.
+# Фрегати під атакою
+wg-encounter-name-frigate = Фрегат TSF {$designation} під атакою
+wg-encounter-announce-frigate = Mayday, mayday, усі судна, це {$name}. Банда піратів оточила нас, нападники та бійці з кожного боку, і наших гармат не вистачає. Будь-яке озброєне судно, атакуйте піратів. Федерація заплатить, і добре.
+wg-encounter-name-pdv-frigate = Фрегат династії {$designation} під атакою
+wg-encounter-announce-pdv-frigate = Усі судна, усі судна, це {$name}. Ударна група Федерації атакує нас з усіх боків, і ми отримуємо удари швидше, ніж можемо відповідати. Будь-яке озброєне судно, атакуйте бійців Федерації. Авангард платить свої борги, і з відсотками.
 
-# Black market transport. Only a rumour goes out, once someone has fought it.
-wg-encounter-name-blackmarket = Unregistered transport {$designation}
-wg-encounter-announce-blackmarket = Sector traffic control has unconfirmed reports of weapons fire around {$name}, a vessel on no manifest. Whatever it carries, it isn't licensed. Keep your distance.
-wg-encounter-blackmarket-zone-warn-1 = {$intruder}, you're {$distance} metres from a private vessel. Back off.
-wg-encounter-blackmarket-zone-warn-2 = {$intruder}, this is a private delivery. Keep your distance.
-wg-encounter-blackmarket-zone-warn-3 = We're not expecting company, {$intruder}. Move along.
-wg-encounter-blackmarket-zone-attack = {$intruder}, that was your last chance. Open fire.
+# Важчі та дивніші патрулі
+wg-encounter-name-patrol-heavy = Важкий патруль TSF {$designation}
+wg-encounter-announce-patrol-heavy = Контроль руху всім суднам: {$name}. Канонерський човен Федерації та конвой тримають позицію біля {$destination} протягом деякого часу. Усьому руху радять триматися осторонь.
+wg-encounter-name-pdv-patrol-heavy = Важкий патруль династії {$designation}
+wg-encounter-announce-pdv-patrol-heavy = Контроль руху всім суднам: {$name}. Канонерський човен Авангарду та конвой тримають позицію біля {$destination} протягом деякого часу. Усьому руху радять триматися осторонь.
+wg-encounter-name-ussp-patrol = Залишок Союзу {$designation}
+wg-encounter-announce-ussp-patrol = Контроль руху всім суднам: {$name}. Кораблі Союзу тримають позицію у відкритому космосі і не відповідають ні на які виклики. Усьому руху радять триматися подалі.
+wg-encounter-ussp-zone-warn-1 = {$intruder}, відстань {$distance} метрів. Ви в просторі Союзу. Розверніться.
+wg-encounter-ussp-zone-warn-2 = {$intruder}, це корабель Союзу. Змініть курс і очистіть нашу зону патруля.
+wg-encounter-ussp-zone-warn-3 = {$intruder}, ваш дозвіл недійсний у просторі Союзу. Розверніться.
+wg-encounter-ussp-zone-attack = {$intruder} проігнорував наше попередження. Відкрити вогонь.
 
-# Phaethon Dynasty navy. Its zone lines name nobody, because the hostile skirmishes use them on every ship.
-wg-encounter-name-pdv-patrol = Dynasty patrol {$designation}
-wg-encounter-name-pdv-transport = Dynasty supply convoy {$designation}
-wg-encounter-announce-pdv-transport = All vessels, this is {$name}, a Phaethon Dynasty supply convoy under Vanguard escort, inbound to {$destination}. All vessels, stay outside one kilometre. You will not be warned twice.
-wg-encounter-pdv-zone-warn-1 = {$intruder}, this is the Vanguard. You're {$distance} metres from our ship. Turn away.
-wg-encounter-pdv-zone-warn-2 = {$intruder}, clear the Vanguard patrol zone or we will fire.
-wg-encounter-pdv-zone-warn-3 = {$intruder}, by order of the Sultan, keep clear of this vessel.
-wg-encounter-pdv-zone-attack = Vanguard to all stations, engage {$intruder}.
-wg-encounter-name-pdv-backup = Dynasty patrol {$designation} under attack
-wg-encounter-announce-pdv-backup = Any vessel, any vessel, this is {$name}. Federation fighters have jumped us and we are outgunned. Requesting immediate backup. The Vanguard repays its debts, and with interest.
-wg-encounter-reward-thanks-pdv = All vessels that answered our call: the Vanguard thanks you, and the Sultan remembers. Payment has been made.
-wg-encounter-announce-pdv-backup-reavers = Any vessel, any vessel, this is {$name}. Reaver raiders have jumped us and we are outgunned. Requesting immediate backup. The Vanguard repays its debts, and with interest.
-wg-encounter-announce-pdv-frigate-reavers = All vessels, all vessels, this is {$name}. A Reaver pack is on us from every side and we are taking hits faster than we can answer them. Any armed vessel, engage the Reavers.
-wg-encounter-announce-pdv-capital-reavers = All vessels, all vessels, this is {$name}. A Reaver war band has thrown itself at us and our screens are failing. Any armed vessel, engage the Reavers. The Sultan does not forget a debt.
-wg-encounter-name-skirmish-navies = Rival patrols {$designation}
-wg-encounter-announce-skirmish-navies = Traffic control to all vessels: {$name}. A TSF patrol and a Dynasty patrol have met in open space and are about to trade fire. Neither is taking calls. Keep clear, unless you mean to take a side.
-wg-encounter-name-skirmish-pdv-corsairs = Dynasty patrol engaging corsairs {$designation}
-wg-encounter-announce-skirmish-pdv-corsairs = Traffic control to all vessels: {$name}. A Dynasty patrol has caught a RedSail corsair crew in open space and means to finish it. Expect heavy fire. Anything that gets between them is on its own.
-wg-encounter-reward-thanks-skirmish-pdv = Vanguard patrol to the vessels that stood with us: your help is noted, and the Sultan's purse has paid for it.
+# Бій капітальних флотів
+wg-encounter-name-fleet-battle = Бій капітальних флотів {$designation}
+wg-encounter-announce-fleet-battle = ГАММА-ТРИВОГА. Контроль руху всім суднам: {$name}. Угода Целестинуса порушена. Капітальний корабель Федерації зі своїм фрегатним екраном зустрівся з бойовою групою династії у відкритому космосі і вступив у бій. Усьому цивільному руху триматися осторонь. Обидва флоти закликають будь-яке озброєне судно, що битиметься за них.
 
-# Frigates under attack
-wg-encounter-name-frigate = TSF frigate {$designation} under attack
-wg-encounter-announce-frigate = Mayday, mayday, all vessels, this is {$name}. A pirate pack has us surrounded, raiders and fighters on every quarter, and our guns can't hold them all. Any armed vessel, engage the pirates. The Federation will pay, and pay well.
-wg-encounter-name-pdv-frigate = Dynasty frigate {$designation} under attack
-wg-encounter-announce-pdv-frigate = All vessels, all vessels, this is {$name}. A Federation strike group is on us from every side and we are taking hits faster than we can answer them. Any armed vessel, engage the Federation fighters. The Vanguard repays its debts, and with interest.
+# Капітальні кораблі під атакою
+wg-encounter-name-capital = Капітальний корабель TSF {$designation} під атакою
+wg-encounter-announce-capital = Mayday, mayday, усі судна, це {$name}. Флотилія піратів оточила нас, нападники та бійці з кожного боку, і вони абордують наші пошкоджені секції. Будь-яке озброєне судно в секторі, атакуйте піратів.
+wg-encounter-name-pdv-capital = Капітальний корабель династії {$designation} під атакою
+wg-encounter-announce-pdv-capital = Усі судна, усі судна, це {$name}. Ударне крило Федерації кинулося на нас, і наші екрани відмовляють. Будь-яке озброєне судно, атакуйте Федерацію. Султан не забуває боргу.
 
-# Heavier and stranger patrols
-wg-encounter-name-patrol-heavy = TSF heavy patrol {$designation}
-wg-encounter-announce-patrol-heavy = Traffic control to all vessels: {$name}. A Federation gunboat and escort are holding station off {$destination} for the next while. All traffic is advised to keep its distance.
-wg-encounter-name-pdv-patrol-heavy = Dynasty heavy patrol {$designation}
-wg-encounter-announce-pdv-patrol-heavy = Traffic control to all vessels: {$name}. A Vanguard gunboat and escort are holding station off {$destination} for the next while. All traffic is advised to keep its distance.
-wg-encounter-name-ussp-patrol = Union remnant {$designation}
-wg-encounter-announce-ussp-patrol = Traffic control to all vessels: {$name}. Union warships are holding a position in open space and answering nobody's hails. All traffic is advised to give them a wide berth.
-wg-encounter-ussp-zone-warn-1 = {$intruder}, range {$distance} metres. You're in Union space. Turn back.
-wg-encounter-ussp-zone-warn-2 = {$intruder}, this is a Union warship. Change course and clear our patrol area.
-wg-encounter-ussp-zone-warn-3 = {$intruder}, your clearance isn't valid in Union space. Turn around.
-wg-encounter-ussp-zone-attack = {$intruder} ignored our warning. Open fire.
+# Суперкапітальні кораблі під атакою
+wg-encounter-name-supercapital = Суперкапітальний корабель TSF {$designation} під атакою
+wg-encounter-announce-supercapital = Mayday, mayday, усі судна, це {$name}. Уся піратська флотилія навалилася на Ченду: важкі кораблі, нападники і бійці з кожного боку, і наші екрани йдуть. Це останній авіаносець Федерації. Будь-яке озброєне судно в секторі, атакуйте піратів. Федерація не забуде тих, хто прийшов.
+wg-encounter-name-pdv-supercapital = Суперкапітальний корабель династії {$designation} під атакою
+wg-encounter-announce-pdv-supercapital = Усі судна, усі судна, це {$name}. Ударна сила Федерації навалилася на Юпітер усім, що має, і наші екрани відмовляють. Це флагман Авангарду. Будь-яке озброєне судно в секторі, атакуйте Федерацію.
 
-# Capital fleet battle
-wg-encounter-name-fleet-battle = Capital fleet action {$designation}
-wg-encounter-announce-fleet-battle = GAMMA ALERT. Traffic control to all vessels: {$name}. The Caelestinus Accord has broken. A Federation capital ship and its frigate screen have met a Dynasty battle group in open space and are engaging. All civilian traffic is to stay well clear. Both navies are calling for any armed vessel that will fight for them.
+# Бій суперкапітальних флотів
+wg-encounter-name-fleet-battle-large = Великий бій флотів {$designation}
+wg-encounter-announce-fleet-battle-large = ЕПСИЛОН-ТРИВОГА. Контроль руху всім суднам: {$name}. Угода Целестинуса порушена. Федерація і династія зобов'язали свої суперкапітальні кораблі разом із капітальними кораблями та винищувальними крилами. Повномасштабний бій флотів триває у відкритому космосі. Усьому цивільному руху негайно очистити смуги сектора. Обидва флоти закликають будь-яке озброєне судно, що битиметься за них.
+wg-encounter-name-trader-exotic = Торговці екзотикою {$designation}
+wg-encounter-announce-trader-exotic = {$name} у секторі під конвоєм Blackhawk з корабельними гарматами, жорсткими точками і системами, яких немає в жодному каталозі. Серйозні покупці можуть підійти бортом. Усім іншим радимо: конвой не для показу.
 
-# Capitals under attack
-wg-encounter-name-capital = TSF capital ship {$designation} under attack
-wg-encounter-announce-capital = Mayday, mayday, all vessels, this is {$name}. A pirate flotilla has us surrounded, raiders and fighters from every quarter, and they are boarding our wounded sections. Any armed vessel in the sector, engage the pirates.
-wg-encounter-name-pdv-capital = Dynasty capital ship {$designation} under attack
-wg-encounter-announce-pdv-capital = All vessels, all vessels, this is {$name}. A Federation strike wing has thrown itself at us and our screens are failing. Any armed vessel, engage the Federation. The Sultan does not forget a debt.
+# Патрулі фрегатів, капітальних і суперкапітальних кораблів
+wg-encounter-name-frigate-patrol = Патруль фрегатів TSF {$designation}
+wg-encounter-announce-frigate-patrol = Контроль руху всім суднам: {$name}. Фрегат Федерації та винищувальне крило тримають позицію біля {$destination} протягом деякого часу. Руху династії радять триматися осторонь.
+wg-encounter-name-pdv-frigate-patrol = Патруль фрегатів династії {$designation}
+wg-encounter-announce-pdv-frigate-patrol = Контроль руху всім суднам: {$name}. Фрегат Авангарду та винищувальне крило тримають позицію біля {$destination} протягом деякого часу. Руху Федерації радять триматися осторонь.
+wg-encounter-name-capital-patrol = Патруль капітальних кораблів TSF {$designation}
+wg-encounter-announce-capital-patrol = Контроль руху всім суднам: {$name}. Капітальний корабель Федерації Flyssa та її винищувальне крило тримають позицію біля {$destination}. Руху династії радять триматися осторонь.
+wg-encounter-name-pdv-capital-patrol = Патруль капітальних кораблів династії {$designation}
+wg-encounter-announce-pdv-capital-patrol = Контроль руху всім суднам: {$name}. Капітальний корабель Авангарду Saturn та її винищувальне крило тримають позицію біля {$destination}. Руху Федерації радять триматися осторонь.
+wg-encounter-name-supercapital-patrol = Патруль суперкапітальних кораблів TSF {$designation}
+wg-encounter-announce-supercapital-patrol = Контроль руху всім суднам: {$name}. Суперкапітальний корабель Федерації Chengdu та її винищувальне крило тримають позицію біля {$destination}. Руху династії радять триматися осторонь.
+wg-encounter-name-pdv-supercapital-patrol = Патруль суперкапітальних кораблів династії {$designation}
+wg-encounter-announce-pdv-supercapital-patrol = Контроль руху всім суднам: {$name}. Суперкапітальний корабель Авангарду Jupiter та її винищувальне крило тримають позицію біля {$destination}. Руху Федерації радять триматися осторонь.
 
-# Supercapitals under attack
-wg-encounter-name-supercapital = TSF supercapital {$designation} under attack
-wg-encounter-announce-supercapital = Mayday, mayday, all vessels, this is {$name}. The whole pirate flotilla has fallen on the Chengdu: heavies, raiders and fighters from every quarter, and our screens are going. This is the Federation's last carrier. Every armed vessel in the sector, engage the pirates. The Federation will not forget who came.
-wg-encounter-name-pdv-supercapital = Dynasty supercapital {$designation} under attack
-wg-encounter-announce-pdv-supercapital = All vessels, all vessels, this is {$name}. A Federation strike force has fallen on the Jupiter with everything it has and our screens are failing. This is the Vanguard's flagship. Every armed vessel in the sector, engage the Federation.
-
-# Supercapital fleet battle
-wg-encounter-name-fleet-battle-large = Grand fleet action {$designation}
-wg-encounter-announce-fleet-battle-large = EPSILON ALERT. Traffic control to all vessels: {$name}. The Caelestinus Accord has broken. The Federation and the Dynasty have committed their supercapitals, with their capital ships and fighter wings. A full fleet action is under way in open space. All civilian traffic is to clear the sector lanes at once. Both navies are calling for every armed vessel that will fight for them.
-wg-encounter-name-trader-exotic = Exotic dealers {$designation}
-wg-encounter-announce-trader-exotic = {$name} is in the sector under Blackhawk escort with ship guns, hardpoints and systems that don't reach any catalogue. Serious buyers may come alongside. Anyone else is advised that the escort is not for show.
-
-# Frigate, capital and supercapital patrols
-wg-encounter-name-frigate-patrol = TSF frigate patrol {$designation}
-wg-encounter-announce-frigate-patrol = Traffic control to all vessels: {$name}. A Federation frigate and fighter wing are holding station off {$destination} for the next while. Dynasty traffic is advised to keep well clear.
-wg-encounter-name-pdv-frigate-patrol = Dynasty frigate patrol {$designation}
-wg-encounter-announce-pdv-frigate-patrol = Traffic control to all vessels: {$name}. A Vanguard frigate and fighter wing are holding station off {$destination} for the next while. Federation traffic is advised to keep well clear.
-wg-encounter-name-capital-patrol = TSF capital patrol {$designation}
-wg-encounter-announce-capital-patrol = Traffic control to all vessels: {$name}. The Federation capital ship Flyssa and her fighter wing are holding station off {$destination}. Dynasty traffic is advised to keep well clear.
-wg-encounter-name-pdv-capital-patrol = Dynasty capital patrol {$designation}
-wg-encounter-announce-pdv-capital-patrol = Traffic control to all vessels: {$name}. The Vanguard capital ship Saturn and her fighter wing are holding station off {$destination}. Federation traffic is advised to keep well clear.
-wg-encounter-name-supercapital-patrol = TSF supercapital patrol {$designation}
-wg-encounter-announce-supercapital-patrol = Traffic control to all vessels: {$name}. The Federation supercapital Chengdu and her fighter wing are holding station off {$destination}. Dynasty traffic is advised to keep well clear.
-wg-encounter-name-pdv-supercapital-patrol = Dynasty supercapital patrol {$designation}
-wg-encounter-announce-pdv-supercapital-patrol = Traffic control to all vessels: {$name}. The Vanguard supercapital Jupiter and her fighter wing are holding station off {$destination}. Federation traffic is advised to keep well clear.
-
-# Traders answering a hail; the caller can ask them to hold position so they can dock.
-wg-encounter-trader-hail-greet = Trader here, under way. What can we do for you?
-wg-encounter-trader-hail-holding = Trader here. We're holding position, come alongside when you're ready.
-wg-encounter-trader-hail-stop = Hold position, we're coming to dock.
-wg-encounter-trader-hail-leave = Never mind.
-wg-encounter-trader-hail-stopping = Understood. Holding position for {$minutes} minutes. Dock when ready.
-wg-encounter-trader-hail-cannot = Sorry, we can't stop here.
-wg-encounter-trader-hail-farewell = Safe travels.
-wg-encounter-admin-target-anchor = reality anchor
+# Торговці, що відповідають на виклик; викликач може попросити їх тримати позицію, щоб пристикуватися.
+wg-encounter-trader-hail-greet = Торговець на зв'язку, у русі. Чим можемо допомогти?
+wg-encounter-trader-hail-holding = Торговець на зв'язку. Ми тримаємо позицію, підходьте бортом, коли будете готові.
+wg-encounter-trader-hail-stop = Тримайте позицію, ми йдемо стикуватися.
+wg-encounter-trader-hail-leave = Забудьте.
+wg-encounter-trader-hail-stopping = Зрозуміло. Тримаємо позицію {$minutes} хвилин. Стикуйтеся, коли будете готові.
+wg-encounter-trader-hail-cannot = Вибачте, ми не можемо тут зупинитися.
+wg-encounter-trader-hail-farewell = Щасливого шляху.
+wg-encounter-admin-target-anchor = якір реальності
