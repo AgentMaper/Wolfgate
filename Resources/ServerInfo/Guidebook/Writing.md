@@ -1,20 +1,19 @@
-# Writing
+# Письмо
 
-Using a pen, you can write on paper or in books. Nanotrasen provides everyone with a spare pen in their PDA.
+Використовуючи ручку, ви можете писати на папері або в книгах. Nanotrasen надає всім запасну ручку в КПК.
 
-## Formatting
+## Форматування
 
-You can use the following sigils:
+Ви можете використовувати такі символи:
 
-- [color=tan]\[color=color\]\[\/color\][/color] — to change the color of the text
-- [color=tan]\[head=n\]\[\/head\][/color] — where *n* is the heading level (1 – 3)
-- [color=tan]\[bullet\/\][/color] — to insert a bullet point (useful for lists)
-- [color=tan]**\[bold\]\[\/bold\]**[/color], [color=tan]*\[italic\]\[\/italic\]*[/color] — for emphasis
+- [color=tan]\[color=color\]\[\/color\][/color] — щоб змінити колір тексту
+- [color=tan]\[head=n\]\[\/head\][/color] — де *n* — рівень заголовка (1 – 3)
+- [color=tan]\[bullet\/\][/color] — щоб вставити маркер (корисно для списків)
+- [color=tan]**\[bold\]\[\/bold\]**[/color], [color=tan]*\[italic\]\[\/italic\]*[/color] — для виділення
 
-You can combine **[italic]bold and italic[/italic]** tags, or use the shortcut [color=tan]***\[bolditalic\]***[/color].
+Ви можете поєднувати **[italic]жирний і курсивний[/italic]** теги, або використовувати скорочення [color=tan]***\[bolditalic\]***[/color].
 
-Color supports either hexadecimal or most HTML color names. For example:
+Колір підтримує або шістнадцяткові значення, або більшість HTML-назв кольорів. Наприклад:
 
 - [color=#ff0000]\[color=#ff0000\]\[\/color\][/color]
 - [color=red]\[color=red\]\[\/color\][/color]
-
