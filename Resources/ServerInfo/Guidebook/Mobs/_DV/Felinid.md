@@ -1,62 +1,61 @@
-  # Felinids
+  # Фелініди
 
   <Box>
     <GuideEntityEmbed Entity="MobFelinidDummy" Caption=""/>
   </Box>
 
-  Small and mischievous cat-eared people. Being small in itself has lots of upsides and downsides. They can hide inside duffelbags.
+  Невеликі і хитрі люди з котячими вухами. Бути малим саме по собі має багато плюсів і мінусів. Вони можуть ховатися всередині рюкзаків.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сире м'ясо.
+  - Отримують отруєння Теоброміном (Шоколад, Чай, Кава) і Аліумом (Цибуля, Часник).
 
-  ## Benefits
+  ## Переваги
 
-  - They are smaller than Humans, making them harder to hit.
-  - Can fit in duffelbags.
-  - Have the ability to throw up a hairball to get rid of some of the chemicals from their bloodstream.
-  - Able to eat mice and rats after picking them up. This has the benefit of regenerating the hairball ability and feeding them.
-  - Uses their claws to do Slashing damage and Piercing damage.
-  - Can walk completely silently, but only while barefooted.
-<!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  - Mines, mousetraps and other floor traps don't go off under them, and they don't slip on wet floors. This works in any footwear. Xenonid eggs and resin traps still work on them. They can't buy the sole sensors augment.
+  - Вони менші за людей, що робить їх важчими для влучання.
+  - Можуть поміститися в рюкзаки.
+  - Мають здатність випльовувати грудку шерсті, щоб позбутися частини хімікатів зі свого кровотоку.
+  - Можуть їсти мишей і щурів після того, як підібрали їх. Це має перевагу відновлення здатності грудки шерсті і годування їх.
+  - Використовують кігті для різаної і проникаючої шкоди.
+  - Можуть ходити абсолютно безшумно, але лише босоніж.
+  <!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  - Міни, мишоловки та інші підлогові пастки не спрацьовують під ними, і вони не ковзають на мокрій підлозі. Це працює в будь-якому взутті. Яйця ксенонідів і смоляні пастки все ще працюють на них. Вони не можуть купити аугмент сенсорів підошви.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - Takes 10% more Blunt and Slash damage.
-  - Are easily shoved, pushed and carried around by every other morphotype due to their small size.
-  - They are weaker and struggle to carry and pull things due to their small size. They are unable to carry an Oni.
+  - Отримують на 10% більше тупої і різаної шкоди.
+  - Їх легко штовхнути, збити і переносити будь-яким іншим морфотипом через їхній малий розмір.
+  - Вони слабші і їм важко носити та тягнути речі через малий розмір. Вони не можуть нести Оні.
 
-  ## Soft Paws
+  ## М'які лапи
 
-  This species lands softer when dropping from high altitudes. (In layman's terms, they have a higher distance where falling does not hurt or stun them.)
+  Цей вид приземляється м'якше при падінні з великої висоти. (В термінах леймана, у них більша відстань, з якої падіння не шкодить і не оглушує.)
 
-  ## Up High
+  ## Високо
 
-  Right-click a locker, a closet or a vending machine and choose Climb on top. It takes 2 seconds and both hands empty.
+  Клікніть ПКМ на шафку, закритий простір або вендинговий автомат і оберіть «Залізти нагору». Це займає 2 секунди, і обидві руки мають бути порожніми.
 
-  - You can talk, eat, look around and nap up there. You can't walk, shoot, swing, shove or throw, and you are no harder to hit.
-  - A movement key gets you down, where you came up.
-  - Anyone can shake you off in 2 seconds. Opening the locker does it too, and so does a shove that lands.
+  - Ви можете говорити, їсти, оглядатися і дрімати там. Ви не можете ходити, стріляти, махати, штовхати чи кидати, і ви не важче влучити.
+  - Клавіша руху спускає вас туди, звідки ви піднялися.
+  - Будь-хто може струсити вас за 2 секунди. Відкриття шафки робить те саме, як і поштовх, що приземляється.
 
-  ## Waiting at a Mousehole
+  ## Чекати біля мишоловки
 
-  Right-click an air vent, a disposal unit or the edge of a cavern mouth and choose Wait for a mouse. You need an empty hand.
+  Клікніть ПКМ на повітряний вентиль, утилізатор або край печерного рота і оберіть «Чекати на мишу». Вам потрібна порожня рука.
 
-  - Sit still for 20 to 60 seconds. When your ears twitch, you have 2 seconds to click the alert.
-  - You get a live mouse or cockroach. Eat it, cook it, or right-click someone with it in your hand to leave it at their feet.
-  - It sells for nothing and can't be butchered or ground. No ghost is offered to play it.
-  - You wait 10 minutes after a catch, and longer while it lives. The spot is empty for 15 minutes.
+  - Сидіть нерухомо 20 до 60 секунд. Коли ваші вуха смикаються, у вас є 2 секунди, щоб клікнути попередження.
+  - Ви отримуєте живу мишу або таргана. З'їжте його, приготуйте або клікніть ПКМ на когось з ним у руці, щоб залишити біля їхніх ніг.
+  - Він продається за нічого і не може бути розібраний або подрібнений. Ніякий привид не пропонується його грати.
+  - Ви чекаєте 10 хвилин після успіху, і довше, поки він живе. Місце порожнє 15 хвилин.
 
-  ## Catnaps
+  ## Котячі дрімоти
 
-  Use Catnap by a lit hearth, in a duffel bag or on top of a locker. Right-click someone who sits to ask for their lap.
+  Використайте «Котячу дрімоту» біля літнього вогнища, у рюкзаку або на верхівці шафки. Клікніть ПКМ на когось, хто сидить, щоб попросити його коліна.
 
-  - After a minute by a hearth, in a bag or in a lap you start to feel comfortable, and so does the owner of the lap. It stops at the same limit as a hearth, after about 5 minutes.
-  - You are asleep: you can't see or talk, and any touch wakes you. A movement key does as well. You can't nap off a knockdown.
-  - The owner of the lap has to agree each time, and can end it by clicking the alert, touching you or standing up.
+  - Через хвилину біля вогнища, в сумці або на колінах ви починаєте відчувати комфорт, і так само власник колін. Це припиняється на тому самому ліміті, що й вогнище, через приблизно 5 хвилин.
+  - Ви спите: не можете бачити чи говорити, і будь-який дотик вас будить. Клавіша руху також.
+  - Власник колін має погоджуватися щоразу і може закінчити, клікнувши попередження, торкнувшись вас або вставши.
 
-  ## Knocking Things Off Tables
+  ## Збивання речей зі столів
 
-  Right-click a small item on a table and choose Knock it off. It lands on the floor beside the table, and chat tells everyone near that it was you. Open cups, glasses and beakers spill everything in them, and glass breaks. Closed ones land whole. You can do it every 3 seconds.
-
+  Клікніть ПКМ на маленький предмет на столі і оберіть «Збити». Він приземляється на підлогу біля столу, і чат каже всім поруч, що це зробили ви. Відкриті чашки, склянки і бікери проливають усе всередині, а скло б'ється. Закриті приземляються цілими. Ви можете робити це кожні 3 секунди.
