@@ -1,14 +1,13 @@
-  # Reptilians
+  # Рептиліани
 
   <Box>
     <GuideEntityEmbed Entity="MobReptilian" Caption=""/>
   </Box>
 
-  They can eat raw meat and drink blood without any ill effects, on top of ordinary food.
-  They prefer a somewhat higher temperature range than humans.
-  They can drag objects with their tail, keeping both their hands free.
+  Вони можуть їсти сире м'ясо і пити кров без будь-яких побічних ефектів, на додаток до звичайної їжі.
+  Вони віддають перевагу дещо вищому температурному діапазону, ніж люди.
+  Вони можуть тягнути предмети хвостом, залишаючи обидві руки вільними.
 
-  Their unarmed claw attacks deal Slash damage instead of Blunt.
+  Їхні атаки кігтями без зброї завдають різану шкоду замість тупої.
 
-  They take [color=#ffa500]30% more Cold damage.[/color]
-
+  Вони отримують [color=#ffa500]на 30% більше шкоди від холоду[/color].
