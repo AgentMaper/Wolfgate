@@ -1,7 +1,7 @@
 
-# Core Medications
+# Основні медикаменти
 
-These medications are almost always useful to medbay in one way or another.
+Ці медикаменти майже завжди корисні для медблоку тим чи іншим чином.
 
 <GuideReagentEmbed Reagent="Bicaridine"/>
 <GuideReagentEmbed Reagent="Kelotane"/>
@@ -12,9 +12,9 @@ These medications are almost always useful to medbay in one way or another.
 <GuideReagentEmbed Reagent="DexalinPlus"/>
 <GuideReagentEmbed Reagent="Iron"/>
 
-# Specialty Medications
+# Спеціалізовані медикаменти
 
-These medications tend to have specific use cases.
+Ці медикаменти мають специфічні випадки використання.
 
 <GuideReagentEmbed Reagent="Cryoxadone"/>
 <GuideReagentEmbed Reagent="Epinephrine"/>
@@ -26,9 +26,9 @@ These medications tend to have specific use cases.
 <GuideReagentEmbed Reagent="Ambuzol"/>
 <GuideReagentEmbed Reagent="Oculine"/>
 
-# All Medications
+# Усі медикаменти
 
-This is a list of -all- medications available, including ones previously listed.
+Це список -усіх- медикаментів, що доступні, включно з раніше переліченими.
 
 <GuideReagentGroupEmbed Group="Medicine"/>
 
