@@ -1,10 +1,10 @@
-# Security
-Ensuring the safety of both station and crew is number one for [color=#cb0000]Security[/color]. They are ready for any situation, and [color=#cb0000]Security[/color] are on hand to maintain order and control crowds.
+  # Безпека
+  Забезпечення безпеки як станції, так і екіпажу — номер один для [color=#cb0000]Безпеки[/color]. Вони готові до будь-якої ситуації, і [color=#cb0000]Безпека[/color] підтримує порядок і контролює натовпи.
 
-They face [Syndicate Agents](Traitors), [Nuclear Operatives](NuclearOperatives), [Zombies](Zombies) and unruly staff.
+  Вони стикаються з [агентами Синдикату](Traitors), [ядерними оперативниками](NuclearOperatives), [зомбі](Zombies) і некерованим персоналом.
 
-## Personnel
-[color=#cb0000]Security[/color]'s staff is made up of Security Cadets, Security Officers, and the Detective. [color=#cb0000]Security[/color] is run by the Warden and Head of Security.
+  ## Персонал
+  Персонал [color=#cb0000]Безпеки[/color] складається з кадетів безпеки, офіцерів безпеки і детектива. [color=#cb0000]Безпекою[/color] керують наглядач і голова безпеки.
 
   <Box>
     <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Secoff"/>
@@ -13,26 +13,26 @@ They face [Syndicate Agents](Traitors), [Nuclear Operatives](NuclearOperatives),
     <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="HoS"/>
   </Box>
 
-## Gear
-First we have non-lethals a step above simply telling someone to cooperate with instructions. Both the stunbaton and disabler are capable of limiting the movement of an assailant, whereas handcuffs can be applied to deny a criminal free movement and access to their hands.
+  ## Спорядження
+  Спочатку маємо нелетальні засоби, крок вище від простого наказу співпрацювати. І електрошокер, і дезінтегратор здатні обмежити рух нападника, тоді як кайданки можна застосувати, щоб відмовити злочинцю у вільному русі і доступі до рук.
   <Box>
     <GuideEntityEmbed Entity="Stunbaton"/>
     <GuideEntityEmbed Entity="Handcuffs"/>
    <GuideEntityEmbed Entity="WeaponDisabler"/>
   </Box>
 
-## Flashes
-[color=#a4885c]Flashes[/color] are an effective tool for dispersing crowds and apprehending particularly evasive targets, with a large area of effect blinding all those without protection.
-It is worth noting that flashes can be both used in a large area ([color=yellow]Z[/color] hotkey) and if you attack somebody with it while [color=red]harm mode[/color] is active. Important to note that localized flashes last [color=yellow]2.5[/color] times as long as large area ones.
-[color=#cb0000]Security[/color] and [color=#a4885c]some[/color] other members of staff have eye protection from flashbangs and flashes.
+  ## Спалахи
+  [color=#a4885c]Спалахи[/color] — ефективний інструмент для розгону натовпів і затримання особливо ухиляючихся цілей, з великою площею дії, що засліплює всіх без захисту.
+  Варто зауважити, що спалахи можуть використовуватися як на велику площу ([color=yellow]Z[/color] гаряча клавіша), так і якщо ви атакуєте когось ними при активному [color=red]режимі шкоди[/color]. Важливо: локалізовані спалахи тривають у [color=yellow]2.5[/color] рази довше за спалахи на велику площу.
+  [color=#cb0000]Безпека[/color] і [color=#a4885c]деякі[/color] інші члени персоналу мають захист очей від світлошумових гранат і спалахів.
   <Box>
     <GuideEntityEmbed Entity="Flash"/>
     <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
     <GuideEntityEmbed Entity="GrenadeFlashBang"/>
   </Box>
-  
-## Lethals
-Should the situation dictate, [color=#cb0000]Security[/color] have access to laser rifles, shotguns, handguns and automatic rifles able to put down substancial fire against any who would stand against the station.
+
+  ## Летальні
+  Якщо того вимагає ситуація, [color=#cb0000]Безпека[/color] має доступ до лазерних гвинтівок, дробовиків, пістолетів і автоматичних гвинтівок, здатних вести суттєвий вогонь проти будь-кого, хто виступає проти станції.
   <Box>
     <GuideEntityEmbed Entity="WeaponLaserCarbine"/>
     <GuideEntityEmbed Entity="WeaponShotgunKammerer"/>
