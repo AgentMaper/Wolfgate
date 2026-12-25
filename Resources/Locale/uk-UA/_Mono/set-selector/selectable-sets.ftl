@@ -1,228 +1,227 @@
-selectable-set-rd-hardsuit-name = RD Hardsuit
+﻿selectable-set-rd-hardsuit-name = Бронескафандр директора досліджень
 selectable-set-rd-hardsuit-desc =
-    A hardsuit for heavy research. Uses NVGs instead of a headlamp. Fits in your bag too.
+    Бронескафандр для важких досліджень. Використовує ПНБ замість налобного ліхтаря. Також вміщується в сумку.
 
-selectable-set-rd-modsuit-name = Minerva Modsuit
+selectable-set-rd-modsuit-name = Модсьют «Мінерва»
 selectable-set-rd-modsuit-desc =
-    A MODsuit for heavy research. Quite resistant.
+    Модсьют для важких досліджень. Досить стійкий.
 
-selectable-set-cap-hardsuit-name = Captain's armored spacesuit
+selectable-set-cap-hardsuit-name = Броньований космоскафандр капітана
 selectable-set-cap-hardsuit-desc =
-    A spacesuit for shuttle owners. Features light bulletproof plates.
+    Космоскафандр для власників шатла. Має легкі куленепробивні пластини.
 
-selectable-set-cap-modsuit-name = Magnate Modsuit
+selectable-set-cap-modsuit-name = Модсьют «Магнат»
 selectable-set-cap-modsuit-desc =
-    A MODsuit intended for shuttle owners. It has some luxurious gems
-    surrounding it.
+    Модсьют для власників шатла. Оточений розкішним камінням.
 
-selectable-set-pdvinfiltrator-sabotage-kit-name = Sabotage expert kit
+selectable-set-pdvinfiltrator-sabotage-kit-name = Набір фахівця з диверсій
 selectable-set-pdvinfiltrator-sabotage-kit-desc =
-    A kit with experimental tools and gear specifically designed to infiltrate an destroy high value targets without being noticed.
+    Набір з експериментальними інструментами й спорядженням для проникнення й знищення цінних цілей непомітно.
 
-selectable-set-pdvinfiltrator-chameleon-kit-name = Infiltration expert kit
+selectable-set-pdvinfiltrator-chameleon-kit-name = Набір фахівця з інфільтрації
 selectable-set-pdvinfiltrator-chameleon-kit-desc =
-    A full set of chameleon gear and espionage tools that are perfect for any imperial spy operating outside the Vanguard's ranks.
+    Повний набір спорядження-хамелеона й шпигунських інструментів, ідеальний для будь-якого імперського шпигуна поза лавами Vanguard.
 
-selectable-set-pdvtarkhan-breacher-kit-name = Flagbearer kit
+selectable-set-pdvtarkhan-breacher-kit-name = Набір «Прапороносець»
 selectable-set-pdvtarkhan-breacher-kit-desc =
-    A kit with:
-    - a Flagbearer shotgun
-    - 4 boxes of Buckshot
-    - an Anaconda
-    - an access breaker
-    - a jaws of life
-    - and a combat medkit.
+    Набір з:
+    - дробовик «Прапороносець»
+    - 4 коробки картечі
+    - «Анаконда»
+    - порушник доступу
+    - щелепи життя
+    - і бойова аптечка.
 
-selectable-set-pdvtarkhan-molot-kit-name = Molot kit
+selectable-set-pdvtarkhan-molot-kit-name = Набір «Молот»
 selectable-set-pdvtarkhan-molot-kit-desc =
-    A kit with:
-    - a Molot rifle
-    - 4 mags of 7.62x51mm
-    - a VT-7 HF blade
-    - an access breaker
-    - and a combat medkit.
+    Набір з:
+    - гвинтівка «Молот»
+    - 4 магазини 7,62x51 мм
+    - HF-клинок VT-7
+    - порушник доступу
+    - і бойова аптечка.
 
-selectable-set-pdvtarkhan-wspr-kit-name = LA/22 Kord kit
+selectable-set-pdvtarkhan-wspr-kit-name = Набір LA/22 «Корд»
 selectable-set-pdvtarkhan-wspr-kit-desc =
-    A kit with:
-    - a LA/22 Kord LMG
-    - 4 boxes of 7.62x51mm
-    - an access breaker
-    - and a combat medkit.
+    Набір з:
+    - ручний кулемет LA/22 «Корд»
+    - 4 ящики 7,62x51 мм
+    - порушник доступу
+    - і бойова аптечка.
 
-selectable-set-tsfmarsoc-fenghuang-kit-name = Fenghuang kit
+selectable-set-tsfmarsoc-fenghuang-kit-name = Набір «Фенхуан»
 selectable-set-tsfmarsoc-fenghuang-kit-desc =
-    A kit with:
-    - a Fenghuang rifle
-    - 4 mags of 8x65mm
-    - a vertical foregrip
-    - a jaws of life
-    - and a combat medkit.
+    Набір з:
+    - гвинтівка «Фенхуан»
+    - 4 магазини 8x65 мм
+    - вертикальна передня рукоятка
+    - щелепи життя
+    - і бойова аптечка.
 
-selectable-set-tsfmarsoc-shenzhen-kit-name = Shenzhen kit
+selectable-set-tsfmarsoc-shenzhen-kit-name = Набір «Шеньчжень»
 selectable-set-tsfmarsoc-shenzhen-kit-desc =
-    A kit with:
-    - a Shenzhen coilgun AMR
-    - 4 mags of 13.4x92mm
-    - a 30rnd box of 13.4x92mm
-    - a jaws of life
-    - and a combat medkit.
+    Набір з:
+    - рейкова протиматеріальна гвинтівка «Шеньчжень»
+    - 4 магазини 13,4x92 мм
+    - коробка 13,4x92 мм на 30 набоїв
+    - щелепи життя
+    - і бойова аптечка.
 
-selectable-set-tsfmarsoc-pulse-kit-name = Pulse Carbine kit
+selectable-set-tsfmarsoc-pulse-kit-name = Набір імпульсного карабіна
 selectable-set-tsfmarsoc-pulse-kit-desc =
-    A kit with:
-    - a retrieved NT-WS Pulse Carbine
-    - a portable recharger
-    - an EG-4 energy magnum
-    - a jaws of life
-    - and a combat medkit.
+    Набір з:
+    - знайдений імпульсний карабін NT-WS
+    - портативний зарядний пристрій
+    - енергетичний магнум EG-4
+    - щелепи життя
+    - і бойова аптечка.
 
-selectable-set-tsfmarsoc-hailstorm-kit-name = Hailstorm kit
+selectable-set-tsfmarsoc-hailstorm-kit-name = Набір «Градові хмари»
 selectable-set-tsfmarsoc-hailstorm-kit-desc =
-    A kit with:
-    - a retrieved NT-WS Mk.348 hailstorm
-    - 4 boxes of 9x19mm
-    - an EG-4 energy magnum
-    - a jaws of life
-    - and a combat medkit.
+    Набір з:
+    - знайдений NT-WS Mk.348 «Градові хмари»
+    - 4 коробки 9x19 мм
+    - енергетичний магнум EG-4
+    - щелепи життя
+    - і бойова аптечка.
 
 # CROCUS
 
-selectable-set-crocus-infantry-kit-name = Rifleman Kit
+selectable-set-crocus-infantry-kit-name = Набір стрільця
 
 selectable-set-crocus-infantry-tsf-kit-desc =
-    Contains:
-      - QBZ-410 Lecter
-      - NVGs
-      - 4 mags
-      - 1 box of ammo
-      - 1 explosive grenade
-      - 1 flashbang
-      - 1 first aid kit
-      - 2 tourniquets
+    Містить:
+      - QBZ-410 «Лектер»
+      - ПНБ
+      - 4 магазини
+      - 1 коробка набоїв
+      - 1 вибухова граната
+      - 1 світлошумова граната
+      - 1 аптечка першої допомоги
+      - 2 джгути
 
 selectable-set-crocus-infantry-pdv-kit-desc =
-    Contains:
-      - M-32 Vympel
-      - NVGs
-      - 4 mags
-      - 1 box of ammo
-      - 1 explosive grenade
-      - 1 flashbang
-      - 1 first aid kit
-      - 2 tourniquets
+    Містить:
+      - M-32 «Вимпел»
+      - ПНБ
+      - 4 магазини
+      - 1 коробка набоїв
+      - 1 вибухова граната
+      - 1 світлошумова граната
+      - 1 аптечка першої допомоги
+      - 2 джгути
 
 
-selectable-set-crocus-medic-kit-name = Medic Kit
+selectable-set-crocus-medic-kit-name = Набір медика
 
 selectable-set-crocus-medic-tsf-kit-desc =
-    Contains:
-      - CS/LR-8 Drozd
-      - 3 mags
-      - 1 box of ammo
-      - 2 combat IFAKs
-      - a medical scanner
-      - a set of surgical tools
-      - a sterile mask
-      - a medical HUD
-      - a portable AED
+    Містить:
+      - CS/LR-8 «Дрозд»
+      - 3 магазини
+      - 1 коробка набоїв
+      - 2 бойові індивідуальні аптечки
+      - медичний сканер
+      - набір хірургічних інструментів
+      - стерильна маска
+      - медичний HUD
+      - портативний AED
 
 selectable-set-crocus-medic-pdv-kit-desc =
-    Contains:
-      - M-32 Vympel
-      - 3 mags
-      - 1 box of ammo
-      - 2 combat IFAKs
-      - a medical scanner
-      - a set of surgical tools
-      - a sterile mask
-      - a medical HUD
-      - a portable AED
+    Містить:
+      - M-32 «Вимпел»
+      - 3 магазини
+      - 1 коробка набоїв
+      - 2 бойові індивідуальні аптечки
+      - медичний сканер
+      - набір хірургічних інструментів
+      - стерильна маска
+      - медичний HUD
+      - портативний AED
 
-selectable-set-crocus-sapper-kit-name = Sapper Kit
+selectable-set-crocus-sapper-kit-name = Набір сапера
 
 selectable-set-crocus-sapper-tsf-kit-desc =
-    Contains:
-      - CS/LR-8 Drozd
-      - NVGs
-      - 3 mags
-      - 1 box of ammo
-      - 1 first aid kit
-      - 4 breaching charges
-      - a breaching hammer
-      - an advanced remote signaller
+    Містить:
+      - CS/LR-8 «Дрозд»
+      - ПНБ
+      - 3 магазини
+      - 1 коробка набоїв
+      - 1 аптечка першої допомоги
+      - 4 підривні заряди
+      - підривний молот
+      - покращений дистанційний сигналізатор
 
 selectable-set-crocus-sapper-pdv-kit-desc =
-    Contains:
-      - M-32 Vympel
-      - NVGs
-      - 3 mags
-      - 1 box of ammo
-      - 1 first aid kit
-      - 4 breaching charges
-      - a breaching hammer
-      - an advanced remote signaller
+    Містить:
+      - M-32 «Вимпел»
+      - ПНБ
+      - 3 магазини
+      - 1 коробка набоїв
+      - 1 аптечка першої допомоги
+      - 4 підривні заряди
+      - підривний молот
+      - покращений дистанційний сигналізатор
 
 
-selectable-set-crocus-autorifleman-kit-name = Autorifleman Kit
+selectable-set-crocus-autorifleman-kit-name = Набір автоматника
 
 selectable-set-crocus-autorifleman-tsf-kit-desc =
-    Contains:
-      - QJY-68 Grizzly
-      - 2 boxes of ammo (240 rounds)
-      - 1 bruisepack
-      - 2 tourniquets
+    Містить:
+      - QJY-68 «Грізлі»
+      - 2 ящики набоїв (240 набоїв)
+      - 1 пакет від синців
+      - 2 джгути
 
 selectable-set-crocus-autorifleman-pdv-kit-desc =
-    Contains:
+    Містить:
       - PKMS
-      - NVGs
-      - 3 boxes of ammo
-      - 1 bruisepack
-      - 2 tourniquets
+      - ПНБ
+      - 3 ящики набоїв
+      - 1 пакет від синців
+      - 2 джгути
 
 
-selectable-set-crocus-grenadier-kit-name = Grenadier Kit
+selectable-set-crocus-grenadier-kit-name = Набір гранатометника
 
 selectable-set-crocus-grenadier-tsf-kit-desc =
-    Contains:
-      - CS/LR-8 Drozd
-      - 3 mags
-      - 1 box of ammo
-      - 1 first aid kit
-      - 4 explosive grenades
-      - 2 flashbangs
-      - 2 smoke grenades
+    Містить:
+      - CS/LR-8 «Дрозд»
+      - 3 магазини
+      - 1 коробка набоїв
+      - 1 аптечка першої допомоги
+      - 4 вибухові гранати
+      - 2 світлошумові гранати
+      - 2 димові гранати
 
 selectable-set-crocus-grenadier-pdv-kit-desc =
-    Contains:
+    Містить:
       - C-20r
-      - 3 mags
-      - 1 box of ammo
-      - 1 first aid kit
-      - 4 explosive grenades
-      - 2 flashbangs
-      - 2 smoke grenades
+      - 3 магазини
+      - 1 коробка набоїв
+      - 1 аптечка першої допомоги
+      - 4 вибухові гранати
+      - 2 світлошумові гранати
+      - 2 димові гранати
 
 # Wildcards
 
-selectable-set-crocus-marksman-tsf-kit-name = Marksman Kit
+selectable-set-crocus-marksman-tsf-kit-name = Набір марксмена
 
 selectable-set-crocus-marksman-tsf-kit-desc =
-    Contains:
-      - QBU-430 Bandit
-      - NVGs
-      - 3 mags
-      - 1 box of ammo
-      - 1 first aid kit
+    Містить:
+      - QBU-430 «Бандит»
+      - ПНБ
+      - 3 магазини
+      - 1 коробка набоїв
+      - 1 аптечка першої допомоги
 
-selectable-set-crocus-pointman-pdv-kit-name = Pointman Kit
+selectable-set-crocus-pointman-pdv-kit-name = Набір передового бійця
 
 selectable-set-crocus-pointman-pdv-kit-desc =
-    Contains:
-      - MlA-73 SMG
-      - a heavy ballistic shield
-      - 3 mags
-      - 1 box of ammo
-      - 1 first aid kit
-      - 2 flashbangs
+    Містить:
+      - ПП MlA-73
+      - важкий балістичний щит
+      - 3 магазини
+      - 1 коробка набоїв
+      - 1 аптечка першої допомоги
+      - 2 світлошумові гранати
