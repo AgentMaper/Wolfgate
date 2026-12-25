@@ -1,118 +1,118 @@
-  # Nuclear Operatives
+  # Ядерні оперативники
 
   <Box>
-    [color=#999999]*"OPERATIVES STANDBY. YOUR OBJECTIVES ARE SIMPLE.*[/color]
+    [color=#999999]*«ОПЕРАТИВНИКИ В РЕЖИМІ ОЧІКУВАННЯ. ВАШІ ЗАВДАННЯ ПРОСТІ.*[/color]
   </Box>
   <Box>
-    [color=#999999]*DELIVER THE PAYLOAD AND GET OUT BEFORE THE PAYLOAD DETONATES. BEGIN MISSION."*[/color]
+    [color=#999999]*ДОСТАВТЕ ЗАРЯД І ВИЙДІТЬ ДО ТОГО, ЯК ВІН ДЕТОНУЄ. ПОЧИНАЙТЕ МІСІЮ.»*[/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="PosterContrabandEnlistGorlex" Caption=""/>
   </Box>
 
-  You've just been chosen to be a nuclear operative for the [color=#ff0000]Syndicate[/color]. You have one goal, to blow up one of the TSF's finest vessels with a nuclear fission explosive.
+  Вас щойно обрано ядерним оперативником [color=#ff0000]Синдикату[/color]. Ваша мета — підірвати один із найкращих кораблів TSF ядерним розщеплювальним вибуховим пристроєм.
 
-  ## Operatives
-  Your team will be made up of several different roles, which are:
-  - **Operatives**, standard soldiers who can take up the grunt work.
-  - The **Agent** who works with reagents to make medicines or chemical weapons.
-  - The **Commander** who draws up the plan and leads the team.
+  ## Оперативники
+  Ваша команда складатиметься з кількох різних ролей, а саме:
+  - **Оперативники**, стандартні солдати, що виконують чорнову роботу.
+  - **Агент**, що працює з реагентами для виготовлення ліків або хімічної зброї.
+  - **Командир**, що складає план і очолює команду.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie"/>
-    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndieMedic" Caption="agent's hardsuit"/>
-    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndieCommander" Caption="commander's hardsuit"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndieMedic" Caption="бронескафандр агента"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndieCommander" Caption="бронескафандр командира"/>
   </Box>
 
-  If you have been selected as the Agent or Commander but don't feel ready, one of your teammates can take responsibility.
+  Якщо вас обрано Агентом або Командиром, але ви не почуваєтеся готовим, один із ваших товаришів може взяти відповідальність.
 
-  ## The Disk
+  ## Диск
 
-  Each operative starts with a [color=cyan]pinpointer[/color], which you should turn on and keep with you at all times. It will always point to the [color=cyan]nuclear authentication disk.[/color]
-  The disk belongs to the [color=yellow]Captain[/color], who will almost always have it on them. Follow the direction of the arrow on the pinpointer to the disk, and *do whatever it takes to get it*.
+  Кожен оперативник починає з [color=cyan]пінпоінтера[/color], який ви маєте увімкнути і тримати при собі завжди. Він завжди вказуватиме на [color=cyan]диск ядерної автентифікації.[/color]
+  Диск належить [color=yellow]Капітану[/color], який майже завжди матиме його при собі. Слідуйте за напрямком стрілки на пінпоінтері до диска і *зробіть усе необхідне, щоб його отримати*.
 
   <Box>
     <GuideEntityEmbed Entity="PinpointerNuclear"/>
     <GuideEntityEmbed Entity="NukeDisk"/>
   </Box>
 
-  ## Preparation
-  Each member in your squad has been given an [color=cyan]uplink[/color] to purchase everything you will need for the mission, similar to [traitors.](Traitors)
+  ## Підготовка
+  Кожен член вашого загону отримав [color=cyan]аплінк[/color] для купівлі всього необхідного для місії, подібно до [зрадників.](Traitors)
 
   <Box>
-    <GuideEntityEmbed Entity="BaseUplinkRadio200TC" Caption="your uplink"/>
+    <GuideEntityEmbed Entity="BaseUplinkRadio200TC" Caption="ваш аплінк"/>
   </Box>
 
-  You can purchase the same kinds of gear traitors can, but you have higher quality gear available to you and more telecrystals to spend.
+  Ви можете купувати ті ж види спорядження, що і зрадники, але вам доступне спорядження вищої якості і більше телекристалів для витрат.
   <Box>
-    <GuideEntityEmbed Entity="WeaponLightMachineGunL6" Caption="Weaponry"/>
-    <GuideEntityEmbed Entity="Magazine7.62x39mmBox" State="icon" Caption="Ammo"/>
-    <GuideEntityEmbed Entity="C4" Caption="Explosives"/>
-    <GuideEntityEmbed Entity="ClothingOuterHardsuitJuggernaut" Caption="Wearables"/>
-    <GuideEntityEmbed Entity="Stimpack" Caption="Chemicals"/>
+    <GuideEntityEmbed Entity="WeaponLightMachineGunL6" Caption="Озброєння"/>
+    <GuideEntityEmbed Entity="Magazine7.62x39mmBox" State="icon" Caption="Боєприпаси"/>
+    <GuideEntityEmbed Entity="C4" Caption="Вибухівка"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitJuggernaut" Caption="Одяг"/>
+    <GuideEntityEmbed Entity="Stimpack" Caption="Хімікати"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Deception"/>
-    <GuideEntityEmbed Entity="Emag" Caption="Disruption"/>
-    <GuideEntityEmbed Entity="MacroBombImplanter" Caption="Implants"/>
-    <GuideEntityEmbed Entity="BorgChassisSyndicateAssault" Caption="Allies"/>
-    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Pointless"/>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Обман"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Порушення"/>
+    <GuideEntityEmbed Entity="MacroBombImplanter" Caption="Імпланти"/>
+    <GuideEntityEmbed Entity="BorgChassisSyndicateAssault" Caption="Союзники"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Безглузді"/>
   </Box>
 
-  You'll also have to choose if you want to [color=red]declare war[/color] or not. Doing so grants your team **40 extra telecrystals each**.
-  However, the crew will immediately know of your existence and will have plenty of time to prepare for your arrival.
+  Вам також доведеться обрати, чи хочете ви [color=red]оголосити війну[/color], чи ні. Це дає вашій команді **по 40 додаткових телекристалів кожному**.
+  Однак екіпаж одразу дізнається про ваше існування і матиме багато часу для підготовки до вашого прибуття.
 
-  The **Commander** is the only person who can declare war. Make your choice quick, *this is a limited-time offer!*
+  Лише **Командир** може оголосити війну. Обирайте швидко, *ця пропозиція обмежена в часі!*
   <Box>
     <GuideEntityEmbed Entity="NukeOpsDeclarationOfWar"/>
   </Box>
 
-  ## Getting to the Station
-  You've got the plan, you've got the gear. Now, execute.
+  ## Діставання до станції
+  У вас є план, у вас є спорядження. Тепер виконуйте.
 
-  Grab a **jetpack** from your armory and go with your other operatives to your [color=cyan]shuttle[/color].
-  Among other things you may need, you'll find an **IFF Computer** on the shuttle. It allows you to hide from other ships and mass scanners when *Show IFF* and *Show Vessel* are toggled off.
+  Візьміть **реактивний ранець** з вашого арсеналу і йдіть разом з іншими оперативниками до вашого [color=cyan]шатла[/color].
+  Серед інших речей, що можуть знадобитися, ви знайдете **комп'ютер IFF** на шатлі. Він дозволяє ховатися від інших кораблів і мас-сканерів, коли *Show IFF* і *Show Vessel* вимкнено.
 
-  When everyone is ready, FTL to the station and fly to it with a jetpack. Don't forget the code, your pinpointers and the nuke if you're taking it.
+  Коли всі готові, здійсніть FTL-перехід до станції і долетіть до неї на реактивному ранці. Не забудьте код, ваші пінпоінтери і ядерний пристрій, якщо ви його берете.
 
   <Box>
     <GuideEntityEmbed Entity="JetpackBlack"/>
     <GuideEntityEmbed Entity="ComputerIFFSyndicate"/>
   </Box>
 
-  ## The Nuke & Arming Procedure
-  You have a paper with the [color=cyan]nuclear authentication codes[/color] on your shuttle. **Check to see if the nuke ID matches the one on your shuttle.** If it doesn't, you'll be arming the station's nuke instead.
+  ## Ядерний пристрій та процедура активації
+  У вас є папір із [color=cyan]кодами ядерної автентифікації[/color] на вашому шатлі. **Перевірте, чи збігається ID ядерного пристрою з тим, що на вашому шатлі.** Якщо ні, ви активуєте ядерний пристрій станції.
 
-  - Obtain the **nuclear authentication disk** and insert it into the nuke.
-  - Type in the **nuclear authentication code** and press "**E**" on the keypad to Enter.
-  - **To begin the self-destruct sequence, press [color=#EB2D3A]ARM[/color]**. After 300 seconds, the nuke will explode.
-  - **Defend the nuke**, even if it's at the cost of your lives! The mission requirements do not include your return.
-  - It takes 30 seconds for someone to **disarm** the nuke. Re-arming it is possible, but the chance of mission success drops if you let it happen.
-  - Should the nuke be re-armed, the timer will start from where it left off.
+  - Отримайте **диск ядерної автентифікації** і вставте його в ядерний пристрій.
+  - Введіть **код ядерної автентифікації** і натисніть «**E**» на клавіатурі, щоб Enter.
+  - **Щоб розпочати послідовність самознищення, натисніть [color=#EB2D3A]ARM[/color].** Після 300 секунд ядерний пристрій вибухне.
+  - **Захищайте ядерний пристрій**, навіть якщо це коштуватиме вам життя! Вимоги місії не включають ваше повернення.
+  - Для **роззброєння** ядерного пристрою потрібно 30 секунд. Повторна активація можлива, але шанси на успіх місії падають, якщо ви дозволите це.
+  - Якщо ядерний пристрій буде повторно активовано, таймер почнеться з того місця, де зупинився.
 
   <Box>
-    <GuideEntityEmbed Entity="NuclearBomb" Caption="The Nuclear Fission Explosive"/>
+    <GuideEntityEmbed Entity="NuclearBomb" Caption="Ядерний розщеплювальний вибуховий пристрій"/>
   </Box>
 
-  ## Winning Conditions
+  ## Умови перемоги
 
-  The [color=#00ff00]victor[/color] of the round is announced on the round end screen, as well as the scale of their victory.
+  [color=#00ff00]Переможець[/color] раунду оголошується на екрані завершення раунду, а також масштаб їхньої перемоги.
 
-  **[color=red]Syndicate Major Victory![/color]**
-  - The nuke detonates on the station.
-  - The crew escapes on evac, but the nuke is still armed.
-  - The nuke is armed and delivered to Central Command on the evac shuttle.
+  **[color=red]Велика перемога Синдикату![/color]**
+  - Ядерний пристрій детонує на станції.
+  - Екіпаж евакуюється, але ядерний пристрій все ще активований.
+  - Ядерний пристрій активований і доставлений до Центрального Командування на евакуаційному шатлі.
 
-  **[color=red]Syndicate Minor Victory[/color]**
-  - The crew escapes on evac, but every operative survives.
-  - The crew escapes and some operatives die, but the crew loses the disk.
+  **[color=red]Мала перемога Синдикату[/color]**
+  - Екіпаж евакуюється, але всі оперативники виживають.
+  - Екіпаж евакуюється і деякі оперативники гинуть, але екіпаж втрачає диск.
 
-  **[color=#999999]Neutral Victory[/color]**
-  - The nuke detonates off the station.
+  **[color=#999999]Нейтральна перемога[/color]**
+  - Ядерний пристрій детонує поза станцією.
 
-  **[color=green]Crew Minor Victory[/color]**
-  - The crew escapes on evac with the disk and some operatives die.
+  **[color=green]Мала перемога екіпажу[/color]**
+  - Екіпаж евакуюється на евакуаційному шатлі з диском, і деякі оперативники гинуть.
 
-  **[color=green]Crew Major Victory![/color]**
-  - All operatives die.
-  - The crew blow up the nuclear operative outpost with the nuke.
+  **[color=green]Велика перемога екіпажу![/color]**
+  - Усі оперативники гинуть.
+  - Екіпаж підриває аванпост ядерних оперативників ядерним пристроєм.
