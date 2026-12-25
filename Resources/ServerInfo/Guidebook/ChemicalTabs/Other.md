@@ -1,3 +1,3 @@
-# Other
-These are the other regeants listed in the Chemicals page.
+# Інші
+Це інші реагенти, перелічені на сторінці Хімікатів.
 <GuideReagentGroupEmbed Group="Unknown"/>
