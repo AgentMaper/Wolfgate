@@ -1,4 +1,4 @@
-# Frozen Treats
-Alcohol isn't for everyone; An icy treat can be a great way to relax, especially during a hot day!
+# Заморожені ласощі
+Алкоголь підходить не всім; крижане частування може бути чудовим способом розслабитися, особливо в спекотний день!
 
 <GuideReagentGroupEmbed Group="FrozenTreats"/>
