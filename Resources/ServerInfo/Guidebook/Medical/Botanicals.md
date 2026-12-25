@@ -1,6 +1,6 @@
-# Botanicals
+# Ботаніка
 
-Botany and Chemistry can often work together to produce better medicine (or recreational cocktails). It may be worthwhile to give them the fertilizers they need, and request some medicinal plants in return.
+Ботаніка і хімія часто працюють разом, щоб виробляти кращі ліки (або розважальні коктейлі). Може бути варто дати їм потрібні добрива і запросити взамін лікарські рослини.
 
 <Box>
 <GuideEntityEmbed Entity="FoodGalaxythistle"/>
