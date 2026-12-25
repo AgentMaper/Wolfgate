@@ -1,40 +1,39 @@
-# Welcome to Space Station 14!
+  # Ласкаво просимо на Space Station 14!
 
-You've just begun your shift aboard a station or ship.
-Welcome to the sector! Be an independent contractor and sell your services or ask to join someone elses crew! If you woke up on a ship already; enjoy your time aboard!
+  Ви щойно почали свою зміну на станції або кораблі.
+  Ласкаво просимо до сектора! Будьте незалежним підрядником і продавайте свої послуги або попросіться до чийогось екіпажу! Якщо ви прокинулися на кораблі — насолоджуйтеся часом на борту!
 
-**Make sure to follow all server rules.** You can ask questions or report rule breaks to the [color=#EB2D3A]**admin team**[/color] by using the **admin help menu**. ([italic]accessible by pressing [/italic][color=yellow]**[keybind="OpenAHelp"/]**[/color])
+  **Обов'язково дотримуйтеся всіх правил сервера.** Ви можете ставити запитання або повідомляти про порушення правил [color=#EB2D3A]**команді адміністраторів**[/color], використовуючи **меню адміністративної допомоги**. ([italic]доступне натисканням [/italic][color=yellow]**[keybind="OpenAHelp"/]**[/color])
 
-More detailed guides about *specific jobs* and *mechanics* can be found [textlink="here." link="Jobs"/]
+  Докладніші гайди про *конкретні роботи* і *механіки* можна знайти [textlink="тут." link="Jobs"/]
 
-This guide can be reopened at any time using [color=yellow]**[keybind="OpenGuidebook"]**[/color].
+  Цей гайд можна відкрити будь-коли, використовуючи [color=yellow]**[keybind="OpenGuidebook"]**[/color].
 
-## Basic Controls
-The following are the controls you'll need for regular gameplay:
+  ## Основні керування
+  Ось керування, що вам знадобляться для звичайного ігрового процесу:
 
-- Run using [color=yellow]**[keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"]**[/color]. Hold down [color=yellow]**[keybind="Walk"]**[/color] to walk
+  - Бігайте за допомогою [color=yellow]**[keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"]**[/color]. Тримайте [color=yellow]**[keybind="Walk"]**[/color], щоб ходити
 
-- Examine the world around you with [color=yellow]**[keybind="ExamineEntity"]**[/color]
+  - Оглядайте світ навколо себе за допомогою [color=yellow]**[keybind="ExamineEntity"]**[/color]
 
-- Interact with the world using [color=yellow]**[keybind="Use"]**[/color]
+  - Взаємодійте зі світом за допомогою [color=yellow]**[keybind="Use"]**[/color]
 
-- Hovering over an entity and pressing [color=yellow]**[keybind="UseSecondary"]**[/color] shows the *context menu*, which contains additional interactions
+  - Наведення на об'єкт і натискання [color=yellow]**[keybind="UseSecondary"]**[/color] показує *контекстне меню*, що містить додаткові взаємодії
 
-- Swap hands using [color=yellow]**[keybind="SwapHands"]**[/color] and activate the currently held item with [color=yellow]**[keybind="ActivateItemInHand"]**[/color]
+  - Міняйте руки за допомогою [color=yellow]**[keybind="SwapHands"]**[/color] і активуйте предмет у руці за допомогою [color=yellow]**[keybind="ActivateItemInHand"]**[/color]
 
-- Drop held items with [color=yellow]**[keybind="Drop"]**[/color] or throw them using [color=yellow]**[keybind="ThrowItemInHand"]**[/color]
+  - Кидайте предмети за допомогою [color=yellow]**[keybind="Drop"]**[/color] або кидайте їх за допомогою [color=yellow]**[keybind="ThrowItemInHand"]**[/color]
 
-- Pull and release things with [color=yellow]**[keybind="TryPullObject"]**[/color] and [color=yellow]**[keybind="ReleasePulledObject"]**[/color]
+  - Тягніть і відпускайте речі за допомогою [color=yellow]**[keybind="TryPullObject"]**[/color] і [color=yellow]**[keybind="ReleasePulledObject"]**[/color]
 
-A more comprehensive list can be found on the [controls](Controls) page.
+  Докладніший список можна знайти на сторінці [керування](Controls).
 
-## What is SS14?
-Space Station 14 is a multiplayer game about paranoia and chaos on a space station and a remake of the cult-classic Space Station 13.
+  ## Що таке SS14?
+  Space Station 14 — багатокористувацька гра про параною і хаос на космічній станції, ремейк культової класики Space Station 13.
 
-Join dozens of other players on an intricately designed and simulated space station, immersing yourself in roleplay and dealing with threats along the way.
+  Приєднуйтеся до десятків інших гравців на складно спроєктованій і симульованій космічній станції, занурюючись у рольову гру і долаючи загрози на шляху.
 
-SS14 is an *open-source game* developed by people **just like you!**
-It receives [color=lime]daily updates[/color] and may at times be [color=#EB2D3A]**unstable.**[/color]
+  SS14 — *гра з відкритим кодом*, що розробляється людьми **такими ж, як ви!**
+  Вона отримує [color=lime]щоденні оновлення[/color] і часом може бути [color=#EB2D3A]**нестабільною.**[/color]
 
-*If you want to report bugs or help with development, join the discord and learn how to get started.*
-
+  *Якщо ви хочете повідомити про помилки або допомогти з розробкою, приєднуйтеся до Discord і дізнайтеся, як почати.*
