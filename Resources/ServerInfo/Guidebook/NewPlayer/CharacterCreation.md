@@ -1,60 +1,60 @@
-# Important Character Creation Tips
-This is a guide for the parts of character creation that effect gameplay.
+  # Важливі поради щодо створення персонажа
+  Це гайд про частини створення персонажа, що впливають на ігровий процес.
 
-[For a guide on making cosmetic changes, click here.](YourFirstCharacter)
+  [Гайд щодо косметичних змін дивіться тут.](YourFirstCharacter)
 
-## Spawn Priority
-This has no effect on this servers gameplay.
+  ## Пріоритет появи
+  Це не впливає на ігровий процес цього сервера.
 
-## Jobs
-You can set your job preferences in the lobby. While these don't [color=#a4885c]guarantee[/color] your position, someone who wants the job will be [color=#a4885c]randomly[/color] selected at the start of the round.
-You are given a chance at being chosen for your high priority job first, then your medium priorities, then your low priorities.
-You also given an option to automatically be a spacer or to be sent back to the lobby if you don't get chosen for any of your preferred jobs.
+  ## Роботи
+  Ви можете встановити пріоритети робіт у лобі. Хоча вони не [color=#a4885c]гарантують[/color] вашу позицію, той, хто хоче роботу, буде [color=#a4885c]випадково[/color] обраний на початку раунду.
+  Спочатку вам дають шанс бути обраним на роботу з високим пріоритетом, потім з середнім, потім з низьким.
+  Вам також дають варіант автоматично стати спейсером або повернутися в лобі, якщо вас не обрали на жодну з бажаних робіт.
 
-Some jobs are locked until you've played long enough as other entry level jobs.
+  Деякі роботи розблоковуються, коли ви грали достатньо довго іншими початковими роботами.
 
-[For more infomation about jobs, click here.](Jobs)
+  [Докладніше про роботи дивіться тут.](Jobs)
 
-## Job Loadouts
-You may also choose [color=#a4885c]loadouts[/color] for each job. Loadouts are the clothing items and trinkets that you spawn with upon joining the game. Some loadout items are locked behind playtime restrictions.
-This may have various effects on gameplay, as some clothing items have [color=#a4885c]armor protection[/color] or [color=#a4885c]slow down your movement speed[/color]. This applies especially to Command and Security.
+  ## Спорядження робіт
+  Ви також можете обирати [color=#a4885c]спорядження[/color] для кожної роботи. Спорядження — це предмети одягу і дрібнички, з якими ви з'являєтеся при вході в гру. Деякі предмети спорядження розблоковані за обмеженнями ігрового часу.
+  Це може по-різному впливати на ігровий процес, бо деякий одяг має [color=#a4885c]захист броні[/color] або [color=#a4885c]сповільнює вашу швидкість руху[/color]. Це особливо стосується Команди і Безпеки.
 
-You may also choose what bag you spawn in with.
-[color=#a4885c]Backpacks[/color] are medium sized but can carry large items easier. [color=#a4885c]Satchels[/color] have more total space than backpacks but have trouble carrying large items. [color=#a4885c]Duffel bags[/color] are large but incur a movement penalty.
+  Ви також можете обрати, з якою сумкою з'являєтеся.
+  [color=#a4885c]Рюкзаки[/color] середнього розміру, але можуть легше носити великі предмети. [color=#a4885c]Сумки-сатчели[/color] мають більше загального місця, ніж рюкзаки, але мають труднощі з великими предметами. [color=#a4885c]Сумки-дюффелі[/color] великі, але накладають штраф до руху.
 
-## Antags
-Turning on an [color=#a4885c]antagonist[/color] toggle will put you on the list of potentional antags at the start of the round. They do not guarantee your antagonist role, don't use this as an excuse to self-antag!
-Instead, like job priorities, a handful of players are chosen randomly from eligible players. If you are a command member or security officer, you cannot be chosen for an antag role.
+  ## Антагоністи
+  Увімкнення перемикача [color=#a4885c]антагоніста[/color] ставить вас у список потенційних антагоністів на початку раунду. Вони не гарантують вашу роль антагоніста, не використовуйте це як виправдання для самостійного антагонізму!
+  Замість цього, як і з пріоритетами робіт, жменька гравців обирається випадково з придатних. Якщо ви член команди або офіцер безпеки, вас не можуть обрати на роль антагоніста.
 
-<!-- [textlink="For more information about antagonists, click here." link="Antagonists"] -->
+  <!-- [textlink="Докладніше про антагоністів дивіться тут." link="Antagonists"] -->
 
-Joining multiple games or ghosting/disconnecting/commiting suicide upon not being chosen for an antag role is referred to as "antag-rolling" and it is against the rules.
-Plenty of people patiently wait for their turn to be antagonists, so [color=#a4885c]we kindly ask you to refrain from opting-in to an antagonist role if you aren't ready[/color].
+  Приєднання до кількох ігор або привидіння/від'єднання/самогубство після того, як вас не обрали на роль антагоніста, називається «антаг-ролінгом» і є порушенням правил.
+  Багато людей терпляче чекають своєї черги стати антагоністами, тому [color=#a4885c]ми ласкаво просимо вас утриматися від вибору ролі антагоніста, якщо ви не готові[/color].
 
-## Traits
-Speech traits alter your speech, sometimes to an extreme degree.
+  ## Риси
+  Мовні риси змінюють вашу мову, іноді до крайнього ступеня.
 
-They include:
-- Accentless (disables the accent of your selected species)
-- Cowboy accent (word replacement, partner)
-- Frontal lisp ("s" is replaced with "th")
-- Italian accent (Mamma-mia, word replacement)
-- Pathological liar (word replacement, changes words like "yes" to "no")
-- Pirate accent (Arrgh, word replacement)
-- Social anxiety (s-s-stutter)
-- Southern Drawl (replaces "-ing" with "-in'" and similar changes)
+  Вони включають:
+  - Без акценту (вимикає акцент обраного виду)
+  - Ковбойський акцент (заміна слів, партнер)
+  - Фронтальний лісп («s» замінюється на «th»)
+  - Італійський акцент (Мамма-міа, заміна слів)
+  - Патологічний брехун (заміна слів, змінює слова на кшталт «так» на «ні»)
+  - Піратський акцент (Аррр, заміна слів)
+  - Соціальна тривожність (з-з-заїкання)
+  - Південне розтягування (замінює «-ing» на «-in'» і подібні зміни)
 
-You should be comfortable with talking normally or with a minor accent such as Social anxiety or Southern drawl before taking heavy accents like Italian or Cowboy.
+  Ви маєте почуватися комфортно, розмовляючи нормально або з незначним акцентом, як-от Соціальна тривожність чи Південне розтягування, перш ніж брати важкі акценти, як-от Італійський чи Ковбойський.
 
-There are also disabilty traits. Familiarize yourself with the game and the game's flow before taking one of these, as some may become difficult for beginners to deal with.
+  Є також риси інвалідності. Ознайомтеся з грою і її перебігом, перш ніж брати одну з них, бо деякі можуть стати важкими для новачків.
 
-They include:
-- Blindness (severely limits your vision)
-- Lightweight drunk (you get drunk faster and you suffer more from the ill-effects of alcohol)
-- Muted (you cannot talk or whisper, but you can still communicate via emotes and pen and paper)
-- Narcolepsy (you randomly fall asleep at unpredictable and often inconvenient times)
-- Pacifist (you cannot hit, shoot, or throw sharp objects at people)
-- Paracusia (you sometimes hear noises that aren't real)
-- Short-sighted (somewhat limits your vision without prescription glasses)
-- Snoring (you make loud snoring sounds when asleep)
-- Unrevivable (you cannot be resuscitated when you meet your untimely demise)
+  Вони включають:
+  - Сліпота (сильно обмежує зір)
+  - Легкий п'яниця (ви п'янієте швидше і сильніше страждаєте від поганих наслідків алкоголю)
+  - Німий (ви не можете говорити чи шепотіти, але все ще можете спілкуватися жестами і ручкою з папером)
+  - Нарколепсія (ви випадково засинаєте в непередбачуваний і часто невідповідний час)
+  - Пацифіст (ви не можете бити, стріляти чи кидати гострі предмети в людей)
+  - Паракузія (ви іноді чуєте звуки, яких немає)
+  - Короткозорість (дещо обмежує зір без окулярів за рецептом)
+  - Хропіння (ви видаєте гучні звуки хропіння уві сні)
+  - Невідроджуваний (вас не можна реанімувати після передчасної смерті)
