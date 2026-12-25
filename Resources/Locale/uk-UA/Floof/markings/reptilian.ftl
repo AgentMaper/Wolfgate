@@ -1,9 +1,9 @@
 # WOLFGATE(Species): ported from HardLight
-marking-LizardCrestLargeTop = Crest (Large)
-marking-LizardCrestLargeTop-primary = Crest (Large) primary
-marking-LizardCrestLargeTop-secondary = Crest (Large) secondary
-marking-LizardFinTop = Aquatic Fin
-marking-LizardFinTop-primary = Aquatic Fin primary
-marking-LizardFinTop-secondary = Aquatic Fin secondary
-marking-LizardFloofNeckfull = Neck Floof (Full)
-marking-LizardFloofNeckfull-floof_neckfull = Neck Floof
+marking-LizardCrestLargeTop = Гребінь (великий)
+marking-LizardCrestLargeTop-primary = Гребінь (великий) основний
+marking-LizardCrestLargeTop-secondary = Гребінь (великий) другорядний
+marking-LizardFinTop = Водний плавець
+marking-LizardFinTop-primary = Водний плавець основний
+marking-LizardFinTop-secondary = Водний плавець другорядний
+marking-LizardFloofNeckfull = Пух на шиї (повний)
+marking-LizardFloofNeckfull-floof_neckfull = Пух на шиї
