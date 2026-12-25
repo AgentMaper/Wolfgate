@@ -1,2 +1,2 @@
-alerts-stasis-name = [color=cyan]Temporal stasis[/color]
-alerts-stasis-desc = You are placed in temporary stasis. You cannot interact with the world, nor can it interact with you.
+alerts-stasis-name = [color=cyan]Тимчасовий стазис[/color]
+alerts-stasis-desc = Вас поміщено в тимчасовий стазис. Ви не можете взаємодіяти зі світом, і світ не може взаємодіяти з вами.
