@@ -1,31 +1,35 @@
-  # Слизові люди
+  # Slime People
 
   <Box>
     <GuideEntityEmbed Entity="MobSlimePerson" Caption=""/>
   </Box>
 
-  Вони дихають азотом замість кисню, який є вдосталь у повітрі станції, але його важче знайти стисненим у газових балонах. Вони отримують значну шкоду, якщо їх обприскати або облити водою, але можуть (і, як і інші види, мають) пити її безпечно, щоб залишатися зволоженими.
-  Вони видихають закис азоту і не піддаються його дії.
-  Їхнє тіло може обробляти 6 реагентів одночасно замість лише 2.
+  They breathe nitrogen instead of oxygen, which is abundant in the station air, but harder to find compressed into gas tanks. They take significant damage if they are sprayed or splashed with water, but can
+  (and like other species, need to) drink it safely to stay hydrated.
+  They exhale nitrous oxide and are unaffected by it.
+  Their body can process 6 reagents at the same time instead of just 2.
 
-  <!-- WOLFGATE(RaceSlime): what the body can do -->  Слизові люди мають **внутрішній інвентар 2x3** всередині своєї слизової мембрани. Будь-хто в межах 3 клітинок, хто вас оглядає, бачить, що там плаває, і будь-хто в досяжності може витягнути це без запиту.
+<!-- WOLFGATE(RaceSlime): what the body can do -->  Slimepeople have an **internal 2x3 storage inventory** inside of their slime membrane. Anyone within 3 tiles who examines you sees what floats
+  in there, and anyone in reach can take it out without asking.
 
-  ## Чисте тіло
+  ## A Clear Body
 
-  - **Затвердіти:** стягніть своє тіло. Будь-хто інший потребує 4 секунди, щоб ввести руку, ви відчуваєте це, і крок назад зупиняє їх. Рука, що вже всередині, залишається. Поки тверді, ви ходите на 10% повільніше і не можете дістати всередину себе. Ви м'якшаєте, коли ви надворі, спите, оглушені, заковані в кайданки або лежите, і маєте затвердіти знову.
-  - **Вбирати:** клікніть ПКМ на калюжу і натисніть вашу голу руку до неї на 3 секунди, щоб випити до 20 одиниць, поки у вашому шлунку є місце. Це діє на вас як будь-який напій: пиво робить вас п'яними, а кислота — ваша власна провина. Калюжа, що переважно вода, щипає. Сліди крові в ній опиняються на вас, де їх знаходить криміналістичний сканер. Ви не можете робити це, коли замасковані.
-  - **Ви є те, що ви п'єте:** 15 одиниць одного сильно забарвленого напою забарвлюють вас на 10 хвилин, максимум на третину і згасаючи. Будь-хто, хто подивиться уважно, може сказати, який це був напій. Вільна риса «Прозоре проходження» вимикає це.
-  - **Застигнути в желе:** покладіть фрукт, скибку хліба або шматок приготованого м'яса всередину себе, потім клікніть ПКМ на ньому там. Через 4 хвилини він застигає в желе кольору вашого слизу. Це коштує 5 одиниць слизу і трохи голоду, приблизно стільки, скільки додає до їжі. Витягання раніше зупиняє це. Будь-хто, хто подивиться уважно, може прочитати, хто це зробив. Його не можна молоти, рубати або класти в бургер чи сендвіч.
+  - **Firm Up:** draw your body tight. Anyone else needs 4 seconds to work a hand in, you feel it, and stepping away stops them. A hand that is already in stays in. While firm you walk 10% slower and can't reach inside yourself. You go soft when you are out, asleep, stunned, cuffed or down, and have to firm up again yourself.
+  - **Soak Up:** right-click a spill and press your bare hand to it for 3 seconds to drink up to 20 units, as long as your stomach has room. It acts on you like any drink: beer makes you tipsy and acid is your own fault. A puddle that is mostly water [color=#ffa500]stings[/color]. Traces of blood in it end up on you, where a forensic scanner finds them. You can't do it while cloaked.
+  - **You are what you drink:** 15 units of one strongly coloured drink tint you for 10 minutes, a third of the way at most and fading. Anyone who looks closely can tell which drink it was. The free Clear Through trait switches this off.
+  - **Reshape Yourself:** give yourself another hairstyle, or stretch or settle by up to 10%. Each change takes 15 seconds of standing still and some hunger, and everyone near sees it. Your hair has to be uncovered, and it doesn't work while you are cloaked. It lasts for the round and changes nothing else about you.
+  - **Set in Jelly:** put a fruit, a slice of bread or a piece of cooked meat inside you, then right-click it there. After 4 minutes it is set in jelly in the colour of your slime. It costs 5 units of slime and some hunger, about what it adds to the food. Taking it out early stops it. Anyone who looks closely can read who made it. It can't be ground, chopped or put in a burger or sandwich.
 
-  ## Тіло і здоров'я
+  ## Body and Health
 
-  Слизові люди мають трохи прискорену регенерацію порівняно з іншими гуманоїдами. У них немає кісток, що ламаються, а їхнє ядро розташоване в торсі, тож вони виживають після втрати голови.
+  Slimepeople have slight accelerated regeneration compared to other humanoids. They have no bones to break, and their core sits in the torso,
+  so they survive losing their head.
 
-  Їхня слизова «кров» не може регенеруватися від заліза. Слизова кров технічно є джерелом помірно ситної їжі для інших видів, хоча пити кров ваших співробітників зазвичай не схвалюється.
+  Their slime "blood" can not be regenerated from Iron. Slime Blood is technically a source of
+  moderately filling food for other species, although drinking the blood of your coworkers is usually frowned upon.
+  They suffocate 80% slower, but take pressure damage about 15% faster. This makes them by far the species most capable to survive in hard vacuum. For a while.
 
-  Вони задихаються на 80% повільніше, але отримують шкоду від тиску приблизно на 15% швидше. Це робить їх далеко найбільш здатним видом вижити в жорсткому вакуумі. На деякий час.
+  They take [color=#1e90ff]80% less Cellular damage, 40% less Blunt damage and 20% less Poison damage[/color], but [color=#ffa500]50% more Cold damage, 20% more Slash damage and 20% more Piercing damage[/color].
 
-  Вони отримують [color=#1e90ff]на 80% менше клітинної шкоди, на 40% менше тупої і на 20% менше отруйної[/color], але [color=#ffa500]на 50% більше шкоди від холоду, на 20% більше різаної і на 20% більше проникаючої[/color].
-
-  Вони повільно зцілюються самі: шкоду від тепла приблизно 8 очок за хвилину, а тупу, різану і проникаючу — приблизно по 3 очки за хвилину кожну.
-  Це працює лише, коли вони не в критичному стані і не мертві, і припиняється, коли їхня загальна шкода 65 або більше.
+  They slowly heal by themselves: Heat damage by about 8 points a minute, and Blunt, Slash and Piercing damage by about 3 points a minute each.
+  It works only while they are neither critical nor dead, and stops while their total damage is 65 or more.

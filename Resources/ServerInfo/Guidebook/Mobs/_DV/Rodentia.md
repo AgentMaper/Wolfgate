@@ -1,63 +1,64 @@
-  # Родентіа
+  # Rodentia
 
   <Box>
     <GuideEntityEmbed Entity="MobRodentiaDummy" Caption=""/>
   </Box>
 
-  Родентіа — раса гуманоїдних істот, схожих на гризунів. Винахідливі, хиткі, непомітні, але крихкі.
+  Rodentia are a race of humanoid beings resembling rodents. Resourceful, evasive, sneaky, but fragile.
 
-  ## Раціон
+  ## Diet
 
-  - Можуть їсти сире м'ясо.
-  - Отримають отруєння від Теоброміну (Шоколад, Чай, Кава) і Аліцину (Цибуля, Часник).
+  - Can eat raw meat.
+  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
 
-  ## Переваги
+  ## Benefits
 
-  - Використовують кігті для трохи різаної і тупої шкоди.
-  - Менші за людей.
-  - Можуть вміститися в сумку-дюффель.
+  - Uses their claws to do some Slashing and Blunt damage.
+  - Smaller than humans.
+  - Can fit in duffelbags.
 
-  ## Особливе
+  ## Special
 
-  - Можуть Руммаге в сміттєвих баках, що можуть розкопати сміття.
-  - Можуть ховатися під столами, але не дверима. Спочатку заберіться на стіл, потім увімкніть режим крадіжки. Ви не можете лазити, коли крадетеся.
+  - Can Rummage in disposal chutes, which can dig up trash.
+  - Can hide underneath tables, but not doors. Climb onto the table first, then turn on sneak mode. You can't climb while sneaking.
 
-  ## Недоліки
+  ## Drawbacks
 
-  - Отримують на 30% більше тупої шкоди і на 15% більше різаної і проникаючої.
-  - Завжди спрацьовують мишоловки, незалежно від того, чи носять вони взуття.
-  - Голодують на 33% швидше.
+  - Takes 30% more Blunt damage, and 15% more Slash and Piercing damage.
+  - Always triggers mousetraps, regardless of whether or not they are wearing shoes.
+  - Gets hungry 33% faster.
 
-  ## Перевірити кишені
+  ## Cheek Pouches
 
-  Використовуйте Перевірити кишені, щоб набити дрібні речі у ваші щоки. Вони вміщують 2 на 2 клітинки, окрім вашої сумки.
+  Use Cheek Pouches to stuff small things in your cheeks. They hold a 2 by 2 space, apart from your bag.
 
-  - Поки вони повні, ви мумлите і не можете їсти чи пити, і будь-хто, хто дивиться уважно, бачить, що вони випирають.
-  - Зброя, боєприпаси, ліки, інструменти, радіо, сумки, ID-картки, готівка і живі речі туди не йдуть.
-  - Сильний удар, поштовх, що вдається, куфс, падіння або поміщення в будь-що змушує вас виплюнути все.
-  - Пошук щік у смуговому вікні займає 3 секунди і знаходить усе.
+  - While they are full you mumble and can't eat or drink, and anyone who looks closely sees them bulge.
+  - Weapons, ammunition, medicine, tools, radios, bags, ID cards, cash and living things don't go in.
+  - A hard blow, a shove that succeeds, cuffs, going down or being put into anything makes you spit everything out.
+  - Search the Cheeks in the strip window takes someone 3 seconds and finds everything.
 
-  ## Гніздо
+  ## A Nest
 
-  Зробіть гніздо з 10 тканини і 10 паперу. Це займає 20 секунд і не можна переміщувати.
+  Craft a nest from 10 cloth and 10 paper. It takes 20 seconds and can't be moved.
 
-  - Використайте малий предмет на вашому гнізді, щоб заховати його. Воно приховує 6. Клікніть ПКМ на гніздо, щоб витягти один.
-  - Будь-хто може обшукати його або розібрати за 5 секунд. Усе в ньому опиняється на підлозі.
-  - До трьох можуть згорнутися в ньому. Воно таке ж комфортне, як сидіння біля вогнища, і не ховає вас.
-  - Ви можете мати одне гніздо. Нове спорожнює старе на підлогу.
+  - Use a small item on your nest to tuck it away. It hides 6. Right-click the nest to take one out.
+  - Anyone can search it or pull it apart in 5 seconds. Everything in it lands on the floor.
+  - Up to three can curl up in it. It is as comfortable as sitting by a hearth, and doesn't hide you.
+  - You can have one nest. A new one empties the old one onto the floor.
 
-  ## Тривога
+  ## Alarm Squeak
 
-  Використовуйте Тривогу, коли помітили небезпеку. Усі в межах 15 клітинок чують її, вороги теж. Ви можете робити це кожні 45 секунд.
+  Use Alarm Squeak when you spot trouble. Everyone within 15 tiles hears it, enemies too. You can do it every 45 seconds.
 
-  - Ті, хто розуміє Сквікіш, дізнаються, що це означає небезпеку, і бачать стрілку туди, де ви були, 5 секунд.
-  - Для цього потрібне повітря і порожній непокритий рот.
+  - Those who understand Squeakish learn that it means danger, and see an arrow to where you were for 5 seconds.
+  - It needs air and an empty, uncovered mouth.
 
-  ## Під столом
+  ## Under the Table
 
-  Будь-хто може лягти і повзти під столом. Увімкніть режим крадіжки з порожніми руками і нічим на спині, і ви йдете під без лежання, майже вдвічі швидше.
+  Anyone can lie down and crawl under a table. Turn on sneak mode with empty hands and nothing on your back, and you go under without lying down, almost twice as fast.
 
-  - Ви не можете використовувати, брати чи бити будь-що, поки не встанете, і під столом немає місця для цього. Лежання спочатку не допомагає.
-  - Це працює лише на столах. Прилавки, двері, вікна і поручні все ще зупиняють вас, і так само космічний скафандр.
-  - Постріли і удари все ще б'ють вас, ваш хвіст стирчить, і будь-хто поруч може витягти вас.
-  - З сумкою або повними руками вам доведеться лягти і повзти, або спочатку забратися на стіл, перш ніж крастися.
+  - You can't use, pick up or hit anything until you stand up, and there is no room for that under a table. Lying down first doesn't help.
+  - It works on tables only. Counters, doors, windows and railings still stop you, and so does a space suit.
+  - Shots and swings still hit you, your tail sticks out, and anyone next to you can drag you out.
+  - With a bag or full hands you have to lie down and crawl, or climb onto the table before you sneak.
+

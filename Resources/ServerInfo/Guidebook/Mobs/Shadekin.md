@@ -1,84 +1,84 @@
-  # Шейдкіни
+  # Shadekin
 
   <Box>
     <GuideEntityEmbed Entity="MobShadekin" Caption=""/>
   </Box>
-  Змушенні жити у реальному просторі через свій стан, Шейдкіни — цікаві створіння з виміру, званого Темрявою. На жаль, через стан BlackEye їм доводиться жити і пристосовуватися разом з нами.
+  Forced to live in realspace due to their condition, Shadekins are curious creatures of a realm called the Dark. Sadly, due to their BlackEye condition, they are forced to live and adapt with us.
+  
+  - Receive [color=#ffa500]20% more heat damage[/color] and [color=#1e90ff]25% less cold damage[/color] and [color=#1e90ff]85% less cellular damage[/color].
+  - Receive [color=#ffa500]25% more bloodloss damage[/color] and [color=#ffa500]30% more radiation damage[/color] and [color=#1e90ff]25% less shock damage[/color].
+  - They do not breathe and thus require no air.
+  - Deal [color=red]5[/color] slashing damage with claws.
 
-  - Отримують [color=#ffa500]на 20% більше шкоди від тепла[/color] і [color=#1e90ff]на 25% менше шкоди від холоду[/color] та [color=#1e90ff]на 85% менше клітинної шкоди[/color].
-  - Отримують [color=#ffa500]на 25% більше шкоди від втрати крові[/color] і [color=#ffa500]на 30% більше шкоди від радіації[/color], а також [color=#1e90ff]на 25% менше шкоди від шоку[/color].
-  - Вони не дихають і не потребують повітря.
-  - Завдають [color=red]5[/color] різаної шкоди кігтями.
+  [color=yellow]Light Exposure: Dark[/color]
+  - Nightvision.
+  - The dark heals wounds only with the Dark Healing or Extreme Dark Healing trait.
 
-  [color=yellow]Вплив світла: Темрява[/color]
-  - Нічний зір.
-  - Темрява зцілює рани лише з рисою Темне зцілення або Екстремальне темне зцілення.
+  [color=yellow]Light Exposure: Low[/color]
+  - No Buffs/Nerfs.
 
-  [color=yellow]Вплив світла: Низький[/color]
-  - Без бафів/нерфів.
+  [color=yellow]Light Exposure: Annoying[/color]
+  - No Buffs/Nerfs.
 
-  [color=yellow]Вплив світла: Дратівливий[/color]
-  - Без бафів/нерфів.
+  [color=yellow]Light Exposure: High[/color]
+  - Heavy Slowdown.
 
-  [color=yellow]Вплив світла: Високий[/color]
-  - Сильне уповільнення.
+  [color=yellow]Light Exposure:[/color] [color=red]EXTREME[/color]
+  - Get burned [color=red]1[/color] heat damage per second.
 
-  [color=yellow]Вплив світла:[/color] [color=red]ЕКСТРЕМАЛЬНИЙ[/color]
-  - Отримують опік [color=red]1[/color] шкоди від тепла за секунду.
+  ## The Dark Heals You
 
-  ## Темрява зцілює вас
+  In the [color=#1e90ff]Dark[/color] every Shadekin slowly heals: 0.18 a second each of cuts, bruises, punctures, burns, cold and shock. Open wounds close too.
 
-  У [color=#1e90ff]Темряві[/color] кожен Шейдкін повільно зцілюється: 0.18 за секунду від порізів, синців, проколів, опіків, холоду і шоку. Відкриті рани теж закриваються.
+  - It has to be really dark. A light tube, as in most ceilings, stops it from about 5 tiles away. Small bulbs reach less far. A flashlight stops it too.
+  - A locker, a crate, a cryo pod or any other closed container isn't the Dark. You can see in there, but you don't heal.
+  - The dead don't heal.
+  - Open daylight counts as [color=yellow]Annoying[/color] at least.
+  - The [bold]Extreme Dark Healing[/bold] trait doubles it and adds acid burns, poison and radiation. It costs 3 points.
+  - The Light Sensitivity traits are for other races.
 
-  - Має бути справді темно. Лампа в стелі, як у більшості приміщень, зупиняє це приблизно за 5 клітинок. Маленькі лампочки досягають менше. Ліхтарик теж зупиняє.
-  - Шафка, ящик, кріокапсула або будь-який інший закритий контейнер — це не Темрява. Ви можете там бачити, але не зцілюєтеся.
-  - Мертві не зцілюються.
-  - Відкрите денне світло рахується як [color=yellow]Дратівливе[/color] щонайменше.
-  - Риса [bold]Екстремальне темне зцілення[/bold] подвоює це і додає кислотні опіки, отруєння і радіацію. Коштує 3 очки.
-  - Риси чутливості до світла призначені для інших рас.
+  ## Snuff a Lamp
 
-  ## Погасити лампу
+  Each minute in the Dark gives you a charge, up to three. A closed container gives none. Annoying light or brighter takes one every 30 seconds. Spend one on the [bold]Snuff a Lamp[/bold] action to drink the light of a wall lamp.
 
-  Кожна хвилина в Темряві дає вам заряд, до трьох. Закритий контейнер не дає жодного. Дратівливе або яскравіше світло забирає один кожні 30 секунд. Витратьте один на дію [bold]Погасити лампу[/bold], щоб випити світло настінної лампи.
+  - Keep an empty hand on the lamp for 2 seconds. It crackles and flickers, and everyone near sees you do it.
+  - It stays out for 45 seconds, and you can only have one lamp out at a time. Anyone can touch it to light it again.
+  - Only plain wall lamps work, not emergency lights, signs or floor lights. You can't do it while cloaked.
 
-  - Тримайте порожню руку на лампі 2 секунди. Вона тріскає і мерехтить, і всі поруч бачать, що ви це робите.
-  - Вона залишається погашеною 45 секунд, і ви можете мати лише одну лампу погашеною за раз. Будь-хто може торкнутися її, щоб знову запалити.
-  - Працюють лише звичайні настінні лампи, не аварійні, не вивіски і не підлогові. Ви не можете робити це, коли замасковані.
+  ## A Hand in the Dark
 
-  ## Рука в Темряві
+  Where it is Dark, right-click someone near you and choose [bold]Offer a Hand in the Dark[/bold]. If they take it, they see a little of what you see and you lead the way.
 
-  Де темно, клікніть ПКМ на когось поруч і оберіть [bold]Запропонувати руку в темряві[/bold]. Якщо вони беруть її, вони бачать трохи того, що бачите ви, і ви ведете шлях.
+  - You both need a free hand. You walk, and they are pulled along. If they walk off by themselves, your hands part.
+  - Being hit, shoved or drawing a weapon ends it. So does Annoying light, or brighter.
+  - In Low light you both see as little as anyone.
 
-  - Вам обом потрібна вільна рука. Ви йдете, і вони тягнуться за вами. Якщо вони йдуть самі, ваші руки розходяться.
-  - Удар, поштовх або витягання зброї припиняє це. Так само Дратівливе або яскравіше світло.
-  - У Низькому світлі ви обидва бачите не більше, ніж будь-хто.
-
-  ## Лампи сутінків
+  ## Dusk Lamps
 
   <Box>
-    <GuideEntityEmbed Entity="WGDarkTube"/>
-    <GuideEntityEmbed Entity="WGDarkBulb"/>
+    <GuideEntityEmbed Entity="WGDuskTube"/>
+    <GuideEntityEmbed Entity="WGDuskBulb"/>
   </Box>
 
-  Зробіть порожню трубку або лампочку сутінків з аркуша скла і аркуша сталі в меню крафту. Використайте її в руці, щоб наповнити 10u вашої власної чорної крові, потім поставте в звичайний світильник.
+  Make an empty dusk tube or bulb from a sheet of glass and a sheet of steel in the crafting menu. Use it in your hand to fill it with 10u of your own black blood, then put it in a normal light fixture.
 
-  - Вона світить на 5 клітинок фіолетовим, вдвічі менше за звичайну трубку.
-  - Для вас це завжди [color=yellow]Низьке[/color] світло, скільки б їх не було. Воно ніколи вас не дратує, але ви не зцілюєтеся і не маєте нічного зору від нього.
+  - It lights 5 tiles in violet, half as far as a normal tube.
+  - To you it is always [color=yellow]Low[/color] light, however many there are. It never annoys you, but you don't heal or have night vision by it.
 
-  ## Капюшон тіні
+  ## Shade Hood
 
   <Box>
     <GuideEntityEmbed Entity="WGClothingNeckShadeHood"/>
   </Box>
 
-  Важкий капюшон-плащ з ClothesMat, для перетину яскравої палуби. Поки капюшон піднятий, світло рахується на два кроки слабше, тож Екстремальне відчувається як Дратівливе, а Високе — як Низьке.
+  A heavy hooded cloak from the ClothesMate, for crossing a bright deck. While the hood is up, light counts as two steps weaker, so Extreme feels like Annoying and High feels like Low.
 
-  - Капюшон піднімається 2 секунди. Потрібні вільна шия і голова, і в нього немає броні.
-  - Він закриває очі, тож у вас немає нічного зору, навіть з окулярами. Він ніколи не робить Низьке світло Темрявою.
+  - The hood takes 2 seconds to pull up. It needs your neck and head free, and it has no armor.
+  - It covers your eyes, so you have no night vision, not even with goggles. It never makes Low light count as Dark.
 
-  ## Сонячні капелюхи і парасолі
+  ## Sunhats and Umbrellas
 
-  Сонячний капелюх на голові або парасоля в руці роблять світло на один крок слабше, половину від капюшона. Солом'яні капелюхи, сомбреро та інші капелюхи з широкими крисами теж працюють, і вони залишають очі вільними.
+  A sunhat on your head or an umbrella in your hand makes light count as one step weaker, half of what the hood does. Straw hats, sombreros and other hats with a wide brim all work, and they leave your eyes free.
 
-  - Вони не додаються одне з одним або з капюшоном тіні, і Низьке світло ніколи не стає Темрявою.
-  - У парасолі є лампа. Тримайте її вимкненою.
+  - They don't add up with each other or with the shade hood, and Low light never becomes Dark.
+  - The umbrella has a lamp in it. Keep it switched off.

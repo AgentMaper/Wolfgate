@@ -1,60 +1,60 @@
-  # Хітинід
+  # Chitinid
 
   <Box>
-    <GuideEntityEmbed Entity="MobChitnid" Caption=""/>
+    <GuideEntityEmbed Entity="MobChitinid" Caption=""/>
   </Box>
 
-  Індустріальний вид гіменоптер, Хітиніди сильні і працьовиті. Завдяки еволюції вони виробили гостру стійкість до радіації, але не без побічних ефектів.
+  An industrious hymenoptera species, the Chitinid are strong and diligent. Thanks to evolution, they have grown an acute resistance to radiation, but not without its side effects.
 
-  ## Раціон
-  - Можуть їсти сире м'ясо.
+  ## Diet
+  - Can eat raw meat.
 
-  ## Переваги
-  - Отримують на 80% менше радіації і на 10% менше різаної, тупої і проникаючої шкоди.
-  - Їхні тіла природно відновлюються від легкої радіаційної шкоди до певної міри; щойно вони накопичують достатньо радіації, вони мусять вивести її зі своїх систем у вигляді невеликого каменя [color=#ff0f0f]УВАГА: Хітиніт, що вони виділяють, трохи радіоактивний[/color].
-  - Вони краще тягнуть і носять речі.
-  - Вони володіють біосвітлом.
+  ## Benefits
+  - Takes 80% less Radiation, and 10% less Slash, Blunt and Piercing.
+  - Their bodies naturally recover from light radiation damage up to a point, once they accumulate enough radiation they must purge it from their systems in the form of a small rock [color=#ff0f0f]WARNING: The Chitzite they expel is slightly radioactive [/color].
+  - They are Better at pulling and carrying things.
+  - They possess a bio light.
 
-  ## Недоліки
-  - Отримують на 15% більше шкоди від шоку через свою біологію.
-  - Через їхні тверді панцирі звичайні шприци не можуть їх проколоти, потрібні гіпо для обходу твердості.
-  - Завдяки своїм надактивним системам вони голодують на 33% швидше.
-  - Холод не погоджується з їхньою біологією і робить їх рухи млявими, чим холодніше, тим повільніше; холод також шкодить їм більше за інших, спричиняючи на 30% більше шкоди.
-  - Вони оманливо важкі через свій спосіб життя і раціон.
-  - Кров комах.
+  ## Drawbacks
+  - They take 15% more Shock damage due to their biology.
+  - Due to their hard shells normal syringes can not pierce them, requiring hypos to bypass the toughness.
+  - Thanks to their overactive systems they get hungry 33% faster.
+  - The cold does not agree with their biology and makes their movement sluggish the colder it gets, the cold also harms them more than others causing them to take 30% more damage from it.
+  - They are deceptively heavy due to their lifestyle and diet.
+  - Bug Blood.
 
-  ## Взяти сяйво
+  ## Take the Glow
 
-  Клікніть ПКМ на когось із радіаційною хворобою і оберіть «Взяти сяйво». Ви тримаєтеся за них 10 секунд порожньою рукою і витягуєте до 15 очок радіаційної шкоди в себе.
+  Right-click someone with radiation sickness and pick Take the Glow. You hold on to them for 10 seconds with an empty hand and draw up to 15 points of radiation damage into yourself.
 
-  - Особа, що прокинулася, має спочатку погодитися. Особа без свідомості не запитується.
-  - Ви забираєте кожен очко собі, і ваш панцир не допомагає. Ваше тіло потім очищає його з половинною швидкістю за секунду.
-  - Ви можете тримати 30 очок і забирати не більше 30 від інших за 5 хвилин. Коли ваше тіло накопичило 30, ви кашляєте його. Ви можете кашляти раз на 5 хвилин.
-  - Камінь нічого не вартий і кришиться за 10 хвилин. До того він опромінює того, хто його несе, тож покладіть його в безпечне місце.
+  - Someone awake has to accept first. Someone unconscious is not asked.
+  - You take every point yourself, and your shell doesn't help. Your body then clears it at half a point a second.
+  - You can hold 30 points, and take no more than 30 from others in 5 minutes. When your body has packed 30 away, cough it up. You can cough once every 5 minutes.
+  - The stone is worth nothing and crumbles in 10 minutes. Until then it irradiates whoever carries it, so put it somewhere safe.
 
-  ## Линька
+  ## Moult
 
-  Вилізьте зі свого побитого панцира і залиште його стояти. Залишайтеся нерухомими 20 секунд, після хвилини без шкоди.
+  Climb out of your battered shell and leave it standing. Keep still for 20 seconds, after a minute without being hurt.
 
-  - Він лікує до 25 очок синців і порізів. Рани, що ще кровоточать, рвані рани, зламані кістки, органи і опіки залишаються як є, тож перев'яжіть спочатку.
-  - Це коштує приблизно половину повного шлунка і працює раз на 45 хвилин.
-  - Протягом 10 хвилин новий панцир м'який. Удари, порізи і уколи завдають на 15% більше, ніж завдають людині, і шприци проходять.
-  - Порожній панцир розпадається на шматки, коли хтось його торкається. Куля йде прямо крізь, тож він не є укриттям.
+  - It mends up to 25 points of bruises and cuts. Wounds that still bleed, stab wounds, broken bones, organs and burns stay as they are, so bandage first.
+  - It takes about half a full stomach, and works once every 45 minutes.
+  - For 10 minutes the new shell is soft. Blows, cuts and stabs hurt 15% more than they hurt a Human, and syringes go in.
+  - The empty shell falls to pieces when anyone touches it. Shots fly straight through, so it is no cover.
 
-  ## Стук панцира
+  ## Shell Knock
 
-  Ви знаєте Хітиніда, і ви можете постукати по своєму панциру. Використайте «Стук панцира» і введіть до 5 слів. Ви можете робити це кожні 10 секунд.
+  You know Chittin, and you can rap it out on your shell. Use Shell Knock and type up to 5 words. You can do it every 10 seconds.
 
-  - Він проходить 10 клітинок крізь стіни, по кораблю або землі, на якій ви стоїте, і ніколи крізь вакуум.
-  - Усі в межах досяжності чують стукання і з якого боку воно йде. Лише ті, хто розуміє Хітинід, читають слова, включно з перекладачем.
-  - Жодне радіо або мікрофон його не ловить.
+  - It carries 10 tiles through walls, on the ship or the ground you stand on, and never through a vacuum.
+  - Everyone in reach hears knocking and which way it comes from. Only those who understand Chittin read the words, a translator included.
+  - No radio or microphone picks it up.
 
-  ## Вкопатися
+  ## Dig In
 
-  Викопайте нору на планеті і перечекайте в ній хуртовину, піщану бурю або ніч. Це займає 30 секунд тримання нерухомо з порожньою рукою на ґрунті, піску або снігу.
+  Dig a burrow on a planet and wait out a blizzard, a sandstorm or the night in it. It takes 30 seconds of keeping still with an empty hand, on soil, sand or snow.
 
-  - Клікніть на горбик порожньою рукою, щоб залізти. Рухніть, щоб вилізти. Обидва займають 2 секунди.
-  - Там є місце для вас і одного друга. Він клікає на горбик, і ви клікаєте попередження, щоб впустити його.
-  - Там тепло, і погода не досягає вас. Ви чуєте, що відбувається ззовні, і нічого не можете з цим вдіяти зсередини.
-  - Усі бачать горбик, а уважний огляд каже, чи хтось у ньому. Лопата відкриває його за 5 секунд, а сильний удар — разом.
-  - Ви можете мати одну нору. Вона падає за 20 хвилин, якщо ніхто не всередині.
+  - Click the mound with an empty hand to climb in. Move to climb out. Either takes 2 seconds.
+  - There is room for you and one friend. They click the mound, and you click the alert to let them in.
+  - It is warm in there and the weather doesn't reach you. You hear what goes on outside, and can do nothing about it from inside.
+  - Everyone can see the mound, and a close look tells whether someone is in it. A shovel opens it in 5 seconds, and a hard blow at once.
+  - You can have one burrow. It falls in after 20 minutes with nobody inside.

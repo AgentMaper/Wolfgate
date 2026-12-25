@@ -1,46 +1,46 @@
-  # Молі-люди
+  # Moth People
 
   <Box>
     <GuideEntityEmbed Entity="MobMoth" Caption=""/>
   </Box>
 
-  Вони можуть їсти бавовну, тканини і одяг, на додаток до їжі, яку їдять усі. Вони віддають перевагу дещо нижчому температурному діапазону, ніж люди.
-  Їхня комахина кров не метаболізується залізом, як звичайна кров.
+  They can eat cotton, fabrics and clothing, on top of the food everyone else eats. They prefer a somewhat lower temperature range than humans.
+  Their Insect Blood can't be metabolised from Iron like normal blood.
 
-  Їхні крила дають їм краще прискорення, якщо на станції немає гравітації, але вони все ще не можуть рухатися без спорядження, плаваючи в космосі.
+  Their wings give them better acceleration if there is no gravity on the station, but they still can't move without equipment when floating out in space.
 
-  Вони отримують [color=#1e90ff]на 30% менше шкоди від холоду[/color], але [color=#ffa500]на 15% більше шкоди від тепла і легше спалахують[/color].
+  They take [color=#1e90ff]30% less Cold damage[/color] but [color=#ffa500]15% more Heat damage, and catch on fire more easily[/color].
 
-  ## Політ
+  ## Flight
 
-  Цей вид здатний літати на планетах і в інших місцях з висотою. Детальніше читайте в розділі «Політ».
+  This species is capable of flight on planets and other areas with altitude. Read the Flight entry for more information.
 
-  ## Відчути світло
+  ## Feel for Light
 
-  Використайте **Відчути світло** і залишайтеся нерухомими 3 секунди. Протягом наступних 10 секунд запалені лампи, фаєри і вогонь поблизу показуються як м'які сяйва, крізь стіни і в повній темряві. Сяйво на краю вашого поля зору означає, що світло є далі в тому напрямку, до 30 клітинок. Ви можете робити це раз на хвилину.
+  Use **Feel for Light** and keep still for 3 seconds. For the next 10 seconds, lit lamps, flares and fires near you show as soft glows, through walls and in full darkness. A glow at the edge of your view means there is a light farther off on that side, up to 30 tiles away. You can do it once a minute.
 
-  Ви відчуваєте світло, що нерухоме або лежить на землі. Ви ніколи не відчуваєте те, що несуть, носять, тягнуть або що є частиною зброї, і ніколи не відчуваєте людей. На кораблі ви відчуваєте лампи цього корабля. На планеті ви також відчуваєте ті, що на відкритій землі, тож фаєр, кинутий табором, покличе вас. Сяйва там, де світло було, коли ви дивилися, і вони ні за чим не слідують.
+  You feel lights that are fixed or lie on the ground. You never feel one that is carried, worn, dragged along or part of a gun, and you never feel people. On a ship you feel that ship's own lamps. On a planet you also feel the ones out on open ground, so a flare dropped by the camp will call you in. The glows are where the lights were when you looked, and they don't follow anything.
 
-  [color=#ec3a3a]Спалах засліплює вас удвічі довше[/color], поки сяйва тривають.
+  [color=#ec3a3a]A flash blinds you twice as long[/color] while the glows last.
 
-  ## Пил з крил
+  ## Wing Dust
 
-  **Струсити крила** скидає тонкий пил на вас, на кожну особу і предмет у межах 1.5 клітинок, і на підлогу. Протягом 10 хвилин він мерехтить кольором ваших крил, куди б не падало світло. Запиліть друга перед тим, як піти в печеру, або позначте шлях назад. Він також осідає на когось, хто стоїть у маскуванні прямо поруч із вами.
+  **Shake Your Wings** drops fine dust on you, on every person and item within 1.5 tiles, and on the floor. For 10 minutes it glitters in your wing color wherever light falls on it. Dust a friend before you go into a cave, or mark your way back. It also settles on someone who stands cloaked right next to you.
 
-  Пил нічого не приховує і нікому не шкодить. Вода, мило або душ знімають його миттєво, а швабра — з підлоги. Він також злітає з будь-кого, хто заривається або повзе у вентиляційний отвір. Плащ, надітий пізніше, його не приховує. [color=#ec3a3a]Ви не можете літати протягом хвилини[/color] після того, як струсите крила, і можете робити це раз на 5 хвилин. Це не працює в герметичному скафандрі.
+  The dust hides nothing and hurts no one. Water, soap or a shower takes it off at once, and a mop takes it off the floor. It also comes off anyone who burrows or crawls into a vent. A cloak put on later does not hide it. [color=#ec3a3a]You can't fly for a minute[/color] after you shake your wings, and you can do it once every 5 minutes. It doesn't work in a pressure suit.
 
-  ## Власна лампа
+  ## A Lamp of Your Own
 
-  Клікніть ПКМ на лампу, ліхтар або ліхтарик і відкрийте **Власна лампа**, щоб обрати колір. Лампа світить цим кольором і носить ваше ім'я до кінця раунду. Ви можете змінити колір будь-коли, але не можете обрати іншу лампу протягом 20 хвилин.
+  Right-click a lamp, a lantern or a flashlight and open **Your Own Lamp** to pick a color. The lamp shines in that color and carries your name for the rest of the round. You can change the color whenever you like, but you can't pick another lamp for 20 minutes.
 
-  Поставте її, увімкніть і сядьте в межах 2.5 клітинок від неї. Ви і будь-хто, хто сидить там із вами, повільно отримуєте комфорт, як люди біля вогнища, і до того ж ліміту. Будь-хто може забрати вашу лампу, вимкнути її або зламати. Ви не можете обрати ту, що хтось інший має при собі. Коли ви мертві або пішли, будь-хто може клікнути ПКМ на лампу і видалити ваше ім'я з неї.
+  Set it down, switch it on and take a seat within 2.5 tiles of it. You and anyone who sits there with you slowly gain comfort, as people do by a hearth and up to the same limit. Anyone can carry your lamp off, switch it off or break it. You can't pick one that someone else has on them. Once you are dead or have left, anyone can right-click the lamp and clear your name from it.
 
-  ## Курси з тканини
+  ## Cloth Courses
 
-  Ви можете готувати одяг на [вогнищі](WGCooking), у духовці або на сковороді, приблизно 40 секунд. Те, для чого призначений одяг, вирішує страву:
+  You can cook clothes on a [hearth](WGCooking), in the oven or in a pan, in about 40 seconds. What the garment was for decides the dish:
 
-  - Зимові пальта, шарфи і зимове взуття роблять **запіканку з пальта**, що тримає вас теплим.
-  - Охолоджувальні костюми, шорти, сукні-сарафани і гавайські сорочки роблять **салат з рукавів**, що тримає вас прохолодним.
-  - Будь-який інший простий одяг робить **густий суп з робочого одягу**, що тримає вас ситим довше.
+  - Winter coats, scarves and winter boots make a **coat roast**, which keeps you warm.
+  - Cooling suits, shorts, sundresses and hawaiian shirts make a **shirtsleeve salad**, which keeps you cool.
+  - Any other plain garment makes a **workwear stew**, which keeps you full for longer.
 
-  Кожен триває 10 хвилин і замінює будь-яку іншу страву. Одяг зникає назавжди. Броня, герметичні костюми, плащі офіцерів і будь-що з чимось у кишенях залишаються поза вогнем. Ви також не можете їсти одяг сирим, якщо в ньому щось є. Інші види можуть їсти ці страви, але отримують лише пух.
+  Each lasts 10 minutes and takes the place of any other meal. The garment is gone for good. Armor, sealed suits, officers' cloaks and anything with something in its pockets stay off the fire. You can't eat clothes raw while something is in them either. Other species can eat the dishes, but all they get is fluff.
