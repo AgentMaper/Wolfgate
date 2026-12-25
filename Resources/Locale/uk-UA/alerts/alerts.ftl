@@ -1,115 +1,115 @@
-alerts-low-oxygen-name = [color=red]Low Oxygen[/color]
-alerts-low-oxygen-desc = There is [color=red]not enough oxygen[/color] in the air you are breathing. Put on [color=green]internals[/color].
+alerts-low-oxygen-name = [color=red]Низький рівень кисню[/color]
+alerts-low-oxygen-desc = У повітрі, яким ви дихаєте, [color=red]недостатньо кисню[/color]. Надіньте [color=green]ізолююче спорядження[/color].
 
-alerts-low-nitrogen-name = [color=red]Low Nitrogen[/color]
-alerts-low-nitrogen-desc = There is [color=red]not enough nitrogen[/color] in the air you are breathing. Put on [color=green]internals[/color].
+alerts-low-nitrogen-name = [color=red]Низький рівень азоту[/color]
+alerts-low-nitrogen-desc = У повітрі, яким ви дихаєте, [color=red]недостатньо азоту[/color]. Надіньте [color=green]ізолююче спорядження[/color].
 
-alerts-high-toxin-name = [color=red]High Toxin Level[/color]
-alerts-high-toxin-desc = There are [color=red]too many toxins[/color] in the air you are breathing. Put on [color=green]internals[/color] or get away.
+alerts-high-toxin-name = [color=red]Високий рівень токсинів[/color]
+alerts-high-toxin-desc = У повітрі, яким ви дихаєте, [color=red]забагато токсинів[/color]. Надіньте [color=green]ізолююче спорядження[/color] або відійдіть.
 
-alerts-low-pressure-name = [color=red]Low Pressure[/color]
-alerts-low-pressure-desc = The air around you is [color=red]hazardously thin[/color]. A [color=green]space suit[/color] would protect you.
+alerts-low-pressure-name = [color=red]Низький тиск[/color]
+alerts-low-pressure-desc = Повітря навколо вас [color=red]небезпечно розріджене[/color]. [color=green]Космічний скафандр[/color] захистить вас.
 
-alerts-high-pressure-name = [color=red]High Pressure[/color]
-alerts-high-pressure-desc = The air around you is [color=red]hazardously thick[/color]. A [color=green]pressurized suit[/color] would be enough protect you.
+alerts-high-pressure-name = [color=red]Високий тиск[/color]
+alerts-high-pressure-desc = Повітря навколо вас [color=red]небезпечно щільне[/color]. [color=green]Герметичного скафандра[/color] буде достатньо для захисту.
 
-alerts-on-fire-name = [color=red]On Fire[/color]
-alerts-on-fire-desc = You're [color=red]on fire[/color]. Click the alert to stop, drop and roll to put the fire out or move to a vacuum area.
+alerts-on-fire-name = [color=red]У вогні[/color]
+alerts-on-fire-desc = Ви [color=red]горите[/color]. Натисніть на сповіщення, щоб впасти, перекотитися і загасити вогонь, або перейдіть у вакуум.
 
-alerts-too-cold-name = [color=cyan]Too Cold[/color]
-alerts-too-cold-desc = You're [color=cyan]freezing cold![/color] Get somewhere warmer and take off any insulating clothing like a space suit.
+alerts-too-cold-name = [color=cyan]Занадто холодно[/color]
+alerts-too-cold-desc = Вам [color=cyan]дуже холодно![/color] Знайдіть тепліше місце і зніміть ізоляційний одяг, як-от космічний скафандр.
 
-alerts-too-hot-name = [color=red]Too Hot[/color]
-alerts-too-hot-desc = It's [color=red]too hot![/color] Get somewhere colder, take off any insulating clothing like a space suit, or at least get away from the flames.
+alerts-too-hot-name = [color=red]Занадто спекотно[/color]
+alerts-too-hot-desc = [color=red]Занадто спекотно![/color] Знайдіть прохолодніше місце, зніміть ізоляційний одяг, як-от космічний скафандр, або хоча б відійдіть від полум'я.
 
-alerts-weightless-name = Weightless
+alerts-weightless-name = Невагомість
 alerts-weightless-desc =
-    Gravity has ceased affecting you, and you're floating around aimlessly. Find something sturdy to hold onto, or throw or shoot something in a direction opposite of you.
-    Mag-boots or jetpacks would help you move with more control.
+    Гравітація більше не впливає на вас, і ви безцільно плаваєте. Знайдіть щось міцне, за що можна триматися, або киньте/вистріліть чимось у напрямку, протилежному руху.
+    Магнітні черевики або ранці-реактивні допоможуть рухатися контрольованіше.
 
-alerts-walking-name = Walking
-alerts-walking-desc = You are walking, moving at a slow pace.
+alerts-walking-name = Ходьба
+alerts-walking-desc = Ви йдете пішки, рухаєтеся повільно.
 
-alerts-stunned-name = [color=yellow]Stunned[/color]
-alerts-stunned-desc = You're [color=yellow]stunned[/color]! Something is impairing your ability to move or interact with objects.
+alerts-stunned-name = [color=yellow]Оглушено[/color]
+alerts-stunned-desc = Ви [color=yellow]оглушені[/color]! Щось заважає вам рухатися або взаємодіяти з предметами.
 
-alerts-handcuffed-name = [color=yellow]Handcuffed[/color]
-alerts-handcuffed-desc = You're [color=yellow]handcuffed[/color] and can't use your hands. If anyone drags you, you won't be able to resist.
+alerts-handcuffed-name = [color=yellow]У наручниках[/color]
+alerts-handcuffed-desc = Ви [color=yellow]у наручниках[/color] і не можете користуватися руками. Якщо хтось вас тягне, ви не зможете чинити опір.
 
-alerts-ensnared-name = [color=yellow]Ensnared[/color]
-alerts-ensnared-desc = You're [color=yellow]ensnared[/color] and is impairing your ability to move.
+alerts-ensnared-name = [color=yellow]Скуто[/color]
+alerts-ensnared-desc = Вас [color=yellow]скуто[/color], що заважає рухатися.
 
-alerts-buckled-name = [color=yellow]Buckled[/color]
-alerts-buckled-desc = You've been [color=yellow]buckled[/color] to something. Click the alert to unbuckle unless you're [color=yellow]handcuffed.[/color]
+alerts-buckled-name = [color=yellow]Пристебнуто[/color]
+alerts-buckled-desc = Вас [color=yellow]пристебнуто[/color] до чогось. Натисніть на сповіщення, щоб відстебнутися, якщо ви не [color=yellow]у наручниках.[/color]
 
-alerts-crit-name = [color=red]Critical Condition[/color]
-alerts-crit-desc = You're severely injured and unconscious.
+alerts-crit-name = [color=red]Критичний стан[/color]
+alerts-crit-desc = Ви тяжко поранені й без свідомості.
 
-alerts-dead-name = Dead
-alerts-dead-desc = You're dead, note that you can still be revived!
+alerts-dead-name = Мертвий
+alerts-dead-desc = Ви мертві, але вас ще можна реанімувати!
 
-alerts-health-name = Health
-alerts-health-desc = [color=green]Green[/color] good. [color=red]Red[/color] bad.
+alerts-health-name = Здоров'я
+alerts-health-desc = [color=green]Зелене[/color] — добре. [color=red]Червоне[/color] — погано.
 
-alerts-battery-name = Battery
-alerts-battery-desc = If your battery depletes, you will be unable to use your abilities.
+alerts-battery-name = Батарея
+alerts-battery-desc = Якщо батарея розрядиться, ви не зможете використовувати свої здібності.
 
-alerts-no-battery-name = No Battery
-alerts-no-battery-desc = You don't have a battery, rendering you unable to charge or use your abilities.
+alerts-no-battery-name = Немає батареї
+alerts-no-battery-desc = У вас немає батареї, тому ви не можете заряджатися або використовувати свої здібності.
 
-alerts-internals-name = Toggle internals
-alerts-internals-desc = Toggles your gas tank internals on or off.
+alerts-internals-name = Перемкнути внутрішнє забезпечення
+alerts-internals-desc = Вмикає або вимикає внутрішнє забезпечення з газового балона.
 
-alerts-piloting-name = Piloting Shuttle
-alerts-piloting-desc = You are piloting a shuttle. Click the alert to stop.
+alerts-piloting-name = Пілотування шатла
+alerts-piloting-desc = Ви пілотуєте шатл. Натисніть на сповіщення, щоб зупинити.
 
-alerts-hunger-name = [color=yellow]Peckish[/color]
-alerts-hunger-desc = Some food would be good right about now.
+alerts-hunger-name = [color=yellow]Злегка голодний[/color]
+alerts-hunger-desc = Їжа зараз була б доречною.
 
-alerts-stamina-name = Stamina
-alerts-stamina-desc = Stuns you if it is too low.
+alerts-stamina-name = Витривалість
+alerts-stamina-desc = Оглушує, якщо надто низька.
 
-alerts-starving-name = [color=red]Starving[/color]
-alerts-starving-desc = You're severely malnourished. The hunger pains make moving around a chore.
+alerts-starving-name = [color=red]Голод[/color]
+alerts-starving-desc = Ви сильно недоїдаєте. Голодний біль робить рухи важкими.
 
-alerts-thirsty-name = [color=yellow]Thirsty[/color]
-alerts-thirsty-desc = Something to drink would be good right about now.
+alerts-thirsty-name = [color=yellow]Спрага[/color]
+alerts-thirsty-desc = Щось попити зараз було б доречно.
 
-alerts-parched-name = [color=red]Parched[/color]
-alerts-parched-desc = You're severely thirsty. The thirst makes moving around a chore.
+alerts-parched-name = [color=red]Зневоднення[/color]
+alerts-parched-desc = Ви дуже хочете пити. Спрага робить рухи важкими.
 
-alerts-muted-name = Muted
-alerts-muted-desc = You have lost the ability to speak.
+alerts-muted-name = Безмовний
+alerts-muted-desc = Ви втратили здатність говорити.
 
-alerts-vow-silence-name = Vow of Silence
-alerts-vow-silence-desc = You have taken a vow forbidding verbal or written communication as part of initiation into the Mystiko Tagma Mimon. Click to break your vow.
+alerts-vow-silence-name = Обітниця мовчання
+alerts-vow-silence-desc = Ви дали обітницю, що забороняє усне та письмове спілкування, як частину посвяти до Mystiko Tagma Mimon. Натисніть, щоб порушити обітницю.
 
-alerts-vow-broken-name = Vow Broken
-alerts-vow-broken-desc = You've broken your vows to Mimes everywhere. You can speak and write, but you've lost your powers for at least 5 entire minutes!!! Click to try and retake your vow.
+alerts-vow-broken-name = Обітницю порушено
+alerts-vow-broken-desc = Ви порушили обітницю перед мімами. Тепер ви можете говорити і писати, але втратили свої сили щонайменше на 5 хвилин!!! Натисніть, щоб спробувати відновити обітницю.
 
-alerts-pulled-name = Pulled
-alerts-pulled-desc = You're being pulled. Move to break free.
+alerts-pulled-name = Тягнуть
+alerts-pulled-desc = Вас тягнуть. Рухніться, щоб звільнитися.
 
-alerts-pulling-name = Pulling
-alerts-pulling-desc = You're pulling something. Click the alert to stop.
+alerts-pulling-name = Тягну
+alerts-pulling-desc = Ви щось тягнете. Натисніть на сповіщення, щоб зупинити.
 
-alerts-bleed-name = [color=red]Bleed[/color]
-alerts-bleed-desc = You're [color=red]bleeding[/color].
+alerts-bleed-name = [color=red]Кровотеча[/color]
+alerts-bleed-desc = У вас [color=red]кровотеча[/color].
 
-alerts-pacified-name = [color=green]Pacified[/color]
-alerts-pacified-desc = You're pacified; you won't be able to harm living creatures.
+alerts-pacified-name = [color=green]Умиротворений[/color]
+alerts-pacified-desc = Ви умиротворені; не зможете завдати шкоди живим істотам.
 
-alerts-adrenaline-name = [color=red]Adrenaline[/color]
-alerts-adrenaline-desc = You're full of adrenaline: pain won't slow you down.
+alerts-adrenaline-name = [color=red]Адреналін[/color]
+alerts-adrenaline-desc = Ви повні адреналіну: біль вас не сповільнює.
 
-alerts-suit-power-name = Suit Power
-alerts-suit-power-desc = How much power your space ninja suit has.
+alerts-suit-power-name = Енергія скафандра
+alerts-suit-power-desc = Скільки енергії має ваш космічний скафандр ніндзя.
 
-alerts-magboots-name = Magboots
-alerts-magboots-desc = You are immune to airflow, but slightly slower.
+alerts-magboots-name = Магнітні черевики
+alerts-magboots-desc = Ви несприйнятливі до повітряних потоків, але трохи повільніші.
 
-alerts-revenant-essence-name = Essence
-alerts-revenant-essence-desc = The power of souls. It sustains you and is used for abilities. It regenerates slowly over time.
+alerts-revenant-essence-name = Есенція
+alerts-revenant-essence-desc = Сила душ. Підтримує вас і використовується для здібностей. Повільно відновлюється з часом.
 
-alerts-revenant-corporeal-name = Corporeal
-alerts-revenant-corporeal-desc = You have manifested physically. People around you can see and hurt you.
+alerts-revenant-corporeal-name = Тілесний
+alerts-revenant-corporeal-desc = Ви проявилися фізично. Люди навколо бачать і можуть зашкодити вам.
