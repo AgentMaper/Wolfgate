@@ -1,49 +1,48 @@
-﻿# Station and Shifts
+﻿ # Станція та зміни
 
-Every round of SS14 is a **self-contained shift** that takes place on one of many different stations.
+Кожен раунд SS14 — це **самодостатня зміна**, що відбувається на одній із багатьох різних станцій.
 
-Rounds typically last from [color=cyan]45 to 90 minutes[/color], but players are free to leave and join at any point during a round.
+Раунди зазвичай тривають від [color=cyan]45 до 90 хвилин[/color], але гравці можуть вільно залишати та приєднуватися в будь-який момент раунду.
 
-## Shuttle Terminal
-If you join in the middle of a shift, you will likely spawn on the [color=lime]shuttle terminal[/color].
-Here you can grab drinks, conversate with other players, and wait for the shuttle to take you to the station.
+## Термінал шатла
+Якщо ви приєднаєтеся посеред зміни, ви, ймовірно, з'явитеся на [color=lime]терміналі шатла[/color].
+Тут ви можете взяти напої, поспілкуватися з іншими гравцями та зачекати, поки шатл відвезе вас на станцію.
 
-Screens on the walls will give you an ETA for the shuttle.
-When it arrives, simply walk on to be transported to the station.
+Екрани на стінах покажуть вам ETA шатла.
+Коли він прибуде, просто увійдіть на борт, щоб вас транспортували на станцію.
 
-Make sure to stay inside the terminal and to not stand in the shuttle landing zone. [color=#EB2D3A]**You can be crushed by shuttles flying in**[/color]
+Обов'язково залишайтеся всередині терміналу і не стійте в зоні посадки шатла. [color=#EB2D3A]**Вас може роздавити шатлом, що прилітає**[/color]
 
-## Navigation
-Every station has a wide variety of locations to visit.
-These range from specific departments where work happens to common areas where you can relax and chat with others.
+## Навігація
+Кожна станція має широкий вибір місць для відвідування.
+Вони варіюються від конкретних відділів, де відбувається робота, до загальних зон, де можна відпочити та поспілкуватися з іншими.
 
 <Box>
   <GuideEntityEmbed Entity="StationMap"/>
-  <GuideEntityEmbed Entity="SignDirectionalDorms" Caption="Directional Signs"/>
-  <GuideEntityEmbed Entity="SignBridge" Caption="Marker Signs"/>
+  <GuideEntityEmbed Entity="SignDirectionalDoors" Caption="Напрямні таблички"/>
+  <GuideEntityEmbed Entity="SignBridge" Caption="Маркерні таблички"/>
 </Box>
 
-[color=cyan]Station maps[/color] give you an overview of the entire station with colored markers denoting locations of different things.
-Regular [color=cyan]signs[/color] on walls can point you to different departments.
+[color=cyan]Карти станцій[/color] дають огляд усієї станції з кольоровими маркерами, що позначають розташування різних речей.
+Звичайні [color=cyan]таблички[/color] на стінах можуть вказати вам шлях до різних відділів.
 
-## Leaving the Station
-At the end of the shift [color=gray](barring a [color=red]**nuclear disaster**[/color])[/color], you will leave the station via the [color=lime]evac shuttle[/color].
-When it's called, an announcement will play on the station alerting the crew and signaling its [color=cyan]arrival in 10 minutes.[/color]
-Once it arrives, you'll need to make your way over to it, board it, and then survive the trip to **Central Command**.
+## Залишення станції
+Наприкінці зміни [color=gray](якщо не сталося [color=red]**ядерної катастрофи**[/color])[/color], ви залишите станцію через [color=lime]евакуаційний шатл[/color].
+Коли його викличуть, на станції пролунає оголошення, що попередить екіпаж і повідомить про [color=cyan]прибуття через 10 хвилин.[/color]
+Коли він прибуде, вам доведеться дістатися до нього, сісти на борт і вижити в подорожі до **Центрального Командування**.
 
-The round doesn't officially end until you reach **Central Command**
+Раунд офіційно не завершується, поки ви не досягнете **Центрального Командування**
 
 <Box>
   <GuideEntityEmbed Entity="CryogenicSleepUnit"/>
 </Box>
 
-If you need to leave a round early, you can do so through a [color=lime]cyrogenic sleep unit[/color].
-Simply going inside and leaving the game will store your belongings and ensure that they are not stolen or misused.
+Якщо вам потрібно залишити раунд раніше, ви можете зробити це через [color=lime]кріогенну капсулу сну[/color].
+Просто зайдіть у неї та вийдіть із гри — це збереже ваші речі та гарантує, що їх не вкрадуть і не зловживатимуть ними.
 
-## More Info
-Learning the controls? [Click here to read about the different controls](Controls)
+## Додаткова інформація
+Вивчаєте керування? [Натисніть тут, щоб прочитати про різні елементи керування](Controls)
 
-Don't know how to perform a job? [Click here to jump to a list of departments](Jobs)
+Не знаєте, як виконати роботу? [Натисніть тут, щоб перейти до списку відділів](Jobs)
 
-Keep dying? [Click here to see a survival guide](Survival)
-
+Постійно вмираєте? [Натисніть тут, щоб переглянути посібник із виживання](Survival)
