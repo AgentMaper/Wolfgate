@@ -1,15 +1,15 @@
-﻿  # Large Bomb Defusal
-  So, you found a large bomb and it's beeping. These bombs take a long time to detonate and punch a big hole into the hull. Just keep reading, and nobody will explode.
+  # Знешкодження великої бомби
+  Отже, ви знайшли велику бомбу і вона пищить. Ці бомби довго детонують і роблять велику діру в корпусі. Просто продовжуйте читати, і ніхто не вибухне.
 
-  ## Gear
-  You require two essential tools to perform defusal, however, a multitool is extremely helpful in terms of identifying wires.
+  ## Спорядження
+  Вам потрібні два основні інструменти для знешкодження, однак мультитул надзвичайно корисний для ідентифікації дротів.
   <Box>
     <GuideEntityEmbed Entity="Wirecutter"/>
     <GuideEntityEmbed Entity="Screwdriver"/>
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-  For protective equipment, a [color=yellow]bomb suit[/color] or any other protective equipment can assist you in not blowing into gibs.
+  Як захисне спорядження, [color=yellow]бомбовий костюм[/color] або будь-яке інше захисне спорядження може допомогти вам не розлетітися на шматки.
   <Box>
     <GuideEntityEmbed Entity="ClothingHeadHelmetBombSuit"/>
     <GuideEntityEmbed Entity="ClothingOuterSuitBomb"/>
@@ -17,55 +17,55 @@
     <GuideEntityEmbed Entity="ClothingModsuitAtmostechPowerCell"/>
   </Box>
 
-  ## Hardbombs
-  Listed below are the two common types of bombs you will encounter while defusing. A training bomb will only provide minor hull damage and generally not kill you. A syndicate bomb however will punch a big hole into the hull, and gib you if you are not wearing protective gear.
+  ## Важкі бомби
+  Нижче перелічені два поширені типи бомб, з якими ви зіткнетеся під час знешкодження. Тренувальна бомба завдасть лише незначної шкоди корпусу і загалом не вб'є вас. Синдикатська бомба, однак, зробить велику діру в корпусі і розірве вас на шматки, якщо ви не носите захисне спорядження.
   <Box>
     <GuideEntityEmbed Entity="SyndicateBomb"/>
     <GuideEntityEmbed Entity="TrainingBomb"/>
   </Box>
 
-  ## Arming
-  To arm a bomb, you can either [color=yellow]right click[/color] and click [color=yellow]Begin countdown[/click], or [color=yellow]alt-click[/color] the bomb. It will begin beeping.
+  ## Озброєння
+  Щоб озброїти бомбу, ви можете або [color=yellow]клікнути ПКМ[/color] і обрати [color=yellow]Почати відлік[/color], або [color=yellow]alt-клікнути[/color] на бомбу. Вона почне пищати.
 
-  ## Time
-  A bomb has a limited time, at a minimum of [protodata="SyndicateBomb" comp="OnUseTimerTrigger" member="ShortestDelayOption"/] seconds and a maximum of [protodata="SyndicateBomb" comp="OnUseTimerTrigger" member="LongestDelayOption"/] seconds. You can view the timer by examining it, unless the Proceed wire is cut. Once the timer hits zero, the bomb will detonate.
+  ## Час
+  Бомба має обмежений час, мінімум [protodata="SyndicateBomb" comp="OnUseTimerTrigger" member="ShortestDelayOption"/] секунд і максимум [protodata="SyndicateBomb" comp="OnUseTimerTrigger" member="LongestDelayOption"/] секунд. Ви можете бачити таймер, оглянувши її, якщо дріт PRCD не перерізаний. Коли таймер досягне нуля, бомба детонує.
 
-  ## Bolts
-  By default, once armed, a bomb will bolt itself to the ground. You must find the BOLT wire and cut it to disable the bolts, after which you can unwrench it and throw it into space.
+  ## Болти
+  За замовчуванням, після озброєння бомба закріплюється на землі. Ви маєте знайти дріт BOLT і перерізати його, щоб вимкнути болти, після чого можете відкрутити її і кинути в космос.
 
-  ## Wires
-  You must access the wiring in order to defuse a bomb. You can use a [color=yellow]screwdriver[/color] to open the access panel. Inside, you will find many types of wires. In a standard syndicate bomb, there are around [color=yellow]10 wires[/color], 3 are dummy wires, [color=red]3 will cause a detonation[/color], and the rest that weren't mentioned can be found below (alongside BOOM wires). With each wire, you can do 3 actions. You can:
-  - [color=yellow]Pulse the wire[/color] with a multitool, this can help you safely identify most wires.
-  - [color=red]Cut the wire[/color] with a wirecutter, this can trigger various effects, be cautious of cutting without reason!
-  - [color=green]Mend the wire[/color] with a wirecutter, this can restore some functionality of the bomb if it isn't disposable.
+  ## Дроти
+  Ви маєте отримати доступ до електропроводки, щоб знешкодити бомбу. Ви можете використати [color=yellow]викрутку[/color], щоб відкрити панель доступу. Всередині ви знайдете багато типів дротів. У стандартній синдикатській бомбі їх близько [color=yellow]10[/color], 3 — фіктивні, [color=red]3 викличуть детонацію[/color], а решту, що не згадані, можна знайти нижче (разом з дротами BOOM). З кожним дротом можна виконати 3 дії. Ви можете:
+  - [color=yellow]Імпульсувати дріт[/color] мультитулом, це може допомогти безпечно ідентифікувати більшість дротів.
+  - [color=red]Перерізати дріт[/color] кусачками, це може викликати різні ефекти, будьте обережні з перерізанням без причини!
+  - [color=green]Полагодити дріт[/color] кусачками, це може відновити частину функціональності бомби, якщо вона не одноразова.
 
-  Onward for the types of wires.
+  Далі йдуть типи дротів.
 
-  ## Wire Types
-  [color=#a4885c]Activation Wire (LIVE)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the wire will make the wire chirp and delay the bomb by 30 seconds.
-  - [color=red]Cut the wire[/color]: Cutting the wire will defuse the bomb if active, otherwise, will begin the timer.
-  - [color=green]Mend the wire[/color]: Nothing.
+  ## Типи дротів
+  [color=#a4885c]Активуючий дріт (LIVE)[/color]
+  - [color=yellow]Імпульсувати дріт[/color]: імпульсування дроту змусить його пікнути і відтермінувати бомбу на 30 секунд.
+  - [color=red]Перерізати дріт[/color]: перерізання дроту знешкодить бомбу, якщо активна, інакше почне таймер.
+  - [color=green]Полагодити дріт[/color]: нічого.
 
-  [color=#a4885c]Proceed Wire (PRCD)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the wire will forward the time by 15 seconds.
-  - [color=red]Cut the wire[/color]: Cutting the wire will disable the timer display on examine.
-  - [color=green]Mend the wire[/color]: Nothing.
+  [color=#a4885c]Дріт Proceed (PRCD)[/color]
+  - [color=yellow]Імпульсувати дріт[/color]: імпульсування дроту просуне час на 15 секунд.
+  - [color=red]Перерізати дріт[/color]: перерізання дроту вимкне відображення таймера при огляді.
+  - [color=green]Полагодити дріт[/color]: нічого.
 
-  [color=#a4885c]Delay Wire (DLAY)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the delay wire will delay the bomb by 30 seconds.
-  - [color=red]Cut the wire[/color]: Nothing.
-  - [color=green]Mend the wire[/color]: Nothing.
+  [color=#a4885c]Дріт затримки (DLAY)[/color]
+  - [color=yellow]Імпульсувати дріт[/color]: імпульсування дроту затримки відтермінує бомбу на 30 секунд.
+  - [color=red]Перерізати дріт[/color]: нічого.
+  - [color=green]Полагодити дріт[/color]: нічого.
 
-  [color=#a4885c]Boom Wire (BOOM)[/color]
-  - [color=yellow]Pulse the wire[/color]: [color=red]The bomb will explode if armed![/color]
-  - [color=red]Cut the wire[/color]: [color=red]The bomb will explode if armed![/color] Otherwise, will disable the bomb.
-  - [color=green]Mend the wire[/color]: Re-enables the bomb if disabled previously.
+  [color=#a4885c]Дріт вибуху (BOOM)[/color]
+  - [color=yellow]Імпульсувати дріт[/color]: [color=red]бомба вибухне, якщо озброєна![/color]
+  - [color=red]Перерізати дріт[/color]: [color=red]бомба вибухне, якщо озброєна![/color] Інакше вимкне бомбу.
+  - [color=green]Полагодити дріт[/color]: повторно ввімкне бомбу, якщо її було вимкнено раніше.
 
-  [color=#a4885c]Bolt Wire (BOLT)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the wire will make the bolts spin.
-  - [color=red]Cut the wire[/color]: Cutting the wire will disable the bolts, throw it into space!
-  - [color=green]Mend the wire[/color]: Mending the wire will re-enable the bolts.
+  [color=#a4885c]Дріт болтів (BOLT)[/color]
+  - [color=yellow]Імпульсувати дріт[/color]: імпульсування дроту змусить болти обертатися.
+  - [color=red]Перерізати дріт[/color]: перерізання дроту вимкне болти, кидайте в космос!
+  - [color=green]Полагодити дріт[/color]: полагодження дроту повторно ввімкне болти.
 
-  [color=#a4885c]Dummy Wire[/color]
-  - Dummy wires don't do anything. You can pulse, cut, and mend them freely and they will not affect the bomb at all.
+  [color=#a4885c]Фіктивний дріт[/color]
+  - Фіктивні дроти нічого не роблять. Ви можете імпульсувати, перерізати і лагодити їх вільно, і вони не вплинуть на бомбу взагалі.
