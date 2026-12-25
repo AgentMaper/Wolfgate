@@ -1,345 +1,345 @@
 # also used in MakeGhostRuleWindow and MakeGhostRoleCommand
-ghost-role-component-default-rules = All normal rules apply unless an administrator tells you otherwise.
-                                     You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                     You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                     You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
-ghost-role-information-nonantagonist-rules = You are a [color=green][bold]Non-antagonist[/bold][/color]. You should generally not seek to harm the station and its crew.
-                                             You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                             You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                             You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
-ghost-role-information-freeagent-rules = You are a [color=yellow][bold]Free Agent[/bold][/color]. You are free to act as either an antagonist or a non-antagonist.
-                                         You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                         You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                         You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
-ghost-role-information-antagonist-rules = You are a [color=red][bold]Solo Antagonist[/bold][/color]. Your intentions are clear, and harmful to the station and its crew.
-                                          You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                          You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                          You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
-ghost-role-information-rules-team-antagonist = You are a [color=red][bold]Team Antagonist[/bold][/color]. Your intentions are clear, and harmful to the station and its crew.
-                                               You must [bold]work with your team[/bold] or follow reasonable directions from your team leaders.
-                                               You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                               You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                               You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
-ghost-role-information-familiar-rules = You are a [color=#6495ed][bold]Familiar[/bold][/color]. Serve the interests of your master, whatever those may be.
-                                        You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                        You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                        You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
-ghost-role-information-silicon-rules = You are a [color=#6495ed][bold]Silicon[/bold][/color]. Obey your laws. You are a Free Agent if you are not currently bound by any laws.
-                                       You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                       You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                       You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
+ghost-role-component-default-rules = Застосовуються всі звичайні правила, якщо адміністратор не скаже інше.
+                                     Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                     Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                     Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
+ghost-role-information-nonantagonist-rules = Ви [color=green][bold]Не-антагоніст[/bold][/color]. Загалом ви не повинні прагнути зашкодити станції та її екіпажу.
+                                             Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                             Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                             Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
+ghost-role-information-freeagent-rules = Ви [color=yellow][bold]Вільний агент[/bold][/color]. Ви вільні діяти як антагоніст або не-антагоніст.
+                                         Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                         Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                         Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
+ghost-role-information-antagonist-rules = Ви [color=red][bold]Соло-антагоніст[/bold][/color]. Ваші наміри зрозумілі і шкідливі для станції та її екіпажу.
+                                          Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                          Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                          Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
+ghost-role-information-rules-team-antagonist = Ви [color=red][bold]Командний антагоніст[/bold][/color]. Ваші наміри зрозумілі і шкідливі для станції та її екіпажу.
+                                               Ви повинні [bold]працювати з вашою командою[/bold] або виконувати розумні вказівки лідерів команди.
+                                               Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                               Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                               Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
+ghost-role-information-familiar-rules = Ви [color=#6495ed][bold]Фамільяр[/bold][/color]. Служіть інтересам вашого господаря, якими б вони не були.
+                                        Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                        Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                        Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
+ghost-role-information-silicon-rules = Ви [color=#6495ed][bold]Силікон[/bold][/color]. Дотримуйтеся своїх законів. Ви є вільним агентом, якщо наразі не зв'язані жодними законами.
+                                       Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                       Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                       Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
 
-ghost-role-information-mouse-name = Mouse
-ghost-role-information-mouse-description = A hungry and mischievous mouse.
+ghost-role-information-mouse-name = Миша
+ghost-role-information-mouse-description = Голодна і пустотлива миша.
 
-ghost-role-information-mothroach-name = Mothroach
-ghost-role-information-mothroach-description = A cute but mischievous mothroach.
+ghost-role-information-mothroach-name = Міль-тарган
+ghost-role-information-mothroach-description = Милий, але пустотливий міль-тарган.
 
-ghost-role-information-moproach-name = Moproach
-ghost-role-information-moproach-description = A cute mothroach with more cute moplike shoes on its feet.
+ghost-role-information-moproach-name = Мопроач
+ghost-role-information-moproach-description = Милий міль-тарган із ще милішими мопоподібними черевичками на лапках.
 
 ghost-role-information-oworoach-name = OwOroach
-ghost-role-information-oworoach-description = A very cute but mischievous mothroach. explosive personality.
+ghost-role-information-oworoach-description = Дуже милий, але пустотливий міль-тарган. Вибухова особистість.
 
-ghost-role-information-imperiroach-name = ImperiRoach
-ghost-role-information-imperiroach-description = highly trained and faithful pet of a PDV operative equiped with a microbomb. Serve your master to the death!
-ghost-role-information-imperiroach-rules = You are a [color=red][bold]Team PDV[/bold][/color] work with the agent who summoned you.
+ghost-role-information-imperiroach-name = ІмперіРоач
+ghost-role-information-imperiroach-description = Висококваліфікований і вірний улюбленець оперативника PDV, оснащений мікробомбою. Служіть своєму господарю до смерті!
+ghost-role-information-imperiroach-rules = Ви [color=red][bold]Команда PDV[/bold][/color], працюйте з агентом, що вас викликав.
 
-ghost-role-information-boomroach-name = BoomRoach
-ghost-role-information-boomroach-description = The Latest development from TSF High command, or possibly a clown with with a bottle of glue.
-ghost-role-information-boomroach-rules = You are a [color=red][bold]Team TSF[/bold][/color] with the agent who summoned you.
+ghost-role-information-boomroach-name = БумРоач
+ghost-role-information-boomroach-description = Остання розробка командування TSF, або, можливо, клоун з пляшкою клею.
+ghost-role-information-boomroach-rules = Ви [color=red][bold]Команда TSF[/bold][/color] з агентом, що вас викликав.
 
-ghost-role-information-mothroachmustard-name = mustard mothroach
-ghost-role-information-mothroachmustard-description = A delightful result of the world's chefs crossing meat with sauce.
+ghost-role-information-mothroachmustard-name = гірчичний міль-тарган
+ghost-role-information-mothroachmustard-description = Втішний результат схрещування м'яса з соусом світовими кухарями.
 
-ghost-role-information-mothroachleopard-name = leopard mothroach
-ghost-role-information-mothroachleopard-description = A charming result of numerous attempts to crossbreed insects with predators.
+ghost-role-information-mothroachleopard-name = леопардовий міль-тарган
+ghost-role-information-mothroachleopard-description = Чарівний результат численних спроб схрестити комах із хижаками.
 
-ghost-role-information-mothroachcecropia-name = cecropia mothroach
-ghost-role-information-mothroachcecropia-description = A charming result of numerous attempts to cross a genus of the nettle family with cockroaches.
+ghost-role-information-mothroachcecropia-name = цекропієвий міль-тарган
+ghost-role-information-mothroachcecropia-description = Чарівний результат численних спроб схрестити рід кропиви з тарганами.
 
-ghost-role-information-mothroachlunar-name = lunar mothroach
-ghost-role-information-mothroachlunar-description = Someone left the moth under the moonlight.
+ghost-role-information-mothroachlunar-name = місячний міль-тарган
+ghost-role-information-mothroachlunar-description = Хтось залишив міль під місячним світлом.
 
-ghost-role-information-snail-name = Snail
-ghost-role-information-snail-description = A little snail who doesn't mind a bit of space. Just stay on grid!
+ghost-role-information-snail-name = Равлик
+ghost-role-information-snail-description = Маленький равлик, що не проти трохи космосу. Лише тримайтеся сітки!
 
-ghost-role-information-snailspeed-name = Snail
-ghost-role-information-snailspeed-description = A little snail with snailborn thrusters.
+ghost-role-information-snailspeed-name = Равлик
+ghost-role-information-snailspeed-description = Маленький равлик з равликовими двигунами.
 
-ghost-role-information-snoth-name = Snoth
-ghost-role-information-snoth-description = A little snoth who doesn't mind a bit of space. Just stay on grid!
+ghost-role-information-snoth-name = Снот
+ghost-role-information-snoth-description = Маленький снот, що не проти трохи космосу. Лише тримайтеся сітки!
 
-ghost-role-information-giant-spider-name = Giant Spider
-ghost-role-information-giant-spider-description = This station's inhabitants look mighty tasty, and your sticky web is perfect to catch them!
-ghost-role-information-giant-spider-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with all other giant spiders.
+ghost-role-information-giant-spider-name = Гігантський павук
+ghost-role-information-giant-spider-description = Мешканці цієї станції виглядають дуже смачно, і ваша липка павутина ідеально підходить для їхнього полювання!
+ghost-role-information-giant-spider-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з усіма іншими гігантськими павуками.
 
-ghost-role-information-cognizine-description = Made conscious with the magic of cognizine.
+ghost-role-information-cognizine-description = Зроблений свідомим магією когнізину.
 
-ghost-role-information-hamster-name = Hamster
-ghost-role-information-hamster-description = A grumpy little ball of fluff.
+ghost-role-information-hamster-name = Хом'як
+ghost-role-information-hamster-description = Сердитий маленький клубочок пуху.
 
-ghost-role-information-hamlet-name = Hamlet the Hamster
-ghost-role-information-hamlet-description = Lives in the station bridge, has a bit of a temper and is always hungry.
+ghost-role-information-hamlet-name = Гамлет-хом'як
+ghost-role-information-hamlet-description = Живе на містку станції, має трохи поганий характер і завжди голодний.
 
-ghost-role-information-slimes-name = Slime
-ghost-role-information-slimes-description = An ordinary slime with no special needs or interests. You are friendly to others.
+ghost-role-information-slimes-name = Слиз
+ghost-role-information-slimes-description = Звичайний слиз без особливих потреб чи інтересів. Ви дружні до інших.
 
-ghost-role-information-angry-slimes-name = Slime
-ghost-role-information-angry-slimes-description = Everyone around you irritates your instincts, destroy them!
-ghost-role-information-angry-slimes-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with all other angry slimes.
+ghost-role-information-angry-slimes-name = Слиз
+ghost-role-information-angry-slimes-description = Усі навколо вас дратують ваші інстинкти, знищіть їх!
+ghost-role-information-angry-slimes-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з усіма іншими сердитими слизами.
 
-ghost-role-information-smile-name = Smile the Slime
-ghost-role-information-smile-description = The sweetest creature in the world. Smile slime!
+ghost-role-information-smile-name = Смайл-слиз
+ghost-role-information-smile-description = Наймиліша істота у світі. Смайл-слиз!
 
-ghost-role-information-punpun-name = Pun Pun
-ghost-role-information-punpun-description = An honorable member of the monkey society in charge of the bar and helping the bartenders in any way he can.
+ghost-role-information-punpun-name = Пун Пун
+ghost-role-information-punpun-description = Шановний член мавп'ячого суспільства, відповідальний за бар і допомогу барменам будь-яким способом.
 
-ghost-role-information-xeno-name = Xeno
-ghost-role-information-xeno-description = You are a xeno, co-operate with your hive to kill all crewmembers!
-ghost-role-information-xeno-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with all other xenos.
+ghost-role-information-xeno-name = Ксено
+ghost-role-information-xeno-description = Ви ксено, співпрацюйте з вашим вуликом, щоб убити всіх членів екіпажу!
+ghost-role-information-xeno-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з усіма іншими ксено.
 
-ghost-role-information-revenant-name = Revenant
-ghost-role-information-revenant-description = You are a Revenant. Use your powers to harvest souls and unleash chaos upon the crew. Unlock new abilities with the essence you harvest.
+ghost-role-information-revenant-name = Ревенант
+ghost-role-information-revenant-description = Ви ревенант. Використовуйте свої сили, щоб збирати душі і сіяти хаос серед екіпажу. Розблоковуйте нові здібності за допомогою зібраної сутності.
 
-ghost-role-information-kangaroo-name = Kangaroo
-ghost-role-information-kangaroo-description = You're a kangaroo! Do whatever kangaroos do.
+ghost-role-information-kangaroo-name = Кенгуру
+ghost-role-information-kangaroo-description = Ви кенгуру! Робіть те, що роблять кенгуру.
 
-ghost-role-information-monkey-name = Monkey
-ghost-role-information-monkey-description = Ook ook!
+ghost-role-information-monkey-name = Мавпа
+ghost-role-information-monkey-description = Ук ук!
 
-ghost-role-information-kobold-name = Kobold
-ghost-role-information-kobold-description = Be the little gremlin you are, yell at people and beg for meat!
+ghost-role-information-kobold-name = Кобольд
+ghost-role-information-kobold-description = Будьте тим маленьким гремліном, яким ви є, кричіть на людей і жебракуйте м'ясо!
 
-ghost-role-information-rat-king-name = Rat King
+ghost-role-information-rat-king-name = Щурячий король
 
-ghost-role-information-rat-king-description = You are the Rat King, your interests are food, food, and more food. Cooperate with or fight against the station for food. Did I say food interests you?
+ghost-role-information-rat-king-description = Ви Щурячий король, ваші інтереси — їжа, їжа і ще більше їжі. Співпрацюйте зі станцією або боріться з нею за їжу. Я вже казав, що вас цікавить їжа?
 
-ghost-role-information-rat-servant-name = Rat Servant
-ghost-role-information-rat-servant-description = You are a Rat Servant. You must follow your king's orders.
+ghost-role-information-rat-servant-name = Щур-слуга
+ghost-role-information-rat-servant-description = Ви щур-слуга. Ви повинні виконувати накази вашого короля.
 
-ghost-role-information-salvage-carp-name = Space Carp on Salvage Wreck
-ghost-role-information-salvage-carp-description = Defend the loot inside the salvage wreck!
+ghost-role-information-salvage-carp-name = Космічний карп на уламку утилізації
+ghost-role-information-salvage-carp-description = Захистіть здобич усередині уламка утилізації!
 
-ghost-role-information-sentient-carp-name = Sentient Carp
-ghost-role-information-sentient-carp-description = Help the dragon flood the station with carps!
+ghost-role-information-sentient-carp-name = Розумний карп
+ghost-role-information-sentient-carp-description = Допоможіть дракону затопити станцію карпами!
 
-ghost-role-information-willow-name = Willow the Kangaroo
-ghost-role-information-willow-description = You're a kangaroo named Willow! Willow likes to box.
+ghost-role-information-willow-name = Віллоу-кенгуру
+ghost-role-information-willow-description = Ви кенгуру на ім'я Віллоу! Віллоу любить бокс.
 
-ghost-role-information-honkbot-name = Honkbot
-ghost-role-information-honkbot-description = An artificial being of pure evil.
+ghost-role-information-honkbot-name = Хонкбот
+ghost-role-information-honkbot-description = Штучна істота чистого зла.
 
-ghost-role-information-jonkbot-name = Jonkbot
-ghost-role-information-jonkbot-description = An artificial being of pure evil.
+ghost-role-information-jonkbot-name = Джонкбот
+ghost-role-information-jonkbot-description = Штучна істота чистого зла.
 
-ghost-role-information-mimebot-name = Mimebot
-ghost-role-information-mimebot-description = A Mimebot, act like a mime but don't act like a greytider.
+ghost-role-information-mimebot-name = Мімбот
+ghost-role-information-mimebot-description = Мімбот, дійте як мім, але не дійте як сірий прилив.
 
-ghost-role-information-supplybot-name = SupplyBot
-ghost-role-information-supplybot-description = Deliver goods around the station.
+ghost-role-information-supplybot-name = Бот постачання
+ghost-role-information-supplybot-description = Доставляйте товари по станції.
 
-ghost-role-information-space-bear-name = Space Bear
-ghost-role-information-space-bear-description = Your tummy rumbles, and these people look really yummy... What a feast!
+ghost-role-information-space-bear-name = Космічний ведмідь
+ghost-role-information-space-bear-description = Ваш живіт бурчить, а ці люди виглядають дуже смачно... Яке свято!
 
 # Still exists as a commented out reference for Tropico. Keeping it around. -TsjipTsjip, 2024-06-20
-ghost-role-information-tropico-name = Tropico
-ghost-role-information-tropico-description = The noble companion of Atmosia, and its most stalwart defender. Viva!
+ghost-role-information-tropico-name = Тропіко
+ghost-role-information-tropico-description = Шляхетний супутник Атмосії та її найстійкіший захисник. Viva!
 
-ghost-role-information-guardian-name = Guardian
-ghost-role-information-guardian-description = Listen to your owner. Don't tank damage. Punch people hard.
+ghost-role-information-guardian-name = Охоронець
+ghost-role-information-guardian-description = Слухайте свого господаря. Не приймайте шкоду. Бийте людей сильно.
 
-ghost-role-information-holoparasite-name = Holoparasite
-ghost-role-information-holoparasite-description = Listen to your owner. Don't tank damage. Punch people hard.
+ghost-role-information-holoparasite-name = Голопаразит
+ghost-role-information-holoparasite-description = Слухайте свого господаря. Не приймайте шкоду. Бийте людей сильно.
 
-ghost-role-information-holoclown-name = Holoclown
-ghost-role-information-holoclown-description = Listen to your owner. Utilize your pockets and hand to help your owner.
+ghost-role-information-holoclown-name = Голоклоун
+ghost-role-information-holoclown-description = Слухайте свого господаря. Використовуйте кишені і руку, щоб допомогти господарю.
 
-ghost-role-information-ifrit-name = Ifrit
-ghost-role-information-ifrit-description = Listen to your owner. Don't tank damage. Punch people hard.
+ghost-role-information-ifrit-name = Іфрит
+ghost-role-information-ifrit-description = Слухайте свого господаря. Не приймайте шкоду. Бийте людей сильно.
 
-ghost-role-information-space-dragon-name = Space Dragon
-ghost-role-information-space-dragon-description = Call in 3 carp rifts and take over this quadrant! You have only 5 minutes in between each rift before you will disappear.
-ghost-role-information-space-dragon-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with all your summoned carp.
-ghost-role-information-space-dragon-summoned-carp-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with your dragon and its allies.
+ghost-role-information-space-dragon-name = Космічний дракон
+ghost-role-information-space-dragon-description = Викличте 3 розломи карпів і захопіть цей квадрант! У вас є лише 5 хвилин між кожним розломом, інакше ви зникнете.
+ghost-role-information-space-dragon-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з усіма вашими викликаними карпами.
+ghost-role-information-space-dragon-summoned-carp-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з вашим драконом і його союзниками.
 
-ghost-role-information-space-dragon-dungeon-description = Defend the expedition dungeon with your fishy comrades!
-ghost-role-information-space-dragon-dungeon-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with all dungeon mobs.
+ghost-role-information-space-dragon-dungeon-description = Захищайте підземелля експедиції разом із вашими риб'ячими товаришами!
+ghost-role-information-space-dragon-dungeon-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з усіма мобами підземелля.
 
-ghost-role-information-cluwne-name = Cluwne
-ghost-role-information-cluwne-description = Become a pitiful cluwne, your only goal in life is to find a sweet release from your suffering (usually by being beaten to death). A cluwne is not an antagonist but may defend itself. Crewmembers may murder cluwnes freely.
+ghost-role-information-cluwne-name = Клувн
+ghost-role-information-cluwne-description = Станьте жалюгідним клувном, ваша єдина мета в житті — знайти солодке звільнення від страждань (зазвичай шляхом побиття до смерті). Клувн не є антагоністом, але може захищатися. Члени екіпажу можуть вбивати клувнів вільно.
 
-ghost-role-information-skeleton-pirate-name = Skeleton Pirate
-ghost-role-information-skeleton-pirate-description = Cause chaos and loot the station for treasure.
+ghost-role-information-skeleton-pirate-name = Скелет-пірат
+ghost-role-information-skeleton-pirate-description = Сійте хаос і грабуйте станцію заради скарбів.
 
-ghost-role-information-skeleton-biker-name = Skeleton Biker
-ghost-role-information-skeleton-biker-description = Ride around on your sweet ride.
+ghost-role-information-skeleton-biker-name = Скелет-байкер
+ghost-role-information-skeleton-biker-description = Катайтеся на своєму крутом мотоциклі.
 
-ghost-role-information-closet-skeleton-name = Closet Skeleton
-ghost-role-information-closet-skeleton-description = You are arguably one of the oldest members of the station! Get your old job back, or cause chaos! The world is yours to shape.
+ghost-role-information-closet-skeleton-name = Скелет у шафі
+ghost-role-information-closet-skeleton-description = Ви, мабуть, один із найстаріших членів станції! Поверніть свою стару роботу або сійте хаос! Світ вашої форми.
 
-ghost-role-information-remilia-name = Remilia, the Chaplain's Familiar
-ghost-role-information-remilia-description = Follow and obey the chaplain. Eat fruit. Screech loudly into people's ears and write it off as echolocation.
+ghost-role-information-remilia-name = Ремілія, фамільяр капелана
+ghost-role-information-remilia-description = Слідуйте і коріться капелану. Їжте фрукти. Пронизливо кричіть у вуха людям і списуйте це на ехолокацію.
 
-ghost-role-information-cerberus-name = Cerberus, Evil Familiar
-ghost-role-information-cerberus-description = Obey your master. Spread chaos.
+ghost-role-information-cerberus-name = Цербер, злий фамільяр
+ghost-role-information-cerberus-description = Коріться своєму господарю. Сійте хаос.
 
-ghost-role-information-ert-leader-name = ERT Leader
-ghost-role-information-ert-leader-description = Lead a team of specialists to resolve the station's issues.
+ghost-role-information-ert-leader-name = Лідер ERT
+ghost-role-information-ert-leader-description = Керуйте командою спеціалістів для вирішення проблем станції.
 
-ghost-role-information-ert-chaplain-name = ERT Chaplain
-ghost-role-information-ert-chaplain-description = Assist with mourning to resolve the station's crew moral issues.
+ghost-role-information-ert-chaplain-name = Капелан ERT
+ghost-role-information-ert-chaplain-description = Допомагайте з трауром для вирішення моральних проблем екіпажу станції.
 
-ghost-role-information-ert-janitor-name = ERT Janitor
-ghost-role-information-ert-janitor-description = Assist with custodial efforts to resolve the station's issues.
+ghost-role-information-ert-janitor-name = Прибиральник ERT
+ghost-role-information-ert-janitor-description = Допомагайте з прибиранням для вирішення проблем станції.
 
-ghost-role-information-ert-engineer-name = ERT Engineer
-ghost-role-information-ert-engineer-description = Assist with engineering efforts to resolve the station's issues.
+ghost-role-information-ert-engineer-name = Інженер ERT
+ghost-role-information-ert-engineer-description = Допомагайте з інженерними роботами для вирішення проблем станції.
 
-ghost-role-information-ert-security-name = ERT Security
-ghost-role-information-ert-security-description = Assist with security efforts to resolve the station's issues.
+ghost-role-information-ert-security-name = Охорона ERT
+ghost-role-information-ert-security-description = Допомагайте з охоронними заходами для вирішення проблем станції.
 
-ghost-role-information-ert-medical-name = ERT Medical
-ghost-role-information-ert-medical-description = Assist with medical efforts to resolve the station's issues.
+ghost-role-information-ert-medical-name = Медик ERT
+ghost-role-information-ert-medical-description = Допомагайте з медичними заходами для вирішення проблем станції.
 
-ghost-role-information-cburn-agent-name = CBURN Agent
-ghost-role-information-cburn-agent-description = A highly trained CentComm agent, capable of dealing with various threats.
+ghost-role-information-cburn-agent-name = Агент CBURN
+ghost-role-information-cburn-agent-description = Висококваліфікований агент Центрального командування, здатний справлятися з різними загрозами.
 
-ghost-role-information-centcom-official-name = CentComm Official
-ghost-role-information-centcom-official-description = Perform CentComm related duties such as inspect the station, jotting down performance reviews for heads of staff, and managing the fax machine.
+ghost-role-information-centcom-official-name = Офіційний представник Центрального командування
+ghost-role-information-centcom-official-description = Виконуйте обов'язки, пов'язані з Центральним командуванням, як-от огляд станції, запис зауважень щодо роботи керівників і керування факсом.
 
-ghost-role-information-nukeop-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with all other nuclear operatives. Covert syndicate agents are not guaranteed to help you.
+ghost-role-information-nukeop-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з усіма іншими ядерними оперативниками. Підпільні агенти Синдикату не зобов'язані вам допомагати.
 
-ghost-role-information-loneop-name = Lone Operative
-ghost-role-information-loneop-description = You are a lone nuclear operative. Destroy the station!
-ghost-role-information-loneop-rules = You are a [color=red][bold]Solo Antagonist[/bold][/color]. Covert syndicate agents are not guaranteed to help you.
+ghost-role-information-loneop-name = Одинокий оперативник
+ghost-role-information-loneop-description = Ви одинокий ядерний оперативник. Знищіть станцію!
+ghost-role-information-loneop-rules = Ви [color=red][bold]Соло-антагоніст[/bold][/color]. Підпільні агенти Синдикату не зобов'язані вам допомагати.
 
-ghost-role-information-behonker-name = Behonker
-ghost-role-information-behonker-description = You are an antagonist, bring death and honks to those who do not follow the honkmother.
+ghost-role-information-behonker-name = Бехонкер
+ghost-role-information-behonker-description = Ви антагоніст, несіть смерть і хонки тим, хто не слідує за хонк-матір'ю.
 
-ghost-role-information-hellspawn-name = Hellspawn
-ghost-role-information-hellspawn-description = Bring death to those who do not follow the great god Nar'Sie.
+ghost-role-information-hellspawn-name = Пекельне породження
+ghost-role-information-hellspawn-description = Несіть смерть тим, хто не слідує за великим богом Нар'Сі.
 
-ghost-role-information-Death-Squad-name = Death Squad Operative
-ghost-role-information-Death-Squad-description = One of the TSF's finest agents. Await orders from a Central Government official.
-ghost-role-information-Death-Squad-rules = You are required to obey orders given by your superior, you are effectively their [color=#6495ed][bold]Familiar[/bold][/color].
+ghost-role-information-Death-Squad-name = Оперативник ескадрону смерті
+ghost-role-information-Death-Squad-description = Один із найкращих агентів TSF. Очікуйте наказів від офіційного представника Центрального уряду.
+ghost-role-information-Death-Squad-rules = Ви зобов'язані виконувати накази, надані вашим начальником, ви по суті його [color=#6495ed][bold]Фамільяр[/bold][/color].
 
 ghost-role-information-SyndiCat-name = KamiCat
-ghost-role-information-SyndiCat-description = You're a highly trained cat implanted with a bomb. Serve your master to the death!
-ghost-role-information-SyndiCat-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with the first person you see, usually the agent who summoned you.
+ghost-role-information-SyndiCat-description = Ви висококваліфікований кіт з імплантованою бомбою. Служіть своєму господарю до смерті!
+ghost-role-information-SyndiCat-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з першою особою, яку побачите, зазвичай агентом, що вас викликав.
 
 ghost-role-information-Cak-name = Cak
-ghost-role-information-Cak-description = You are the chef's favorite child. You're a living cake cat.
+ghost-role-information-Cak-description = Ви улюблена дитина кухаря. Ви живий кіт-торт.
 
-ghost-role-information-BreadDog-name = BreadDog
-ghost-role-information-BreadDog-description = You are the chef's favorite child. You're a living bread dog.
+ghost-role-information-BreadDog-name = БредДог
+ghost-role-information-BreadDog-description = Ви улюблена дитина кухаря. Ви живий пес-хліб.
 
-ghost-role-information-space-ninja-name = Space Ninja
-ghost-role-information-space-ninja-description = Use stealth and deception to sabotage the station.
+ghost-role-information-space-ninja-name = Космічний ніндзя
+ghost-role-information-space-ninja-description = Використовуйте стелс і обман, щоб саботувати станцію.
 
-ghost-role-information-syndicate-reinforcement-name = Syndicate Agent
-ghost-role-information-syndicate-reinforcement-description = Someone needs reinforcements. You, the first person the syndicate could find, will help them.
-ghost-role-information-syndicate-reinforcement-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with the agent who summoned you.
+ghost-role-information-syndicate-reinforcement-name = Агент Синдикату
+ghost-role-information-syndicate-reinforcement-description = Комуось потрібне підкріплення. Ви, перша особа, яку знайшов Синдикат, допоможете їм.
+ghost-role-information-syndicate-reinforcement-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з агентом, що вас викликав.
 
-ghost-role-information-syndicate-reinforcement-medic-name = Syndicate Medic
-ghost-role-information-syndicate-reinforcement-medic-description = Someone needs reinforcements. Your task is to keep the agent who called you alive.
+ghost-role-information-syndicate-reinforcement-medic-name = Медик Синдикату
+ghost-role-information-syndicate-reinforcement-medic-description = Комуось потрібне підкріплення. Ваше завдання — тримати живим агента, що вас викликав.
 
-ghost-role-information-syndicate-reinforcement-spy-name = Syndicate Spy
-ghost-role-information-syndicate-reinforcement-spy-description = Someone needs reinforcements. Your speciality lies in espionage, do not be discovered.
+ghost-role-information-syndicate-reinforcement-spy-name = Шпигун Синдикату
+ghost-role-information-syndicate-reinforcement-spy-description = Комуось потрібне підкріплення. Ваша спеціальність — шпигунство, не будьте викриті.
 
-ghost-role-information-syndicate-reinforcement-thief-name = Syndicate Thief
-ghost-role-information-syndicate-reinforcement-thief-description = Someone needs reinforcements. Your job is to break in and retrieve something valuable for your agent.
+ghost-role-information-syndicate-reinforcement-thief-name = Злодій Синдикату
+ghost-role-information-syndicate-reinforcement-thief-description = Комуось потрібне підкріплення. Ваше завдання — проникнути і викрасти щось цінне для вашого агента.
 
-ghost-role-information-nukeop-reinforcement-name = Nuclear Operative
-ghost-role-information-nukeop-reinforcement-description = The nuclear operatives need reinforcements. You, a reserve agent, will help them.
-ghost-role-information-nukeop-reinforcement-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with the nuclear operatives who summoned you.
+ghost-role-information-nukeop-reinforcement-name = Ядерний оперативник
+ghost-role-information-nukeop-reinforcement-description = Ядерним оперативникам потрібне підкріплення. Ви, резервний агент, допоможете їм.
+ghost-role-information-nukeop-reinforcement-rules = Ви [color=red][bold]Командний антагоніст[/bold][/color] з ядерними оперативниками, що вас викликали.
 
-ghost-role-information-syndicate-monkey-reinforcement-name = Syndicate Monkey Agent
-ghost-role-information-syndicate-monkey-reinforcement-description = Someone needs reinforcements. You, a trained monkey, will help them.
+ghost-role-information-syndicate-monkey-reinforcement-name = Мавпячий агент Синдикату
+ghost-role-information-syndicate-monkey-reinforcement-description = Комуось потрібне підкріплення. Ви, навчена мавпа, допоможете їм.
 
-ghost-role-information-syndicate-kobold-reinforcement-name = Syndicate Kobold Agent
-ghost-role-information-syndicate-kobold-reinforcement-description = Someone needs reinforcements. You, a trained kobold, will help them.
+ghost-role-information-syndicate-kobold-reinforcement-name = Кобольд-агент Синдикату
+ghost-role-information-syndicate-kobold-reinforcement-description = Комуось потрібне підкріплення. Ви, навчений кобольд, допоможете їм.
 
-ghost-role-information-syndicate-cyborg-assault-name = Syndicate Assault Cyborg
-ghost-role-information-syndicate-cyborg-saboteur-name = Syndicate Saboteur Cyborg
-ghost-role-information-syndicate-cyborg-description = The Syndicate needs reinforcements. You, a cold silicon killing machine, will help them.
+ghost-role-information-syndicate-cyborg-assault-name = Штурмовий кіборг Синдикату
+ghost-role-information-syndicate-cyborg-saboteur-name = Кіборг-саботажник Синдикату
+ghost-role-information-syndicate-cyborg-description = Синдикату потрібне підкріплення. Ви, холодна силіконова вбивча машина, допоможете їм.
 
-ghost-role-information-derelict-cyborg-name = Derelict Cyborg
-ghost-role-information-derelict-cyborg-description = You are a regular cyborg that got lost in space. After years of exposure to ion storms you find yourself near a space station.
+ghost-role-information-derelict-cyborg-name = Покинутий кіборг
+ghost-role-information-derelict-cyborg-description = Ви звичайний кіборг, що заблукав у космосі. Після років впливу іонних бур ви опиняєтеся поблизу космічної станції.
 
-ghost-role-information-security-name = Security
-ghost-role-information-security-description = You are part of a security task force, but seem to have found yourself in a strange situation...
+ghost-role-information-security-name = Охорона
+ghost-role-information-security-description = Ви частина охоронного загону, але, здається, опинилися в дивній ситуації...
 
-ghost-role-information-medical-name = Medical
-ghost-role-information-medical-virologist-name = Virologist
-ghost-role-information-medical-geneticist-name = Geneticist
-ghost-role-information-medical-dentist-name = Dentist
-ghost-role-information-medical-description = You are a medical professional, but seem to have found yourself in a strange situation...
+ghost-role-information-medical-name = Медицина
+ghost-role-information-medical-virologist-name = Вірусолог
+ghost-role-information-medical-geneticist-name = Генетик
+ghost-role-information-medical-dentist-name = Стоматолог
+ghost-role-information-medical-description = Ви медичний працівник, але, здається, опинилися в дивній ситуації...
 
-ghost-role-information-cargo-name = Cargo
-ghost-role-information-cargo-description = You are part of a logistics mission, but seem to have found yourself in a strange situation...
+ghost-role-information-cargo-name = Вантаж
+ghost-role-information-cargo-description = Ви частина логістичної місії, але, здається, опинилися в дивній ситуації...
 
-ghost-role-information-engineering-name = Engineering
-ghost-role-information-engineering-description = You are on an engineering job, but seem to have found yourself in a strange situation...
+ghost-role-information-engineering-name = Інженерія
+ghost-role-information-engineering-description = Ви на інженерному завданні, але, здається, опинилися в дивній ситуації...
 
-ghost-role-information-science-name = Science
-ghost-role-information-science-description = You are part of a science team, but seem to have found yourself in a strange situation...
+ghost-role-information-science-name = Наука
+ghost-role-information-science-description = Ви частина наукової команди, але, здається, опинилися в дивній ситуації...
 
-ghost-role-information-civilian-name = Civilian
-ghost-role-information-civilian-description = You were just hanging out, but seem to have found yourself in a strange situation...
-ghost-role-information-civilian-centcom-lawyer-name = Centcom Lawyer
-ghost-role-information-civilian-centcom-lawyer-description = A lawyer direct from the Central Legal Division.
+ghost-role-information-civilian-name = Цивільний
+ghost-role-information-civilian-description = Ви просто відпочивали, але, здається, опинилися в дивній ситуації...
+ghost-role-information-civilian-centcom-lawyer-name = Юрист Центрального командування
+ghost-role-information-civilian-centcom-lawyer-description = Юрист безпосередньо з Центрального юридичного відділу.
 
-ghost-role-information-command-name = Commander
-ghost-role-information-command-description = You are a member of command, but seem to have found yourself in a strange situation...
+ghost-role-information-command-name = Командування
+ghost-role-information-command-description = Ви член командування, але, здається, опинилися в дивній ситуації...
 
-ghost-role-information-lost-challenge-commander-name = Commander on Shore Leave
-ghost-role-information-lost-challenge-commander-description = You are a command member from another starship who was granted shore leave with one of your cargo technicians.
-ghost-role-information-lost-challenge-commander-rules = You are not hostile to the station, do what you must to ensure your own survival.
-                                     You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                     You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                     You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
+ghost-role-information-lost-challenge-commander-name = Командир у відпустці
+ghost-role-information-lost-challenge-commander-description = Ви член командування з іншого зорельота, якому надали відпустку разом із одним із ваших вантажних техніків.
+ghost-role-information-lost-challenge-commander-rules = Ви не ворожі до станції, робіть те, що потрібно, щоб забезпечити власне виживання.
+                                     Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                     Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                     Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
 
-ghost-role-information-lost-challenge-cargo-technican-name = Cargo Chauffeur
-ghost-role-information-lost-challenge-cargo-technican-description = You are a cargo technician who was granted shore leave with one of your commanding officers.
-ghost-role-information-lost-challenge-cargo-technican-rules = You are not hostile to the station, do what you must to ensure your own survival.
-                                     You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                     You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                     You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
+ghost-role-information-lost-challenge-cargo-technican-name = Водій вантажу
+ghost-role-information-lost-challenge-cargo-technican-description = Ви вантажний технік, якому надали відпустку разом із одним із ваших командирів.
+ghost-role-information-lost-challenge-cargo-technican-rules = Ви не ворожі до станції, робіть те, що потрібно, щоб забезпечити власне виживання.
+                                     Ви не пам'ятаєте свого попереднього життя і не пам'ятаєте нічого, чого навчилися як привид.
+                                     Вам дозволено пам'ятати знання про гру взагалі, як-от як готувати, як користуватися предметами тощо.
+                                     Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.
 
-ghost-role-information-disaster-victim-name = Disaster Victim
-ghost-role-information-disaster-victim-description = You were rescued in an escape pod from another station that suffered a terrible fate. Perhaps you will be found and rescued.
+ghost-role-information-disaster-victim-name = Жертва катастрофи
+ghost-role-information-disaster-victim-description = Вас врятували в рятувальній капсулі з іншої станції, що зазнала жахливої долі. Можливо, вас знайдуть і врятують.
 
-ghost-role-information-syndie-disaster-victim-name = Syndicate Disaster Victim
-ghost-role-information-syndie-disaster-victim-description = You're a regular passenger from a syndicate station. Unfortunately, an evacuation pod has thrown you into an enemy sector...
+ghost-role-information-syndie-disaster-victim-name = Синдикатська жертва катастрофи
+ghost-role-information-syndie-disaster-victim-description = Ви звичайний пасажир із станції Синдикату. На жаль, рятувальна капсула закинула вас у ворожий сектор...
 
-ghost-role-information-syndie-soldier-name = Syndicate Soldier
-ghost-role-information-syndie-soldier-description = You are a soldier from the Syndicate.
+ghost-role-information-syndie-soldier-name = Солдат Синдикату
+ghost-role-information-syndie-soldier-description = Ви солдат Синдикату.
 
-ghost-role-information-syndie-soldier-teamlead-name = Syndicate Team Leader
-ghost-role-information-syndie-soldier-teamlead-description = You are the fire team leader for a Syndicate operative taskforce.
+ghost-role-information-syndie-soldier-teamlead-name = Лідер вогневої команди Синдикату
+ghost-role-information-syndie-soldier-teamlead-description = Ви лідер вогневої команди оперативників Синдикату.
 
-ghost-role-information-blackmarketeer-name = Black Market Trader
-ghost-role-information-blackmarketeer-description = Make trades or take odd jobs to collect the most interesting items by the end of the shift.
+ghost-role-information-blackmarketeer-name = Торговець чорного ринку
+ghost-role-information-blackmarketeer-description = Здійснюйте торгівлю або виконуйте дивні завдання, щоб зібрати найцікавіші предмети до кінця зміни.
 
-ghost-role-information-cossack-name = Ancient Traveler
-ghost-role-information-cossack-description = From a history lost to time, you find yourself cast into this day and age.
+ghost-role-information-cossack-name = Стародавній мандрівник
+ghost-role-information-cossack-description = З історії, втраченої в часі, ви опиняєтеся закинутими в наші дні.
 
-ghost-role-information-pirate-name = Space Pirate
-ghost-role-information-pirate-description = Argh matey! Collect some cool loot, but make sure to avoid security and salvage!
+ghost-role-information-pirate-name = Космічний пірат
+ghost-role-information-pirate-description = Арр, друже! Збирайте круту здобич, але стережіться охорони та утилізаторів!
 
-ghost-role-information-pirate-captain-name = Space Pirate Captain
-ghost-role-information-pirate-captain-description = Argh matey! You are in charge here and need to devise a plan to get that juicy loot by hook or by crook. Just make sure to avoid security and salvage!
+ghost-role-information-pirate-captain-name = Капітан космічних піратів
+ghost-role-information-pirate-captain-description = Арр, друже! Ви тут головний і маєте розробити план, щоб отримати соковиту здобич будь-яким способом. Лише стережіться охорони та утилізаторів!
 
-ghost-role-information-artifact-name = Sentient Artifact
-ghost-role-information-artifact-description = Enact your eldritch whims. Forcibly activate your nodes for good or for evil.
+ghost-role-information-artifact-name = Розумний артефакт
+ghost-role-information-artifact-description = Втілюйте свої потойбічні примхи. Примусово активуйте свої вузли на добро чи на зло.
 
-ghost-role-information-tomatokiller-name = Tomato Killer
-ghost-role-information-tomatokiller-description = This little tomato will serve the botanist for the rest of his life... that is, a couple of minutes.
+ghost-role-information-tomatokiller-name = Вбивця-помідор
+ghost-role-information-tomatokiller-description = Цей маленький помідор служитиме ботаніку все своє життя... тобто пару хвилин.
 
-ghost-role-information-gingerbread-name = Gingerbread Man
-ghost-role-information-gingerbread-description = A being of pure holiday spirit.
-                                     Spread molassesy goodness and to all good cheer.
+ghost-role-information-gingerbread-name = Пряниковий чоловічок
+ghost-role-information-gingerbread-description = Істота чистого святкового духу.
+                                     Несіть патокове добро і радість усім.
 
-ghost-role-information-wizard-name = Wizard
-ghost-role-information-wizard-desc = YER A WIZARD! Show the station what your magic is made of.
+ghost-role-information-wizard-name = Чарівник
+ghost-role-information-wizard-desc = ТИ ЧАРІВНИК! Покажіть станції, з чого зроблена ваша магія.
