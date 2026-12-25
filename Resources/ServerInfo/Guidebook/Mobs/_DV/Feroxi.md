@@ -1,59 +1,50 @@
-  # Feroxi
+  # Ферокси
 
   <Box>
     <GuideEntityEmbed Entity="MobFeroxiDummy" Caption=""/>
   </Box>
 
-  The Feroxi (fer-ox-i) are a race of humanoid shark-like beings. Carnivorous in nature with a strong bite force.
+  Ферокси (fer-ox-i) — раса гуманоїдних істот, схожих на акул. Хижаки за природою з сильною укусною силою.
 
-  ## Diet
+  ## Раціон
+  <!-- WOLFGATE(Species): what their stomach takes -->  - Можуть їсти сире м'ясо, на додаток до звичайної їжі.
 
-<!-- WOLFGATE(Species): what their stomach takes -->  - Can eat raw meat, on top of ordinary food.
+  ## Переваги
 
-  ## Benefits
+  - Використовують щелепи для проникаючої шкоди і міцніші за інші види, конкуруючи з Оні.
+  - Їхній хрящовий скелет дозволяє їм на 10% легше протистояти тупій травмі.
+  - Їхня адаптація до рідних середовищ дозволяє їм на 10% легше переносити холод.
+  <!-- WOLFGATE(Species): they breathe underwater -->  - Їхні зябра дозволяють їм дихати під водою, і вони можуть дихати водяною парою.
+  <!-- WOLFGATE(Species): they never get thirsty -->  - Вони ніколи не відчувають спраги.
+  <!-- WOLFGATE(Liquids): describe the Feroxi swimming bonus -->  - Ферокси плавають на 15% швидше і витрачають половину витривалості, рухаючись у воді.
 
-  - Uses their jaws to do piercing damage, and harder than other species, rivaling Oni.
-  - Their cartilaginous skeleton allows them to resist blunt force trauma 10% more easily.
-  - Their adaptation to native environments allows them to resist the cold 10% more easily.
-<!-- WOLFGATE(Species): they breathe underwater -->  - Their gills let them breathe underwater, and they can breathe water vapour.
-<!-- WOLFGATE(Species): they never get thirsty -->  - They never get thirsty.
-<!-- WOLFGATE(Liquids): describe the Feroxi swimming bonus -->  - Feroxi swim 15% faster and spend half as much stamina treading water.
+  ## Недоліки
 
-  ## Drawbacks
+  - Отримують на 10% більше різаної шкоди.
+  - Ваші легені незнімні, бо вони інтегровані з вашими зябрами.
 
-  - They take 10% more Slash damage.
-  - Your lungs are unremovable as they're integrated with your gills.
+  ## Кров у воді
 
-  ## Blood in the Water
+  У глибокому морі ви можете використати **Скуштувати воду**. Якщо хтось кровоточив у неї за останні 30 секунд, ви дізнаєтеся, в якому напрямку свіжа кров, і приблизно як далеко і як старо. Це сягає 20 клітинок, лише на вашому рівні. Воно ніколи не каже, чия це кров, і виходить з розрахунку вашої і будь-якої, хто під плащем, коли ви куштуєте.
 
-  In deep sea you can use **Taste the Water**. If anyone bled into it in the last 30 seconds, you learn which way the freshest blood is, and roughly how far and how old. It reaches 20 tiles, on your own level only. It never says whose blood it is, and it leaves out your own and that of anyone who is under a cloak when you taste.
+  Ви можете робити це кожні 10 секунд. Маска або запечатаний шолом закриває рот.
 
-  You can do it every 10 seconds. A mask or a sealed helmet covers your mouth.
+  ## Повні зябра
 
-  ## Full Gills
+  Промокніть у калюжі, душі або дощі, потім використайте **Закрити зябра**. Протягом 60 секунд ви дихаєте з тієї води, а не з повітря, тож дим і погане повітря не потрапляють у вас. Попередження показує залишок часу, і клік на ньому відкриває зябра раніше.
 
-  Get soaked in a pool, a shower or the rain, then use **Close Gills**. For 60 seconds you breathe from that water and not from the air, so smoke and bad air don't get into you. An alert shows the time left, and a click on it opens your gills early.
+  Він використовує воду і залишає вас сухим. [color=#ec3a3a]Він не допомагає проти вакууму, холоду чи газу, що обпікає шкіру.[/color] Ви можете робити це раз на 5 хвилин.
 
-  It uses up the water and leaves you dry. [color=#ec3a3a]It doesn't help against vacuum, cold or gas that burns the skin.[/color] You can do it once every 5 minutes.
+  ## Риболовля щелепами
 
-  ## Fishing With Your Jaws
+  Бредіть або плавайте в озері чи морі на планеті, залишайтеся нерухомими і використайте **Клацнути на рибу**. Протягом 10 до 20 секунд щось підпливає. Використайте дію знову прямо тоді, і у вас риба. Рух, удар або клацання не в той момент лякає її.
 
-  Wade or swim in a lake or sea on a planet, keep still and use **Snap at Fish**. Within 10 to 20 seconds something comes close. Use the action again right then, and you have a fish. Moving, a hit or a snap at the wrong moment scares it off.
+  Кожен клац забирає 25 витривалості, і ви можете впіймати одну рибу кожні 2 хвилини. Вам потрібна вільна рука, щоб взяти її. [Рибальське вудлище](WG Fishing) ловить більше, і лише вудлище приносить скарби, легендарну рибу і рибу кращої якості.
 
-  Every snap costs 25 stamina, and you can catch one fish every 2 minutes. You need a free hand to take it. A [rod](WGFishing) catches more, and only a rod brings up treasure, legendary fish and fish of better quality.
+  ## Зуб, щоб віддати
 
-  ## A Tooth to Give
+  Ваш зуб випадає і відростає. **Вибити зуб** працює на розхитаному за 5 секунд. Ваш укус завдає 4 шкоди замість 7 протягом наступних 10 хвилин, і наступний зуб розхитується через 20.
 
-  Your teeth fall out and grow back. **Shed a Tooth** works one loose in 5 seconds. Your bite does 4 damage instead of 7 for the next 10 minutes, and the next tooth is loose after 20.
-
-  - Right-click your own tooth while you hold it to scratch your name in. Without that, it names nobody.
-  - Use cloth or cable on it to string it on a cord, and wear it around the neck.
-  - Use it on a fishing rod as a lure. Fish bite 20% sooner for 10 casts, and then it is gone.
-
-  ## Hold My Fin
-
-  Right-click someone who swims in deep water next to you and choose **Offer your fin**. If they accept, you tow them. They stay afloat without tiring, even if they are exhausted or pass out. You swim 25% slower and spend twice the stamina.
-
-  Dive or surface as usual, and they come along. To go down they have to be awake and have air they can breathe, such as a tank with the right gas. Either of you can let go by clicking the alert, and they can also just move. A hit on either of you breaks the hold, and so does shallow water.
-
-  If they fall asleep or are stunned below, the hold lasts until you have brought them up.
+  - Клікніть ПКМ на свій зуб, поки тримаєте його, щоб подряпати на ньому своє ім'я. Без цього він називає нікого.
+  - Використайте тканину або кабель на ньому, щоб нанизати на шнурок, і носіть навколо шиї.
+  - Використайте його на рибальському вудлищі як принаду. Риба клює на 20% швидше протягом 10 закидів, а потім він зникає.
