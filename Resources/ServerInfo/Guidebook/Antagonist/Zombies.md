@@ -1,45 +1,45 @@
-  # Zombies
+  # Зомбі
   
   <Box>
-    [color=#999999]*"They're coming to get you, Barbara!"*[/color]
+    [color=#999999]*«Вони йдуть по тебе, Барбаро!»*[/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="SignBiohazard" Caption=""/>
   </Box>
 
-  Zombies are conversion antagonists that infect all beings that they bite with [color=#7e916e]Romerol[/color], a deadly, contagious virus that can easily spread if not contained.
+  Зомбі — антагоністи-конвертори, що заражають усіх істот, яких кусають, [color=#7e916e]Ромеролом[/color], смертельним заразним вірусом, що може легко поширюватися, якщо його не стримати.
 
   <Box>
     <GuideReagentEmbed Reagent="Romerol"></GuideReagentEmbed>
   </Box>
 
-  ## Inital Infected
-  You are patient zero. You have [color=#7e916e]Romerol[/color] coursing through your veins and you have a grand desire to share it with every single flesh being you see.
+  ## Початково заражений
+  Ви — пацієнт нуль. У вас у венах тече [color=#7e916e]Ромерол[/color], і у вас величезне бажання поділитися ним із кожною плоттю істотою, що ви бачите.
 
-  Upon learning of your infection, *all bets are off*. You have only so much time before you turn, and you want to **maximize your chances of taking over the station.**
-  Use this time to prepare weapons, gear, and traps. *Space Law means nothing to you now.*
+  Дізнавшись про свою інфекцію, *усі ставки зняті*. У вас є лише трохи часу до перетворення, і ви хочете **максимізувати свої шанси на захоплення станції.**
+  Використайте цей час для підготовки зброї, спорядження і пасток. *Космічний Закон більше нічого для вас не означає.*
 
-  ## Transmission
-  Zombies only know how to shamble, bite and throw themselves against barricades. Their bite **may not always transmit [color=#7e916e]Romerol[/color]** through heavy layers of clothing, but it'll definitely hurt.
+  ## Передача
+  Зомбі вміють лише хитатися, кусати і кидатися на барикади. Їхній укус **не завжди передає [color=#7e916e]Ромерол[/color]** через товсті шари одягу, але він точно болить.
 
-  The undead can also chomp on a crit or dead body to **instantly convert** it to a zombie.
+  Нежить також може гризти тіло в критичному стані або мертве, щоб **миттєво конвертувати** його в зомбі.
 
-  ## Zombie Attributes
-  A zombie can be identified by dark green skin, red eyes, slow movement, rotting smell, and lack of motor functions. They'll drop their headset and gloves upon turning, and cuffs don't work against their vicious bite.
+  ## Атрибути зомбі
+  Зомбі можна впізнати за темно-зеленою шкірою, червоними очима, повільним рухом, гнилим запахом і відсутністю моторних функцій. При перетворенні вони випускають з рук гарнітуру і рукавиці, а кайданки не працюють проти їхнього лютого укусу.
 
-  Zombies are known for their **resilience to slashes, bruises, poison and cold.** They can survive in a vacuum and do not require food, water, air, or sleep. The undead do, however, *take increased burn and shock damage.*
+  Зомбі відомі своєю **стійкістю до порізів, забоїв, отрути і холоду.** Вони можуть виживати у вакуумі і не потребують їжі, води, повітря або сну. Нежить, однак, *отримує підвищену шкоду від опіків і шоку.*
 
-  ## Survival
-  When the infection sweeps and [color=#cb0000]Security[/color] falls, it's up to the **survivors** to try and make it to Central Command.
+  ## Виживання
+  Коли інфекція поширюється і [color=#cb0000]Безпека[/color] падає, **вижившим** доводиться намагатися дістатися до Центрального Командування.
 
-  **Constructing barricades** around departments or **bolting doors** can buy enough time to make weapons, save lives or make a plan.
+  **Будівництво барикад** навколо відділів або **блокування дверей** може купити достатньо часу для виготовлення зброї, порятунку життів або складання плану.
 
-  Remember that when it really hits the fan, *you've gotta do what you gotta do*, as long as it's not at the expense of fellow survivors. Scavenge what you need from those who haven't made it.
+  Пам'ятайте, що коли дійсно стає жарко, *вам доводиться робити те, що доводиться робити*, поки це не на шкоду іншим вижившим. Збирайте те, що вам потрібно, від тих, хто не вижив.
 
-  ## Cure
-  **Those who are already undead can only be cured by [color=red]death.[/color]**
+  ## Лікування
+  **Ті, хто вже мертвий, можуть бути вилікувані лише [color=red]смертю.[/color]**
 
-  If you're infected but not zombified yet, using [color=#86caf7]Ambuzol[/color] will cure you but won't prevent re-infection. [color=#1274b5]Ambuzol Plus[/color] will cure and prevent re-infection only while alive.
+  Якщо ви заражені, але ще не перетворилися на зомбі, використання [color=#86caf7]Амбузолу[/color] вилікує вас, але не запобіжить повторному зараженню. [color=#1274b5]Амбузол Плюс[/color] вилікує і запобіжить повторному зараженню лише поки ви живі.
 
   <Box>
     <GuideReagentEmbed Reagent="Ambuzol"></GuideReagentEmbed>
