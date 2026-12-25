@@ -1,76 +1,76 @@
-# Chef
-A fella has gotta eat, and it's the chef's job to make sure folks have something other than junk to munch on.
+  # Кухар
+  Людині треба їсти, і робота кухаря — подбати, щоб у людей було щось, крім фастфуду, що пожувати.
 
 
-[Click here to see a list of food recipes.](WGRecipes)
-[Click here to learn how cooking works.](WGCooking)
-[Click here to learn how to fish.](WGFishing)
+  [Клікніть тут, щоб побачити список рецептів їжі.](WGRecipes)
+  [Клікніть тут, щоб дізнатися, як працює готування.](WGCooking)
+  [Клікніть тут, щоб дізнатися, як рибалити.](WGFishing)
 
-First and foremost, you'll need to familiarize yourself with the kitchen, and the tools available to you.
+  Перш за все, вам потрібно ознайомитися з кухнею і доступними вам інструментами.
 
-<Box>
-<GuideEntityEmbed Entity="KitchenKnife"/>
-<GuideEntityEmbed Entity="LargeBeaker"/>
-<GuideEntityEmbed Entity="ReagentContainerFlour"/>
-<GuideEntityEmbed Entity="FoodContainerEgg"/>
-<GuideEntityEmbed Entity="MobCow"/>
-</Box>
-<Box>
-<GuideEntityEmbed Entity="VendingMachineChefvend" Caption="Chef Vendor"/>
-<GuideEntityEmbed Entity="KitchenMicrowave"/>
-<GuideEntityEmbed Entity="KitchenSpike"/>
-<GuideEntityEmbed Entity="VendingMachineDinnerware" Caption="Dinnerware Vend"/>
-</Box>
+  <Box>
+  <GuideEntityEmbed Entity="KitchenKnife"/>
+  <GuideEntityEmbed Entity="LargeBeaker"/>
+  <GuideEntityEmbed Entity="ReagentContainerFlour"/>
+  <GuideEntityEmbed Entity="FoodContainerEgg"/>
+  <GuideEntityEmbed Entity="MobCow"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="VendingMachineChefvend" Caption="Chef Vendor"/>
+  <GuideEntityEmbed Entity="KitchenMicrowave"/>
+  <GuideEntityEmbed Entity="KitchenSpike"/>
+  <GuideEntityEmbed Entity="VendingMachineDinnerware" Caption="Dinnerware Vend"/>
+  </Box>
 
-## Kitchen Prep:
+  ## Підготовка кухні:
 
-It's hard to put into words how to play chef without feeling like you're being given orders, but here are some basics.
+  Важко описати словами, як грати кухарем, не відчуваючи, що вам дають накази, але ось деякі основи.
 
-- Check what you have on hand when it comes to ingredients, most kitchens have some Flour, Rice, Eggs, Monkey Cubes, and a few other things to get started with.
-- Try your hand at mixing up some dough by putting water and flour together in a beaker. (Use the sinks!)
-- Check the Wiki (or Food Recipes) guidebook for things you can make, put the dish together on a prep board, then cook it on a hearth. [Cooking](WGCooking) explains how.
-- Set up mouse traps. Yes, really. It's easy to see all your hard work disappear if you don't take precautions for mice infestations.
+  - Перевірте, що у вас є з інгредієнтів, більшість кухонь мають трохи борошна, рису, яєць, кубиків мавп і кілька інших речей для початку.
+  - Спробуйте замісити тісто, поклавши воду і борошно разом у мензурку. (Використовуйте раковини!)
+  - Перевірте гайдбук Wiki (або Рецепти їжі), щоб побачити, що можна зробити, складіть страву на дошці для підготовки, потім приготуйте її на вогнищі. [Готування](WGCooking) пояснює, як.
+  - Розставте мишоловки. Так, справді. Легко побачити, як вся ваша важка праця зникає, якщо не вжити заходів проти нашестя мишей.
 
-Once you're a bit more experienced and familiar with what you can make, it might be best to put together a few menus, or a "cheat sheet" so you can give a list of ingredients to botany.
+  Коли ви трохи досвідченіші і знайомі з тим, що можете зробити, можливо, найкраще скласти кілька меню або «шпаргалку», щоб дати ботаніці список інгредієнтів.
 
-## Mixing Dough:
-Add Flour and Water together in a beaker. (Use the sink for water!)
-<Box>
-<GuideEntityEmbed Entity="LargeBeaker"/>
-<GuideEntityEmbed Entity="ReagentContainerFlour"/>
-<GuideEntityEmbed Entity="DrinkWaterBottleFull" Caption="water"/>
-<GuideEntityEmbed Entity="FoodDough"/>
-</Box>
-## Making Flour:
-Place wheat in a grinder (with a beaker placed inside) and grind it up!
-<Box>
-<GuideEntityEmbed Entity="KitchenReagentGrinder"/>
-<GuideEntityEmbed Entity="LargeBeaker"/>
-<GuideEntityEmbed Entity="WheatBushel"/>
-<GuideEntityEmbed Entity="ReagentContainerFlour"/>
-</Box>
-## Getting Plants:
-Ask Botany for what you need, without a botanist, you may need to grow more plants yourself.
-<Box>
-<GuideEntityEmbed Entity="SignHydro1" Caption=" "/>
-<GuideEntityEmbed Entity="hydroponicsTray"/>
-<GuideEntityEmbed Entity="WheatBushel"/>
-</Box>
-## Gathering Milk:
-Alt-Click on a Cow with a container in your hand. (Beakers, Buckets, Milk Jugs, ect.)
-<Box>
-<GuideEntityEmbed Entity="Bucket"/>
-<GuideEntityEmbed Entity="MobCow"/>
-<GuideEntityEmbed Entity="DrinkMilkCarton"/>
-</Box>
-## How to Butcher:
-In most cases, you should be able to use a knife directly on a creature that's dead. It's best to do this in the freezer, as the results are... messy.
-Game animals hunted out on the worlds give finer cuts from a clean kill. [Hunting](WGHunting) explains how.
+  ## Замішування тіста:
+  Додайте борошно і воду разом у мензурку. (Використовуйте раковину для води!)
+  <Box>
+  <GuideEntityEmbed Entity="LargeBeaker"/>
+  <GuideEntityEmbed Entity="ReagentContainerFlour"/>
+  <GuideEntityEmbed Entity="DrinkWaterBottleFull" Caption="water"/>
+  <GuideEntityEmbed Entity="FoodDough"/>
+  </Box>
+  ## Виготовлення борошна:
+  Покладіть пшеницю в млин (з мензуркою всередині) і перемеліть її!
+  <Box>
+  <GuideEntityEmbed Entity="KitchenReagentGrinder"/>
+  <GuideEntityEmbed Entity="LargeBeaker"/>
+  <GuideEntityEmbed Entity="WheatBushel"/>
+  <GuideEntityEmbed Entity="ReagentContainerFlour"/>
+  </Box>
+  ## Отримання рослин:
+  Попросіть у ботаніки те, що вам потрібно; без ботаніка вам, можливо, доведеться вирощувати більше рослин самому.
+  <Box>
+  <GuideEntityEmbed Entity="SignHydro1" Caption=" "/>
+  <GuideEntityEmbed Entity="hydroponicsTray"/>
+  <GuideEntityEmbed Entity="WheatBushel"/>
+  </Box>
+  ## Збір молока:
+  Alt-клікніть на корову з контейнером у руці. (Мензурки, відра, бутлі для молока тощо.)
+  <Box>
+  <GuideEntityEmbed Entity="Bucket"/>
+  <GuideEntityEmbed Entity="MobCow"/>
+  <GuideEntityEmbed Entity="DrinkMilkCarton"/>
+  </Box>
+  ## Як розбирати тушу:
+  У більшості випадків ви можете використати ніж безпосередньо на мертвій істоті. Найкраще робити це в морозильній камері, бо результат... брудний.
+  Дикі тварини, вполювані на світах, дають кращі шматки при чистому вбивстві. [Полювання](WGHunting) пояснює, як.
 
-Monkeys, however, (and other humanoids), need to be dragged onto a meatspike to be butchered.
-<Box>
-<GuideEntityEmbed Entity="KitchenSpike"/>
-<GuideEntityEmbed Entity="KitchenKnife"/>
-<GuideEntityEmbed Entity="MobMonkey"/>
-<GuideEntityEmbed Entity="FoodMeat"/>
-</Box>
+  Мавп, однак, (і інших гуманоїдів) потрібно тягти на м'ясний шип, щоб розібрати.
+  <Box>
+  <GuideEntityEmbed Entity="KitchenSpike"/>
+  <GuideEntityEmbed Entity="KitchenKnife"/>
+  <GuideEntityEmbed Entity="MobMonkey"/>
+  <GuideEntityEmbed Entity="FoodMeat"/>
+  </Box>
