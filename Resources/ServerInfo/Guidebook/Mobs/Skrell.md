@@ -1,54 +1,54 @@
-  # Skrell
+  # Скрелли
 
   <Box>
     <GuideEntityEmbed Entity="RMCMobSkrell" Caption=""/>
   </Box>
 
-  Skrell are a species of amphibious, anura/cephalopod-like humanoids known for their distinctive appearance and advanced technology. They have a unique physiology that allows them to thrive in aquatic environments and possess a natural resistance to cold and heat.
-  \*NOTE: Skrell are considered adults at 120 years of age and can live up to 500 years.\*
+  Скрелли — вид земноводних, гуманоїдів, схожих на жаб/кальмарів, відомих своїм характерним виглядом і розвиненою технологією. Вони мають унікальну фізіологію, що дозволяє їм процвітати в водному середовищі і природну стійкість до холоду і тепла.
+  *ПРИМІТКА: Скрелли вважаються дорослими у 120 років і можуть жити до 500 років.*
 
-  ## Racial Features
+  ## Расові риси
 
-  - Receive [color=#ffa500]20% more blunt and 15% more slashing damage[/color] while receiving [color=#1e90ff]20% less cold and heat damage[/color].
-  - Due to the wide range of aquatic worlds Skrell reside on, they can handle extreme temperatures.
-  - Skrellian bodies secrete a special mucus to keep their skin moist, granting them [color=#1e90ff]resistance to burns from weapons[/color]. It doesn't help once their body overheats: they cool down slowly, and [color=#ffa500]the heat hurts them far more than it hurts a human[/color].
-  - Have an increased need for water, becoming dehydrated almost three times as fast as other species.
-  - Instead of teeth, Skrell have hardened gums. They can eat raw meat safely.
-  - Take about [color=#1e90ff]a quarter of the pressure damage[/color] a human does.
-  - In the lore, Skrell are a naturally psionic species who share communal dreamscapes in their sleep. None of this has an effect in play.
-  - Possess limited facial muscles, relying on head-tail movements, vocalization, and various other body movements to express themselves.
-  - Are a single-gender species, though they may present as masculine or feminine to better blend in with other species.
+  - Отримують [color=#ffa500]на 20% більше тупої і на 15% більше різаної шкоди[/color], отримуючи [color=#1e90ff]на 20% менше шкоди від холоду і тепла[/color].
+  - Завдяки широкому діапазону водних світів, на яких Скрелли проживають, вони можуть витримувати екстремальні температури.
+  - Тіло Скреллів виділяє спеціальний слиз, що підтримує шкіру вологою, надаючи їм [color=#1e90ff]стійкість до опіків від зброї[/color]. Це не допомагає, коли тіло перегрівається: вони охолоджуються повільно, і [color=#ffa500]тепло шкодить їм значно більше, ніж людині[/color].
+  - Мають підвищену потребу у воді, зневоднюючись майже втричі швидше за інші види.
+  - Замість зубів Скрелли мають затверділі ясна. Вони можуть безпечно їсти сире м'ясо.
+  - Отримують приблизно [color=#1e90ff]чверть шкоди від тиску[/color], що отримує людина.
+  - У лорі Скрелли — природно псионічний вид, що поділяє спільний снодійний простір. Жодне з цього не впливає на гру.
+  - Мають обмежену міміку, покладаючись на рухи голови і хвоста, вокалізацію та різні інші рухи тіла для вираження себе.
+  - Це вид з однією статтю, хоча вони можуть подавати себе як чоловік або жінка, щоб краще зливатися з іншими видами.
 
-  ## The Long Breath
+  ## Довге дихання
 
-  Use **Long Breath** and you need no air for up to 90 seconds. Nothing in the air gets into your lungs meanwhile, smoke and gas included. An alert shows the time left, and a click on it lets you breathe again. You suffocate no faster than a human does.
+  Використайте **Довге дихання**, і вам не потрібне повітря до 90 секунд. Ніщо з повітря не потрапляє у ваші легені тим часом, включно з димом і газом. Попередження показує залишок часу, і клік на ньому дозволяє знову дихати. Ви задихаєтеся не швидше за людину.
 
-  Running uses it up twice as fast, and [color=#ffa500]you can't speak while you hold it[/color]. Sign language still works. Afterwards you are slow for 5 seconds, and you need full lungs before the next one: an empty breath takes 60 seconds of good air to come back. It doesn't help against pressure, cold or anything on your skin.
+  Біг витрачає його вдвічі швидше, і [color=#ffa500]ви не можете говорити, поки тримаєте його[/color]. Мова жестів все ще працює. Після цього ви повільні 5 секунд, і вам потрібні повні легені перед наступним: порожній вдих повертається 60 секунд хорошого повітря. Це не допомагає проти тиску, холоду чи будь-чого на вашій шкірі.
 
-  Under water it takes the place of the breath every swimmer holds. Start it before you dive, as what you have already held comes off. Let it go down there without a tank and you start to drown.
+  Під водою він займає місце вдиху, що тримає кожен плавець. Починайте його перед пірнанням, бо те, що ви вже тримаєте, зникає. Дайте йому вичерпатися там без балона, і ви почнете тонути.
 
-  ## Skrellian and Head-Tails
+  ## Скрелли і головохвости
 
-  You speak **Skrellian** as well as Bubblish and Andromeda Standard. To anyone else it is warbles and long vowels. Start a line with ^skr to use it once. Translators for it come from the same places as the others.
+  Ви говорите **Скрелліан** так само, як Бабблфіш і Андомеда Стандарт. Для всіх інших це булькання і довгі голосні. Почніть рядок із ^skr, щоб використати його раз. Перекладачі для нього надходять з тих самих місць, що й інші.
 
-  Your face doesn't show much, so your head-tails do. The emote wheel has five gestures that everyone can read: curl them when amused, droop them when sad, lift them when curious, wrap them when worried, and flick them when impatient.
+  Ваше обличчя не показує багато, тож це роблять ваші головохвости. Колесо емоцій має п'ять жестів, що кожен може прочитати: загорніть їх, коли весело, опустіть, коли сумно, підніміть, коли цікаво, обгорніть, коли стурбовано, і киньте, коли нетерпляче.
 
-  ## A Life of Study
+  ## Життя навчання
 
-  Under Quirks in the character creator you can pick one field you spent a century on: medicine, stars, plants and beasts, machines, or history. It costs no points.
+  У розділі «Особливості» редактора персонажа можна обрати одну галузь, якій ви присвятили століття: медицина, зорі, рослини і тварини, машини або історія. Це не коштує очок.
 
-  In a round, right-click something in your field within 2 tiles and choose **Look Closely**. After 3 seconds you get a short note about it. A doctor reads the names of the wounds that show, and clothing still hides the rest. A historian's note can open the lore book at the right page. The notes never give numbers. For those you need a scanner.
+  У раунді клікніть ПКМ на щось у вашій галузі в межах 2 клітинок і оберіть **Роздивитися уважно**. Через 3 секунди ви отримаєте коротку нотатку про це. Лікар читає назви ран, що показуються, а одяг все ще приховує решту. Нотатка історика може відкрити книгу лору на потрібній сторінці. Нотатки ніколи не дають чисел. Для цього вам потрібен сканер.
 
-  ## A Patient Tutor
+  ## Терплячий наставник
 
-  You can teach anyone, whatever their race, to understand a language. Sit down within 2 tiles of each other, right-click them and choose one under **Teach a Language**. They click an alert to agree. It takes 10 minutes in all, and you can talk or trade meanwhile. If one of you gets up, only the minute you were in is lost. If they can't take the lesson, only they are told why.
+  Ви можете навчити будь-кого, будь-якої раси, розуміти мову. Сядьте в межах 2 клітинок один від одного, клікніть ПКМ на них і оберіть одну під **Навчити мові**. Вони клікають попередження, щоб погодитися. Це займає 10 хвилин усього, і ви можете говорити або торгувати їжею тим часом. Якщо хтось із вас встане, втрачається лише хвилина, у якій ви були. Якщо вони не можуть взяти урок, лише їм кажуть чому.
 
-  You can teach Skrellian, Bubblish and any language you took as a trait. Your pupil understands it until the round ends and never learns to speak it. You have one pupil at a time, and each player can learn one language a round.
+  Ви можете навчити Скрелліан, Бабблфіш і будь-яку мову, що ви взяли як рису. Ваш учень розуміє її до кінця раунду і ніколи не вчиться на ній говорити. У вас один учень за раз, і кожен гравець може вивчити одну мову за раунд.
 
-  ## The Long Chronicle
+  ## Довга хроніка
 
-  A saved Skrell character starts each round with their **long chronicle**, and it holds what they wrote in earlier rounds. Open it to write this shift's page, up to 400 characters. You get one page a round and can't change it later. The book keeps the last 50.
+  Збережений персонаж Скрелла починає кожен раунд зі своєю **довгою хронікою**, і вона містить те, що він писав у попередніх раундах. Відкрийте її, щоб написати сторінку цієї зміни, до 400 символів. Ви отримуєте одну сторінку за раунд і не можете змінити її пізніше. Книга зберігає останні 50.
 
-  Once the page is written, hold the book and use it on someone to ask them to sign. They see what the page says and click an alert to agree. The name in the book is the one others see them by at that moment. You can ask one person at a time, and if they don't sign you can ask again after 45 seconds. **Read Aloud** says a page out loud in your own voice.
+  Коли сторінка написана, тримайте книгу і використайте її на комусь, щоб попросити підписати. Вони бачать, що каже сторінка, і клікають попередження, щоб погодитися. Ім'я в книзі — те, як інші бачать їх у той момент. Ви можете просити одну особу за раз, і якщо вони не підписують, можете запитати знову через 45 секунд. **Прочитати вголос** каже сторінку вголос вашим власним голосом.
 
-  Anyone who picks up the book can read it. If it is lost or burned, you have a new copy with the same pages next round. Staff can read and remove pages.
+  Будь-хто, хто підбере книгу, може її прочитати. Якщо її втрачено або спалено, наступного раунду у вас нова копія з тими самими сторінками. Персонал може читати і видаляти сторінки.
