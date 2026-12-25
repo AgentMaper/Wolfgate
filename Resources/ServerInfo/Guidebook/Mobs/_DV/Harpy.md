@@ -1,37 +1,36 @@
-  # Harpies
+  # Гарпії
 
   <Box>
     <GuideEntityEmbed Entity="MobHarpyDummy" Caption=""/>
   </Box>
 
-  An avian humanoid species with colorful feathered wings and tails that can mimic almost any sound.
+  Вид гуманоїдів-птахів з барвистими пір'яними крилами і хвостами, що можуть наслідувати майже будь-який звук.
 
-  When exposed to low quality air, they will begin to visibly gasp, and eventually start choking.
-  When this happens, a Harpy should either move away from sources of bad air, stand on top of a scrubber for a few seconds, or take a few breaths from a pure oxygen tank to restore their blood-oxygen levels.
+  При впливі низькоякісного повітря вони починають візуально задихатися і зрештою кашляти.
+  Коли це трапляється, Гарпії слід або відійти від джерел поганого повітря, постояти на скруббері кілька секунд, або зробити кілька вдихів з балона чистого кисню, щоб відновити рівень кисню в крові.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
+  - Можуть їсти сире м'ясо.
 
-  ## Benefits
+  ## Переваги
 
-  - Somewhat smaller than Humans, although not as small as Felinids
-  - Uses their talons to deal Piercing damage
-  - Can imitate around 70% of the game's sound library through a huge list of voice emotes
-  - They can "Sing" midis by imitating instruments. Right click yourself to select an instrument
-<!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  - Mines, mousetraps and other floor traps don't go off under them, and they don't slip on wet floors. This works in any footwear. Xenonid eggs and resin traps still work on them. They can't buy the sole sensors augment.
+  - Трохи менші за людей, хоча не такі малі, як Фелініди.
+  - Використовують хвости для проникаючої шкоди.
+  - Можуть наслідувати близько 70% звукової бібліотеки гри через величезний список голосових емоцій.
+  - Вони можуть «Співати», наслідуючи інструменти. Клікніть ПКМ на себе, щоб обрати інструмент.
+  <!-- WOLFGATE(Augments): the species avoids floor traps by nature -->  - Міни, мишоловки та інші підлогові пастки не спрацьовують під ними, і вони не ковзають на мокрій підлозі. Це працює в будь-якому взутті. Яйця ксенонідів і смоляні пастки все ще працюють на них. Вони не можуть купити аугмент сенсорів підошви.
 
-  ## Special
+  ## Особливе
 
-  - Comes with the Ultraviolet Vision trait by default. This can be disabled via accessibility options.
-  - While singing, musical notes appear floating around their head.
+  - Мають рису Ультрафіолетового зору за замовчуванням. Це можна вимкнути через налаштування доступності.
+  - Під час співу музичні ноти з'являються, плаваючи навколо їхньої голови.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - Takes 10% more Blunt and Slash damage.
-  - Extreme low density, Harpies are lighter than even Felinids, and weigh half as much as a Human.
+  - Отримують на 10% більше тупої і різаної шкоди.
+  - Мають екстремально низьку щільність, Гарпії легші навіть за Фелінідів і важать половину людини.
 
-  ## Flight
+  ## Політ
 
-  This species is capable of flight on planets and other areas with altitude. Read the Flight entry for more information.
-
+  Цей вид здатний літати на планетах і в інших місцях з висотою. Детальніше читайте в розділі «Політ».
