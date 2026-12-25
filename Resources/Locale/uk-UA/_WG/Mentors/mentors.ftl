@@ -1,366 +1,366 @@
-wg-mentor-duty-on = You're on duty as a Mentor.
-wg-mentor-duty-off = You're off duty. You won't get questions or show Mentor marks.
-wg-mentor-duty-toggle = On Duty
-wg-mentor-duty-start-off = Start Every Connection Off Duty
+wg-mentor-duty-on = Ви на чергуванні як Ментор.
+wg-mentor-duty-off = Ви не на чергуванні. Ви не отримуватимете питань і не показуватимете мітки Ментора.
+wg-mentor-duty-toggle = На чергуванні
+wg-mentor-duty-start-off = Починати кожне з'єднання поза чергуванням
 wg-mentor-who = { $count ->
-    [one] 1 Mentor is on duty.
-   *[other] { $count } Mentors are on duty.
+    [one] 1 Ментор на чергуванні.
+   *[other] { $count } Менторів на чергуванні.
     }
-wg-mentor-who-names = Mentors on duty:
-wg-mentor-granted = You're now a { $tier }. Open Mentor Help (Shift+F1) to see open questions.
-wg-mentor-revoked = You've lost your Mentor status. Reason: { $reason }
-wg-mentor-tier-changed = Your Mentor tier is now { $tier }.
-wg-mentor-restored = Your Mentor status has been restored.
-wg-mentor-tier-trainee = Trainee Mentor
-wg-mentor-tier-mentor = Mentor
-wg-mentor-tier-senior = Senior Mentor
+wg-mentor-who-names = Ментори на чергуванні:
+wg-mentor-granted = Тепер ви { $tier }. Відкрийте Допомогу Ментора (Shift+F1), щоб побачити відкриті питання.
+wg-mentor-revoked = Ви втратили статус Ментора. Причина: { $reason }
+wg-mentor-tier-changed = Ваш рівень Ментора тепер { $tier }.
+wg-mentor-restored = Ваш статус Ментора відновлено.
+wg-mentor-tier-trainee = Ментор-стажер
+wg-mentor-tier-mentor = Ментор
+wg-mentor-tier-senior = Старший Ментор
 
-cmd-mentor-desc = Manage Mentors, or your own Mentor duty status.
-cmd-mentor-help = Usage: mentor on | off | list | grant <player> [tier] | revoke <player> <reason> | tier <player> <trainee|mentor|senior> | restore <player>
-cmd-mentorwho-desc = Show how many Mentors are on duty.
-wg-mentor-cmd-not-mentor = You aren't a Mentor.
-wg-mentor-cmd-no-player = No player called { $player }.
-wg-mentor-cmd-done = { $player } is now a { $tier }.
-wg-mentor-cmd-revoked = { $player } is no longer a Mentor.
+cmd-mentor-desc = Керувати Менторами або власним статусом чергування Ментора.
+cmd-mentor-help = Використання: mentor on | off | list | grant <гравець> [рівень] | revoke <гравець> <причина> | tier <гравець> <trainee|mentor|senior> | restore <гравець>
+cmd-mentorwho-desc = Показати, скільки Менторів на чергуванні.
+wg-mentor-cmd-not-mentor = Ви не Ментор.
+wg-mentor-cmd-no-player = Немає гравця з ім'ям { $player }.
+wg-mentor-cmd-done = { $player } тепер { $tier }.
+wg-mentor-cmd-revoked = { $player } більше не Ментор.
 
-wg-chat-channel-humanized-mentor = Mentor
-wg-chat-select-mentor = Mentor
-wg-mentor-chat-wrap = MENTOR: { $name }: { $message }
-cmd-msay-desc = Send a message to Mentor chat.
-cmd-msay-help = Usage: msay <message>
+wg-chat-channel-humanized-mentor = Ментор
+wg-chat-select-mentor = Ментор
+wg-mentor-chat-wrap = МЕНТОР: { $name }: { $message }
+cmd-msay-desc = Надіслати повідомлення в чат Менторів.
+cmd-msay-help = Використання: msay <повідомлення>
 hud-chatbox-select-channel-Mentor = { wg-chat-select-mentor }
 hud-chatbox-channel-MentorChat = { wg-chat-channel-humanized-mentor }
 
-wg-mentor-examine = They are a Mentor.
-wg-examine-chip-mentor = Mentor
-wg-mentor-card-tooltip = This player is a Mentor. Ask them how the game works in Mentor Help (Shift+F1).
-wg-mentor-crown-option = Show My Mentor Crown
+wg-mentor-examine = Це Ментор.
+wg-examine-chip-mentor = Ментор
+wg-mentor-card-tooltip = Цей гравець є Ментором. Запитайте його, як працює гра, в Допомозі Ментора (Shift+F1).
+wg-mentor-crown-option = Показати мою корону Ментора
 
-guide-entry-wg-mentor-coc = Mentor Code of Conduct
+guide-entry-wg-mentor-coc = Кодекс поведінки Ментора
 
-cmd-mentorban-desc = Ban a player from being a Mentor, or from Mentor Help.
-cmd-mentorban-help = Usage: mentorban <player> <mentor|help> <minutes or 0 for permanent> <reason>
-wg-mentor-banned = You've been banned from being a Mentor until { $until }: { $reason }
-wg-mentor-banned-permanent = You've been banned from being a Mentor: { $reason }
-wg-mentor-inactive = You haven't played for { $days } days, so your Mentor status is now inactive.
-wg-mentor-resigned = You've stopped being a Mentor. Thank you for your help.
-wg-mentor-app-queued = Thanks for applying. Staff or a Senior Mentor will look at it soon.
-wg-mentor-app-denied = Your Mentor application wasn't approved: { $reason } You can apply again from { $date }.
-wg-mentor-page-button = Mentoring
-wg-mentor-page-title = Mentoring
-wg-mentor-page-intro = Mentors answer other players' questions about how the game works. Once you have enough hours and a clean record, you can apply here.
-wg-mentor-page-progress = You've played { $hours } of the { $needed } hours needed to apply.
-wg-mentor-page-status = You're a { $tier }.
-wg-mentor-page-pending = Your application is waiting for review.
-wg-mentor-page-inactive = You've been marked inactive after a long break. Reactivate to take questions again.
-wg-mentor-page-reactivate = Reactivate
-wg-mentor-page-resign = Stop Being a Mentor
-wg-mentor-page-resign-warning = You won't be able to apply again for { $days } days.
-wg-mentor-page-read-code = Read the Mentor Code of Conduct
-wg-mentor-page-agree = I've Read the Mentor Code of Conduct and Will Follow It
-wg-mentor-page-no-hours = You need { $needed } hours to apply.
-wg-mentor-page-no-mentor-ban = You're banned from being a Mentor until { $until }.
-wg-mentor-page-no-reapply = You can apply again from { $date }.
-wg-mentor-page-discord-linked = Discord linked. You'll get the Mentor role there.
-wg-mentor-page-discord-unlinked = Link your Discord to get the Mentor role there.
-wg-mentor-page-link = Link Discord
-wg-mentor-form-intro = A few questions so Staff know what you're good at. Short answers are fine.
-wg-mentor-form-q1 = Why do you want to be a Mentor?
-wg-mentor-form-q2 = Which parts of the game do you know well?
-wg-mentor-form-q3 = A new player asks about something you aren't sure of. What do you do?
-wg-mentor-form-q4 = Have you helped new players before, here or in another game?
-wg-mentor-form-q5 = Anything else Staff should know?
-wg-mentor-tab = Mentors
-wg-mentor-tab-roster = Roster
-wg-mentor-tab-applications = Applications
-wg-mentor-tab-tickets = Tickets
-wg-mentor-tab-stats = Stats
-wg-mentor-tab-grant = Grant
-wg-mentor-tab-revoke = Revoke
-wg-mentor-tab-tier = Change Tier
-wg-mentor-tab-restore = Restore
-wg-mentor-tab-notes = Staff Notes
-wg-mentor-tab-history = History
-wg-mentor-tab-approve = Approve
-wg-mentor-tab-deny = Deny
-wg-mentor-tab-reason = Reason the player will see
-wg-mentor-tab-search = Search by player, Mentor or ticket number
-wg-mentor-board-tab = Leaderboard
-wg-mentor-board-week = This Week
-wg-mentor-board-month = This Month
-wg-mentor-board-all = All Time
-wg-mentor-board-empty = No tickets in this period yet.
-wg-mentor-board-few-ratings = Too few ratings
-wg-mentor-board-col-mentor = Mentor
-wg-mentor-board-col-resolved = Resolved
-wg-mentor-board-col-helpful = Helpful
-wg-mentor-board-col-rating = Rated Helpful
-wg-mentor-board-col-first-answer = First Answer
-wg-mentor-board-col-assists = Assists
-wg-mentor-board-col-watches = Watches
-wg-mentor-board-col-critters = Critter Visits
-guide-entry-wg-mentor-staff = Managing Mentors
+cmd-mentorban-desc = Заборонити гравцю бути Ментором або користуватися Допомогою Ментора.
+cmd-mentorban-help = Використання: mentorban <гравець> <mentor|help> <хвилини або 0 для назавжди> <причина>
+wg-mentor-banned = Вас заборонено бути Ментором до { $until }: { $reason }
+wg-mentor-banned-permanent = Вас заборонено бути Ментором: { $reason }
+wg-mentor-inactive = Ви не грали { $days } днів, тому ваш статус Ментора тепер неактивний.
+wg-mentor-resigned = Ви припинили бути Ментором. Дякуємо за допомогу.
+wg-mentor-app-queued = Дякуємо за заявку. Персонал або Старший Ментор розгляне її незабаром.
+wg-mentor-app-denied = Вашу заявку Ментора не схвалено: { $reason } Ви можете подати знову з { $date }.
+wg-mentor-page-button = Менторство
+wg-mentor-page-title = Менторство
+wg-mentor-page-intro = Ментори відповідають на питання інших гравців про те, як працює гра. Коли ви наберете достатньо годин і матимете чистий послужний список, можете подати заявку тут.
+wg-mentor-page-progress = Ви зіграли { $hours } з { $needed } годин, потрібних для подачі заявки.
+wg-mentor-page-status = Ви { $tier }.
+wg-mentor-page-pending = Ваша заявка чекає на розгляд.
+wg-mentor-page-inactive = Вас позначено неактивним після довгої перерви. Реактивуйтеся, щоб знову приймати питання.
+wg-mentor-page-reactivate = Реактивувати
+wg-mentor-page-resign = Припинити бути Ментором
+wg-mentor-page-resign-warning = Ви не зможете подати заявку знову протягом { $days } днів.
+wg-mentor-page-read-code = Прочитати кодекс поведінки Ментора
+wg-mentor-page-agree = Я прочитав кодекс поведінки Ментора і буду його дотримуватися
+wg-mentor-page-no-hours = Вам потрібно { $needed } годин, щоб подати заявку.
+wg-mentor-page-no-mentor-ban = Вас заборонено бути Ментором до { $until }.
+wg-mentor-page-no-reapply = Ви можете подати знову з { $date }.
+wg-mentor-page-discord-linked = Discord прив'язано. Ви отримаєте роль Ментора там.
+wg-mentor-page-discord-unlinked = Прив'яжіть Discord, щоб отримати роль Ментора там.
+wg-mentor-page-link = Прив'язати Discord
+wg-mentor-form-intro = Кілька питань, щоб персонал знав, у чому ви добре розбираєтеся. Короткі відповіді підходять.
+wg-mentor-form-q1 = Чому ви хочете бути Ментором?
+wg-mentor-form-q2 = У яких частинах гри ви добре розбираєтеся?
+wg-mentor-form-q3 = Новий гравець запитує про щось, у чому ви не впевнені. Що ви робите?
+wg-mentor-form-q4 = Ви допомагали новим гравцям раніше, тут чи в іншій грі?
+wg-mentor-form-q5 = Щось ще, що персонал має знати?
+wg-mentor-tab = Ментори
+wg-mentor-tab-roster = Список
+wg-mentor-tab-applications = Заявки
+wg-mentor-tab-tickets = Звернення
+wg-mentor-tab-stats = Статистика
+wg-mentor-tab-grant = Надати
+wg-mentor-tab-revoke = Забрати
+wg-mentor-tab-tier = Змінити рівень
+wg-mentor-tab-restore = Відновити
+wg-mentor-tab-notes = Примітки персоналу
+wg-mentor-tab-history = Історія
+wg-mentor-tab-approve = Схвалити
+wg-mentor-tab-deny = Відхилити
+wg-mentor-tab-reason = Причина, яку побачить гравець
+wg-mentor-tab-search = Пошук за гравцем, Ментором або номером звернення
+wg-mentor-board-tab = Таблиця лідерів
+wg-mentor-board-week = Цей тиждень
+wg-mentor-board-month = Цей місяць
+wg-mentor-board-all = Увесь час
+wg-mentor-board-empty = У цьому періоді ще немає звернень.
+wg-mentor-board-few-ratings = Замало оцінок
+wg-mentor-board-col-mentor = Ментор
+wg-mentor-board-col-resolved = Вирішено
+wg-mentor-board-col-helpful = Корисно
+wg-mentor-board-col-rating = Оцінено корисним
+wg-mentor-board-col-first-answer = Перша відповідь
+wg-mentor-board-col-assists = Допомога
+wg-mentor-board-col-watches = Спостереження
+wg-mentor-board-col-critters = Візити істот
+guide-entry-wg-mentor-staff = Керування Менторами
 
 
-# DRAFT: not on the strings page yet; Moon to confirm or rewrite before the PR.
-wg-mentor-chat-icon-tooltip = Mentor on duty
-wg-mentor-cmd-not-on-roster = { $player } isn't a Mentor.
-wg-mentor-cmd-not-restorable = { $player } isn't suspended or inactive, or still has a ban in force.
-wg-mentor-cmd-grant-restore = { $player } is suspended or inactive. Use mentor restore to bring them back.
-wg-mentor-cmd-list-empty = Nobody is on the Mentor roster.
+# ЧЕРНЕТКА: ще не на сторінці рядків; Moon має підтвердити або переписати перед PR.
+wg-mentor-chat-icon-tooltip = Ментор на чергуванні
+wg-mentor-cmd-not-on-roster = { $player } не є Ментором.
+wg-mentor-cmd-not-restorable = { $player } не призупинений і не неактивний, або все ще має діючу заборону.
+wg-mentor-cmd-grant-restore = { $player } призупинений або неактивний. Використовуйте mentor restore, щоб повернути.
+wg-mentor-cmd-list-empty = У списку Менторів нікого немає.
 wg-mentor-cmd-list-row = { $player }: { $tier }, { $state }
-wg-mentor-state-active = active
-wg-mentor-state-inactive = inactive
-wg-mentor-state-suspended = suspended
-wg-mentor-cmd-failed = That didn't go through; the error is in the server log.
-wg-mentor-state-revoked = revoked
-wg-mentor-state-resigned = resigned
-wg-mentor-page-no-mentor-ban-permanent = You're banned from being a Mentor.
-wg-mentor-review-gone = That application isn't waiting for review any more.
-wg-mentor-review-no-reason = Give a reason; the player will see it.
-wg-mentor-review-approved = Approved.
-wg-mentor-review-denied = Denied.
-wg-mentor-review-none = No applications are waiting.
-wg-mentor-tab-transcript-cleared = (text deleted after the retention period)
+wg-mentor-state-active = активний
+wg-mentor-state-inactive = неактивний
+wg-mentor-state-suspended = призупинений
+wg-mentor-cmd-failed = Це не пройшло; помилка в журналі сервера.
+wg-mentor-state-revoked = відкликаний
+wg-mentor-state-resigned = пішов
+wg-mentor-page-no-mentor-ban-permanent = Вас заборонено бути Ментором.
+wg-mentor-review-gone = Ця заявка більше не чекає на розгляд.
+wg-mentor-review-no-reason = Дайте причину; гравець її побачить.
+wg-mentor-review-approved = Схвалено.
+wg-mentor-review-denied = Відхилено.
+wg-mentor-review-none = Немає заявок, що чекають.
+wg-mentor-tab-transcript-cleared = (текст видалено після періоду зберігання)
 wg-mentor-tab-done = { $action ->
-    [grant] { $player } is now a { $tier }.
-    [revoke] { $player } is no longer a Mentor.
-    [tier] { $player } is now a { $tier }.
-    [restore] { $player } is an active Mentor again.
-   *[notes] Saved the staff notes of { $player }.
+    [grant] { $player } тепер { $tier }.
+    [revoke] { $player } більше не Ментор.
+    [tier] { $player } тепер { $tier }.
+    [restore] { $player } знову активний Ментор.
+   *[notes] Збережено примітки персоналу { $player }.
     }
-wg-mentor-tab-not-done = Nothing changed for { $player }: they're already at that tier.
-wg-mentor-tab-player = Player name or user id
-wg-mentor-tab-search-button = Search
-wg-mentor-tab-on-duty = on duty
-wg-mentor-tab-online = online
-wg-mentor-tab-offline = offline
-wg-mentor-tab-row = { $player }: { $tier }, { $state }, { $duty }. { $resolved } resolved, { $helpful } of { $rated } rated helpful. Last seen { $active }.
+wg-mentor-tab-not-done = Нічого не змінилося для { $player }: вони вже на цьому рівні.
+wg-mentor-tab-player = Ім'я гравця або ідентифікатор користувача
+wg-mentor-tab-search-button = Пошук
+wg-mentor-tab-on-duty = на чергуванні
+wg-mentor-tab-online = в мережі
+wg-mentor-tab-offline = поза мережею
+wg-mentor-tab-row = { $player }: { $tier }, { $state }, { $duty }. Вирішено { $resolved }, { $helpful } з { $rated } оцінено корисним. Останній раз бачили { $active }.
 wg-mentor-tab-ticket-row = #{ $id } { $date } { $character } ({ $player }), { $mentor }, { $reason }
-wg-mentor-board-col-escalations = Sent to Staff
-wg-mentor-board-fallbacks = Unanswered tickets sent to Staff this period: { $count }
-wg-chat-channel-desc-Mentor = Talk with the other Mentors and Staff.
+wg-mentor-board-col-escalations = Надіслано персоналу
+wg-mentor-board-fallbacks = Звернення без відповіді, надіслані персоналу за цей період: { $count }
+wg-chat-channel-desc-Mentor = Розмова з іншими Менторами та персоналом.
 wg-mentor-list-group = { $title } ({ $count })
-wg-mentor-roster-search = Search by name
-wg-mentor-roster-active = Active
-wg-mentor-roster-inactive = Inactive
-wg-mentor-roster-suspended = Suspended
-wg-mentor-roster-former = Former
-wg-mentor-tab-online-filter = Online
-wg-mentor-tab-on-duty-filter = On Duty
-wg-mentor-roster-filtered = No Mentors match the search or filters.
+wg-mentor-roster-search = Пошук за ім'ям
+wg-mentor-roster-active = Активний
+wg-mentor-roster-inactive = Неактивний
+wg-mentor-roster-suspended = Призупинений
+wg-mentor-roster-former = Колишній
+wg-mentor-tab-online-filter = В мережі
+wg-mentor-tab-on-duty-filter = На чергуванні
+wg-mentor-roster-filtered = Жоден Ментор не відповідає пошуку або фільтрам.
 wg-mentor-roster-row = { $player } · { $tier } · { $duty }
 wg-mentor-roster-state = { $tier }, { $state }, { $duty }
-wg-mentor-roster-has-notes = Has staff notes.
-wg-mentor-roster-none-selected = Pick a Mentor to see their record.
-wg-mentor-roster-pick-first = Pick a Mentor from the list first.
-wg-mentor-roster-granted = Granted
-wg-mentor-roster-last-seen = Last Seen
-wg-mentor-roster-helpful-value = { $helpful } of { $rated }
-wg-mentor-roster-no-history = No history yet.
-wg-mentor-roster-no-notes = No notes yet.
-wg-mentor-roster-section-mentor = Mentor
-wg-mentor-roster-section-grant = Add a Mentor
-wg-mentor-tab-notes-placeholder = Staff notes; only Staff see them
-wg-mentor-tab-save-notes = Save Notes
-wg-mentor-tab-tier-tooltip = Moves them to the tier picked above.
-wg-mentor-tab-tier-same = They're already this tier. Pick another above.
-wg-mentor-tab-restore-tooltip = Makes a suspended or inactive Mentor active again.
-wg-mentor-tab-restore-unavailable = Only a suspended or inactive Mentor can be restored.
-wg-mentor-tab-revoke-tooltip = Takes their Mentor status away. They'll see the reason.
-wg-mentor-tab-revoke-no-reason = Write a reason first; they'll see it.
-wg-mentor-tab-revoke-former = They aren't a Mentor any more.
-wg-mentor-tab-revoke-warning = They lose their Mentor status at once and see your reason. The revocation stays on their record.
-wg-mentor-tab-notes-tooltip = Replaces their staff notes with the box above.
-wg-mentor-tab-notes-unchanged = Change the notes above first.
-wg-mentor-tab-grant-tooltip = Makes this player a Mentor at the tier beside it.
-wg-mentor-tab-grant-no-name = Type a player name or user id first.
-wg-mentor-tab-tickets-empty = No tickets match.
-wg-mentor-tab-transcript-none = Pick a ticket to read it.
-wg-mentor-tab-transcript-empty = This ticket has no messages.
-wg-mentor-tab-ticket-section = Ticket
+wg-mentor-roster-has-notes = Є примітки персоналу.
+wg-mentor-roster-none-selected = Оберіть Ментора, щоб побачити його запис.
+wg-mentor-roster-pick-first = Спочатку оберіть Ментора зі списку.
+wg-mentor-roster-granted = Надано
+wg-mentor-roster-last-seen = Останній раз бачили
+wg-mentor-roster-helpful-value = { $helpful } з { $rated }
+wg-mentor-roster-no-history = Історії ще немає.
+wg-mentor-roster-no-notes = Приміток ще немає.
+wg-mentor-roster-section-mentor = Ментор
+wg-mentor-roster-section-grant = Додати Ментора
+wg-mentor-tab-notes-placeholder = Примітки персоналу; бачить лише персонал
+wg-mentor-tab-save-notes = Зберегти примітки
+wg-mentor-tab-tier-tooltip = Переміщує їх на рівень, обраний вище.
+wg-mentor-tab-tier-same = Вони вже на цьому рівні. Оберіть інший вище.
+wg-mentor-tab-restore-tooltip = Робить призупиненого або неактивного Ментора знову активним.
+wg-mentor-tab-restore-unavailable = Відновити можна лише призупиненого або неактивного Ментора.
+wg-mentor-tab-revoke-tooltip = Забирає статус Ментора. Вони побачать причину.
+wg-mentor-tab-revoke-no-reason = Спочатку напишіть причину; вони її побачать.
+wg-mentor-tab-revoke-former = Вони вже не Ментор.
+wg-mentor-tab-revoke-warning = Вони втрачають статус Ментора негайно і бачать вашу причину. Відкликання залишається в їхньому записі.
+wg-mentor-tab-notes-tooltip = Замінює їхні примітки персоналу текстом вище.
+wg-mentor-tab-notes-unchanged = Спочатку змініть примітки вище.
+wg-mentor-tab-grant-tooltip = Робить цього гравця Ментором на рівні поруч із ним.
+wg-mentor-tab-grant-no-name = Спочатку введіть ім'я гравця або ідентифікатор користувача.
+wg-mentor-tab-tickets-empty = Немає звернень, що відповідають.
+wg-mentor-tab-transcript-none = Оберіть звернення, щоб прочитати його.
+wg-mentor-tab-transcript-empty = У цього звернення немає повідомлень.
+wg-mentor-tab-ticket-section = Звернення
 wg-mentor-tab-ticket-line = #{ $id } { $time } · { $character } ({ $player }){ $rating ->
-    [up] {" "}· helpful
-    [down] {" "}· not helpful
+    [up] {" "}· корисно
+    [down] {" "}· не корисно
    *[none] {""}
     }
-wg-mentor-tab-ticket-title = #{ $id }, opened { $date }
-wg-mentor-tab-ticket-asker = Asked by { $character } ({ $player })
-wg-mentor-tab-ticket-mentor = Answered by { $mentor }
-wg-mentor-tab-ticket-unanswered = Nobody answered it.
-wg-mentor-tab-ticket-closed = Closed: { $reason }
-wg-mentor-tab-ticket-helpful = Rated helpful
-wg-mentor-tab-ticket-unhelpful = Rated not helpful
-wg-mentor-tab-ticket-unrated = Not rated
-wg-mentor-tab-ticket-pick-first = Pick a ticket from the list first.
-wg-mentor-tab-ticket-player-tickets = Player's Tickets
-wg-mentor-tab-ticket-player-tooltip = Searches for this player's tickets.
-wg-mentor-tab-ticket-mentor-tickets = Mentor's Tickets
-wg-mentor-tab-ticket-mentor-tooltip = Searches for this Mentor's tickets.
-wg-mentor-review-days-default = Days; leave empty for the server's default
-wg-mentor-review-no-answer = No answer.
-wg-mentor-review-record = Record
-wg-mentor-review-record-none = Nothing flagged.
-wg-mentor-review-approve-tooltip = Makes them a Trainee Mentor.
-wg-mentor-review-deny-tooltip = Turns the application down. They'll see the reason.
-wg-mentor-review-deny-warning = They'll see your reason and can't apply again until the wait ends.
-wg-mentor-board-col-rank = Rank
-wg-mentor-page-section-progress = Progress
-wg-mentor-page-section-status = Status
-wg-mentor-page-section-requirements = Requirements
+wg-mentor-tab-ticket-title = #{ $id }, відкрито { $date }
+wg-mentor-tab-ticket-asker = Запитав { $character } ({ $player })
+wg-mentor-tab-ticket-mentor = Відповів { $mentor }
+wg-mentor-tab-ticket-unanswered = Ніхто не відповів.
+wg-mentor-tab-ticket-closed = Закрито: { $reason }
+wg-mentor-tab-ticket-helpful = Оцінено корисним
+wg-mentor-tab-ticket-unhelpful = Оцінено не корисним
+wg-mentor-tab-ticket-unrated = Не оцінено
+wg-mentor-tab-ticket-pick-first = Спочатку оберіть звернення зі списку.
+wg-mentor-tab-ticket-player-tickets = Звернення гравця
+wg-mentor-tab-ticket-player-tooltip = Шукає звернення цього гравця.
+wg-mentor-tab-ticket-mentor-tickets = Звернення Ментора
+wg-mentor-tab-ticket-mentor-tooltip = Шукає звернення цього Ментора.
+wg-mentor-review-days-default = Дні; залиште порожнім для значення сервера за замовчуванням
+wg-mentor-review-no-answer = Немає відповіді.
+wg-mentor-review-record = Запис
+wg-mentor-review-record-none = Нічого не позначено.
+wg-mentor-review-approve-tooltip = Робить їх Ментором-стажером.
+wg-mentor-review-deny-tooltip = Відхиляє заявку. Вони побачать причину.
+wg-mentor-review-deny-warning = Вони побачать вашу причину і не зможуть подати знову, доки не мине час очікування.
+wg-mentor-board-col-rank = Ранг
+wg-mentor-page-section-progress = Прогрес
+wg-mentor-page-section-status = Статус
+wg-mentor-page-section-requirements = Вимоги
 wg-mentor-page-section-discord = Discord
-wg-mentor-page-section-code = Code of Conduct
-wg-mentor-page-section-apply = Apply for Mentor
-wg-mentor-page-hours = { $hours } / { $needed } hours
+wg-mentor-page-section-code = Кодекс поведінки
+wg-mentor-page-section-apply = Подати заявку на Ментора
+wg-mentor-page-hours = { $hours } / { $needed } годин
 wg-mentor-page-check = ● { $text }
-wg-mentor-page-met-hours = You've played the { $needed } hours needed.
-wg-mentor-page-met-ban = You have no active ban.
-wg-mentor-page-met-record = Your record has been clean for { $days } days.
-wg-mentor-page-open-guidebook = Open in the Guidebook
-wg-mentor-page-apply-agree-first = Tick the box above first.
-wg-mentor-page-resign-tooltip = Leave the Mentor roster.
-wg-mentor-page-reactivate-tooltip = Start taking questions again.
-wg-mentor-page-reactivate-unavailable = Only an inactive Mentor can reactivate.
-wg-mentor-suspended = Your Mentor status is suspended because of a ban. It comes back by itself once the ban is over.
-wg-mentor-suspended-until = Your Mentor status is suspended because of a ban until { $until }. It comes back by itself once the ban is over.
-wg-mentor-suspended-permanent = Your Mentor status is suspended because of a permanent ban.
-wg-mentor-suspended-ended = Your ban is over. Your Mentor status comes back at the next round start or when you reconnect.
-wg-mentor-promoted = You've been promoted from Trainee to Mentor. Well done!
-wg-mentor-app-auto = You're now a Trainee Mentor. Welcome! Open Mentor Help to see the open questions.
-wg-mentor-app-approved = Your Mentor application was approved. Welcome to the Mentors!
-wg-mentor-page-eligible = You've played { $hours } hours, enough to apply to be a Mentor. Mentoring in the Esc menu shows whether anything else is needed.
-wg-mentor-page-no-ban = You can't apply while you have a ban in force. That includes a job ban and a Mentor Help mute.
-wg-mentor-page-no-record = You can apply once your record has been clean for { $days } days: no bans and no serious notes in that time.
-wg-mentor-page-loading = Loading…
-wg-mentor-page-disabled = Mentors aren't available on this server.
-wg-mentor-page-withdraw = Withdraw My Application
-wg-mentor-page-withdraw-warning = Staff won't review it. You can send a new one at once.
-wg-mentor-page-withdraw-tooltip = Takes your application out of the queue. You can apply again at once.
-wg-mentor-page-withdrawn = You've withdrawn your Mentor application.
-wg-mentor-page-optional = { $question } (optional)
+wg-mentor-page-met-hours = Ви зіграли { $needed } годин, потрібних для цього.
+wg-mentor-page-met-ban = У вас немає діючої заборони.
+wg-mentor-page-met-record = Ваш послужний список чистий протягом { $days } днів.
+wg-mentor-page-open-guidebook = Відкрити в довіднику
+wg-mentor-page-apply-agree-first = Спочатку позначте поле вище.
+wg-mentor-page-resign-tooltip = Залишити список Менторів.
+wg-mentor-page-reactivate-tooltip = Знову почати приймати питання.
+wg-mentor-page-reactivate-unavailable = Реактивуватися може лише неактивний Ментор.
+wg-mentor-suspended = Ваш статус Ментора призупинено через заборону. Він повернеться сам, коли заборона закінчиться.
+wg-mentor-suspended-until = Ваш статус Ментора призупинено через заборону до { $until }. Він повернеться сам, коли заборона закінчиться.
+wg-mentor-suspended-permanent = Ваш статус Ментора призупинено через постійну заборону.
+wg-mentor-suspended-ended = Ваша заборона закінчилася. Ваш статус Ментора повернеться на початку наступного раунду або при повторному підключенні.
+wg-mentor-promoted = Вас підвищено зі Стажера до Ментора. Молодець!
+wg-mentor-app-auto = Тепер ви Ментор-стажер. Ласкаво просимо! Відкрийте Допомогу Ментора, щоб побачити відкриті питання.
+wg-mentor-app-approved = Вашу заявку Ментора схвалено. Ласкаво просимо до Менторів!
+wg-mentor-page-eligible = Ви зіграли { $hours } годин, достатньо для подачі заявки на Ментора. Розділ "Менторство" в меню Esc показує, чи потрібне щось ще.
+wg-mentor-page-no-ban = Ви не можете подати заявку, поки маєте діючу заборону. Це включає заборону роботи та заглушення в Допомозі Ментора.
+wg-mentor-page-no-record = Ви можете подати заявку, коли ваш послужний список чистий протягом { $days } днів: без заборон і серйозних приміток за цей час.
+wg-mentor-page-loading = Завантаження…
+wg-mentor-page-disabled = Ментори недоступні на цьому сервері.
+wg-mentor-page-withdraw = Відкликати мою заявку
+wg-mentor-page-withdraw-warning = Персонал не розглядатиме її. Ви можете надіслати нову одразу.
+wg-mentor-page-withdraw-tooltip = Виймає вашу заявку з черги. Ви можете подати знову одразу.
+wg-mentor-page-withdrawn = Ви відкликали свою заявку Ментора.
+wg-mentor-page-optional = { $question } (необов'язково)
 wg-mentor-page-counter = { $length } / { $max }
-wg-mentor-page-apply-blocked = You can't apply yet; the requirements above say why.
-wg-mentor-page-apply-answers = Answer every question but the optional one first.
-wg-mentor-page-apply-too-long = Keep each answer to { $max } characters.
-wg-mentor-page-answers-needed = Answer every question but the last one before you apply.
-wg-mentor-page-denial-reason = Why your last application wasn't approved: { $reason }
-wg-mentor-review-own = You can't review your own application.
-wg-mentor-review-on-roster = They're already on the Mentor roster, so the application was closed.
-wg-mentor-review-blocked = They can't be approved now: { $reason }
-wg-mentor-review-needs-staff = Only Staff can approve this one: something on the record needs a Staff look.
-wg-mentor-review-read-only = You can read this application, but approving or denying it needs the Moderator flag or a Senior Mentor.
-wg-mentor-review-needs-staff-note = Something on this player's record needs a Staff look. You can deny it, but only Staff can approve it.
-wg-mentor-review-approve-warning = They become a Trainee Mentor at once and are told so.
-wg-mentor-review-notes-hidden = This player has admin notes in the clean-record window. Reading them needs the View Notes flag.
-wg-mentor-review-days-invalid = Days must be a number from 1 to { $max }, or left empty.
+wg-mentor-page-apply-blocked = Ви ще не можете подати заявку; вимоги вище пояснюють чому.
+wg-mentor-page-apply-answers = Спочатку дайте відповіді на всі питання, крім необов'язкового.
+wg-mentor-page-apply-too-long = Тримайте кожну відповідь у межах { $max } символів.
+wg-mentor-page-answers-needed = Дайте відповіді на всі питання, крім останнього, перед подачею заявки.
+wg-mentor-page-denial-reason = Чому вашу останню заявку не схвалено: { $reason }
+wg-mentor-review-own = Ви не можете розглядати власну заявку.
+wg-mentor-review-on-roster = Вони вже в списку Менторів, тому заявку закрито.
+wg-mentor-review-blocked = Зараз їх не можна схвалити: { $reason }
+wg-mentor-review-needs-staff = Лише персонал може схвалити цю: щось у записі потребує погляду персоналу.
+wg-mentor-review-read-only = Ви можете прочитати цю заявку, але для схвалення або відхилення потрібен прапорець Модератора або Старший Ментор.
+wg-mentor-review-needs-staff-note = Щось у записі цього гравця потребує погляду персоналу. Ви можете її відхилити, але схвалити може лише персонал.
+wg-mentor-review-approve-warning = Вони стануть Ментором-стажером негайно і будуть про це повідомлені.
+wg-mentor-review-notes-hidden = У цього гравця є примітки адміністратора в межах чистого послужного списку. Щоб їх прочитати, потрібен прапорець "Перегляд приміток".
+wg-mentor-review-days-invalid = Дні мають бути числом від 1 до { $max } або залишені порожніми.
 wg-mentor-concern-minor-notes = { $count ->
-    [one] A minor note in the clean-record window.
-   *[other] { $count } minor notes in the clean-record window.
+    [one] Незначна примітка в межах чистого послужного списку.
+   *[other] { $count } незначних приміток у межах чистого послужного списку.
     }
 wg-mentor-concern-secret-notes = { $count ->
-    [one] A secret note in the clean-record window. The player doesn't know about it.
-   *[other] { $count } secret notes in the clean-record window. The player doesn't know about them.
+    [one] Секретна примітка в межах чистого послужного списку. Гравець про неї не знає.
+   *[other] { $count } секретних приміток у межах чистого послужного списку. Гравець про них не знає.
     }
 wg-mentor-concern-pardoned-bans = { $count ->
-    [one] A pardoned ban in the clean-record window.
-   *[other] { $count } pardoned bans in the clean-record window.
+    [one] Прощена заборона в межах чистого послужного списку.
+   *[other] { $count } прощених заборон у межах чистого послужного списку.
     }
-wg-mentor-concern-revoked-before = Their Mentor status was revoked before.
-wg-mentor-concern-resigned-suspended = They resigned while suspended.
-wg-mentor-cmd-banned = { $player } has a ban in force, so they can't be made a Mentor until it's over.
-wg-mentor-tab-no-access = You don't have the admin flags for this part of the Mentors tab.
-wg-mentor-tab-no-moderator = Changing the roster needs the Moderator flag.
-wg-mentor-tab-grant-on-roster = { $player } is already on the roster. Pick them in the list to change their tier.
-wg-mentor-roster-history-loading = Loading the history…
-wg-mentor-history-server = the server
+wg-mentor-concern-revoked-before = Їхній статус Ментора було відкликано раніше.
+wg-mentor-concern-resigned-suspended = Вони пішли у відставку під час призупинення.
+wg-mentor-cmd-banned = { $player } має діючу заборону, тому їх не можна зробити Ментором, доки вона не закінчиться.
+wg-mentor-tab-no-access = У вас немає адміністративних прапорців для цієї частини вкладки "Ментори".
+wg-mentor-tab-no-moderator = Зміна списку потребує прапорець Модератора.
+wg-mentor-tab-grant-on-roster = { $player } вже в списку. Оберіть їх у списку, щоб змінити рівень.
+wg-mentor-roster-history-loading = Завантаження історії…
+wg-mentor-history-server = сервер
 wg-mentor-history-line = { $time } { $what } ({ $by })
 wg-mentor-history-line-why = { $time } { $what } ({ $by }): { $why }
-wg-mentor-history-granted-trainee = made a Trainee Mentor
-wg-mentor-history-granted-mentor = made a Mentor
-wg-mentor-history-granted-senior = made a Senior Mentor
-wg-mentor-history-tier-trainee = tier changed to Trainee Mentor
-wg-mentor-history-tier-mentor = tier changed to Mentor
-wg-mentor-history-tier-senior = tier changed to Senior Mentor
-wg-mentor-history-promoted-mentor = promoted to Mentor
-wg-mentor-history-revoked = revoked
-wg-mentor-history-restored = restored
-wg-mentor-history-restored-ban-ended = restored when their ban ended
-wg-mentor-history-reactivated = came back from inactive
-wg-mentor-history-resigned = resigned
-wg-mentor-history-inactive = marked inactive after a long absence
-wg-mentor-history-suspended = suspended
-wg-mentor-history-suspended-ban = suspended for a ban
-wg-mentor-history-suspended-mentor-ban = suspended for a mentor ban
-wg-mentor-close-resolved = resolved
-wg-mentor-close-player = ended by the asker
-wg-mentor-close-idle = closed for no activity
-wg-mentor-close-round-end = closed at round end
-wg-mentor-close-escalated = sent to Staff
-wg-mentor-close-fallback = unanswered, sent to Staff
-wg-mentor-tab-ticket-nobody = nobody
-wg-mentor-tab-ticket-open = still open
-wg-mentor-board-mine = You're ranked { $rank } of { $total }: { $resolved } resolved, { $percent ->
-    [none] too few ratings to show a share
-   *[other] { $percent }% rated helpful
-    }, { $assists } assists.
+wg-mentor-history-granted-trainee = зроблено Ментором-стажером
+wg-mentor-history-granted-mentor = зроблено Ментором
+wg-mentor-history-granted-senior = зроблено Старшим Ментором
+wg-mentor-history-tier-trainee = рівень змінено на Ментора-стажера
+wg-mentor-history-tier-mentor = рівень змінено на Ментора
+wg-mentor-history-tier-senior = рівень змінено на Старшого Ментора
+wg-mentor-history-promoted-mentor = підвищено до Ментора
+wg-mentor-history-revoked = відкликано
+wg-mentor-history-restored = відновлено
+wg-mentor-history-restored-ban-ended = відновлено, коли їхня заборона закінчилася
+wg-mentor-history-reactivated = повернувся з неактивного
+wg-mentor-history-resigned = пішов у відставку
+wg-mentor-history-inactive = позначено неактивним після довгої відсутності
+wg-mentor-history-suspended = призупинено
+wg-mentor-history-suspended-ban = призупинено через заборону
+wg-mentor-history-suspended-mentor-ban = призупинено через заборону Ментора
+wg-mentor-close-resolved = вирішено
+wg-mentor-close-player = завершено автором
+wg-mentor-close-idle = закрито через бездіяльність
+wg-mentor-close-round-end = закрито наприкінці раунду
+wg-mentor-close-escalated = надіслано персоналу
+wg-mentor-close-fallback = без відповіді, надіслано персоналу
+wg-mentor-tab-ticket-nobody = ніхто
+wg-mentor-tab-ticket-open = ще відкрито
+wg-mentor-board-mine = Ви посідаєте { $rank } місце з { $total }: вирішено { $resolved }, { $percent ->
+    [none] замало оцінок, щоб показати частку
+   *[other] { $percent }% оцінено корисним
+    }, { $assists } допомог.
 wg-mentor-board-share = { $percent }%
-wg-mentor-ban-panel-group = Mentor
-wg-mentor-ban-panel-mentor = Mentor Ban
-wg-mentor-ban-panel-help = Mentor Help Mute
-wg-mentor-ban-panel-mentor-tooltip = Takes their Mentor status away for the ban's length and stops them applying.
-wg-mentor-ban-panel-help-tooltip = Stops them opening or writing in Mentor Help tickets. The admin help still works.
-wg-mentor-ban-cmd-existing = { $player } already has a { $role } ban in force, until { $until }.
-wg-mentor-ban-cmd-done = Placed a { $role } ban on { $player }, until { $until }.
-wg-mentor-ban-cmd-permanent = it's lifted
+wg-mentor-ban-panel-group = Ментор
+wg-mentor-ban-panel-mentor = Заборона Ментора
+wg-mentor-ban-panel-help = Заглушення в Допомозі Ментора
+wg-mentor-ban-panel-mentor-tooltip = Забирає статус Ментора на час заборони і зупиняє подачу заявок.
+wg-mentor-ban-panel-help-tooltip = Зупиняє відкриття або написання в зверненнях Допомоги Ментора. Адміністративна допомога все одно працює.
+wg-mentor-ban-cmd-existing = { $player } вже має діючу заборону { $role } до { $until }.
+wg-mentor-ban-cmd-done = Накладено заборону { $role } на { $player } до { $until }.
+wg-mentor-ban-cmd-permanent = доки не буде знято
 
-# DRAFT: the application form window, Staff Testing; Moon to confirm or rewrite before the PR.
-wg-mentor-page-open-form = Apply for Mentor
-wg-mentor-form-title = Apply for Mentor
-wg-mentor-form-submit = Submit
-wg-mentor-page-section-staff = Staff Testing
-wg-mentor-page-staff-help = For testing the Mentor screens. Join puts you on the roster at the tier picked, skipping the requirements. Leave takes you off with no record and no wait, and closes any application you have waiting.
-wg-mentor-page-staff-join = Join
-wg-mentor-page-staff-leave = Leave
-wg-mentor-page-staff-join-tooltip = Puts you on the roster at the tier picked, or changes your tier. No hours, record, Discord or application needed.
-wg-mentor-page-staff-leave-tooltip = Deletes your roster row and closes any application you have waiting, so you can apply again at once.
-wg-mentor-page-staff-banned = You can't join the roster while a ban or Mentor ban is in force.
-wg-mentor-page-staff-blocked = You're suspended or inactive on the roster, so you can't join at a tier. Press Leave first.
-wg-mentor-page-staff-nothing = You aren't on the roster and have no application waiting.
-wg-mentor-page-apply-staff = Staff can apply past the requirements for testing. The application is still reviewed under the server's application mode.
-wg-mentor-page-staff-leave-first = You're on the roster. Press Leave first to test applying.
-wg-mentor-option-show-icons = Show Mentor Icons
-wg-mentor-option-show-icons-tooltip = Shows a crown over on-duty Mentors.
-wg-mentor-crown-option-tooltip = Players see it only if they turn on Show Mentor Icons in the options.
+# ЧЕРНЕТКА: вікно форми заявки, тестування персоналом; Moon має підтвердити або переписати перед PR.
+wg-mentor-page-open-form = Подати заявку на Ментора
+wg-mentor-form-title = Подати заявку на Ментора
+wg-mentor-form-submit = Надіслати
+wg-mentor-page-section-staff = Тестування персоналом
+wg-mentor-page-staff-help = Для тестування екранів Менторів. "Приєднатися" ставить вас у список на обраному рівні, пропускаючи вимоги. "Покинути" забирає без запису і без очікування, і закриває будь-яку заявку, що чекає.
+wg-mentor-page-staff-join = Приєднатися
+wg-mentor-page-staff-leave = Покинути
+wg-mentor-page-staff-join-tooltip = Ставить вас у список на обраному рівні або змінює ваш рівень. Не потрібні години, послужний список, Discord або заявка.
+wg-mentor-page-staff-leave-tooltip = Видаляє ваш рядок зі списку і закриває будь-яку заявку, що чекає, щоб ви могли подати знову одразу.
+wg-mentor-page-staff-banned = Ви не можете приєднатися до списку, поки діє заборона або заборона Ментора.
+wg-mentor-page-staff-blocked = Ви призупинені або неактивні в списку, тому не можете приєднатися на рівні. Спочатку натисніть "Покинути".
+wg-mentor-page-staff-nothing = Вас немає в списку, і жодна заявка не чекає.
+wg-mentor-page-apply-staff = Персонал може подавати заявку, пропускаючи вимоги, для тестування. Заявка все одно розглядається за режимом заявок сервера.
+wg-mentor-page-staff-leave-first = Ви в списку. Спочатку натисніть "Покинути", щоб перевірити подачу заявки.
+wg-mentor-option-show-icons = Показувати іконки Менторів
+wg-mentor-option-show-icons-tooltip = Показує корону над Менторами на чергуванні.
+wg-mentor-crown-option-tooltip = Гравці бачать її лише якщо увімкнуть "Показувати іконки Менторів" у налаштуваннях.
 
-# DRAFT: the Applications page as cards, and the review window; Moon to confirm or rewrite before the PR.
-wg-mentor-review-search = Search by name or #number
-wg-mentor-review-needs-staff-label = Needs Staff
-wg-mentor-review-has-concerns = Has Concerns
-wg-mentor-review-sort-oldest = Oldest First
-wg-mentor-review-sort-newest = Newest First
-wg-mentor-review-sort-hours = Most Hours
+# ЧЕРНЕТКА: сторінка заявок як картки та вікно розгляду; Moon має підтвердити або переписати перед PR.
+wg-mentor-review-search = Пошук за ім'ям або #номером
+wg-mentor-review-needs-staff-label = Потребує персоналу
+wg-mentor-review-has-concerns = Є зауваження
+wg-mentor-review-sort-oldest = Спочатку найстаріші
+wg-mentor-review-sort-newest = Спочатку найновіші
+wg-mentor-review-sort-hours = Найбільше годин
 wg-mentor-review-count = { $count ->
-    [one] 1 waiting
-   *[other] { $count } waiting
+    [one] 1 чекає
+   *[other] { $count } чекають
     }
-wg-mentor-review-filtered = No applications match the search or filters.
+wg-mentor-review-filtered = Жодна заявка не відповідає пошуку або фільтрам.
 wg-mentor-review-number = #{ $id }
 wg-mentor-review-concerns = { $count ->
-    [one] 1 Concern
-   *[other] { $count } Concerns
+    [one] 1 зауваження
+   *[other] { $count } зауважень
     }
-wg-mentor-review-clean = Clean Record
+wg-mentor-review-clean = Чистий послужний список
 -wg-mentor-review-waiting = { $days ->
-    [0] under a day
-    [one] 1 day
-   *[other] { $days } days
+    [0] менше дня
+    [one] 1 день
+   *[other] { $days } днів
     }
 wg-mentor-review-summary = { $hours ->
-    [one] 1 hour
-   *[other] { $hours } hours
-    } played · applied { $date } · waiting { -wg-mentor-review-waiting(days: $days) }
-wg-mentor-review-open = Review
-wg-mentor-review-title = Review Application #{ $id }
-wg-mentor-review-decision = Decision
-wg-mentor-review-days = Days Before They Can Apply Again
-wg-mentor-review-reason = Reason the Player Will See
+    [one] 1 година
+   *[other] { $hours } годин
+    } зіграно · подано { $date } · чекає { -wg-mentor-review-waiting(days: $days) }
+wg-mentor-review-open = Розглянути
+wg-mentor-review-title = Розгляд заявки #{ $id }
+wg-mentor-review-decision = Рішення
+wg-mentor-review-days = Днів до можливості подати знову
+wg-mentor-review-reason = Причина, яку побачить гравець
