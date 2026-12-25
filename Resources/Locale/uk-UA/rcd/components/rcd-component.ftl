@@ -1,110 +1,110 @@
 
 ### UI
 
-rcd-component-examine-mode-details = It's currently set to '{$mode}' mode.
-rcd-component-examine-build-details = It's currently set to build {MAKEPLURAL($name)}.
+rcd-component-examine-mode-details = Зараз встановлено режим «{$mode}».
+rcd-component-examine-build-details = Зараз встановлено побудову {MAKEPLURAL($name)}.
 
 
 ### Interaction Messages
 
 # Mode change
-rcd-component-change-mode = The RCD is now set to '{$mode}' mode.
-rcd-component-change-build-mode = The RCD is now set to build {MAKEPLURAL($name)}.
+rcd-component-change-mode = RCD тепер у режимі «{$mode}».
+rcd-component-change-build-mode = RCD тепер будує {MAKEPLURAL($name)}.
 
 # Ammo count
-rcd-component-no-ammo-message = The RCD has run out of charges!
-rcd-component-insufficient-ammo-message = The RCD doesn't have enough charges left!
+rcd-component-no-ammo-message = У RCD закінчилися заряди!
+rcd-component-insufficient-ammo-message = У RCD недостатньо зарядів!
 
 # Deconstruction
-rcd-component-tile-indestructible-message = That tile can't be destructed!
-rcd-component-deconstruct-target-not-on-whitelist-message = You can't deconstruct that!
-rcd-component-nothing-to-deconstruct-message = There's nothing to deconstruct!
-rcd-component-tile-obstructed-message = You can't deconstruct tiles when there's something on top of them!
+rcd-component-tile-indestructible-message = Цей тайл не можна зруйнувати!
+rcd-component-deconstruct-target-not-on-whitelist-message = Це не можна розібрати!
+rcd-component-nothing-to-deconstruct-message = Немає що розбирати!
+rcd-component-tile-obstructed-message = Не можна розбирати тайли, коли на них щось лежить!
 
 # Construction
-rcd-component-no-valid-grid = You're too far into open space to build here!
-rcd-component-must-build-on-empty-tile-message = A foundation already exists here!
-rcd-component-cannot-build-on-empty-tile-message = You can't build that without a foundation!
-rcd-component-must-build-on-subfloor-message = You can only build that on exposed subfloor!
-rcd-component-cannot-build-on-subfloor-message = You can't build that on exposed subfloor!
-rcd-component-cannot-build-on-occupied-tile-message = You can't build here, the space is already occupied!
-rcd-component-cannot-build-identical-tile = That tile already exists there!
+rcd-component-no-valid-grid = Ви занадто далеко у відкритому космосі, щоб тут будувати!
+rcd-component-must-build-on-empty-tile-message = Тут уже є основа!
+rcd-component-cannot-build-on-empty-tile-message = Це не можна будувати без основи!
+rcd-component-must-build-on-subfloor-message = Це можна будувати лише на відкритій підлогі!
+rcd-component-cannot-build-on-subfloor-message = Це не можна будувати на відкритій підлозі!
+rcd-component-cannot-build-on-occupied-tile-message = Тут не можна будувати, простір уже зайнятий!
+rcd-component-cannot-build-identical-tile = Такий тайл там уже є!
 
 
 ### Category names
 
-rcd-component-walls-and-flooring = Walls and flooring
-rcd-component-latticetiles = Lattice tiles
-rcd-component-platingtiles = Plating tiles
-rcd-component-windows-and-grilles = Windows and grilles
-rcd-component-airlocks = Airlocks
-rcd-component-electrical = Electrical
-rcd-component-lighting = Lighting
-rcd-component-piping = Piping
-rcd-component-atmosphericutility = Atmospheric Utility
-rcd-component-pumps = Pumps & Valves
-rcd-component-vents = Vents
+rcd-component-walls-and-flooring = Стіни та підлога
+rcd-component-latticetiles = Решітчасті тайли
+rcd-component-platingtiles = Покриття (тайли)
+rcd-component-windows-and-grilles = Вікна та ґрати
+rcd-component-airlocks = Шлюзи
+rcd-component-electrical = Електрика
+rcd-component-lighting = Освітлення
+rcd-component-piping = Трубопроводи
+rcd-component-atmosphericutility = Атмосферні пристрої
+rcd-component-pumps = Насоси та клапани
+rcd-component-vents = Вентиляція
 
 
 ### Prototype names (note: constructable items will be puralized)
 
-rcd-component-deconstruct = deconstruct
-rcd-component-floor-steel = steel tile
+rcd-component-deconstruct = розібрати
+rcd-component-floor-steel = сталевий тайл
 
 ## Lattice and Plating. Mono
 
-rcd-component-plating = Plating
-rcd-component-PlatingCornerNE = Plating corner NE
-rcd-component-PlatingCornerNW = Plating corner NW
-rcd-component-PlatingCornerSE = Plating corner SE
-rcd-component-PlatingCornerSW = Plating corner SW
-rcd-component-PlatingHalfV = Plating half V
-rcd-component-PlatingHalfH = Plating half H
-rcd-component-PlatingWedgeN = Plating wedge N
-rcd-component-PlatingWedgeE = Plating wedge E
-rcd-component-PlatingWedgeS = Plating wedge S
-rcd-component-PlatingWedgeW = Plating wedge W
-rcd-component-PlatingHalfTiltNESLower = Plating half tilt NES lower
-rcd-component-PlatingHalfTiltSEWLower = Plating half tilt SEW lower
-rcd-component-PlatingHalfTiltSWNLower = Plating half tilt SWN lower
-rcd-component-PlatingHalfTiltNWELower = Plating half tilt NWE lower
-rcd-component-PlatingHalfTiltNESUpper = Plating half tilt NES upper
-rcd-component-PlatingHalfTiltSEWUpper = Plating half tilt SEW upper
-rcd-component-PlatingHalfTiltSWNUpper = Plating half tilt SWN upper
-rcd-component-PlatingHalfTiltNWEUpper = Plating half tilt NWE upper
-rcd-component-PlatingHalfTiltNEWLower = Plating half tilt NEW lower
-rcd-component-PlatingHalfTiltSENLower = Plating half tilt SEN lower
-rcd-component-PlatingHalfTiltSWELower = Plating half tilt SWE lower
-rcd-component-PlatingHalfTiltNWSLower = Plating half tilt NWS lower
-rcd-component-PlatingHalfTiltNEWUpper = Plating half tilt NEW upper
-rcd-component-PlatingHalfTiltSENUpper = Plating half tilt SEN upper
-rcd-component-PlatingHalfTiltSWEUpper = Plating half tilt SWE upper
-rcd-component-PlatingHalfTiltNWSUpper = Plating half tilt NWS upper
+rcd-component-plating = Покриття
+rcd-component-PlatingCornerNE = Покриття кут NE
+rcd-component-PlatingCornerNW = Покриття кут NW
+rcd-component-PlatingCornerSE = Покриття кут SE
+rcd-component-PlatingCornerSW = Покриття кут SW
+rcd-component-PlatingHalfV = Покриття половина V
+rcd-component-PlatingHalfH = Покриття половина H
+rcd-component-PlatingWedgeN = Покриття клин N
+rcd-component-PlatingWedgeE = Покриття клин E
+rcd-component-PlatingWedgeS = Покриття клин S
+rcd-component-PlatingWedgeW = Покриття клин W
+rcd-component-PlatingHalfTiltNESLower = Покриття половина нахил NES нижній
+rcd-component-PlatingHalfTiltSEWLower = Покриття половина нахил SEW нижній
+rcd-component-PlatingHalfTiltSWNLower = Покриття половина нахил SWN нижній
+rcd-component-PlatingHalfTiltNWELower = Покриття половина нахил NWE нижній
+rcd-component-PlatingHalfTiltNESUpper = Покриття половина нахил NES верхній
+rcd-component-PlatingHalfTiltSEWUpper = Покриття половина нахил SEW верхній
+rcd-component-PlatingHalfTiltSWNUpper = Покриття половина нахил SWN верхній
+rcd-component-PlatingHalfTiltNWEUpper = Покриття половина нахил NWE верхній
+rcd-component-PlatingHalfTiltNEWLower = Покриття половина нахил NEW нижній
+rcd-component-PlatingHalfTiltSENLower = Покриття половина нахил SEN нижній
+rcd-component-PlatingHalfTiltSWELower = Покриття половина нахил SWE нижній
+rcd-component-PlatingHalfTiltNWSLower = Покриття половина нахил NWS нижній
+rcd-component-PlatingHalfTiltNEWUpper = Покриття половина нахил NEW верхній
+rcd-component-PlatingHalfTiltSENUpper = Покриття половина нахил SEN верхній
+rcd-component-PlatingHalfTiltSWEUpper = Покриття половина нахил SWE верхній
+rcd-component-PlatingHalfTiltNWSUpper = Покриття половина нахил NWS верхній
 
-rcd-component-lattice = Lattice
-rcd-component-LatticeCornerNE = Lattice corner NE
-rcd-component-LatticeCornerNW = Lattice corner NW
-rcd-component-LatticeCornerSE = Lattice corner SE
-rcd-component-LatticeCornerSW = Lattice corner SW
-rcd-component-LatticeHalfV = Lattice half V
-rcd-component-LatticeHalfH = Lattice half H
-rcd-component-LatticeWedgeN = Lattice wedge N
-rcd-component-LatticeWedgeE = Lattice wedge E
-rcd-component-LatticeWedgeS = Lattice wedge S
-rcd-component-LatticeWedgeW = Lattice wedge W
-rcd-component-LatticeHalfTiltNESLower = Lattice half tilt NES lower
-rcd-component-LatticeHalfTiltSEWLower = Lattice half tilt SEW lower
-rcd-component-LatticeHalfTiltSWNLower = Lattice half tilt SWN lower
-rcd-component-LatticeHalfTiltNWELower = Lattice half tilt NWE lower
-rcd-component-LatticeHalfTiltNESUpper = Lattice half tilt NES upper
-rcd-component-LatticeHalfTiltSEWUpper = Lattice half tilt SEW upper
-rcd-component-LatticeHalfTiltSWNUpper = Lattice half tilt SWN upper
-rcd-component-LatticeHalfTiltNWEUpper = Lattice half tilt NWE upper
-rcd-component-LatticeHalfTiltNEWLower = Lattice half tilt NEW lower
-rcd-component-LatticeHalfTiltSENLower = Lattice half tilt SEN lower
-rcd-component-LatticeHalfTiltSWELower = Lattice half tilt SWE lower
-rcd-component-LatticeHalfTiltNWSLower = Lattice half tilt NWS lower
-rcd-component-LatticeHalfTiltNEWUpper = Lattice half tilt NEW upper
-rcd-component-LatticeHalfTiltSENUpper = Lattice half tilt SEN upper
-rcd-component-LatticeHalfTiltSWEUpper = Lattice half tilt SWE upper
-rcd-component-LatticeHalfTiltNWSUpper = Lattice half tilt NWS upper
+rcd-component-lattice = Решітка
+rcd-component-LatticeCornerNE = Решітка кут NE
+rcd-component-LatticeCornerNW = Решітка кут NW
+rcd-component-LatticeCornerSE = Решітка кут SE
+rcd-component-LatticeCornerSW = Решітка кут SW
+rcd-component-LatticeHalfV = Решітка половина V
+rcd-component-LatticeHalfH = Решітка половина H
+rcd-component-LatticeWedgeN = Решітка клин N
+rcd-component-LatticeWedgeE = Решітка клин E
+rcd-component-LatticeWedgeS = Решітка клин S
+rcd-component-LatticeWedgeW = Решітка клин W
+rcd-component-LatticeHalfTiltNESLower = Решітка половина нахил NES нижній
+rcd-component-LatticeHalfTiltSEWLower = Решітка половина нахил SEW нижній
+rcd-component-LatticeHalfTiltSWNLower = Решітка половина нахил SWN нижній
+rcd-component-LatticeHalfTiltNWELower = Решітка половина нахил NWE нижній
+rcd-component-LatticeHalfTiltNESUpper = Решітка половина нахил NES верхній
+rcd-component-LatticeHalfTiltSEWUpper = Решітка половина нахил SEW верхній
+rcd-component-LatticeHalfTiltSWNUpper = Решітка половина нахил SWN верхній
+rcd-component-LatticeHalfTiltNWEUpper = Решітка половина нахил NWE верхній
+rcd-component-LatticeHalfTiltNEWLower = Решітка половина нахил NEW нижній
+rcd-component-LatticeHalfTiltSENLower = Решітка половина нахил SEN нижній
+rcd-component-LatticeHalfTiltSWELower = Решітка половина нахил SWE нижній
+rcd-component-LatticeHalfTiltNWSLower = Решітка половина нахил NWS нижній
+rcd-component-LatticeHalfTiltNEWUpper = Решітка половина нахил NEW верхній
+rcd-component-LatticeHalfTiltSENUpper = Решітка половина нахил SEN верхній
+rcd-component-LatticeHalfTiltSWEUpper = Решітка половина нахил SWE верхній
+rcd-component-LatticeHalfTiltNWSUpper = Решітка половина нахил NWS верхній
