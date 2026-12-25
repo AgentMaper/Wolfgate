@@ -1,31 +1,31 @@
-  # Revolutionaries
+  # Революціонери
 
   <Box>
-    [color=#999999]*"Viva la revolución!!"*[/color]
+    [color=#999999]*«Viva la revolución!!»*[/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="PosterContrabandRevolt" Caption=""/>
   </Box>
 
-  Revolutionaries are conversion antagonists sponsored by the [color=#ff0000]Syndicate[/color] who are tasked with taking control of the station. They have no fancy gimmicks or cheap tricks, they only have a cause and strength in numbers.
+  Революціонери — антагоністи-конвертори, спонсоровані [color=#ff0000]Синдикатом[/color], що мають завдання захопити станцію. У них немає жодних хитромудрих прийомів чи дешевих трюків, вони мають лише справу і силу в числах.
 
-  ## Objectives
-  You must cuff, kill, or exile all of the [Command staff](Command) on station in no particular order.
+  ## Завдання
+  Ви маєте закувати, убити або вигнати весь [командний персонал](Command) на станції в будь-якому порядку.
 
-  Your objective is **not to destroy the station**, but *to take it over*, so try to minimize damage where possible.
+  Ваше завдання — **не знищити станцію**, а *захопити її*, тому намагайтеся мінімізувати пошкодження, де це можливо.
 
-  **The revolution will fail** if all of the **[color=#5e9cff]Head Revolutionaries[/color]** die, and all [color=red]Revolutionaries[/color] will de-convert if this happens.
+  **Революція провалиться**, якщо всі **[color=#5e9cff]Головні революціонери[/color]** помруть, і всі [color=red]Революціонери[/color] де-конвертуються, якщо це станеться.
 
-  ## Headrevs & Conversion
-  **[color=#5e9cff]Head Revolutionaries[/color]** are chosen at the start of the shift and begin with a [color=cyan]flash[/color] and a pair of [color=cyan]sunglasses[/color].
+  ## Головні революціонери та конверсія
+  **[color=#5e9cff]Головні революціонери[/color]** обираються на початку зміни і починають із [color=cyan]спалаху[/color] і пари [color=cyan]сонцезахисних окулярів[/color].
 
   <Box>
     <GuideEntityEmbed Entity="Flash"/>
     <GuideEntityEmbed Entity="ClothingEyesGlassesSunglasses"/>
   </Box>
 
-  You can convert crew members to your side by taking any **flash** and attacking someone with it using [color=#ff0000]harm mode[/color].
-  However, **you can't convert your target if they're wearing [color=cyan]flash protection[/color]** such as sunglasses or a welding mask.
+  Ви можете конвертувати членів екіпажу на свій бік, узявши будь-який **спалах** і атакувавши когось ним у [color=#ff0000]режимі шкоди[/color].
+  Однак **ви не можете конвертувати ціль, якщо вона носить [color=cyan]захист від спалаху[/color]**, такий як сонцезахисні окуляри або зварювальна маска.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingEyesGlassesSunglasses"/>
@@ -33,19 +33,19 @@
     <GuideEntityEmbed Entity="ClothingHeadHatWelding"/>
   </Box>
 
-  Another obstacle in your way are those pesky [color=cyan]mindshield implanters[/color]. These will:
-  - Prevent the implanted person from being converted into a [color=red]Revolutionary[/color]
-  - De-convert Revolutionaries, and will make them no longer loyal to your cause
-  - **Visibly be destroyed upon being implanted into a [color=#5e9cff]Head Revolutionary[/color]**, giving you away
-  - NOT protect against flash disorientation
+  Ще одна перешкода на вашому шляху — ті докучливі [color=cyan]імплантери ментального щита[/color]. Вони:
+  - Запобігають конверсії імплантованої особи у [color=red]Революціонера[/color]
+  - Де-конвертують Революціонерів і роблять їх більше не лояльними до вашої справи
+  - **Візуально знищуються при імплантації в [color=#5e9cff]Головного революціонера[/color]**, видаючи вас
+  - НЕ захищають від дезорієнтації спалахом
 
-  Assume all of [color=#cb0000]Security[/color] and [color=#1b67a5]Command[/color] are implanted with mindshields already.
+  Вважайте, що весь [color=#cb0000]Безпека[/color] і [color=#1b67a5]Командування[/color] вже імплантовані ментальними щитами.
 
   <Box>
     <GuideEntityEmbed Entity="MindShieldImplanter"/>
   </Box>
 
-  ## Revolutionary
-  A [color=red]Revolutionary[/color] is a crew member that has been converted by a **[color=#5e9cff]Head Revolutionary[/color]**.
+  ## Революціонер
+  [color=red]Революціонер[/color] — член екіпажу, що був конвертований **[color=#5e9cff]Головним революціонером[/color]**.
 
-  **[color=red]Revolutionaries[/color] can't convert people themselves,** but they're more than capable of doing dirty work and carrying out orders.
+  **[color=red]Революціонери[/color] не можуть конвертувати людей самі,** але вони більш ніж здатні виконувати чорнову роботу і виконувати накази.
