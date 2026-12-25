@@ -1,40 +1,44 @@
 # Wolfgate admin: offer a mob or ghost role to every ghost
 
 ## Verb
-wg-admin-verbs-offer-to-ghosts = Offer to Ghosts
-wg-admin-verbs-offer-to-ghosts-description = Makes this a ghost role if it isn't one and asks every ghost whether they want it.
+wg-admin-verbs-offer-to-ghosts = Запропонувати привидам
+wg-admin-verbs-offer-to-ghosts-description = Робить це роллю привида, якщо це ще не так, і питає кожного привида, чи хоче він її.
 
 ## Server messages
-wg-ghost-offer-default-description = An admin is offering control of {$name}.
-wg-ghost-offer-sent = Offered {$name} to {$count} {$count ->
+wg-ghost-offer-default-description = Адмін пропонує контроль над {$name}.
+wg-ghost-offer-sent = Запропоновано {$name} для {$count} {$count ->
+    [one] привида
+    *[other] привидів
+}.
     [one] ghost
     *[other] ghosts
 }.
-wg-ghost-offer-error-deleted = That entity no longer exists.
-wg-ghost-offer-error-has-player = {$entity} already has a player.
-wg-ghost-offer-error-unavailable = The ghost role on {$entity} is taken or not available.
+wg-ghost-offer-error-deleted = Цієї сутності більше немає.
+wg-ghost-offer-error-has-player = {$entity} вже має гравця.
+wg-ghost-offer-error-unavailable = Роль привида на {$entity} зайнята або недоступна.
 
 ## Ghost sign-up prompt
-wg-ghost-offer-prompt-title = Ghost Role Offer
-wg-ghost-offer-prompt-raffle = Signing up enters you into a short draw.
-wg-ghost-offer-prompt-first-come = The first ghost to sign up takes it.
-wg-ghost-offer-prompt-sign-up = Sign up
-wg-ghost-offer-prompt-follow = Follow
-wg-ghost-offer-prompt-all-roles = All ghost roles
-wg-ghost-offer-signup-joined = You're in the draw for {$name}.
-wg-ghost-offer-signup-taken = You took {$name}.
-wg-ghost-offer-signup-already = You've already signed up.
-wg-ghost-offer-signup-failed = You can't sign up for {$name}.
-wg-ghost-offer-signup-not-ghost = Only ghosts can sign up.
-wg-ghost-offer-signup-closed = This offer has closed.
+wg-ghost-offer-prompt-title = Пропозиція ролі привида
+wg-ghost-offer-prompt-raffle = Запис ставить тебе в короткий розіграш.
+wg-ghost-offer-prompt-first-come = Забирає перший привид, що запишеться.
+wg-ghost-offer-prompt-sign-up = Записатися
+wg-ghost-offer-prompt-follow = Стежити
+wg-ghost-offer-prompt-all-roles = Усі ролі привидів
+wg-ghost-offer-signup-joined = Ти в розіграші на {$name}.
+wg-ghost-offer-signup-taken = Ти взяв {$name}.
+wg-ghost-offer-signup-already = Ти вже записався.
+wg-ghost-offer-signup-failed = Ти не можеш записатися на {$name}.
+wg-ghost-offer-signup-not-ghost = Записатися можуть лише привиди.
+wg-ghost-offer-signup-closed = Цю пропозицію закрито.
 
 ## offertoghosts command
-cmd-offertoghosts-desc = Makes an entity a ghost role if it isn't one and asks every current ghost whether they want it.
-cmd-offertoghosts-help = Usage: {$command} <entity> [name] [description] [rules]
+cmd-offertoghosts-desc = Робить сутність роллю привида, якщо це ще не так, і питає кожного наявного привида, чи хоче він її.
+cmd-offertoghosts-help = Використання: {$command} <entity> [name] [description] [rules]
+    Порожні тексти зберігають власні тексти ролі привида або назву сутності й типовий опис для нової.
     Blank texts keep the ghost role's own, or the entity's name and a default description for a new one.
 cmd-offertoghosts-hint-entity = <entity>
 cmd-offertoghosts-hint-name = [name]
 cmd-offertoghosts-hint-description = [description]
 cmd-offertoghosts-hint-rules = [rules]
-cmd-offertoghosts-invalid-args = Expected an entity and up to three texts.
-cmd-offertoghosts-invalid-entity = {$entity} is not a valid entity.
+cmd-offertoghosts-invalid-args = Очікується сутність і до трьох текстів.
+cmd-offertoghosts-invalid-entity = {$entity} не є дійсною сутністю.

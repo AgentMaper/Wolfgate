@@ -1,32 +1,33 @@
 # Wolfgate admin: offer a player a second chance in their body
 
 ## Verb
-wg-admin-verbs-second-chance = Offer Second Chance
-wg-admin-verbs-second-chance-description = Asks this body's player whether they want to come back. If they say yes they are put back in it and fully healed.
+wg-admin-verbs-second-chance = Дати другий шанс
+wg-admin-verbs-second-chance-description = Питає гравця цього тіла, чи хоче він повернутися. Якщо так, його повертають у тіло й повністю лікують.
 
 ## Server messages
-wg-second-chance-sent = Offered {$player} a second chance as {$name}.
-wg-second-chance-error-deleted = That entity no longer exists.
-wg-second-chance-error-no-player = No connected player with a body was found for {$entity}.
-wg-second-chance-error-occupied = {$entity} is being played by someone else.
-wg-second-chance-accepted = {$player} accepted their second chance.
-wg-second-chance-declined = {$player} declined their second chance.
-wg-second-chance-failed = {$player} accepted their second chance, but the body is gone or taken.
-wg-second-chance-error-no-body = That player has no body or ghost to offer a second chance through.
+wg-second-chance-sent = Запропоновано {$player} другий шанс як {$name}.
+wg-second-chance-error-deleted = Цієї сутності більше немає.
+wg-second-chance-error-no-player = Не знайдено під'єднаного гравця з тілом для {$entity}.
+wg-second-chance-error-occupied = {$entity} грає хтось інший.
+wg-second-chance-accepted = {$player} прийняв другий шанс.
+wg-second-chance-declined = {$player} відхилив другий шанс.
+wg-second-chance-failed = {$player} прийняв другий шанс, але тіло зникло або зайняте.
+wg-second-chance-error-no-body = У цього гравця немає тіла чи привида, щоб запропонувати другий шанс.
 
 ## Player Panel
-wg-player-panel-second-chance = Second Chance
+wg-player-panel-second-chance = Другий шанс
 
 ## Player prompt
-wg-second-chance-prompt-title = Second Chance
-wg-second-chance-prompt-message = An admin is offering you a second chance. Return to [bold]{$name}[/bold], fully healed?
-wg-second-chance-prompt-yes = Yes
-wg-second-chance-prompt-no = No
+wg-second-chance-prompt-title = Другий шанс
+wg-second-chance-prompt-message = Адмін пропонує тобі другий шанс. Повернутися в [bold]{$name}[/bold] повністю вилікуваним?
+wg-second-chance-prompt-yes = Так
+wg-second-chance-prompt-no = Ні
 
 ## secondchance command
-cmd-secondchance-desc = Asks a body's player whether they want to return to it. If they say yes they are put back in it and fully healed.
-cmd-secondchance-help = Usage: {$command} <entity>
+cmd-secondchance-desc = Питає гравця тіла, чи хоче він повернутися в нього. Якщо так, його повертають і повністю лікують.
+cmd-secondchance-help = Використання: {$command} <entity>
+    Сутність — це тіло або привид гравця.
     The entity is the body, or the player's ghost.
 cmd-secondchance-hint-entity = <entity>
-cmd-secondchance-invalid-args = Expected one entity.
-cmd-secondchance-invalid-entity = {$entity} is not a valid entity.
+cmd-secondchance-invalid-args = Очікується одна сутність.
+cmd-secondchance-invalid-entity = {$entity} не є дійсною сутністю.
