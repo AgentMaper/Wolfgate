@@ -1,6 +1,6 @@
 wg-chimera-original-body-drop = {CAPITALIZE(THE($body))} витікає з мертвого плотолюда!
 wg-chimera-greeting = Ви — химера. Уголос ви можете лише гарчати. Щоб поговорити з іншими химерами, виберіть «Колективний розум» у перемикачі каналів чату (перемикається клавішею Tab) або почніть повідомлення зі знака «+». Це чують лише химери.
-wg-chimera-turn-cooldown-time = хвилин
+wg-chimera-turn-cooldown-time = { $minutes ->
     [0] {$seconds} s
    *[other] {$minutes} min {$seconds} s
 }

@@ -61,7 +61,7 @@ wg-ahelp-tickets-empty = Цього раунду звернень немає.
 wg-ahelp-tickets-none-selected = Вибери звернення або скористайся дією «Повідомлення» на гравцеві, щоб створити його.
 wg-ahelp-tickets-number = #{ $number }
 wg-ahelp-tickets-number-pending = #…
-wg-ahelp-tickets-age = хвилин
+wg-ahelp-tickets-age = { $minutes ->
     [0] зараз
    *[other] { $minutes }m
 }
@@ -178,7 +178,7 @@ wg-ahelp-loadout-prompt = Видати гравцеві { $player } споряд
    *[other] Це коштує { $price } талерів.
 }
 wg-ahelp-loadout-free = Видати безкоштовно
-wg-ahelp-loadout-charge = {price}
+wg-ahelp-loadout-charge = { $price ->
     [-1] Списати з гравця
    *[other] Списати з гравця ({ $price })
 }
