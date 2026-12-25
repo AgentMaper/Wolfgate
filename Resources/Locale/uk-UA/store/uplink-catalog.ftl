@@ -1,468 +1,468 @@
 # Weapons
 uplink-pistol-viper-name = Viper
-uplink-pistol-viper-desc = A small, easily concealable, but somewhat underpowered gun. Retrofitted with a fully automatic receiver. Uses pistol magazines (9x19mm FMJ).
+uplink-pistol-viper-desc = Невеликий, легко приховуваний, але дещо слабкий пістолет. Перероблений під повністю автоматичний приймач. Використовує пістолетні магазини (9x19 мм FMJ).
 
 uplink-revolver-python-name = Python
-uplink-revolver-python-desc = A brutally simple, effective, and loud revolver, now a staple of the Phaethon Dynasty. Uses .357 magnum.
+uplink-revolver-python-desc = Брутально простий, ефективний і гучний револьвер, нині невід'ємна частина династії Фаетон. Використовує .357 магнум.
 
 uplink-pistol-cobra-name = Cobra
-uplink-pistol-cobra-desc = A rugged, robust operator handgun with inbuilt silencer. Uses pistol magazines (6.35x40mm Caseless).
+uplink-pistol-cobra-desc = Міцний, надійний операторський пістолет з вбудованим глушником. Використовує пістолетні магазини (6,35x40 мм безгільзові).
 
-uplink-rifle-mosin-name = Surplus Rifle
-uplink-rifle-mosin-desc = A bolt action service rifle that has seen many wars. Not modern by any standard, hand loaded, and terrible recoil, but it is cheap.
+uplink-rifle-mosin-name = Зброя з надлишків
+uplink-rifle-mosin-desc = Гвинтівка з ручним затвором, що бачила багато воєн. Не сучасна за жодними стандартами, заряджається вручну і має жахливу віддачу, але дешева.
 
-uplink-esword-name = Energy Sword
-uplink-esword-desc = A very dangerous energy sword that can reflect shots. Can be stored in pockets when turned off. Makes a lot of noise when used or turned on.
+uplink-esword-name = Енергетичний меч
+uplink-esword-desc = Дуже небезпечний енергетичний меч, здатний відбивати постріли. У вимкненому стані можна зберігати в кишенях. Видає багато шуму під час використання або увімкнення.
 
-uplink-esword-double-name = Double Bladed Energy Sword
-uplink-esword-double-desc = A much more expensive counter part to the normal energy sword: with a much higher reflection chance, larger attack angle, higher structural damage, and faster swing. Makes a lot of noise when used or turned on.
+uplink-esword-double-name = Дворучний енергетичний меч
+uplink-esword-double-desc = Значно дорожчий аналог звичайного енергетичного меча: зі значно вищою ймовірністю відбиття, більшим кутом атаки, вищою структурною шкодою та швидшим замахом. Видає багато шуму під час використання або увімкнення.
 
-uplink-hypereutactic-blade-name = Hypereutactic Blade
-uplink-hypereutactic-blade-desc = A gigantic energy sword with power that matches its looks. Requires two hands. Slow and unwieldy, yet pretty adept at reflecting. Previously made infamous by an operative wearing a joy mask. You wouldn't want to see this coming at you down the hall!
+uplink-hypereutactic-blade-name = Гіперевтектичний клинок
+uplink-hypereutactic-blade-desc = Гігантський енергетичний меч, чия потужність відповідає його вигляду. Потребує двох рук. Повільний і незграбний, але доволі вправний у відбитті. Раніше став сумнозвісним завдяки оперативнику в масці радості. Ви б не хотіли побачити це, що йде на вас коридором!
 
-uplink-edagger-name = Energy Dagger
-uplink-edagger-desc = A small energy blade conveniently disguised in the form of a pen.
+uplink-edagger-name = Енергетичний кинджал
+uplink-edagger-desc = Невеликий енергетичний клинок, зручно замаскований під ручку.
 
-uplink-fire-axe-flaming-name = Fire Axe
-uplink-fire-axe-flaming-desc = A classic-style weapon infused with advanced atmos technology to allow it to set targets on fire. Now with rugged rubberized handle!
+uplink-fire-axe-flaming-name = Пожежна сокира
+uplink-fire-axe-flaming-desc = Класична зброя, наповнена передовими атмосферними технологіями, що дозволяють підпалювати цілі. Тепер з міцною гумованою ручкою!
 
-uplink-gloves-north-star-name = Gloves of the North Star
-uplink-gloves-north-star-desc = A pair of gloves that reduce your punching cooldown drastically, allowing you to beat people to death in a flurry of punches.
+uplink-gloves-north-star-name = Рукавиці Полярної зірки
+uplink-gloves-north-star-desc = Пара рукавиць, що значно зменшують час відновлення ударів, дозволяючи забити людину на смерть градом ударів.
 
 # Explosives
-uplink-explosive-grenade-name = Explosive Grenade
-uplink-explosive-grenade-desc = A simplistic grenade with a 3.5 second long fuse that is geared towards injuring personnel. Causes minimal hull damage.
+uplink-explosive-grenade-name = Вибухова граната
+uplink-explosive-grenade-desc = Проста граната з 3,5-секундним запалом, призначена для ураження особового складу. Завдає мінімальної шкоди корпусу.
 
-uplink-flash-grenade-name = Flashbang
-uplink-flash-grenade-desc = A standard-issue flashbang, capable of blinding and slowing down anyone without proper protection. This, of course, includes you; make sure you're properly equipped before using it.
+uplink-flash-grenade-name = Світлошумова граната
+uplink-flash-grenade-desc = Стандартна світлошумова граната, здатна осліпити і сповільнити будь-кого без належного захисту. Це стосується і вас; переконайтеся, що ви належно екіпіровані, перш ніж її використовувати.
 
-uplink-smoke-grenade-name = Smoke Grenade
-uplink-smoke-grenade-desc = A grenade that releases a huge cloud of smoke, perfect for killing someone in the shadows or making a sneaky getaway.
+uplink-smoke-grenade-name = Димова граната
+uplink-smoke-grenade-desc = Граната, що випускає величезну хмару диму, ідеальна для вбивства когось у тіні або таємної втечі.
 
-uplink-mini-bomb-name = Minibomb
-uplink-mini-bomb-desc = A low-yield, high-impact precision sabotage explosive with a 5 second long fuse. Perfect for quickly destroying a machine, dead body, or whatever else needs to go.
+uplink-mini-bomb-name = Мінібомба
+uplink-mini-bomb-desc = Низькопотужний високоточний диверсійний вибуховий пристрій з 5-секундним запалом. Ідеальний для швидкого знищення машини, трупа чи будь-чого іншого, що має зникнути.
 
-uplink-singularity-grenade-name = Singularity Grenade
-uplink-singularity-grenade-desc = Grenade that simulates the power of a singularity, generates powerful gravity well.
+uplink-singularity-grenade-name = Граната сингулярності
+uplink-singularity-grenade-desc = Граната, що імітує силу сингулярності, генерує потужну гравітаційну яму.
 
-uplink-whitehole-grenade-name = Whitehole Grenade
-uplink-whitehole-grenade-desc = Grenade that repulses everything around for about 10 seconds. Very useful in small rooms and for chasing someone.
+uplink-whitehole-grenade-name = Граната білої діри
+uplink-whitehole-grenade-desc = Граната, що відштовхує все навколо протягом приблизно 10 секунд. Дуже корисна в малих приміщеннях і для переслідування когось.
 
-uplink-penguin-grenade-name = Grenade Penguin
-uplink-penguin-grenade-desc = A small, highly-aggressive penguin with a grenade strapped around its neck. Harvested from icy shit-hole planets.
+uplink-penguin-grenade-name = Гранатовий пінгвін
+uplink-penguin-grenade-desc = Невеликий, дуже агресивний пінгвін з гранатою на шиї. Зібраний з крижаних планет-дір.
 
 uplink-c4-name = C-4
-uplink-c4-desc = Use it to breach walls, airlocks or sabotage equipment. It can be attached to almost all objects and has a modifiable timer with a minimum setting of 10 seconds.
+uplink-c4-desc = Використовуйте для пролому стін, шлюзів або саботажу обладнання. Можна прикріпити майже до будь-якого об'єкта; має настроюваний таймер з мінімальним значенням 10 секунд.
 
-uplink-c4-bundle-name = C-4 bundle
-uplink-c4-bundle-desc = Because sometimes quantity is quality. Contains 8 C-4 plastic explosives.
+uplink-c4-bundle-name = Набір C-4
+uplink-c4-bundle-desc = Бо іноді кількість — це якість. Містить 8 пластикових вибухівок C-4.
 
-uplink-grenadier-rig-name = grenadier chest rig
-uplink-grenadier-rig-desc = All you need for a loud party: 4 explosive grenades, 2 EMP grenades and 2 minibombs in a chest rig.
+uplink-grenadier-rig-name = розвантажувальний жилет гренадера
+uplink-grenadier-rig-desc = Все, що потрібно для гучної вечірки: 4 вибухові гранати, 2 EMP-гранати і 2 мінібомби у розвантажувальному жилеті.
 
-uplink-emp-grenade-name = EMP Grenade
-uplink-emp-grenade-desc = A grenade designed to disrupt electronic systems. Useful for disrupting communications, security's energy weapons, and APCs when you're in a tight spot.
+uplink-emp-grenade-name = EMP-граната
+uplink-emp-grenade-desc = Граната, призначена для порушення електронних систем. Корисна для глушіння зв'язку, енергетичної зброї охорони та APC у скрутній ситуації.
 
-uplink-exploding-pen-name = Exploding pen
-uplink-exploding-pen-desc = A class IV explosive device contained within a standard pen. Comes with a 4 second fuse.
+uplink-exploding-pen-name = Вибухова ручка
+uplink-exploding-pen-desc = Вибуховий пристрій IV класу в корпусі звичайної ручки. Має 4-секундний запал.
 
-uplink-exploding-syndicate-bomb-name = Hardbomb
-uplink-exploding-syndicate-bomb-desc = A big, anchored bomb that can create a huge explosion if not defused in time. Useful as a distraction. Has an adjustable timer with a minimum setting of 180 seconds.
+uplink-exploding-syndicate-bomb-name = Важка бомба
+uplink-exploding-syndicate-bomb-desc = Велика, закріплена бомба, здатна створити величезний вибух, якщо її не знешкодити вчасно. Корисна як відволікання. Має настроюваний таймер з мінімальним значенням 180 секунд.
 
-uplink-exploding-syndicate-bomb-fake-name = Decoy Hardbomb
-uplink-exploding-syndicate-bomb-fake-desc = A training bomb carefully made to look just like the real thing. In all ways similar to a regular hardbomb, but only creates a tiny explosion.
+uplink-exploding-syndicate-bomb-fake-name = Фальшива важка бомба
+uplink-exploding-syndicate-bomb-fake-desc = Навчальна бомба, ретельно зроблена так, щоб виглядати як справжня. У всьому схожа на звичайну важку бомбу, але створює лише крихітний вибух.
 
-uplink-cluster-grenade-name = Cluster Grenade
-uplink-cluster-grenade-desc = Three explosive grenades bundled together. The cluster splits after 3.5 seconds.
+uplink-cluster-grenade-name = Касетна граната
+uplink-cluster-grenade-desc = Три вибухові гранати, зв'язані разом. Касета розпадається через 3,5 секунди.
 
-uplink-incendiary-grenade-name = Incendiary Grenade
-uplink-incendiary-grenade-desc = Releases a spray of incendiary fragments, igniting anyone near the detonation area.
+uplink-incendiary-grenade-name = Запалювальна граната
+uplink-incendiary-grenade-desc = Випускає розпорошення запалювальних уламків, підпалюючи всіх поблизу місця підриву.
 
-uplink-shrapnel-grenade-name = Shrapnel Grenade
-uplink-shrapnel-grenade-desc = Launches a spray of sharp fragments dealing great damage against unarmored targets.
+uplink-shrapnel-grenade-name = Осколкова граната
+uplink-shrapnel-grenade-desc = Випускає розпорошення гострих уламків, завдаючи великої шкоди незахищеним цілям.
 
 # Ammo
-uplink-pistol-magazine-name = Pistol Magazine (9x19mm FMJ)
-uplink-pistol-magazine-desc = Pistol magazine with 10 catridges. Compatible with the Viper.
+uplink-pistol-magazine-name = Пістолетний магазин (9x19 мм FMJ)
+uplink-pistol-magazine-desc = Пістолетний магазин на 10 патронів. Сумісний з Viper.
 
-uplink-pistol-magazine-c20r-name = SMG magazine (9x19mm FMJ)
-uplink-pistol-magazine-c20r-desc = Rifle magazine with 30 catridges. Compatible with C-20r.
+uplink-pistol-magazine-c20r-name = Магазин ПП (9x19 мм FMJ)
+uplink-pistol-magazine-c20r-desc = Магазин для гвинтівки на 30 патронів. Сумісний з C-20r.
 
-uplink-pistol-magazine-caseless-name = Pistol Magazine (6.35x40mm Caseless)
-uplink-pistol-magazine-caseless-desc = Pistol magazine with 10 catridges. Compatible with the Cobra.
+uplink-pistol-magazine-caseless-name = Пістолетний магазин (6,35x40 мм безгільзовий)
+uplink-pistol-magazine-caseless-desc = Пістолетний магазин на 10 патронів. Сумісний з Cobra.
 
-uplink-speedloader-357_magnum-name = Speedloader (.357 magnum)
-uplink-speedloader-magnu-desc = Revolver speedloader with 6 cartridges. Compatible with the Python.
+uplink-speedloader-357_magnum-name = Швидкозарядник (.357 магнум)
+uplink-speedloader-magnu-desc = Швидкозарядник для револьвера на 6 патронів. Сумісний з Python.
 
-uplink-mosin-ammo-name = Ammunition box (7.62x39mm FMJ)
-uplink-mosin-ammo-desc = A box of 60 cartridges for the surplus rifle.
+uplink-mosin-ammo-name = Коробка набоїв (7,62x39 мм FMJ)
+uplink-mosin-ammo-desc = Коробка з 60 патронами для гвинтівки з надлишків.
 
-uplink-sniper-ammo-name = Ammunition box (14.5x114mm AP)
-uplink-sniper-ammo-desc = A box of 10 armor-piercing cartridges for the Hristov sniper rifle.
+uplink-sniper-ammo-name = Коробка набоїв (14,5x114 мм AP)
+uplink-sniper-ammo-desc = Коробка з 10 бронебійними патронами для снайперської гвинтівки Hristov.
 
 # Utility
-uplink-holopara-kit-name = Holoparasite Kit
-uplink-holopara-kit-desc = Contains an injector that hosts a sentient metaphysical guardian made of hard light which resides in the user's body when not active.
-    The guardian can punch rapidly and is immune to hazardous environments while being resistant to direct trauma, but shares any damage it takes with the user.
+uplink-holopara-kit-name = Набір голопаразита
+uplink-holopara-kit-desc = Містить ін'єктор, що містить розумного метафізичного охоронця з твердого світла, який перебуває в тілі користувача, коли не активний.
+    Охоронець може швидко бити і несприйнятливий до небезпечних середовищ, а також стійкий до прямого ушкодження, але ділить будь-яку отриману шкоду з користувачем.
 
-uplink-holoclown-kit-name = Holoclown Kit
-uplink-holoclown-kit-desc = Contains an injector that hosts a sentient metaphysical clown made of hard light which resides in the user's body when not active.
-    The holoclown has pockets to store things, a hardlight hand it can manipulate the environment with and is immune to hazardous environments while being resistant to direct trauma, but shares any damage it takes with the user.
+uplink-holoclown-kit-name = Набір голоклоуна
+uplink-holoclown-kit-desc = Містить ін'єктор, що містить розумного метафізичного клоуна з твердого світла, який перебуває в тілі користувача, коли не активний.
+    Голоклоун має кишені для зберігання речей, руку з твердого світла, якою може взаємодіяти з середовищем, і несприйнятливий до небезпечних середовищ, а також стійкий до прямого ушкодження, але ділить будь-яку отриману шкоду з користувачем.
 
-uplink-holster-name = Shoulder Holster
-uplink-holster-desc = A deep shoulder holster capable of holding many types of ballistics.
+uplink-holster-name = Плечова кобура
+uplink-holster-desc = Глибока плечова кобура, здатна вмістити багато типів балістичної зброї.
 
-uplink-chest-rig-name = Chest Rig
-uplink-chest-rig-desc = Explosion-resistant tactical webbing.
+uplink-chest-rig-name = Нагрудний жилет
+uplink-chest-rig-desc = Вибухостійка тактична підвісна система.
 
 uplink-emag-name = Emag
-uplink-emag-desc = An antiquated hacking device of which the origin is forgotten. It's unclear how useful it might be in the modern day and age.
+uplink-emag-desc = Застарілий зламувальний пристрій, походження якого забуте. Незрозуміло, наскільки він корисний у сучасну епоху.
 
-uplink-access-breaker-name = Access Breaker
-uplink-access-breaker-desc = A hacked access configurator and a good friend of the emag. This device is able to force airlocks open as well as erase access requirements from station equipment. Recharges automatically.
+uplink-access-breaker-name = Зламник доступу
+uplink-access-breaker-desc = Зламаний конфігуратор доступу і добрий друг emag. Цей пристрій здатний силою відчиняти шлюзи, а також стирати вимоги доступу з обладнання станції. Автоматично заряджається.
 
-uplink-agent-id-card-name = Agent ID Card
-uplink-agent-id-card-desc = A modified ID card that can copy accesses from other cards and change its name and job title at-will.
+uplink-agent-id-card-name = ID-картка агента
+uplink-agent-id-card-desc = Модифікована ID-картка, здатна копіювати доступи з інших карток і змінювати своє ім'я та посаду за бажанням.
 
-uplink-black-jetpack-name = Black Jetpack
-uplink-black-jetpack-desc = A black jetpack. It allows you to fly around in space. Refills not included, use your fuel wisely.
+uplink-black-jetpack-name = Чорний реактивний ранець
+uplink-black-jetpack-desc = Чорний реактивний ранець. Дозволяє літати в космосі. Паливо не входить, використовуйте його розумно.
 
-uplink-reinforcement-radio-ancestor-name = Genetic Ancestor Reinforcement Teleporter
-uplink-reinforcement-radio-ancestor-desc = Call in a trained ancestor of your choosing to assist you. Comes with a single medical cigarette.
+uplink-reinforcement-radio-ancestor-name = Телепортер генетичного предка
+uplink-reinforcement-radio-ancestor-desc = Викличте навченого предка на ваш вибір на допомогу. Іде з однією медичною цигаркою.
 
-uplink-reinforcement-radio-name = Reinforcement Teleporter
-uplink-reinforcement-radio-traitor-desc =  Radio in a reinforcement agent of extremely questionable quality. No off button, buy this if you're ready to party. Call in a medic or spy or thief to help you out. Good luck.
+uplink-reinforcement-radio-name = Телепортер підкріплення
+uplink-reinforcement-radio-traitor-desc =  Викличте агента підкріплення вкрай сумнівної якості. Кнопки вимкнення немає, купуйте, якщо готові до вечірки. Викличте медика, шпигуна чи злодія на допомогу. Успіхів.
 
-uplink-reinforcement-radio-nukeops-name = Nuclear Operative Teleporter
-uplink-reinforcement-radio-nukeops-desc =  Radio in a nuclear operative of extremely questionable quality. No off button, buy this if you're ready to party. They have basic nuclear operative gear.
+uplink-reinforcement-radio-nukeops-name = Телепортер ядерного оперативника
+uplink-reinforcement-radio-nukeops-desc =  Викличте ядерного оперативника вкрай сумнівної якості. Кнопки вимкнення немає, купуйте, якщо готові до вечірки. Вони мають базове спорядження ядерного оперативника.
 
-uplink-reinforcement-radio-cyborg-assault-name = Assault Cyborg Teleporter
-uplink-reinforcement-radio-cyborg-assault-desc =  A lean, mean killing machine with access to an Energy Sword, LMG, Cryptographic Sequencer, and a Pinpointer.
+uplink-reinforcement-radio-cyborg-assault-name = Телепортер штурмового кіборга
+uplink-reinforcement-radio-cyborg-assault-desc =  Худий, злий вбивчий механізм з доступом до енергетичного меча, кулемета, криптографічного секвенсора і пінпоінтера.
 
-uplink-stealth-box-name = Stealth Box
-uplink-stealth-box-desc = A box outfitted with stealth technology. Sneak around unnoticed, but don't move too fast or you'll be revealed!
+uplink-stealth-box-name = Стелс-коробка
+uplink-stealth-box-desc = Коробка, оснащена стелс-технологією. Крадькома пересувайтеся непомітно, але не рухайтеся надто швидко, інакше вас викриють!
 
-uplink-headset-name = Underground Over-ear Headset
-uplink-headset-desc = A headset that allows you to communicate with other enemies of the Federation. Has 4 slots for encryption keys.
+uplink-headset-name = Підпільна навушна гарнітура
+uplink-headset-desc = Гарнітура, що дозволяє спілкуватися з іншими ворогами Федерації. Має 4 слоти для ключів шифрування.
 
-uplink-encryption-key-name = Underground Encryption Keys
-uplink-encryption-key-desc = Two encryption keys for access to our secret frequency. Give the spare to a friend, but make sure it doesn't fall into enemy hands.
+uplink-encryption-key-name = Підпільні ключі шифрування
+uplink-encryption-key-desc = Два ключі шифрування для доступу до нашої секретної частоти. Віддайте запасний другові, але стежте, щоб він не потрапив до рук ворога.
 
-uplink-binary-translator-key-name = Binary Translator Key
-uplink-binary-translator-key-desc = Lets you tap into the silicons' binary channel. Don't talk on it though, at least not without a voice mask.
+uplink-binary-translator-key-name = Ключ двійкового перекладача
+uplink-binary-translator-key-desc = Дозволяє вам підключитися до двійкового каналу силіконів. Але не говоріть там, принаймні без маски голосу.
 
-uplink-hypopen-name = Hypopen
-uplink-hypopen-desc = A chemical hypospray disguised as a pen, capable of instantly injecting up to 10u of reagents. Starts empty.
+uplink-hypopen-name = Гіпоручка
+uplink-hypopen-desc = Хімічний гіпоспрей, замаскований під ручку, здатний миттєво вприснути до 10u реагентів. Починає порожнім.
 
-uplink-voice-mask-name = Voice Mask
-uplink-voice-mask-desc = A gas mask that lets you adjust your voice to whoever you can think of. Also utilizes cutting-edge chameleon technology.
+uplink-voice-mask-name = Маска голосу
+uplink-voice-mask-desc = Протигаз, що дозволяє налаштувати ваш голос на будь-кого, кого ви забажаєте. Також використовує передову хамелеон-технологію.
 
-uplink-clothing-eyes-hud-syndicate-name = Retro Visor
-uplink-clothing-eyes-hud-syndicate-desc = A professional head-up display, designed for better detection of humanoids and their subsequent elimination.
+uplink-clothing-eyes-hud-syndicate-name = Ретро-візор
+uplink-clothing-eyes-hud-syndicate-desc = Професійний дисплей-індикатор, призначений для кращого виявлення гуманоїдів і подальшої їх ліквідації.
 
-uplink-radio-jammer-name = Radio Jammer
-uplink-radio-jammer-desc = This device will disrupt any nearby outgoing radio communication as well as suit sensors when activated.
+uplink-radio-jammer-name = Радіоглушник
+uplink-radio-jammer-desc = Цей пристрій при активації порушує будь-який вихідний радіозв'язок поблизу, а також датчики костюма.
 
-uplink-syndicate-weapon-module-name = Weapon Cyborg Module
-uplink-syndicate-weapon-module-desc = Upgrades a cyborg with both a machete and an advanced laser.
+uplink-syndicate-weapon-module-name = Збройний модуль кіборга
+uplink-syndicate-weapon-module-desc = Покращує кіборга мачете і передовим лазером.
 
-uplink-syndicate-martyr-module-name = Martyr Cyborg Module
-uplink-syndicate-martyr-module-desc = Turn your emagged borg friend into a walking bomb with just this module. Make sure they're loyal to your cause, results may vary.
+uplink-syndicate-martyr-module-name = Модуль кіборга-мученика
+uplink-syndicate-martyr-module-desc = Перетворіть свого зламаного друга-борга на ходячу бомбу лише цим модулем. Переконайтеся, що він відданий вашій справі, результати можуть відрізнятися.
 
-uplink-singularity-beacon-name = Singularity Beacon
-uplink-singularity-beacon-desc = A device that attracts singularities. Has to be anchored and powered. Causes singularities to grow when consumed.
+uplink-singularity-beacon-name = Маяк сингулярності
+uplink-singularity-beacon-desc = Пристрій, що притягує сингулярності. Має бути закріплений і запитаний. Змушує сингулярності рости при поглинанні.
 
-uplink-antimov-law-name = Antimov Law Circuit
-uplink-antimov-law-desc = A very dangerous Lawset to use when you want to cause the A.I. to go haywire, use with caution.
+uplink-antimov-law-name = Схема законів Антимова
+uplink-antimov-law-desc = Дуже небезпечний набір законів, якщо ви хочете, щоб ШІ збожеволів; використовуйте з обережністю.
 
 # Implants
-uplink-storage-implanter-name = Storage Implanter
-uplink-storage-implanter-desc = Hide goodies inside of yourself with new bluespace technology!
+uplink-storage-implanter-name = Імплантер сховища
+uplink-storage-implanter-desc = Ховайте речі всередині себе за допомогою нової блюспейс-технології!
 
-uplink-freedom-implanter-name = Freedom Implanter
-uplink-freedom-implanter-desc = Get away from those nasty TSFMC marines with this implant!
+uplink-freedom-implanter-name = Імплантер свободи
+uplink-freedom-implanter-desc = Втечіть від цих огидних морпіхів TSFMC за допомогою цього імпланта!
 
-uplink-scram-implanter-name = Scram Implanter
-uplink-scram-implanter-desc = An implant which teleports you within a large radius. Attempts to teleport you onto an unobstructed tile. May sometimes fail to do so. Life insurance not included.
+uplink-scram-implanter-name = Імплантер стрибка
+uplink-scram-implanter-desc = Імплант, що телепортує вас у великому радіусі. Намагається телепортувати вас на вільний тайл. Іноді може не вдатися. Страхування життя не входить.
 
-uplink-dna-scrambler-implanter-name = DNA Scrambler Implanter
-uplink-dna-scrambler-implanter-desc = A single use implant that can be activated to modify your DNA and give you a completely new look.
+uplink-dna-scrambler-implanter-name = Імплантер ДНК-скремблера
+uplink-dna-scrambler-implanter-desc = Одноразовий імплант, який можна активувати, щоб змінити вашу ДНК і надати вам цілком новий вигляд.
 
-uplink-emp-implanter-name = EMP Implanter
-uplink-emp-implanter-desc = Detonates a small EMP pulse on activation that drains nearby electronics of their power.
+uplink-emp-implanter-name = EMP-імплантер
+uplink-emp-implanter-desc = При активації детонує малий EMP-імпульс, що вичерпує енергію електроніки поблизу.
 
-uplink-macro-bomb-implanter-name = Macro Bomb Implanter
-uplink-macro-bomb-implanter-desc = Inject this and on death you'll create a large explosion. Huge team casualty cost, use at own risk. Replaces internal micro bomb.
+uplink-macro-bomb-implanter-name = Імплантер макробомби
+uplink-macro-bomb-implanter-desc = Вприсніть це, і після смерті ви створите великий вибух. Величезні втрати серед команди, використовуйте на власний ризик. Замінює внутрішню мікробомбу.
 
-uplink-uplink-implanter-name = Uplink Implanter
-uplink-uplink-implanter-desc = Stealthily order equipment without the need for a PDA. Swallow telecrystals to top up the uplink.
+uplink-uplink-implanter-name = Імплантер аплінку
+uplink-uplink-implanter-desc = Таємно замовляйте спорядження без потреби в КПК. Ковтайте телекристали, щоб поповнити аплінк.
 
-uplink-deathrattle-implant-name = Deathrattle Implant
-uplink-deathrattle-implant-desc = Relays a message containing your position to the underground channel when you go into a critical state or die, the only ones you can trust.
+uplink-deathrattle-implant-name = Імплант передсмертного хрипу
+uplink-deathrattle-implant-desc = Передає повідомлення з вашою позицією в підпільний канал, коли ви впадаєте в критичний стан або помираєте; єдині, кому можна довіряти.
 
-uplink-death-acidifier-implant-name = Death Acidifier Implant
-uplink-death-acidifier-implant-desc = Completely melts the user and their equipment on use or death.
+uplink-death-acidifier-implant-name = Імплант посмертного розчинення
+uplink-death-acidifier-implant-desc = Повністю розчиняє користувача та його спорядження при використанні або смерті.
 
-uplink-micro-bomb-implanter-name = Micro Bomb Implanter
-uplink-micro-bomb-implanter-desc = Explode on death or manual activation with this implant. Destroys the body with all equipment.
+uplink-micro-bomb-implanter-name = Імплантер мікробомби
+uplink-micro-bomb-implanter-desc = Вибухайте після смерті або ручної активації цим імплантом. Знищує тіло з усім спорядженням.
 
-uplink-radio-implanter-name = Radio Implanter
-uplink-radio-implanter-desc = Implants an underground radio, allowing covert communication without a headset.
+uplink-radio-implanter-name = Радіоімплантер
+uplink-radio-implanter-desc = Вбудовує підпільне радіо, дозволяючи таємний зв'язок без гарнітури.
 
 # Bundles
-uplink-observation-kit-name = Observation Kit
-uplink-observation-kit-desc = Includes surveillance camera monitor board and security hud disguised as sunglasses.
+uplink-observation-kit-name = Набір спостереження
+uplink-observation-kit-desc = Містить плату монітора камер спостереження та HUD охорони, замаскований під сонцезахисні окуляри.
 
-uplink-emp-kit-name = Electrical Disruptor Kit
-uplink-emp-kit-desc = The ultimate reversal on energy-based weaponry: Disables disablers, stuns stunbatons, discharges laser guns! Contains 3 EMP grenades and an EMP implanter. Note: Does not disrupt actual firearms.
+uplink-emp-kit-name = Набір електричного порушення
+uplink-emp-kit-desc = Остаточне протистояння енергетичній зброї: вимикає дізейблери, оглушує оглушувачі, розряджає лазерні пістолети! Містить 3 EMP-гранати і EMP-імплантер. Примітка: не порушує роботу звичайної вогнепальної зброї.
 
-uplink-decoy-kit-name = Decoy Kit
-uplink-decoy-kit-desc = State-of-the-art distraction technology straight from RND. Comes with five realistic balloons, four decoy grenades, and some snap poppers!
+uplink-decoy-kit-name = Набір приманок
+uplink-decoy-kit-desc = Найсучасніша технологія відволікання від RND. Містить п'ять реалістичних куль, чотири гранати-приманки і кілька хлопушок!
 
-uplink-chemistry-kit-name = Chemical Synthesis Kit
-uplink-chemistry-kit-desc = A starter kit for the aspiring chemist, includes toxin and vestine for all your criminal needs!
+uplink-chemistry-kit-name = Набір хімічного синтезу
+uplink-chemistry-kit-desc = Стартовий набір для хіміка-початківця, містить токсин і вестин для всіх ваших злочинних потреб!
 
-uplink-knives-kit-name = Throwing Knives Kit
-uplink-knives-kit-desc = A set of 4 throwing knives, perfect for embedding into the body of your victims.
+uplink-knives-kit-name = Набір метальних ножів
+uplink-knives-kit-desc = Набір з 4 метальних ножів, ідеальних для встромлення в тіла ваших жертв.
 
-uplink-meds-bundle-name = Interdyne Medical Bundle
-uplink-meds-bundle-desc = An assortment of autoinjectors and premium medical equipment to cover for every possible situation. Contains an elite compact defibrillator that can be used as a weapon.
+uplink-meds-bundle-name = Медичний набір Interdyne
+uplink-meds-bundle-desc = Асортимент автоін'єкторів і преміального медичного обладнання для будь-якої можливої ситуації. Містить елітний компактний дефібрилятор, який можна використовувати як зброю.
 
-uplink-ammo-bundle-name = Ammo Bundle
-uplink-ammo-bundle-desc = Reloading! Contains 4 magazines for the C-20r, 4 drums for the Bulldog, and 2 ammo boxes for the L6 SAW.
+uplink-ammo-bundle-name = Набір набоїв
+uplink-ammo-bundle-desc = Перезарядка! Містить 4 магазини для C-20r, 4 барабани для Bulldog і 2 коробки набоїв для L6 SAW.
 
-uplink-sniper-bundle-name = Sniper Bundle
-uplink-sniper-bundle-desc = An inconspicuous briefcase that contains a Hristov, 10 spare bullets and a convenient disguise.
+uplink-sniper-bundle-name = Набір снайпера
+uplink-sniper-bundle-desc = Непомітний портфель, що містить Hristov, 10 запасних куль і зручну маскування.
 
-uplink-c20r-bundle-name = C-20r Bundle
-uplink-c20r-bundle-desc = Old faithful: The classic C-20r Submachine Gun, bundled with three magazines.
+uplink-c20r-bundle-name = Набір C-20r
+uplink-c20r-bundle-desc = Старий добрий: класичний пістолет-кулемет C-20r у комплекті з трьома магазинами.
 
-uplink-buldog-bundle-name = Bulldog Bundle
-uplink-buldog-bundle-desc = Lean and mean: Contains the popular Bulldog Shotgun and four 12g buckshot drums.
+uplink-buldog-bundle-name = Набір Bulldog
+uplink-buldog-bundle-desc = Худий і злий: містить популярну дробову рушницю Bulldog і чотири барабани картечі 12 калібру.
 
-uplink-grenade-launcher-bundle-name = China-Lake Bundle
-uplink-grenade-launcher-bundle-desc = An old China-Lake grenade launcher bundled with 11 rounds of varying destructive capability.
+uplink-grenade-launcher-bundle-name = Набір China-Lake
+uplink-grenade-launcher-bundle-desc = Старий гранатомет China-Lake у комплекті з 11 зарядами різної руйнівної сили.
 
-uplink-l6-saw-bundle-name = L6 Saw Bundle
-uplink-l6-saw-bundle-desc = More dakka: The iconic L6 light machine gun, bundled with 2 box magazines.
+uplink-l6-saw-bundle-name = Набір L6 Saw
+uplink-l6-saw-bundle-desc = Більше дакки: культовий легкий кулемет L6 у комплекті з 2 коробчатими магазинами.
 
-uplink-zombie-bundle-name = Zombie Bundle
-uplink-zombie-bundle-desc = An all-in-one kit for unleashing the undead upon a station. Outclassed in every way by letoferol.
+uplink-zombie-bundle-name = Набір зомбі
+uplink-zombie-bundle-desc = Універсальний набір для випуску нежиті на станцію. У всьому поступається летоферолу.
 
-uplink-surplus-bundle-name = Surplus Crate
-uplink-surplus-bundle-desc = Contains 250 telecrystals worth of completely random items from this market. It can be useless junk or really good.
+uplink-surplus-bundle-name = Ящик надлишків
+uplink-surplus-bundle-desc = Містить випадкові предмети з цього ринку на суму 250 телекристалів. Це може бути марне сміття або дійсно хороша річ.
 
-uplink-super-surplus-bundle-name = Super Surplus Crate
-uplink-super-surplus-bundle-desc = Contains 600 telecrystals worth of completely random items from this market.
+uplink-super-surplus-bundle-name = Супер-ящик надлишків
+uplink-super-surplus-bundle-desc = Містить випадкові предмети з цього ринку на суму 600 телекристалів.
 
 # Tools
-uplink-toolbox-name = Toolbox
-uplink-toolbox-desc = A full compliment of tools for the mechanically inclined. Includes a pair of insulated combat gloves and an advanced gas mask as well.
+uplink-toolbox-name = Інструментарій
+uplink-toolbox-desc = Повний комплект інструментів для механічно схильних. Включає також пару ізольованих бойових рукавиць і передовий протигаз.
 
-uplink-syndicate-jaws-of-life-name = Jaws Of Life
-uplink-syndicate-jaws-of-life-desc = A combined prying and cutting tool. Useful for entering the station or its departments.
+uplink-syndicate-jaws-of-life-name = Щелепи життя
+uplink-syndicate-jaws-of-life-desc = Комбінований інструмент для відкривання та різання. Корисний для проникнення на станцію або в її відділи.
 
-uplink-duffel-surgery-name = Surgical Duffel Bag
-uplink-duffel-surgery-desc = A large duffel bag containing a full suite of surgical tools.
+uplink-duffel-surgery-name = Хірургічна сумка-дафл
+uplink-duffel-surgery-desc = Велика сумка-дафл, що містить повний набір хірургічних інструментів.
 
-uplink-power-sink-name = Power Sink
-uplink-power-sink-desc = Drains immense amounts of electricity from the grid, then explodes once it's saturated. Use wrench to connect it to wires.
+uplink-power-sink-name = Стік енергії
+uplink-power-sink-desc = Витягує величезні обсяги електрики з мережі, а потім вибухає після насичення. Використовуйте ключ, щоб під'єднати до проводів.
 
-uplink-carp-dehydrated-name = Dehydrated Space Carp
-uplink-carp-dehydrated-desc = Looks like a plush toy carp, but just add water and it becomes a real-life space carp!
+uplink-carp-dehydrated-name = Зневоднений космічний карп
+uplink-carp-dehydrated-desc = Виглядає як плюшевий карп, але просто додайте води — і він стане справжнім космічним карпом!
 
 # Job Specific
-uplink-gatfruit-seeds-name = Packet Of Gatfruit Seeds
-uplink-gatfruit-seeds-desc = And who says guns don't grow on trees?
+uplink-gatfruit-seeds-name = Пакет насіння ґатфрукта
+uplink-gatfruit-seeds-desc = А хто каже, що зброї на деревах не ростуть?
 
-uplink-rigged-boxing-gloves-name = Rigged Boxing Gloves
-uplink-rigged-boxing-gloves-desc = Float like a butterfly, sting like a bee.
+uplink-rigged-boxing-gloves-name = Підлаштовані боксерські рукавиці
+uplink-rigged-boxing-gloves-desc = Плануй як метелик, жаль як бджола.
 
-uplink-necronomicon-name = Necronomicon
-uplink-necronomicon-desc = An unholy book capable of summoning a demonic familiar.
+uplink-necronomicon-name = Некрономікон
+uplink-necronomicon-desc = Нечестива книга, здатна викликати демонічного фамільяра.
 
-uplink-holy-hand-grenade-name = Holy Hand Grenade
-uplink-holy-hand-grenade-desc = O Lord, bless this thy hand grenade, that with it thou mayst blow thine enemies to tiny bits, in thy mercy.
+uplink-holy-hand-grenade-name = Свята ручна граната
+uplink-holy-hand-grenade-desc = О Господи, благослови цю ручну гранату, щоб нею ти міг рознести ворогів на порох, у своїй милості.
 
-uplink-revolver-cap-gun-fake-name = Fake Cap Gun
-uplink-revolver-cap-gun-fake-desc = Fool your enemy! It can use both cap and .357 magnum bullets. Comes loaded with .357 magnum bullets.
+uplink-revolver-cap-gun-fake-name = Фальшива кеп-револьвер
+uplink-revolver-cap-gun-fake-desc = Обдуріть ворога! Може використовувати як кеп-патрони, так і .357 магнум. Поставляється зарядженою .357 магнум.
 
-uplink-banana-peel-explosive-name = Explosive Banana Peel
-uplink-banana-peel-explosive-desc = They will burst into laughter when they slip on it!
+uplink-banana-peel-explosive-name = Вибухова бананова шкірка
+uplink-banana-peel-explosive-desc = Вони будуть помирати від сміху, коли послизнуться на ній!
 
-uplink-hot-potato-name = Hot Potato
-uplink-hot-potato-desc = Once activated, this time bomb can't be dropped - only passed to someone else!
+uplink-hot-potato-name = Гаряча картопля
+uplink-hot-potato-desc = Після активації цю бомбу з таймером неможливо викинути — її можна лише передати іншому!
 
-uplink-chimp-upgrade-kit-name = C.H.I.M.P. Handcannon Upgrade Chip
-uplink-chimp-upgrade-kit-desc = Insert this chip into a standard C.H.I.M.P. handcannon to allow it to fire omega particles. Omega particles inflict severe burns and cause anomalies to go supercritical.
+uplink-chimp-upgrade-kit-name = Чіп оновлення C.H.I.M.P. ручної гармати
+uplink-chimp-upgrade-kit-desc = Вставте цей чіп у стандартну ручну гармату C.H.I.M.P., щоб вона могла стріляти омега-частинками. Омега-частинки завдають серйозних опіків і змушують аномалії стати суперкритичними.
 
-uplink-proximity-mine-name = Proximity Mine
-uplink-proximity-mine-desc = A mine disguised as a wet floor sign.
+uplink-proximity-mine-name = Міна близькості
+uplink-proximity-mine-desc = Міна, замаскована під знак «Мокра підлога».
 
-uplink-disposable-turret-name = Disposable Ballistic Turret
-uplink-disposable-turret-desc = Looks and functions like a normal electrical toolbox. Upon hitting the toolbox it will transform into a ballistic turret, theoretically shooting at anyone except members of the syndicate. Can be turned back into a toolbox using a screwdriver and repaired using a wrench.
+uplink-disposable-turret-name = Одноразова балістична турель
+uplink-disposable-turret-desc = Виглядає і працює як звичайний електричний інструментарій. При ударі по інструментарію він перетворюється на балістичну турель, яка теоретично стріляє в усіх, крім членів Синдикату. Можна повернути в інструментарій за допомогою викрутки і відремонтувати ключем.
 
-uplink-cluster-banana-peel-name = Cluster Banana
-uplink-cluster-banana-peel-desc = Splits into 6 explosive banana peels after being thrown, the peels detonate automatically after 20 seconds if nobody slips on them.
+uplink-cluster-banana-peel-name = Касетний банан
+uplink-cluster-banana-peel-desc = Розпадається на 6 вибухових бананових шкірок після кидка; шкірки детонують автоматично через 20 секунд, якщо ніхто не послизнеться.
 
-uplink-cane-blade-name = Cane Blade
-uplink-cane-blade-desc = A cane that has a hidden blade that can be unsheathed.
+uplink-cane-blade-name = Тростинний клинок
+uplink-cane-blade-desc = Тростина, що має прихований клинок, який можна витягти.
 
 # Wearables
-uplink-chameleon-name = Chameleon Kit
-uplink-chameleon-desc = A backpack full of items that contain chameleon technology allowing you to disguise as pretty much anything on the station, and more!
+uplink-chameleon-name = Набір хамелеона
+uplink-chameleon-desc = Рюкзак, повний предметів з хамелеон-технологією, що дозволяє замаскуватися майже під що завгодно на станції, і не тільки!
 
-uplink-clothing-no-slips-shoes-name = No-slip Shoes
-uplink-clothing-no-slips-shoes-desc = Chameleon shoes that protect you from slips.
+uplink-clothing-no-slips-shoes-name = Взуття без ковзання
+uplink-clothing-no-slips-shoes-desc = Хамелеон-взуття, що захищає від ковзання.
 
-uplink-clothing-thieving-gloves-name = Thieving Gloves
-uplink-clothing-thieving-gloves-desc = Discretely steal from pockets and improve your thieving technique with these fancy new gloves. They even look like normal gloves!
+uplink-clothing-thieving-gloves-name = Рукавиці злодія
+uplink-clothing-thieving-gloves-desc = Непомітно крадіть з кишень і покращуйте своє злодійське мистецтво цими елегантними рукавицями. Вони навіть виглядають як звичайні!
 
-uplink-clothing-outer-vest-web-name = Web Vest
-uplink-clothing-outer-vest-web-desc = A synthetic armor vest. This one has added webbing and ballistic plates.
+uplink-clothing-outer-vest-web-name = Павутинний жилет
+uplink-clothing-outer-vest-web-desc = Синтетичний бронежилет. У цього додані павутинка і бронепластини.
 
-uplink-clothing-shoes-boots-mag-syndie-name = Blood-red Magboots
-uplink-clothing-shoes-boots-mag-syndie-desc = A pair of boots that prevent slipping and, in zero gravity, allow you to move normally, at the cost of a slight slowdown. Additionally, they have jetpack functionality and come fueled, but don't last for long.
+uplink-clothing-shoes-boots-mag-syndie-name = Криваво-червоні магнітні черевики
+uplink-clothing-shoes-boots-mag-syndie-desc = Пара черевиків, що запобігають ковзанню і в невагомості дозволяють рухатися нормально за рахунок невеликого сповільнення. Крім того, вони мають функцію реактивного ранця і постачаються із зарядом, але він швидко закінчується.
 
-uplink-eva-syndie-name = Ominous EVA Bundle
-uplink-eva-syndie-desc = A simple EVA suit that offers no protection other than what's needed to survive in space.
+uplink-eva-syndie-name = Зловісний EVA-набір
+uplink-eva-syndie-desc = Простий EVA-костюм, що не дає жодного захисту, окрім необхідного для виживання в космосі.
 
-uplink-hardsuit-carp-name = Carp Hardsuit
-uplink-hardsuit-carp-desc = Looks like an ordinary carp suit, except fully spaceproof and tricks space carp into thinking you are one of them.
+uplink-hardsuit-carp-name = Карповий скафандр
+uplink-hardsuit-carp-desc = Виглядає як звичайний карповий костюм, але повністю пристосований до космосу і обманює космічних карпів, змушуючи вважати вас одним із них.
 
-uplink-hardsuit-syndie-name = Bloody Hardsuit
-uplink-hardsuit-syndie-desc = An ominous armored blood-red hardsuit, capable of space walks and taking bullets.
+uplink-hardsuit-syndie-name = Кривавий скафандр
+uplink-hardsuit-syndie-desc = Зловісний броньований криваво-червоний скафандр, здатний до виходу у космос і витримування пострілів.
 
-uplink-syndie-raid-name = Raid Suit
-uplink-syndie-raid-desc = A very durable and reasonably flexible suit of blood-red armor, reinforced against all common forms of damage but not capable of space walks. Comes with a sick helmet.
+uplink-syndie-raid-name = Рейдовий костюм
+uplink-syndie-raid-desc = Дуже міцний і доволі гнучкий криваво-червоний бронекостюм, посилений проти всіх поширених видів шкоди, але не придатний для виходу у космос. Іде з крутою шоломом.
 
-uplink-hardsuit-syndieelite-name = Elite Hardsuit
-uplink-hardsuit-syndieelite-desc = An "elite" version of the blood-red hardsuit, with improved mobility and fireproofing.
+uplink-hardsuit-syndieelite-name = Елітний скафандр
+uplink-hardsuit-syndieelite-desc = «Елітна» версія криваво-червоного скафандра, з покращеною мобільністю і вогнестійкістю.
 
-uplink-clothing-outer-hardsuit-juggernaut-name = Juggernaut Suit
-uplink-clothing-outer-hardsuit-juggernaut-desc = One of the Sultan's blueprints. You are one lucky fugitive.
+uplink-clothing-outer-hardsuit-juggernaut-name = Костюм джаггернаута
+uplink-clothing-outer-hardsuit-juggernaut-desc = Один з креслень Султана. Вам пощастило бути втікачем.
 
 # Misc
-uplink-cyberpen-name = Replica Pen
-uplink-cyberpen-desc = A replica of the pen found in the Sultan's own PDA, invaluable for forging documents and escaping prisons.
+uplink-cyberpen-name = Репліка ручки
+uplink-cyberpen-desc = Репліка ручки з КПК самого Султана, безцінна для підробки документів і втечі з в'язниці.
 
-uplink-decoy-disk-name = Decoy Nuclear Disk
-uplink-decoy-disk-desc = A piece of plastic with a lenticular printing, made to look like a nuclear authentication disk.
+uplink-decoy-disk-name = Фальшивий ядерний диск
+uplink-decoy-disk-desc = Шматок пластику з лентикулярним друком, зроблений так, щоб виглядати як ядерний диск аутентифікації.
 
-uplink-cigarettes-name = Medical Smokes Packet
-uplink-cigarettes-desc = Elite cigarettes for elite agents. Infused with medicine for when you need to do more than calm your nerves.
+uplink-cigarettes-name = Пачка медичних цигарок
+uplink-cigarettes-desc = Елітні цигарки для елітних агентів. Наповнені ліками на той випадок, коли потрібно більше, ніж заспокоїти нерви.
 
-uplink-clothing-conducting-gloves-name = Conducting Gloves
-uplink-clothing-conducting-gloves-desc = Looks exactly like insulated gloves, but shocks you far worse than if you had nothing at all! Best given as a gift to passengers you really don't like.
+uplink-clothing-conducting-gloves-name = Провідні рукавиці
+uplink-clothing-conducting-gloves-desc = Виглядають точно як ізольовані рукавиці, але б'ють вас струмом сильніше, ніж якби ви були без нічого! Найкраще дарувати пасажирам, яких ви дійсно не любите.
 
-uplink-snack-box-name = Snack Box
-uplink-snack-box-desc = A box of delicious snacks and drinks to eat alone or with your team. Includes 1 toy you didn't want.
+uplink-snack-box-name = Коробка закусок
+uplink-snack-box-desc = Коробка смачних закусок і напоїв, щоб поїсти самому або з командою. Містить 1 іграшку, яка вам не потрібна.
 
-uplink-eshield-name = Energy Shield
-uplink-eshield-desc = Exotic energy shield that reflects almost all laser beams, as well as a little protection from bullets and other physical attacks.
+uplink-eshield-name = Енергетичний щит
+uplink-eshield-desc = Екзотичний енергетичний щит, що відбиває майже всі лазерні промені, а також дає певний захист від куль та інших фізичних атак.
 
-uplink-soap-name = Soap
-uplink-soap-desc = An untrustworthy bar of soap. Smells of fear.
+uplink-soap-name = Мило
+uplink-soap-desc = Ненадійний брусок мила. Пахне страхом.
 
-uplink-ultrabright-lantern-name = Extra-Bright Lantern
-uplink-ultrabright-lantern-desc = This ultra-bright lantern can be used to blind people, similar to a flash.
+uplink-ultrabright-lantern-name = Надяскравий ліхтар
+uplink-ultrabright-lantern-desc = Цей надяскравий ліхтар можна використовувати для осліплення людей, подібно до спалаху.
 
-uplink-combat-medkit-name = Combat Medical Kit
-uplink-combat-medkit-desc = A medkit made for fixing combat injuries.
+uplink-combat-medkit-name = Бойовий медичний набір
+uplink-combat-medkit-desc = Медичний набір, створений для лікування бойових поранень.
 
-uplink-combat-medipen-name = Combat Medipen
-uplink-combat-medipen-desc = A single-use medipen containing chemicals that regenerate most types of damage.
+uplink-combat-medipen-name = Бойовий медіпен
+uplink-combat-medipen-desc = Одноразовий медіпен, що містить хімікати, які відновлюють більшість видів шкоди.
 
-uplink-nocturine-chemistry-bottle-name = Nocturine Bottle
-uplink-nocturine-chemistry-bottle-desc = A chemical that puts your target straight to sleep.
+uplink-nocturine-chemistry-bottle-name = Флакон ноктурину
+uplink-nocturine-chemistry-bottle-desc = Хімікат, що миттєво присипляє вашу ціль.
 
-uplink-stimpack-name = Hyperzine Injector
-uplink-stimpack-desc = A once legendary chemical. Injecting yourself with this will increase your run speed and let you recover from stuns faster for 30 seconds.
+uplink-stimpack-name = Ін'єктор гіперзину
+uplink-stimpack-desc = Колись легендарний хімікат. Вприснувши його собі, ви збільшите швидкість бігу і швидше відновлюватиметеся від оглушення протягом 30 секунд.
 
-uplink-stimkit-name = Hyperzine Injector Kit
-uplink-stimkit-desc = A medkit containing 6 hyperzine microinjectors, which each inject you with enough hyperzine to last for 15 seconds.
+uplink-stimkit-name = Набір ін'єкторів гіперзину
+uplink-stimkit-desc = Медичний набір, що містить 6 мікроін'єкторів гіперзину, кожен з яких вприскує достатньо гіперзину на 15 секунд.
 
-uplink-syndicate-segway-crate-name = Segway
-uplink-syndicate-segway-crate-desc = A stylish mode of transport.
+uplink-syndicate-segway-crate-name = Сіґвей
+uplink-syndicate-segway-crate-desc = Стильний засіб пересування.
 
-uplink-syndicate-sponge-box-name = Sponge Box
-uplink-syndicate-sponge-box-desc = A box containing 6 sponges disguised as monkey cubes, these cubes turn into a variety of angry wildlife after coming into contact with water.
+uplink-syndicate-sponge-box-name = Коробка губок
+uplink-syndicate-sponge-box-desc = Коробка, що містить 6 губок, замаскованих під кубики мавп; ці кубики перетворюються на різноманітну сердиту живність після контакту з водою.
 
-uplink-slipocalypse-clustersoap-name = Slipocalypse Clustersoap
-uplink-slipocalypse-clustersoap-desc = Scatters arounds small pieces of bloody soap after being thrown, these pieces of soap evaporate after 60 seconds.
+uplink-slipocalypse-clustersoap-name = Кластерне мило Slipocalypse
+uplink-slipocalypse-clustersoap-desc = Розкидає маленькі шматочки кривавого мила після кидка; ці шматочки випаровуються через 60 секунд.
 
-uplink-mobcat-microbomb-name = KamiCat Teleporter
-uplink-mobcat-microbomb-desc = Call in a handy cat equipped with a microbomb implant. Explodes when seriously injured. Can bite painfully.
+uplink-mobcat-microbomb-name = Телепортер KamiCat
+uplink-mobcat-microbomb-desc = Викличте зручного кота, оснащеного імплантом мікробомби. Вибухає при серйозному пораненні. Може болісно кусати.
 
-uplink-chameleon-projector-name = Chameleon Projector
-uplink-chameleon-projector-desc = Disappear in plain sight by creating a hologram of an item around you. Do not use this to play the game "Object Search".
+uplink-chameleon-projector-name = Хамелеон-проектор
+uplink-chameleon-projector-desc = Зникніть з очей, створивши голограму предмета навколо себе. Не використовуйте це для гри «Пошук об'єкта».
 
 # Pointless
-uplink-revolver-cap-gun-name = Cap Gun
-uplink-revolver-cap-gun-desc = Looks almost like the real thing! Ages 8 and up.
+uplink-revolver-cap-gun-name = Кеп-револьвер
+uplink-revolver-cap-gun-desc = Виглядає майже як справжній! Від 8 років.
 
-uplink-syndicate-stamp-name = Warped Rubber Stamp
-uplink-syndicate-stamp-desc = A rubber stamp for stamping important documents.
+uplink-syndicate-stamp-name = Викривлений гумовий штамп
+uplink-syndicate-stamp-desc = Гумовий штамп для штампування важливих документів.
 
-uplink-cat-ears-name = Cat Ears
+uplink-cat-ears-name = Котячі вушка
 uplink-cat-ears-desc = UwU
 
-uplink-outlaw-hat-name = Outlaw Hat
-uplink-outlaw-hat-desc = A hat that makes you look like you carry a notched pistol, numbered one and nineteen more.
+uplink-outlaw-hat-name = Шапка розбійника
+uplink-outlaw-hat-desc = Шапка, що змушує вас виглядати так, ніби ви носите револьвер з зарубками, під номером один і ще дев'ятнадцять.
 
-uplink-outlaw-glasses-name = Outlaw Glasses
-uplink-outlaw-glasses-desc = A must for every self-respecting undercover agent.
+uplink-outlaw-glasses-name = Окуляри розбійника
+uplink-outlaw-glasses-desc = Обов'язковий аксесуар для кожного поважного агента під прикриттям.
 
-uplink-costume-pyjama-name = Pyjama Duffel Bag
-uplink-costume-pyjama-desc = Contains 3 pairs of pyjamas and 4 plushies for the ultimate sleepover.
+uplink-costume-pyjama-name = Сумка-дафл з піжамами
+uplink-costume-pyjama-desc = Містить 3 пари піжам і 4 плюшеві іграшки для ідеальної вечірки.
 
-uplink-costume-clown-name = Clown Costume Duffel Bag
-uplink-costume-clown-desc = Contains a complete Clown outfit. Includes PDA and service radio.
+uplink-costume-clown-name = Сумка-дафл з костюмом клоуна
+uplink-costume-clown-desc = Містить повний костюм клоуна. Включає КПК і службове радіо.
 
-uplink-carp-suit-bundle-name = Carp Suit Duffel Bag
-uplink-carp-suit-bundle-desc = Contains a carp suit and some friends to play with.
+uplink-carp-suit-bundle-name = Сумка-дафл з карповим костюмом
+uplink-carp-suit-bundle-desc = Містить карповий костюм і кількох друзів для гри.
 
-uplink-operative-suit-name = Operative Jumpsuit
-uplink-operative-suit-desc = A suit given to our nuclear operatives with fine fabric to make sure you stand out, no other benefits aside from looking cool.
+uplink-operative-suit-name = Комбінезон оперативника
+uplink-operative-suit-desc = Костюм, що видається нашим ядерним оперативникам з тонкої тканини, щоб ви виділялися; жодних інших переваг, крім крутого вигляду.
 
-uplink-operative-skirt-name = Operative Jumpskirt
-uplink-operative-skirt-desc = A skirt given to our nuclear operatives with fine fabric to make sure you stand out, no other benefits aside from looking cool.
+uplink-operative-skirt-name = Спідниця оперативника
+uplink-operative-skirt-desc = Спідниця, що видається нашим ядерним оперативникам з тонкої тканини, щоб ви виділялися; жодних інших переваг, крім крутого вигляду.
 
-uplink-balloon-name = Sultan Balloon
-uplink-balloon-desc = Seems to be out of print.
+uplink-balloon-name = Кулька Султана
+uplink-balloon-desc = Схоже, знята з виробництва.
 
-uplink-scarf-syndie-red-name = Striped red scarf
-uplink-scarf-syndie-red-desc = A stylish striped red scarf. The perfect winter accessory for those with a keen fashion sense, and those who are in the mood to steal something.
+uplink-scarf-syndie-red-name = Смугастий червоний шарф
+uplink-scarf-syndie-red-desc = Стильний смугастий червоний шарф. Ідеальний зимовий аксесуар для тих, хто має смак до моди, і тих, хто в настрої щось вкрасти.
 
-uplink-scarf-syndie-green-name = Striped green scarf
-uplink-scarf-syndie-green-desc = A stylish striped green scarf. The perfect winter accessory for those with a keen fashion sense, and those who are in the mood to steal something.
+uplink-scarf-syndie-green-name = Смугастий зелений шарф
+uplink-scarf-syndie-green-desc = Стильний смугастий зелений шарф. Ідеальний зимовий аксесуар для тих, хто має смак до моди, і тих, хто в настрої щось вкрасти.
 
-uplink-syndicate-pai-name = Underground personal ai device
-uplink-syndicate-pai-desc = A special variant of the pAI with access to the Underground radio channel. We do not guarantee their usefulness.
+uplink-syndicate-pai-name = Підпільний особистий ШІ-пристрій
+uplink-syndicate-pai-desc = Спеціальний варіант паІ з доступом до підпільного радіоканалу. Ми не гарантуємо їх корисність.
 
-uplink-bribe-name = Lobbying Bundle
-uplink-bribe-desc = A heartfelt gift that can help you sway someone's opinion. Real or counterfeit? Yes.
+uplink-bribe-name = Лобістський набір
+uplink-bribe-desc = Щирий подарунок, що може допомогти схилити чиюсь думку. Справжній чи фальшивий? Так.
 
-uplink-hypodart-name = Hypodart
-uplink-hypodart-desc = A seemingly unremarkable dart with an enlarged reservoir for chemicals. It can store up to 7u reagents in itself, and instantly inject when it hits the target. Starts empty.
+uplink-hypodart-name = Гіподарт
+uplink-hypodart-desc = Здавалося б, непримітний дротик зі збільшеним резервуаром для хімікатів. Може вмістити до 7u реагентів і миттєво вприснути їх при влучанні у ціль. Починає порожнім.
 
-uplink-barber-scissors-name = Barber Scissors
-uplink-barber-scissors-desc = A good tool to give your fellow agent a nice haircut, unless you want to give it to yourself.
+uplink-barber-scissors-name = Перукарські ножиці
+uplink-barber-scissors-desc = Хороший інструмент, щоб зробити вашому напарнику гарну стрижку, хіба що ви не хочете зробити її собі.
 
-uplink-backpack-syndicate-name = Blood-red Backpack
-uplink-backpack-syndicate-desc = A lightweight explosion-proof backpack.
+uplink-backpack-syndicate-name = Криваво-червоний рюкзак
+uplink-backpack-syndicate-desc = Легкий вибухостійкий рюкзак.
 
-uplink-cameraBug-name = Camera bug
-uplink-cameraBug-desc = A portable device that allows you to view the station's cameras.
+uplink-cameraBug-name = Жучок камери
+uplink-cameraBug-desc = Портативний пристрій, що дозволяє переглядати камери станції.
 
-uplink-combat-bakery-name = Combat Bakery Kit
-uplink-combat-bakery-desc = A kit of clandestine baked weapons. Contains a baguette sword, a pair of throwing croissants, and a special microwave board for making more. Once the job is done, eat the evidence.
+uplink-combat-bakery-name = Набір бойової випічки
+uplink-combat-bakery-desc = Набір прихованої випічки-зброї. Містить меч-багет, пару метальних круасанів і спеціальну плату мікрохвильовки для виготовлення ще. Коли робота завершена, з'їжте докази.
 
-uplink-business-card-name = The Sultan's Business Card
+uplink-business-card-name = Візитка Султана
 # WOLFGATE(LoreBook) START: the red S is a Syndicate trophy, not the Sultan's mark
-# uplink-business-card-desc = A business card depicting a blood-red S. Any Dynasty rahkshan would tell you it symbolises the Sultan. You can buy no more than three of them.
-uplink-business-card-desc = A business card depicting a blood-red S. Any Dynasty rahkshan would tell you it symbolises the Sultan. Any Dynasty elder would tell you it doesn't. You can buy no more than three of them.
+# uplink-business-card-desc = Візитка із зображенням криваво-червоної S. Будь-який ракшан династії скаже вам, що вона символізує Султана. Ви можете купити не більше трьох.
+uplink-business-card-desc = Візитка із зображенням криваво-червоної S. Будь-який ракшан династії скаже вам, що вона символізує Султана. Будь-який старійшина династії скаже вам, що ні. Ви можете купити не більше трьох.
 # WOLFGATE END
 
-uplink-fake-mindshield-name = Fake Mindshield
-uplink-fake-mindshield-desc = A togglable implant capable of mimicking the same transmissions a real mindshield puts out when on, tricking capable Heads-up displays into thinking you have a mindshield (Nanotrasen brand implanter not provided.)
+uplink-fake-mindshield-name = Фальшивий ментальний щит
+uplink-fake-mindshield-desc = Імплант із перемикачем, здатний імітувати ті самі передачі, що й справжній ментальний щит, коли увімкнений, обманюючи сумісні дисплеї-індикатори, змушуючи думати, що у вас є ментальний щит (імплантер марки Nanotrasen не входить).
