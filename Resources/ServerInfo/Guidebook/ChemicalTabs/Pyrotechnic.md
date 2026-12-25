@@ -1,3 +1,3 @@
-# Pyrotechnics
-These chemicals are flammable and causes hazardous effects when making them (Plasma gas and explosions). It is recommended to make these chemicals in a safe environment.
+# Піротехніка
+Ці хімікати є легкозаймистими і спричиняють небезпечні ефекти при їх виготовленні (газ плазми та вибухи). Рекомендується виготовляти ці хімікати в безпечному середовищі.
 <GuideReagentGroupEmbed Group="Pyrotechnic"/>
