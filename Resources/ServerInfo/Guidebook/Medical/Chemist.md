@@ -1,11 +1,11 @@
-# Chemist
-Now you've done it. You picked the one job where -math- is mandatory. Grab your beaker, pull up a chair, and get cracking, it's time to cook up some chems.
+# Хімік
+Отже, ви це зробили. Ви обрали ту єдину роботу, де -математика- є обов'язковою. Беріть ваш стакан, сідайте і починайте працювати, час варити хімікати.
 
-While chemists primarily make medications, there's a very wide variety of chemicals that can be made, all of which are showcased in the Chemicals entry of the Guidebook.
+Хоча хіміки в основному виготовляють ліки, існує дуже широкий спектр хімікатів, що їх можна зробити, і всі вони представлені у розділі «Хімікати» Гайдбуку.
 
-[Click here to see a complete list of chemicals.](Chemicals)
+[Натисніть тут, щоб побачити повний список хімікатів.](Chemicals)
 
-## Equipment:
+## Спорядження:
 
   <Box>
     <GuideEntityEmbed Entity="ChemDispenser"/>
@@ -21,25 +21,25 @@ While chemists primarily make medications, there's a very wide variety of chemic
     <GuideEntityEmbed Entity="PillCanister"/>
   </Box>
 
-## The Basics:
-Chemistry is fairly straightforward once you know what to expect. Here's a simple, step-by-step process on how to begin.
+## Основи:
+Хімія досить проста, коли ви знаєте, чого очікувати. Ось простий покроковий процес для початку.
 
-- Grab a beaker, Pill Canister, and if desired, some Bottles.
-- Place the beaker in the Chemical Dispenser, and Pill Canister (or bottle) in the Chem Master.
-- Open the Chemical Dispenser UI, and make your mix. Recipes are in other sections of the guidebook.
-- Alt-click the dispenser to remove your beaker, and place it in the Chem Master.
-- Open the Chem Master UI. On the Input tab, move your mix into the buffer.
-- Move to the Output tab, customise your pill, and press the Create button.
-- Alt-click the Chem Master to get the pill bottle out. You may have to remove the beaker first.
-- Click on a table, crate, or another surface to empty the pill bottle if desired. Alternatively, store or empty it into another storage container.
+- Візьміть стакан, пігулковий контейнер і, якщо бажаєте, деякі пляшки.
+- Помістіть стакан у Хімічний дозатор, а пігулковий контейнер (або пляшку) — у Хімічний майстер.
+- Відкрийте інтерфейс Хімічного дозатора і зробіть вашу суміш. Рецепти знаходяться в інших розділах гайдбуку.
+- Alt-клікніть дозатор, щоб вийняти ваш стакан, і помістіть його у Хімічний майстер.
+- Відкрийте інтерфейс Хімічного майстра. На вкладці «Ввід» перемістіть вашу суміш у буфер.
+- Перейдіть на вкладку «Вивід», налаштуйте вашу пігулку і натисніть кнопку «Створити».
+- Alt-клікніть Хімічний майстер, щоб вийняти пігулкову пляшку. Можливо, спочатку доведеться вийняти стакан.
+- Клікніть на стіл, ящик або іншу поверхню, щоб спорожнити пігулкову пляшку, якщо бажаєте. Або зберігайте, або спорожніть її в інший контейнер.
 
-That's it, you've made your first set of pills! Consider checking with Medical Doctors and other crew to see what else may be requested, refilling the medical kits in medbay storage, or just experimenting!
+Ось і все, ви зробили ваш перший набір пігулок! Варто перевірити з Медичними лікарями та іншим екіпажем, що ще можуть попросити, поповнити медичні набори в сховищі медблоку або просто експериментувати!
 
-You can also use the hand labeler to organize individual bottles or bags without using the Chem Master labeling system.
+Ви також можете використовувати ручний етикетувальник для організації окремих пляшок або пакетів без використання системи етикетування Хімічного майстра.
 
-## Extra Content:
+## Додатковий контент:
 
-Speaking of experimentation, there are a few more toy you can use when it comes to chemistry. This job requires a lot of trial and error, but it was worth mentioning that these things exist! It's up to you to figure out what to make with them.
+Говорячи про експерименти, є ще кілька іграшок, які можна використовувати в хімії. Ця робота вимагає багато спроб і помилок, але варто згадати, що ці речі існують! Вам належить з'ясувати, що з них можна виготовити.
 
   <Box>
     <GuideEntityEmbed Entity="ModularGrenade"/>
