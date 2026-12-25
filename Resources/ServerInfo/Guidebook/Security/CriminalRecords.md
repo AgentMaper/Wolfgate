@@ -1,38 +1,38 @@
-﻿  # Criminal Records
-  The criminal records console is accessible in every station's security department, it serves the purpose of tracking and managing the criminal history and status of anybody part of the crew manifest.
+  # Кримінальні записи
+  Консоль кримінальних записів доступна в службі безпеки кожної станції, вона служить для відстеження і керування кримінальною історією та статусом будь-кого з екіпажу маніфесту.
 
   <Box>
   <GuideEntityEmbed Entity="ComputerCriminalRecords"/>
   </Box>
 
-  Anyone can open the console's UI, but only those with Security access can modify anything.
+  Будь-хто може відкрити інтерфейс консолі, але змінювати щось можуть лише ті, хто має доступ до Безпеки.
 
-  The UI is composed by the following elements:
-  - A search bar that has a filter next to it that lets you filter the crewmembers by their names, fingerprints or DNA.
+  Інтерфейс складається з таких елементів:
+  - Рядок пошуку, поруч із яким є фільтр, що дозволяє фільтрувати членів екіпажу за іменами, відбитками пальців або ДНК.
 
-  - A list of all the crewmembers in the manifest, selecting one of the entries will make the criminal records of a crewmember appear. The list is filtered by the search bar so make sure it's empty if you want an overall overview!
+  - Список усіх членів екіпажу в маніфесті, вибір одного з записів показує кримінальні записи члена екіпажу. Список фільтрується рядком пошуку, тож переконайтеся, що він порожній, якщо хочете загальний огляд!
 
-  - The criminal records themselves
+  - Самі кримінальні записи
 
-  - The filter button below the crew list can be used to show only wanted, detained, or paroled crew.
-  In the record section you can:
-    - See security-related information about a crewmember like their name, fingerprints and DNA.
+  - Кнопка фільтра під списком екіпажу може використовуватися для показу лише розшукуваних, затриманих або умовно звільнених.
+  У розділі записів ви можете:
+    - Бачити інформацію, пов'язану з безпекою, про члена екіпажу, як-от ім'я, відбитки пальців і ДНК.
 
-    - Change the security status between [color=gray]None[/color], [color=yellow]Wanted[/color] and [color=red]Detained[/color]. When setting it to Wanted you will be asked to write a reason.
+    - Змінювати статус безпеки між [color=gray]Ні[/color], [color=yellow]Розшукується[/color] і [color=red]Затриманий[/color]. При встановленні «Розшукується» вас попросять написати причину.
 
-    - If they are wanted, you can see the reason given below the status dropdown.
+    - Якщо вони розшукувані, ви можете бачити причину під випадаючим списком статусу.
 
-    - Once someone has been arrested, update their status on the console so everyone knows they no longer need to be captured.
+    - Після арешту когось оновіть їхній статус у консолі, щоб усі знали, що їх більше не потрібно ловити.
 
-    - After they've done their time, release them and update their status to None so nobody thinks they are an escaped convict.
+    - Після того як вони відбули свій термін, звільніть їх і оновіть статус на «Ні», щоб ніхто не думав, що вони втікачі.
 
-    - Open the Crime History window to check or modify it.
+    - Відкрити вікно історії злочинів, щоб перевірити або змінити її.
 
-  The Crime History window lists someone's crimes and can be modified in multiple ways:
-    - Automatically, just by setting someone's status to arrested. The reason will be added to "ARRESTED:" so it's easy to see the automated entries.
+  Вікно історії злочинів перелічує чиїсь злочини і може бути змінене кількома способами:
+    - Автоматично, просто встановивши статус когось на «арештований». Причина буде додана до «АРЕШТОВАНИЙ:», щоб легко бачити автоматичні записи.
 
-    - Adding a new line by clicking "Add" and writing something in the input box. When adding a record, remember to mention their crime and sentence, the console will automatically insert the shift's time so you don't need to!
+    - Додавання нового рядка кліком на «Додати» і написанням чогось у полі вводу. При додаванні запису не забудьте згадати їхній злочин і вирок, консоль автоматично вставить час зміни, тож вам не треба!
 
-    - Select a line of unwanted history and click "Delete" to remove it. Excellent for keeping records clean from the clown's stolen ID antics.
+    - Вибір рядка небажаної історії і клік на «Видалити», щоб його прибрати. Чудово для підтримання записів чистими від витівок клоуна з украденим ID.
 
-  Now you can be the desk jockey you've always wanted to be.
+  Тепер ви можете бути тим паперовим службовцем, яким завжди хотіли бути.
