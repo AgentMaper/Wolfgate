@@ -1,22 +1,19 @@
-  # Yowie
+  # Йові
 
   <Box>
     <GuideEntityEmbed Entity="MobYowie" Caption=""/>
   </Box>
 
-  Yowie are a once-thought urban myth, turned newly discovered mystical species of bipedal hairy creature.
-  Their body is larger than most other species in stature, with the downside of them [color=#AAFF00]not being able to fit into most Nanotrasen external wear or shoes[/color], or [color=#AAFF00]being able to be carried by others[/color].
-  Their fur also allows them to take [color=#baf2ef]less cold damage[/color] but suffer [color=#ec3a3a]slightly more heat damage[/color].
+  Йові — колись вважаний міським міфом, нещодавно відкритий містичний вид двоногих волохатих створінь.
+  Їхнє тіло більше за більшість інших видів, з недоліком того, що [color=#AAFF00]вони не поміщаються в більшість зовнішнього одягу або взуття Нанотрасен[/color], або [color=#AAFF00]не можуть бути перенесені іншими[/color].
+  Їхнє хутро також дозволяє їм отримувати [color=#baf2ef]менше шкоди від холоду[/color], але страждати від [color=#ec3a3a]трохи більшої шкоди від тепла[/color].
 
+  Їхній зріст робить їхній удар без зброї [color=#ec3a3a]вдвічі сильнішим[/color] за удар людини.
 
-  Their stature makes their unarmed punch deal [color=#ec3a3a]2x the damage[/color] of a human punch
-
-  ## Fuckin' skiz, mate
+  ## Факін скіц, мате
   <Box>
     <GuideEntityEmbed Entity="Joint" Caption=""/>
   </Box>
 
-  From discussions had between our species, it seems historically they were living beside humanity during its existence on Earth in parts of Australia, lending them to develop a thick australian accent with slang included.
-  They seem to have spent most of their time experimenting with some of the most dangerous and experimental drugs, and on review, they've built up a bigger tolerance to most chemicals.
-
-
+  З обговорень між нашими видами видається, що історично вони жили поряд з людством під час його існування на Землі в частинах Австралії, що призвело до розвитку у них густого австралійського акценту зі сленгом.
+  Схоже, вони витратили більшу частину свого часу на експерименти з деякими з найбільш небезпечних і експериментальних наркотиків, і при реанімації вони виробили більшу толерантність до більшості хімікатів.
