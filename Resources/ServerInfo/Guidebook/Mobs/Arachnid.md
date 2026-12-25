@@ -1,15 +1,15 @@
-  # Arachnids
+  # Арахніди
 
   <Box>
     <GuideEntityEmbed Entity="MobArachnid" Caption=""/>
   </Box>
 
-  They have two additional Pocket slots in their inventory. They can eat raw meat without any ill effects, but some foods like chocolate and onion poisons them.
-  They suffocate 50% faster, and their Blue Blood can't be metabolised from Iron, being based on Copper instead.
+  Вони мають два додаткові слоти кишень у інвентарі. Вони можуть їсти сире м'ясо без будь-яких побічних ефектів, але деяка їжа, така як шоколад і цибуля, отруює їх.
+  Вони задихаються на 50% швидше, а їхня блакитна кров не метаболізується залізом, оскільки базується на міді.
 
-  Their unarmed attacks deal Piercing damage instead of Blunt.
+  Їхні атаки без зброї завдають проникаючу шкоду замість тупої.
 
-  ## Sericulture
+  ## Шовківництво
 
   <Box>
     <GuideEntityEmbed Entity="MaterialWebSilk" Caption=""/>
@@ -18,40 +18,40 @@
     <GuideEntityEmbed Entity="WallWeb" Caption=""/>
   </Box>
 
-  Arachnids can create Websilk at the cost of getting more hungry. They can craft bundles of websilk into various items from clothing and shields to entire walls. Anyone with the Bionic Spinneret trait can do the same.
+  Арахніди можуть створювати павутинний шовк ціною посилення голоду. Вони можуть крафтити згортки павутинного шовку в різні предмети — від одягу і щитів до цілих стін. Будь-хто з рисою «Біонічне прядильне веретено» може робити те саме.
 
-  ## Signal Threads
+  ## Сигнальні нитки
 
-  Use Signal Web with 3 silk in your hands to lay a sticky web on the floor under you. It takes 3 seconds.
+  Використайте «Сигнальна павутина» з 3 шовком у руках, щоб покласти липку павутину на підлогу під вами. Це займає 3 секунди.
 
-  - It slows anyone who walks into it. Webs don't slow you, wild ones included.
-  - Stand still for 5 seconds and you feel it when something touches one of your webs. You learn which web it was, never who or what it was.
-  - It has to be on the same ship or ground as you, within 25 tiles. Each web tells you once in 10 seconds at most.
-  - You can have 5 webs. One more, and the oldest falls apart. Anyone can see them, and a blade, a flame or a mop clears them.
+  - Вона сповільнює будь-кого, хто в неї потрапляє. Павутини не сповільнюють вас, включно з дикими.
+  - Стійте нерухомо 5 секунд, і ви відчуєте, коли щось торкається однієї з ваших павутин. Ви дізнаєтеся, яка саме павутина це була, але ніколи — хто або що це було.
+  - Вона має бути на тому самому кораблі або землі, що і ви, в межах 25 клітинок. Кожна павутина сповіщає вас не частіше ніж раз на 10 секунд.
+  - Ви можете мати 5 павутин. Шоста, і найстаріша розпадається. Будь-хто може їх бачити, а клинок, вогонь або швабра їх очищають.
 
-  ## Words in the Web
+  ## Слова в павутині
 
-  Use Weave Words on a wall or an open doorway next to you to hang a web with a few words in it. It takes 5 silk in your hands and 10 seconds.
+  Використайте «Вплести слова» на стіні або у відкритому дверному прорізі поруч із вами, щоб повісити павутину з кількома словами. Це займає 5 шовку в руках і 10 секунд.
 
-  - It holds 60 characters, and anyone who looks at it can read them. Admins can too, as with paper.
-  - Walking through it tears it. A blade, a flame or a mop clears it.
-  - You can have 6 of them. One more, and the oldest falls apart.
+  - Вона вміщує 60 символів, і будь-хто, хто на неї подивиться, може прочитати їх. Адміни теж можуть, як і з папером.
+  - Проходження крізь неї розриває її. Клинок, вогонь або швабра її очищають.
+  - Ви можете мати 6 таких. Сьома, і найстаріша розпадається.
 
-  ## Dragline
+  ## Тягова лінія
 
-  Use Dragline on a spot of hull next to you to fix a silk line to it and to yourself. It takes 8 silk in your hands and 4 seconds.
+  Використайте «Тягова лінія» на ділянці обшивки поруч із вами, щоб закріпити шовкову лінію до неї і до себе. Це займає 8 шовку в руках і 4 секунди.
 
-  - You can float out up to 15 tiles. Use Reel In with an empty hand to come back. If the ship speeds away, the line snaps.
-  - Right-click a drifting person, item or crate beside you to clip it to your line. It takes 4 seconds, and someone awake has to agree each time. It won't hold a crate with a person or an animal inside. Reel In then brings you both home.
-  - Anyone on the line can untie it. A cutting tool or fire parts it, and so do docking and an FTL jump.
-  - You can have one line, with one load.
+  - Ви можете виплисти до 15 клітинок. Використайте «Підтягнутися» порожньою рукою, щоб повернутися. Якщо корабель відпливає, лінія обривається.
+  - Клікніть ПКМ на дрейфуючу особу, предмет або ящик поруч із вами, щоб прикріпити його до вашої лінії. Це займає 4 секунди, і свідома особа має погоджуватися щоразу. Вона не втримає ящик з людиною або твариною всередині. «Підтягнутися» потім приведе вас обох додому.
+  - Будь-хто на лінії може її розв'язати. Ріжучий інструмент або вогонь розрізають її, як і стикування та FTL-стрибок.
+  - Ви можете мати одну лінію з одним вантажем.
 
-  ## On the Spare Legs
+  ## На запасних ногах
 
-  If both your walking legs are lost, broken or disabled, On the Spare Legs shows among your actions. It lifts you onto your back limbs in 5 seconds.
+  Якщо обидві ваші ходові ноги втрачені, зламані або відключені, «На запасних ногах» з'являється серед ваших дій. Вона піднімає вас на задні кінцівки за 5 секунд.
 
-  - You creep along at 40% speed, less when hurt or burdened, and can't run. The lost legs themselves don't count as hurt.
-  - You can hold one item, and no two-handed weapon.
-  - Anything that knocks you down puts you back on the floor. If more than your legs is keeping you down, you can't get up this way.
+  - Ви крадетеся зі швидкістю 40%, менше, коли поранені або обтяжені, і не можете бігти. Самі втрачені ноги не вважаються пораненням.
+  - Ви можете тримати один предмет і жодної двуручної зброї.
+  - Будь-що, що вас збиває з ніг, повертає вас на підлогу. Якщо вас тримає щось більше за ноги, ви не зможете піднятися таким способом.
 
 
