@@ -1,4 +1,4 @@
-ent-WGShipCrewPostBartender = command crew post (bartender)
-    .desc = A commanded ship's roster post. The roster staffs it; nothing spawns here on its own.
-ent-WGShipCrewPostChef = command crew post (chef)
-    .desc = A commanded ship's roster post. The roster staffs it; nothing spawns here on its own.
+ent-WGShipCrewPostBartender = пост команди екіпажу (бармен)
+    .desc = Пост зі списку екіпажу корабля під командуванням. Заповнюється зі списку; сам тут ніхто не з'являється.
+ent-WGShipCrewPostChef = пост команди екіпажу (кухар)
+    .desc = Пост зі списку екіпажу корабля під командуванням. Заповнюється зі списку; сам тут ніхто не з'являється.

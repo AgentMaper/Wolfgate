@@ -1,9 +1,9 @@
-wg-canine-mouth-alert-name = Mouth full
-wg-canine-mouth-alert-desc = There is something between your teeth. You mumble, and you can't eat or put on a mask or hat. Click to let go.
-wg-canine-mouth-equip = Not with a full mouth.
+wg-canine-mouth-alert-name = Повна паща
+wg-canine-mouth-alert-desc = Щось у тебе в зубах. Ти мимриш, не можеш їсти чи вдягти маску або капелюх. Клацни, щоб відпустити.
+wg-canine-mouth-equip = Не з повною пащею.
 
-wg-canine-refuse-out = You can't do that right now.
-wg-canine-refuse-down = You have to be on your feet for that.
-wg-canine-refuse-cuffed = You can't do that while you are cuffed.
-wg-canine-refuse-mouth-full = You already have something between your teeth.
-wg-canine-refuse-mouth-covered = Your mouth has to be free for that.
+wg-canine-refuse-out = Зараз цього зробити не можна.
+wg-canine-refuse-down = Для цього треба стояти на ногах.
+wg-canine-refuse-cuffed = У кайданках цього не зробити.
+wg-canine-refuse-mouth-full = У тебе вже щось у зубах.
+wg-canine-refuse-mouth-covered = Для цього рот має бути вільним.

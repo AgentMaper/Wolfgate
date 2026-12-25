@@ -1,2 +1,2 @@
-wg-felionoid-emote-chuff-name = Chuff
-wg-felionoid-emote-chuff-message = chuffs softly.
+wg-felionoid-emote-chuff-name = Пирхання
+wg-felionoid-emote-chuff-message = тихо пирхає.

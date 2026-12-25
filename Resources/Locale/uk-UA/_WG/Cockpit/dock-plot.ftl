@@ -1,3 +1,3 @@
-wg-cockpit-dock-recenter = Recenter plot
-wg-cockpit-dock-offer = DOCK { $number }
-wg-cockpit-dock-ftl-lock = FTL LOCK
+wg-cockpit-dock-recenter = Відцентрувати
+wg-cockpit-dock-offer = СТИКУВАННЯ { $number }
+wg-cockpit-dock-ftl-lock = БЛОК FTL

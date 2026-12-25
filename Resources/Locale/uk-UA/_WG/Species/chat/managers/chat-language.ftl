@@ -1,5 +1,5 @@
 # Ported from HardLight/Starlight without chat names.
-chat-language-Thaveyan-name = Thaveyan
-chat-language-Carptongue-name = Carptongue
-chat-language-Scratch-name = Scratch
-chat-language-Machine-name = Encoded Audio
+chat-language-Thaveyan-name = Тавеян
+chat-language-Carptongue-name = Короп'яча
+chat-language-Scratch-name = Скретч
+chat-language-Machine-name = Кодоване аудіо

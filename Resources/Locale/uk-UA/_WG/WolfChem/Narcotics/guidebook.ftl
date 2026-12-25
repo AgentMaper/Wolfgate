@@ -1,1 +1,1 @@
-guide-entry-wg-narcotics = Narcotics and Neuroware
+guide-entry-wg-narcotics = Наркотики та нейропрограми

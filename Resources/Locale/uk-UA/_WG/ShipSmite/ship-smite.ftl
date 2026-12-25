@@ -1,5 +1,5 @@
-wg-ship-smite-name = Shake ship
-wg-ship-smite-description = Shakes { $ship } for six seconds. Every second it throws loose items and people a new way. Anyone buckled in or in magboots stays put, and nothing is thrown without gravity.
-wg-ship-smite-refused = { $ship } can't be shaken. Only ships can, not stations, outposts, planets or unclaimed hulls.
-wg-ship-smite-running = { $ship } is already being shaken.
-wg-ship-smite-jumping = { $ship } is in FTL. Shake it once it arrives.
+wg-ship-smite-name = Трусонути корабель
+wg-ship-smite-description = Трусить { $ship } шість секунд. Щосекунди незакріплені предмети та людей кидає в новий бік. Пристебнуті та в магбутсах лишаються на місці; без гравітації нікого не кидає.
+wg-ship-smite-refused = { $ship } не можна трусити. Лише кораблі, не станції, аванпости, планети чи нічийні корпуси.
+wg-ship-smite-running = { $ship } уже трясуть.
+wg-ship-smite-jumping = { $ship } у FTL. Трусони після прибуття.

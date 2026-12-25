@@ -1,8 +1,8 @@
 wg-purity-reagent-name = {$name} ({$purity}%)
 
-wg-purity-tester-nothing = Nothing here to test.
-wg-purity-tester-standard = Everything in it tests as standard grade.
-wg-purity-tester-line = {$name}: {$purity}% pure
+wg-purity-tester-nothing = Тут нема чого перевіряти.
+wg-purity-tester-standard = Усе всередині стандартної якості.
+wg-purity-tester-line = {$name}: чистота {$purity}%
 
-ent-WGPurityTester = purity tester
-    .desc = A cheap reagent test kit. Touch it to a container to read the grade of anything cut or impure inside.
+ent-WGPurityTester = тестер чистоти
+    .desc = Дешевий набір для перевірки реагентів. Торкнись ним ємності, щоб дізнатися якість розбавленого чи нечистого вмісту.

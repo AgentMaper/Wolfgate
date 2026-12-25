@@ -1,3 +1,3 @@
-wg-round-setup-countdown-title = CRASHLANDING
-wg-round-setup-countdown-entry = Atmospheric entry in
-wg-round-setup-countdown-controls = Flight controls offline
+wg-round-setup-countdown-title = АВАРІЙНА ПОСАДКА
+wg-round-setup-countdown-entry = Вхід в атмосферу через
+wg-round-setup-countdown-controls = Керування польотом вимкнене

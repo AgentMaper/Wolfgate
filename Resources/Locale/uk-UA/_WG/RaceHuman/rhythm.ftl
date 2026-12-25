@@ -1,6 +1,6 @@
-wg-work-rhythm-alert-name = In the rhythm ({ $severity } of 3)
-wg-work-rhythm-alert-desc = Your next job of the same kind is { $severity ->
+wg-work-rhythm-alert-name = У ритмі ({ $severity } з 3)
+wg-work-rhythm-alert-desc = Твоя наступна робота того самого типу буде на { $severity ->
         [1] 19%
         [2] 23%
        *[other] 27%
-    } shorter. Another kind of job starts you over. It ends after a minute without that job, or when you are hurt.
+    } швидше. Інша робота скидає лічильник. Ефект зникає після хвилини без цієї роботи або коли тебе поранено.

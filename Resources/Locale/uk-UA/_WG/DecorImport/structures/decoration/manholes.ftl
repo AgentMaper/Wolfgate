@@ -1,2 +1,2 @@
-ent-N14Manhole = manhole
-    .desc = A heavy iron cover over a shaft into the sewers. Click it to open or close it.
+ent-N14Manhole = каналізаційний люк
+    .desc = Важка залізна кришка над шахтою в каналізацію. Клацни, щоб відкрити чи закрити.

@@ -1,6 +1,6 @@
-wg-arachnid-refuse-out = You can't do that right now.
-wg-arachnid-refuse-cuffed = You can't do that while you are cuffed.
-wg-arachnid-refuse-down = You have to be on your feet for that.
-wg-arachnid-refuse-silk = You need { $amount } silk in your hands.
-wg-arachnid-refuse-web = There is a web here already.
-wg-arachnid-refuse-far = You can't reach that spot.
+wg-arachnid-refuse-out = Зараз цього зробити не можна.
+wg-arachnid-refuse-cuffed = У кайданках цього не зробити.
+wg-arachnid-refuse-down = Для цього треба стояти на ногах.
+wg-arachnid-refuse-silk = Тобі потрібно шовку в руках: { $amount }.
+wg-arachnid-refuse-web = Тут уже є павутина.
+wg-arachnid-refuse-far = Туди не дотягнутися.

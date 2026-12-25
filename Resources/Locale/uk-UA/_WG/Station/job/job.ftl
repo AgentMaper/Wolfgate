@@ -1,1 +1,1 @@
-wg-job-no-overflow-slot-wait-in-lobby = The round has started, but you could not be assigned a preferred job or Vagrant. Pick an open job from the join menu instead.
+wg-job-no-overflow-slot-wait-in-lobby = Раунд почався, але тобі не вдалося призначити бажану посаду чи волоцюгу. Вибери вільну посаду в меню приєднання.

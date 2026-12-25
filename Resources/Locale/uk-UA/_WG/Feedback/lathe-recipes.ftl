@@ -1,2 +1,2 @@
-wg-recipe-weapon-case-short = short weapon case
-wg-recipe-weapon-case-long = long weapon case
+wg-recipe-weapon-case-short = короткий збройовий кейс
+wg-recipe-weapon-case-long = довгий збройовий кейс

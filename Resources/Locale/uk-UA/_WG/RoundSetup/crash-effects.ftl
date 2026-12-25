@@ -1,4 +1,4 @@
-ent-WGCrashCountdownBurst = engine flare
-    .desc = A brief flash from the failing ship.
-ent-WGCrashCountdownFlame = engine flare
-    .desc = A short-lived flare from the failing ship.
+ent-WGCrashCountdownBurst = спалах двигуна
+    .desc = Короткий спалах із гинучого корабля.
+ent-WGCrashCountdownFlame = спалах двигуна
+    .desc = Недовгий спалах із гинучого корабля.

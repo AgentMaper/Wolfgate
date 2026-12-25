@@ -1,3 +1,3 @@
-wg-fulton-refuse-able = Fultons only lift people who are dead, in critical condition or cuffed.
-wg-fulton-refuse-rider = Someone able-bodied is strapped to that.
-wg-fulton-came-loose = The fulton comes loose and flies off.
+wg-fulton-refuse-able = Фултон піднімає лише мертвих, у критичному стані або в кайданках.
+wg-fulton-refuse-rider = До цього пристебнутий хтось дієздатний.
+wg-fulton-came-loose = Фултон відчіплюється й відлітає.

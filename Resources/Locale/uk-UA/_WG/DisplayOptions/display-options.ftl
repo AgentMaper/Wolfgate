@@ -1,8 +1,8 @@
-ui-options-wg-max-fps = Frame Rate Cap
-ui-options-wg-max-fps-unlimited = Unlimited
-ui-options-wg-max-fps-value = { $fps } FPS
-ui-options-wg-parallax-enabled = Show the Space Background
-ui-options-wg-bloom = Light Bloom
-ui-options-wg-bloom-strength = Light Bloom Strength
-ui-options-wg-grain = Film Grain
-ui-options-wg-outline = Outline What's Under the Cursor
+ui-options-wg-max-fps = Обмеження частоти кадрів
+ui-options-wg-max-fps-unlimited = Без обмежень
+ui-options-wg-max-fps-value = { $fps } кадр/с
+ui-options-wg-parallax-enabled = Показувати космічне тло
+ui-options-wg-bloom = Світіння
+ui-options-wg-bloom-strength = Сила світіння
+ui-options-wg-grain = Зернистість плівки
+ui-options-wg-outline = Обводити те, що під курсором

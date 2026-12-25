@@ -1,1 +1,1 @@
-wg-ship-guns-below-orbit = Ship weapons are offline below orbit.
+wg-ship-guns-below-orbit = Корабельна зброя не працює нижче орбіти.

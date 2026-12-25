@@ -1,13 +1,13 @@
 wg-guidebook-search-count = { $count ->
-    [one] 1 page found
-   *[other] { $count } pages found
+    [one] Знайдено 1 сторінку
+   *[other] Знайдено сторінок: { $count }
 }
-wg-guidebook-search-count-capped = { $count } pages found. Showing the first { $shown }.
-wg-guidebook-search-none = No pages match "{ $query }".
-wg-guidebook-search-hint = Up and Down pick a result, Enter opens it, Escape goes back to the page.
-wg-guidebook-search-in-heading = Under "{ $heading }"
-wg-guidebook-search-keyword = Also called { $keyword }
-wg-guidebook-search-item = Shows { $item }
-wg-guidebook-outline-title = On This Page
-wg-guidebook-outline-toggle = Outline
-wg-guidebook-outline-toggle-tooltip = Show or hide the list of sections beside the page.
+wg-guidebook-search-count-capped = Знайдено сторінок: { $count }. Показано перші { $shown }.
+wg-guidebook-search-none = За запитом «{ $query }» нічого не знайдено.
+wg-guidebook-search-hint = Стрілки вгору/вниз вибирають результат, Enter відкриває, Escape повертає на сторінку.
+wg-guidebook-search-in-heading = У розділі «{ $heading }»
+wg-guidebook-search-keyword = Також відоме як { $keyword }
+wg-guidebook-search-item = Показує { $item }
+wg-guidebook-outline-title = На цій сторінці
+wg-guidebook-outline-toggle = Зміст
+wg-guidebook-outline-toggle-tooltip = Показати чи сховати список розділів поруч зі сторінкою.

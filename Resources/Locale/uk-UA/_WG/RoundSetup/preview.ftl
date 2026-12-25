@@ -1,3 +1,3 @@
-wg-round-setup-preview-title = Ship preview
-wg-round-setup-preview-choice = Previewing: { $ship } · { $price }
-wg-round-setup-preview-selection-help = Browsing ships only changes this preview. Select ship applies your choice to the lobby; payment still requires your readiness and launch.
+wg-round-setup-preview-title = Перегляд корабля
+wg-round-setup-preview-choice = Перегляд: { $ship } · { $price }
+wg-round-setup-preview-selection-help = Перегляд кораблів змінює лише це вікно. «Вибрати корабель» застосовує вибір у лобі; оплата все одно потребує готовності та запуску.

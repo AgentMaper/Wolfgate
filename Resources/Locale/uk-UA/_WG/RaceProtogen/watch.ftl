@@ -1,7 +1,7 @@
-wg-protogen-watch-on = Your sensors will stay awake when you sleep.
-wg-protogen-watch-off = Your sensors will sleep when you do.
+wg-protogen-watch-on = Твої сенсори не спатимуть, коли ти спиш.
+wg-protogen-watch-off = Твої сенсори спатимуть разом із тобою.
 
-wg-protogen-watch-near = Your sensors ping. Someone is close by.
-wg-protogen-watch-name = Your sensors ping. Someone said your name.
+wg-protogen-watch-near = Сенсори пищать. Хтось поруч.
+wg-protogen-watch-name = Сенсори пищать. Хтось назвав твоє ім'я.
 
-wg-protogen-watch-examine = { CAPITALIZE(POSS-ADJ($target)) } visor pulses slowly. Asleep, but something is listening.
+wg-protogen-watch-examine = Візор повільно пульсує. Спить, але щось слухає.

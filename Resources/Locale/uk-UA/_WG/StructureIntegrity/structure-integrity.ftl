@@ -1,1 +1,1 @@
-wg-structure-integrity-examine = Integrity: [color={$color}]{$current}/{$max}[/color]
+wg-structure-integrity-examine = Цілісність: [color={$color}]{$current}/{$max}[/color]

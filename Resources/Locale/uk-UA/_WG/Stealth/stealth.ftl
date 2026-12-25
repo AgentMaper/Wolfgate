@@ -1,4 +1,4 @@
-ent-WGActionToggleStealth = Toggle stealth
-    .desc = Switches your suit's stealth field on and off.
-wg-stealth-toggle-on = Stealth field engaged.
-wg-stealth-toggle-off = Stealth field disengaged.
+ent-WGActionToggleStealth = Перемкнути маскування
+    .desc = Вмикає та вимикає поле маскування костюма.
+wg-stealth-toggle-on = Поле маскування увімкнено.
+wg-stealth-toggle-off = Поле маскування вимкнено.

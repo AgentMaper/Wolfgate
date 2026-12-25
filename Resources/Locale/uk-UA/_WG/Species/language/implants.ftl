@@ -1,4 +1,4 @@
-ent-WGMachineTranslatorImplant = encoded audio translator implant
-    .desc = Lets the user speak and understand Encoded Audio, the language of synthetics and cyborgs.
-ent-WGMachineTranslatorImplanter = encoded audio translator implanter
-    .desc = A single-use implanter. It teaches Encoded Audio, the language of synthetics and cyborgs.
+ent-WGMachineTranslatorImplant = імплант-перекладач кодованого аудіо
+    .desc = Дозволяє говорити й розуміти кодоване аудіо — мову синтетиків і кіборгів.
+ent-WGMachineTranslatorImplanter = імплантер перекладача кодованого аудіо
+    .desc = Одноразовий імплантер. Навчає кодованого аудіо — мови синтетиків і кіборгів.

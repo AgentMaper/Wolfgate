@@ -4,6 +4,6 @@
 # returning null would hide the effect from the guidebook.
 reagent-effect-guidebook-take-stamina-damage =
     { $chance ->
-        [1] Causes
-        *[other] cause
-    } { NATURALFIXED($amount, 2) } stamina damage.
+        [1] Завдає
+        *[other] завдають
+    } { NATURALFIXED($amount, 2) } шкоди витривалості.

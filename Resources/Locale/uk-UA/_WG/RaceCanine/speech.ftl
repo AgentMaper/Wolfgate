@@ -1,6 +1,6 @@
-wg-canine-speech-verb-name = Canine Crew
-wg-canine-speech-verb-1 = woofs
-wg-canine-speech-verb-2 = huffs
-wg-canine-speech-verb-3 = barks
-wg-canine-speech-verb-4 = rumbles
-wg-canine-speech-verb-5 = says
+wg-canine-speech-verb-name = Псовий екіпаж
+wg-canine-speech-verb-1 = гавкає
+wg-canine-speech-verb-2 = пирхає
+wg-canine-speech-verb-3 = бреше
+wg-canine-speech-verb-4 = гарчить
+wg-canine-speech-verb-5 = каже

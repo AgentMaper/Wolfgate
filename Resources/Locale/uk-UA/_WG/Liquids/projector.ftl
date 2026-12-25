@@ -1,6 +1,6 @@
-ent-WGChemicalProjector = industrial chemical projector
-    .desc = Fires a focused 5-unit jet up to seven tiles. A direct hit with pure water pressure-washes surface stains. Comes filled with water.
-ent-WGChemicalProjectorMilitary = military chemical projector
-    .desc = Fires pressurized jets up to nine tiles. Direct hits drive acid into exposed tissue. Ships loaded with sulfuric acid. Keep clear of the splash.
-ent-WGChemicalGlob = chemical glob
-    .desc = A glob of pressurized liquid.
+ent-WGChemicalProjector = промисловий хімічний розпилювач
+    .desc = Стріляє сфокусованим струменем на 5 од. до семи клітинок. Пряме влучання чистою водою змиває плями з поверхонь. Постачається заповненим водою.
+ent-WGChemicalProjectorMilitary = військовий хімічний розпилювач
+    .desc = Стріляє струменями під тиском до дев'яти клітинок. Прямі влучання заганяють кислоту у відкриті тканини. Постачається зарядженим сірчаною кислотою. Бережіться бризок.
+ent-WGChemicalGlob = хімічний згусток
+    .desc = Згусток рідини під тиском.

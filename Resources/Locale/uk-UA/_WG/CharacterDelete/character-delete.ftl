@@ -1,1 +1,1 @@
-wg-character-delete-wait = Confirm ({ $seconds })
+wg-character-delete-wait = Підтвердити ({ $seconds })

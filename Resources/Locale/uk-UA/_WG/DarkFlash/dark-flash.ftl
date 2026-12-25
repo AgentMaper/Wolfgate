@@ -1,2 +1,2 @@
-ui-options-wg-dark-flash = Darken Bright Flashes
-ui-options-wg-dark-flash-tooltip = Bright screen flashes go dark instead of white, and being flashed fades out without the spinning after-images.
+ui-options-wg-dark-flash = Затемнювати яскраві спалахи
+ui-options-wg-dark-flash-tooltip = Яскраві спалахи стають темними замість білих, а осліплення минає без обертових залишкових зображень.

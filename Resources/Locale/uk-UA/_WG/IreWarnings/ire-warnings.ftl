@@ -1,4 +1,4 @@
-wg-ire-window-stability-label = Core stability:
+wg-ire-window-stability-label = Стабільність ядра:
 wg-ire-window-stability-value = {$stability}%
-wg-ire-window-safe-limit-label = Safe injection limit:
-wg-ire-overload-warning = IRE core stability at {$stability}%! Lower the injection to {$limit} or less before the cores fail.
+wg-ire-window-safe-limit-label = Безпечна межа впорскування:
+wg-ire-overload-warning = Стабільність ядра IRE — {$stability}%! Знизьте впорскування до {$limit} або менше, доки ядра не відмовили.

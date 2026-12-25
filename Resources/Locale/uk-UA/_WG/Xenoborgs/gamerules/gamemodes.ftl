@@ -1,2 +1,2 @@
-mono-Xeno-title = Reclamation (TSF|PDV)
-mono-Xeno-description = Native PDV imperials threaten TSF colonial expansion into the sector, while Xenoborgs have begun their assault on the sector.
+mono-Xeno-title = Відвоювання (TSF|PDV)
+mono-Xeno-description = Корінні імперці PDV загрожують колоніальній експансії TSF у секторі, а ксеноборги почали штурм сектора.

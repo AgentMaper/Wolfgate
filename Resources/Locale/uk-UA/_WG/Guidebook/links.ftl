@@ -1,17 +1,17 @@
-guide-entry-wg-glossary = Glossary
-guide-entry-wg-guide-writing = Writing Guide Pages
+guide-entry-wg-glossary = Глосарій
+guide-entry-wg-guide-writing = Як писати сторінки посібника
 
-wg-guidebook-links-see-also = See Also
-wg-guidebook-links-linked-from = Linked From
-wg-guidebook-links-more = and { $count } more
-wg-guidebook-links-card = Guide: { $page }
-wg-guidebook-links-card-tooltip = Open this item's guide page.
+wg-guidebook-links-see-also = Див. також
+wg-guidebook-links-linked-from = Посилаються сюди
+wg-guidebook-links-more = і ще { $count }
+wg-guidebook-links-card = Посібник: { $page }
+wg-guidebook-links-card-tooltip = Відкрити сторінку посібника про цей предмет.
 wg-guidebook-links-preview-section = { $page } › { $section }
 
-wg-guidebook-callout-tip = Tip
-wg-guidebook-callout-warning = Warning
-wg-guidebook-callout-note = Note
+wg-guidebook-callout-tip = Порада
+wg-guidebook-callout-warning = Попередження
+wg-guidebook-callout-note = Примітка
 wg-guidebook-collapsible-closed = + { $title }
 wg-guidebook-collapsible-open = − { $title }
 wg-guidebook-step-number = { $number }.
-wg-guidebook-image-missing = Picture not found.
+wg-guidebook-image-missing = Зображення не знайдено.

@@ -1,6 +1,6 @@
-ent-WGPoiFuelTrader = roadside fuel merchant
-    .desc = Sells packaged reactor fuel and welding fuel by the roadside.
-wg-poi-fuel-greeting = Need fuel for the reactor or the welder?
-wg-poi-fuel-shop = What fuel have you got?
-wg-poi-fuel-stock = Here's the list. You'll have to load it yourself.
-wg-poi-trader-farewell = Watch out around the abandoned blocks.
+ent-WGPoiFuelTrader = придорожній торговець паливом
+    .desc = Продає фасоване реакторне та зварювальне паливо біля дороги.
+wg-poi-fuel-greeting = Треба палива для реактора чи зварки?
+wg-poi-fuel-shop = Яке паливо є?
+wg-poi-fuel-stock = Ось список. Вантажити доведеться самому.
+wg-poi-trader-farewell = Обережно біля покинутих кварталів.

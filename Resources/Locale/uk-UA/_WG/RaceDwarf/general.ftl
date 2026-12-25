@@ -1,4 +1,4 @@
-wg-dwarf-refuse-out = You can't do that now.
-wg-dwarf-refuse-stunned = You can't move.
-wg-dwarf-refuse-cuffed = Not with your hands bound.
-wg-dwarf-refuse-down = Not from the floor.
+wg-dwarf-refuse-out = Зараз цього не зробити.
+wg-dwarf-refuse-stunned = Ти не можеш рухатися.
+wg-dwarf-refuse-cuffed = Не зі зв'язаними руками.
+wg-dwarf-refuse-down = Не з підлоги.

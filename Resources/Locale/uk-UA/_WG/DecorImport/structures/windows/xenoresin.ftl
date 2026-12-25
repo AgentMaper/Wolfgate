@@ -1,2 +1,2 @@
-ent-FrontierXenoResinWindow = resin window
-    .desc = Transparent and hardened, yet slightly sticky to the touch. Slightly stronger than a normal reinforced window.
+ent-FrontierXenoResinWindow = смоляне вікно
+    .desc = Прозоре й затверділе, але трохи липке на дотик. Дещо міцніше за звичайне армоване вікно.

@@ -1,6 +1,6 @@
-tiles-wg-fervidus-obsidian-glass = obsidian glass
+tiles-wg-fervidus-obsidian-glass = обсидіанове скло
 
-bounty-item-wg-cinder-extract = Cinder Slime Extract
-bounty-item-wg-obsidian-extract = Obsidian Slime Extract
+bounty-item-wg-cinder-extract = Екстракт жарового слайма
+bounty-item-wg-obsidian-extract = Екстракт обсидіанового слайма
 
-wg-cinder-slime-steam-popup = The water hisses into steam on your skin!
+wg-cinder-slime-steam-popup = Вода з шипінням перетворюється на пару на твоїй шкірі!

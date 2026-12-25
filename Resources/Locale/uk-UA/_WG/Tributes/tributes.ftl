@@ -1,12 +1,12 @@
-reagent-name-wg-earl-grey-tea = Earl Grey tea
-reagent-desc-wg-earl-grey-tea = Black tea scented with bergamot oil. Best served hot.
+reagent-name-wg-earl-grey-tea = чай «Ерл Грей»
+reagent-desc-wg-earl-grey-tea = Чорний чай з ароматом олії бергамоту. Найкраще гарячим.
 
-wg-flavor-complex-earl-grey = like bergamot and a steady hand
+wg-flavor-complex-earl-grey = наче бергамот і тверда рука
 
-ent-WGDrinkEarlGreyTea = Earl Grey tea
-    .desc = Tea, Earl Grey, hot.
+ent-WGDrinkEarlGreyTea = чай «Ерл Грей»
+    .desc = Чай, «Ерл Грей», гарячий.
 
-wg-tribute-engage = Engage.
+wg-tribute-engage = Вперед.
 
-ent-WGAquariumLivingston = Livingston's aquarium
-    .desc = A lionfish named Livingston glides between the weeds. Admire him, but mind the spines.
+ent-WGAquariumLivingston = акваріум Лівінгстона
+    .desc = Крилатка на ім'я Лівінгстон ковзає між водоростями. Милуйся, але стережися колючок.

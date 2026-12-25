@@ -1,3 +1,3 @@
-wg-crew-radio-contact-under-fire = Taking hostile fire!
-wg-crew-radio-contact-down = {$target} is down!
-wg-crew-radio-channel-intercom = Crew intercom
+wg-crew-radio-contact-under-fire = Нас обстрілюють!
+wg-crew-radio-contact-down = {$target} більше не боєздатний!
+wg-crew-radio-channel-intercom = Інтерком екіпажу

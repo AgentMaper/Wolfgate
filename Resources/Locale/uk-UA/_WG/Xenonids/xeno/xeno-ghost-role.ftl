@@ -1,3 +1,3 @@
-﻿cm-xeno-name = Xenonid
-cm-xeno-description = You are a Xenonid, co-operate with your hive to thrive!
-cm-xeno-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with your hive. Hunt, infect and defend your nest. Everyone outside the hive is prey or a host, never a friend: don't talk to them, trade with them or work for them. Read Conflict Rule 7 before you leave the nest.
+﻿cm-xeno-name = Ксенонід
+cm-xeno-description = Ти ксенонід: співпрацюй із вуликом, щоб процвітати!
+cm-xeno-rules = Ти [color=red][bold]командний антагоніст[/bold][/color] разом зі своїм вуликом. Полюй, заражай і захищай гніздо. Усі поза вуликом — здобич або носії, але не друзі: не розмовляй, не торгуй і не працюй на них. Прочитай правило конфліктів 7, перш ніж покинути гніздо.

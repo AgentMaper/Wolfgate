@@ -1,2 +1,2 @@
-ui-options-wg-ghost-hear-all = Hear Everyone While a Ghost
-ui-options-wg-ghost-hear-all-tooltip = Off, a ghost hears only radio and what is said nearby. The hearing toggle on a ghost's action bar changes this setting too.
+ui-options-wg-ghost-hear-all = Чути всіх у ролі привида
+ui-options-wg-ghost-hear-all-tooltip = Якщо вимкнено, привид чує лише радіо та сказане поблизу. Перемикач слуху на панелі дій привида теж змінює це налаштування.

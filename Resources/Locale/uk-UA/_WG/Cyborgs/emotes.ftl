@@ -1,2 +1,2 @@
-chat-emote-name-whirr = Whirr
-chat-emote-name-boop = Boop
+chat-emote-name-whirr = Дзижчати
+chat-emote-name-boop = Бупнути

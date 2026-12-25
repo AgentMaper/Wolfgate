@@ -3,10 +3,12 @@ wg-currency-sign = Þ
 
 # Display names for the thaler currency and its counterfeit, which Frontier left without strings
 bank-currency-display-spesos = { $amount ->
-        [one] thaler
-       *[other] thalers
+        [one] талер
+        [few] талери
+       *[other] талерів
     }
 bank-currency-display-spesos-fake = { $amount ->
-        [one] thaller
-       *[other] thallers
+        [one] таллер
+        [few] таллери
+       *[other] таллерів
     }

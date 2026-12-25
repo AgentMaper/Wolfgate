@@ -1,13 +1,13 @@
 # Tail talk: patterns thumped on the floor. The names also label the wheel.
-wg-reptilian-thump-come-here = come here
-wg-reptilian-thump-danger = danger
-wg-reptilian-thump-quiet = quiet
-wg-reptilian-thump-all-well = all well
-wg-reptilian-thump-help = help
+wg-reptilian-thump-come-here = іди сюди
+wg-reptilian-thump-danger = небезпека
+wg-reptilian-thump-quiet = тихо
+wg-reptilian-thump-all-well = усе гаразд
+wg-reptilian-thump-help = допоможіть
 
-wg-reptilian-thump-felt = You feel a tail thump through the floor: { $meaning }.
-wg-reptilian-thump-sent = You thump your tail: { $meaning }.
+wg-reptilian-thump-felt = Ти відчуваєш удар хвоста крізь підлогу: { $meaning }.
+wg-reptilian-thump-sent = Ти б'єш хвостом: { $meaning }.
 wg-reptilian-thump-chat = [italic]{ $text }[/italic]
-wg-reptilian-thump-no-tail = You have no tail to thump.
-wg-reptilian-thump-no-floor = You need a floor under you to thump on.
-wg-reptilian-thump-soon = You only just thumped. Wait a moment.
+wg-reptilian-thump-no-tail = У тебе немає хвоста.
+wg-reptilian-thump-no-floor = Під тобою має бути підлога, щоб по ній бити.
+wg-reptilian-thump-soon = Ти щойно вдарив. Зачекай мить.

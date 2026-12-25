@@ -1,1 +1,1 @@
-ui-options-wg-combat-face-cursor = Face the Cursor in Combat Mode
+ui-options-wg-combat-face-cursor = Дивитися на курсор у бойовому режимі

@@ -1,7 +1,7 @@
 # Dishes a hearth makes of clothes (WGClothCourseSystem).
-wg-cloth-course-full = Empty {THE($item)} first. There is something in it.
-wg-cloth-course-armor = {CAPITALIZE(THE($item))} is no ingredient. Armor, sealed suits and an officer's cloak don't cook.
-wg-cloth-course-fluff = That was a mouthful of fluff. It did nothing for you.
-reagent-name-wg-cooked-cloth = cooked cloth
-reagent-desc-wg-cooked-cloth = Cloth softened by heat until a moth can live on it. It passes through everyone else.
-wg-cloth-course-examine = It is cooked cloth. Only a moth gets more out of it than fluff.
+wg-cloth-course-full = Спершу спорожни { THE($item) }. Там щось є.
+wg-cloth-course-armor = {CAPITALIZE(THE($item))} не годиться в їжу. Броню, герметичні костюми та офіцерський плащ не готують.
+wg-cloth-course-fluff = Повний рот ворсу. Жодної користі.
+reagent-name-wg-cooked-cloth = варена тканина
+reagent-desc-wg-cooked-cloth = Тканина, розм'якшена жаром так, що міль може нею прожити. Крізь усіх інших проходить без користі.
+wg-cloth-course-examine = Це варена тканина. Лише міль отримає з неї щось, крім ворсу.

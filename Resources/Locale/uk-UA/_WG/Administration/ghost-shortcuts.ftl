@@ -15,7 +15,7 @@ wg-ghost-possess-notice = Адмін помістив тебе в {$body}.
 ## spawnoutfitghost command
 cmd-spawnoutfitghost-desc = Спавнить гравця привида як його вибраного персонажа в стартовому спорядженні й передає йому контроль.
 cmd-spawnoutfitghost-help = Використання: {$command} <ghost entity> <starting gear ID>
-cmd-spawnoutfitghost-hint-ghost = <ghost entity>
+cmd-spawnoutfitghost-hint-ghost = <сутність привида>
 cmd-spawnoutfitghost-invalid-args = Очікується сутність привида й ID стартового спорядження.
 cmd-spawnoutfitghost-invalid-ghost = Ця сутність не є привидом.
 cmd-spawnoutfitghost-no-player = У цього привида немає гравця.

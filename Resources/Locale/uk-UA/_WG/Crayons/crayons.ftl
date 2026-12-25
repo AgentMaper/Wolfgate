@@ -1,1 +1,1 @@
-wg-crayon-rotation = Rotation: {$degrees}°
+wg-crayon-rotation = Поворот: {$degrees}°

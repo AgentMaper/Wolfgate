@@ -1,2 +1,2 @@
 # Ported from HardLight
-reagent-physical-desc-unidentifiable = unidentifiable
+reagent-physical-desc-unidentifiable = неможливо визначити

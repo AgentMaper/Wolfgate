@@ -1,4 +1,4 @@
-reagent-name-rmcmolecularacid = Diluted Molecular Acid
-reagent-desc-rmcmolecularacid = An acid of unknown composition, this sample doesn't seem to be as dangerous as those found within Xenonid bloodstreams.
+reagent-name-rmcmolecularacid = Розбавлена молекулярна кислота
+reagent-desc-rmcmolecularacid = Кислота невідомого складу; цей зразок, схоже, не такий небезпечний, як ті, що в крові ксенонідів.
 
-rmc-body-stings = Your body stings slightly.
+rmc-body-stings = Тіло трохи пече.

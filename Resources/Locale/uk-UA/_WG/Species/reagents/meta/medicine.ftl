@@ -1,3 +1,3 @@
 # Ported from HardLight (Starlight)
-reagent-name-amoxla = amoxla
-reagent-desc-amoxla = Ammonia-based chem that treats airloss and bloodloss in Avali, and acts like a somewhat strong poison in other species.
+reagent-name-amoxla = амоксла
+reagent-desc-amoxla = Хімікат на основі аміаку, що лікує задуху та крововтрату в авалі, а для інших видів є доволі сильною отрутою.

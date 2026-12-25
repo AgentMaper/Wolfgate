@@ -1,8 +1,8 @@
-ent-WGActionAlarmSqueak = Alarm Squeak
-    .desc = Squeak a warning. Everyone within 15 tiles hears it, enemies too. Those who understand Squeakish learn that it means danger, and see where you were for five seconds.
+ent-WGActionAlarmSqueak = Тривожний писк
+    .desc = Пискни на сполох. Усі в межах 15 клітинок чують це, вороги теж. Ті, хто розуміє писклявську, дізнаються, що це небезпека, і п'ять секунд бачать, де ти.
 
-wg-rodentia-squeak-self = You squeak an alarm!
-wg-rodentia-squeak-danger = A squeak of alarm { $where }. Danger!
-wg-rodentia-squeak-heard = You hear a sharp squeak { $where }.
-wg-rodentia-squeak-where = to the { $direction }
-wg-rodentia-squeak-where-here = right beside you
+wg-rodentia-squeak-self = Ти тривожно пищиш!
+wg-rodentia-squeak-danger = Тривожний писк { $where }. Небезпека!
+wg-rodentia-squeak-heard = Ти чуєш різкий писк { $where }.
+wg-rodentia-squeak-where = у напрямку { $direction }
+wg-rodentia-squeak-where-here = зовсім поруч

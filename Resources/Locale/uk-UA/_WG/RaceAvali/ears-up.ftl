@@ -1,2 +1,2 @@
-ent-WGActionAvaliEarsUp = Ears up
-    .desc = Shut your eyes, keep still and listen. After 2 seconds, running feet, voices and machines within 8 tiles show as ripples. Any step ends it.
+ent-WGActionAvaliEarsUp = Нашорошити вуха
+    .desc = Заплющ очі, замри й слухай. Через 2 секунди біг, голоси та машини в межах 8 клітинок з'являться брижами. Будь-який крок це перериває.

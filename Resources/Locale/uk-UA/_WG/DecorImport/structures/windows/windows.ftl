@@ -1,7 +1,7 @@
-ent-WindowDecapoid = imperial window
-    .desc = Gaze upon our domain, q'trp'j. Weld to deconstruct.
+ent-WindowDecapoid = імперське вікно
+    .desc = Споглядай наші володіння, q'trp'j. Заварювальним апаратом можна розібрати.
 
-ent-DarkPackWindow = window
-    .desc = Don't smudge up the glass down there.
-ent-DarkPackReinforcedWindow = reinforced window
-    .desc = Don't smudge up the glass down there.
+ent-DarkPackWindow = вікно
+    .desc = Не заляпайте там скло.
+ent-DarkPackReinforcedWindow = армоване вікно
+    .desc = Не заляпайте там скло.

@@ -1,1 +1,1 @@
-wg-turbine-mended-shut = {CAPITALIZE(THE($turbine))} is back together, but shut. Raise its flow rate to start it.
+wg-turbine-mended-shut = {CAPITALIZE(THE($turbine))} знову зібрано, але перекрито. Підніми швидкість потоку, щоб запустити.

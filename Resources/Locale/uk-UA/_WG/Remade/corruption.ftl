@@ -1,1 +1,1 @@
-ent-WGCorruptionWall = corruption
+ent-WGCorruptionWall = скверна

@@ -1,22 +1,23 @@
 # A moth's own lamp (WGOwnLampSystem).
-wg-own-lamp-category = Your own lamp
-wg-own-lamp-color-amber = Amber
-wg-own-lamp-color-white = Warm white
-wg-own-lamp-color-rose = Rose
-wg-own-lamp-color-red = Red
-wg-own-lamp-color-green = Green
-wg-own-lamp-color-teal = Teal
-wg-own-lamp-color-blue = Blue
-wg-own-lamp-color-violet = Violet
-wg-own-lamp-let-go = Give it up
-wg-own-lamp-taken = It is already someone's own lamp.
-wg-own-lamp-held = Someone else has it on them.
-wg-own-lamp-clear = Clear its keeper's name
-wg-own-lamp-kept = Its keeper is still around.
-wg-own-lamp-too-soon = You can take to another lamp in {$minutes} {$minutes ->
-        [one] minute
-       *[other] minutes
+wg-own-lamp-category = Твоя власна лампа
+wg-own-lamp-color-amber = Бурштиновий
+wg-own-lamp-color-white = Теплий білий
+wg-own-lamp-color-rose = Трояндовий
+wg-own-lamp-color-red = Червоний
+wg-own-lamp-color-green = Зелений
+wg-own-lamp-color-teal = Бірюзовий
+wg-own-lamp-color-blue = Синій
+wg-own-lamp-color-violet = Фіолетовий
+wg-own-lamp-let-go = Відмовитися
+wg-own-lamp-taken = Це вже чиясь власна лампа.
+wg-own-lamp-held = Хтось інший тримає її при собі.
+wg-own-lamp-clear = Стерти ім'я хазяїна
+wg-own-lamp-kept = Її хазяїн ще поруч.
+wg-own-lamp-too-soon = Прив'язатися до іншої лампи можна через {$minutes} {$minutes ->
+        [one] хвилину
+        [few] хвилини
+       *[other] хвилин
     }.
-wg-own-lamp-picked = {CAPITALIZE(THE($lamp))} is yours, and shines as you like it.
-wg-own-lamp-gone = {CAPITALIZE(THE($lamp))} is just a lamp again.
-wg-own-lamp-examine = It is {$name}'s own lamp.
+wg-own-lamp-picked = {CAPITALIZE(THE($lamp))} тепер твоя й сяє, як тобі подобається.
+wg-own-lamp-gone = {CAPITALIZE(THE($lamp))} знову просто лампа.
+wg-own-lamp-examine = Це власна лампа {$name}.

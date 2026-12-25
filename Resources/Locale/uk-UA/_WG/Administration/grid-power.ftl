@@ -33,5 +33,5 @@ cmd-gridpower-done = {$state}: {$count} сіток.
 cmd-gridpower-powered = З живленням
 cmd-gridpower-unpowered = Без живлення
 cmd-gridpower-hint-state = <on|off>
-cmd-gridpower-hint-target = <all|grid entity>
+cmd-gridpower-hint-target = <all|сутність ґріда>
 cmd-gridpower-hint-announce = [announce: true/false]

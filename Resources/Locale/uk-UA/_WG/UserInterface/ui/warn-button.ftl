@@ -1,1 +1,1 @@
-wg-warn-button-again = Press again to confirm.
+wg-warn-button-again = Натисни ще раз, щоб підтвердити.

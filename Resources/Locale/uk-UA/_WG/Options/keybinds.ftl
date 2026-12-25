@@ -1,2 +1,2 @@
-wg-options-binds-ss13 = Set to SS13 Default
-wg-options-binds-ss13-tooltip = Resets every keybind, then applies the SS13 hotkey layout to every action that has a match.
+wg-options-binds-ss13 = Типові з SS13
+wg-options-binds-ss13-tooltip = Скидає всі клавіші, а потім застосовує розкладку SS13 до кожної дії, що має відповідник.

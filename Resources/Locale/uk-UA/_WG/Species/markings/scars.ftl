@@ -1,11 +1,11 @@
 # Ported from HardLight
-marking-ScarChestBullets = Chest Scar (Bullets)
-marking-ScarChestBullets-scar_chest_bullets = Bullet Holes Scar
-marking-ScarFace1 = Face Scar (Large)
-marking-ScarFace1-scar_face_1 = Face Scar
-marking-ScarFace2 = Face Scar (Small)
-marking-ScarFace2-scar_face_2 = Face Scar
-marking-ScarNeck = Neck Scar
-marking-ScarNeck-scar_neck = Neck Scar
-marking-ScarStomachBullets = Stomach Scar (Bullets)
-marking-ScarStomachBullets-scar_stomach_bullets = Bullet Holes Scar
+marking-ScarChestBullets = Шрам на грудях (кулі)
+marking-ScarChestBullets-scar_chest_bullets = Шрам від куль
+marking-ScarFace1 = Шрам на обличчі (великий)
+marking-ScarFace1-scar_face_1 = Шрам на обличчі
+marking-ScarFace2 = Шрам на обличчі (малий)
+marking-ScarFace2-scar_face_2 = Шрам на обличчі
+marking-ScarNeck = Шрам на шиї
+marking-ScarNeck-scar_neck = Шрам на шиї
+marking-ScarStomachBullets = Шрам на животі (кулі)
+marking-ScarStomachBullets-scar_stomach_bullets = Шрам від куль

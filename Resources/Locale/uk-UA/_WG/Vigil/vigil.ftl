@@ -1,10 +1,10 @@
-wg-vigil-start = You keep still and listen.
-wg-vigil-end = You stop listening.
-wg-vigil-not-free = You have to be on your feet, with your hands free.
-wg-vigil-deaf = You can't hear anything.
-wg-vigil-no-air = There is no air to carry a sound.
+wg-vigil-start = Ти завмираєш і слухаєш.
+wg-vigil-end = Ти припиняєш слухати.
+wg-vigil-not-free = Треба стояти на ногах з вільними руками.
+wg-vigil-deaf = Ти нічого не чуєш.
+wg-vigil-no-air = Немає повітря, щоб передати звук.
 wg-vigil-words = { $kind ->
-    [running] Something runs to the {$direction}.
-    [voices] Something speaks to the {$direction}.
-   *[machines] Something hums to the {$direction}.
+    [running] Щось біжить: {$direction}.
+    [voices] Щось говорить: {$direction}.
+   *[machines] Щось гуде: {$direction}.
 }

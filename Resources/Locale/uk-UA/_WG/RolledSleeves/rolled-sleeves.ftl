@@ -1,8 +1,8 @@
-wg-rolled-sleeves-verb-roll = Roll up sleeves
-wg-rolled-sleeves-verb-unroll = Roll down sleeves
-wg-rolled-sleeves-verb-roll-down = Roll down jumpsuit
-wg-rolled-sleeves-verb-pull-up = Pull up jumpsuit
-wg-rolled-sleeves-popup-roll = You roll up the sleeves of {THE($item)}.
-wg-rolled-sleeves-popup-unroll = You roll down the sleeves of {THE($item)}.
-wg-rolled-sleeves-popup-roll-down = You roll down {THE($item)} and tie the sleeves round your waist.
-wg-rolled-sleeves-popup-pull-up = You pull {THE($item)} back up.
+wg-rolled-sleeves-verb-roll = Закотити рукави
+wg-rolled-sleeves-verb-unroll = Відкотити рукави
+wg-rolled-sleeves-verb-roll-down = Приспустити комбінезон
+wg-rolled-sleeves-verb-pull-up = Натягнути комбінезон
+wg-rolled-sleeves-popup-roll = Ти закочуєш рукави: {THE($item)}.
+wg-rolled-sleeves-popup-unroll = Ти відкочуєш рукави: {THE($item)}.
+wg-rolled-sleeves-popup-roll-down = Ти приспускаєш {THE($item)} й зав'язуєш рукави на поясі.
+wg-rolled-sleeves-popup-pull-up = Ти знову натягуєш {THE($item)}.

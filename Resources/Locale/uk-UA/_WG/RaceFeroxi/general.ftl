@@ -1,3 +1,3 @@
-wg-feroxi-cuffed = You can't do that in cuffs.
-wg-feroxi-cant = You can't do that right now.
-wg-feroxi-mouth-covered = Your mouth is covered.
+wg-feroxi-cuffed = У кайданках цього не зробити.
+wg-feroxi-cant = Зараз цього зробити не можна.
+wg-feroxi-mouth-covered = Твій рот прикритий.

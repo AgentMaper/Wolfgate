@@ -1,1 +1,1 @@
-wg-access-door-diagram = Door diagram
+wg-access-door-diagram = Схема дверей

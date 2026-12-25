@@ -1,1 +1,1 @@
-wg-suit-tank-switched = Your suit switches to a fresh air tank.
+wg-suit-tank-switched = Костюм перемикається на новий балон повітря.

@@ -1,1 +1,1 @@
-wg-planet-carcinoma-surface = Carcinoma
+wg-planet-carcinoma-surface = Карцинома

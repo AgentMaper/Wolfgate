@@ -64,94 +64,110 @@ wg-ads-tier-3 = Тривога
 wg-ads-tier-4 = Укріплений
 wg-ads-tier-5 = Перенасичений
 
-wg-ads-tier-rising = Automated Defense System threat is rising: {$tier}. { $nodes ->
-        [one] {$nodes} node
-       *[other] {$nodes} nodes
-    }, { $cells ->
-        [one] {$cells} cell
-       *[other] {$cells} cells
-    } held. Node bounty is {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
+wg-ads-tier-rising = Загроза Автоматизованої системи оборони зростає: {$tier}. Утримується { $nodes ->
+        [one] {$nodes} вузол
+        [few] {$nodes} вузли
+       *[other] {$nodes} вузлів
+    } і { $cells ->
+        [one] {$cells} клітинка
+        [few] {$cells} клітинки
+       *[other] {$cells} клітинок
+    }. Нагорода за вузол: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
         }.
-wg-ads-tier-falling = Automated Defense System threat is falling: {$tier}. { $nodes ->
-        [one] {$nodes} node
-       *[other] {$nodes} nodes
-    }, { $cells ->
-        [one] {$cells} cell
-       *[other] {$cells} cells
-    } held. Node bounty is {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
+wg-ads-tier-falling = Загроза Автоматизованої системи оборони спадає: {$tier}. Утримується { $nodes ->
+        [one] {$nodes} вузол
+        [few] {$nodes} вузли
+       *[other] {$nodes} вузлів
+    } і { $cells ->
+        [one] {$cells} клітинка
+        [few] {$cells} клітинки
+       *[other] {$cells} клітинок
+    }. Нагорода за вузол: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
         }.
 
 # $station is the nearest station, $bearing and $range are from it
-wg-ads-node-founded = An Automated Defense System node has come online at {$callsign}, {$range} km bearing {$bearing} from {$station}. Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
+wg-ads-node-founded = Вузол Автоматизованої системи оборони запрацював у {$callsign}, {$range} км за пеленгом {$bearing} від {$station}. Нагорода: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
         }.
-wg-ads-node-regrouped = The Automated Defense System has woken again: a new node is online at {$callsign}, {$range} km bearing {$bearing} from {$station}. Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
+wg-ads-node-regrouped = Автоматизована система оборони знову прокинулася: новий вузол працює в {$callsign}, {$range} км за пеленгом {$bearing} від {$station}. Нагорода: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
         }.
-wg-ads-node-broken = The ADS node at {$callsign}, {$range} km bearing {$bearing} from {$station}, is broken. { $cells ->
-        [one] {$cells} cell is free.
-       *[other] {$cells} cells are free.
+wg-ads-node-broken = Вузол ADS у {$callsign}, {$range} км за пеленгом {$bearing} від {$station}, знищено. { $cells ->
+        [one] {$cells} клітинка вільна.
+        [few] {$cells} клітинки вільні.
+       *[other] {$cells} клітинок вільні.
     } { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
 wg-ads-dormant = Автоматизована система оборони заснула. Її вузлів немає, сектор вільний.
 
 # The tier 5 dreadnought: activated as an anomaly alert, and destroyed as the campaign's ending
 wg-ads-dreadnought-activated = ОНОВЛЕННЯ ДИРЕКТИВИ. Активовано засіб класу дредноута в {$callsign}. Ворожі опорні пункти буде знешкоджено.
-wg-ads-dreadnought-destroyed = The ADS dreadnought is destroyed at {$callsign}. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
-    } The Automated Defense System has gone dormant for good.
+wg-ads-dreadnought-destroyed = Дредноут ADS знищено в {$callsign}. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
+    } Автоматизована система оборони заснула назавжди.
 
 # A node flying out from a standing one to found itself
-wg-ads-deployment-launched = An ADS deployment is under way to {$callsign}, {$range} km bearing {$bearing} from {$station}. Stop it before it comes online.
-wg-ads-deployment-arrived = The ADS deployment has arrived at {$callsign}, {$range} km bearing {$bearing} from {$station}, and is online as a node. Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
+wg-ads-deployment-launched = Триває розгортання ADS у напрямку {$callsign}, {$range} км за пеленгом {$bearing} від {$station}. Зупиніть його, доки воно не запрацювало.
+wg-ads-deployment-arrived = Розгортання ADS прибуло в {$callsign}, {$range} км за пеленгом {$bearing} від {$station}, і запрацювало як вузол. Нагорода: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
         }.
-wg-ads-deployment-stopped = The ADS deployment bound for {$callsign} is stopped. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-deployment-stopped = Розгортання ADS у напрямку {$callsign} зупинено. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
 
 # Sentinels guarding a node
-wg-ads-sentinel-lost = ADS sentinel destroyed at {$callsign}. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-sentinel-lost = Вартового ADS знищено в {$callsign}. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
 
-wg-ads-sweep-destroyed = ADS sweep destroyed at {$callsign}. The cell is clear. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-sweep-destroyed = Зачистку ADS знищено в {$callsign}. Клітинка вільна. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
-wg-ads-sweep-destroyed-held = ADS sweep destroyed at {$callsign}. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-sweep-destroyed-held = Зачистку ADS знищено в {$callsign}. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
 
 # Said to a ship the ADS sends an interdictor to query, and on the common channel
@@ -168,96 +184,114 @@ wg-ads-mining-warning = ДИРЕКТИВА. {$ship}, ці ресурси під 
 wg-ads-mining-declared = ЗАГРОЗУ ЗАФІКСОВАНО. {$ship} проігнорував директиву про припинення видобутку й стане небоєздатним.
 
 # Challenges on cells another faction holds; $holder is that faction
-wg-ads-challenge-launched = ADS interdictor under way to {$callsign}, contesting space held by the {$holder}. {$range} km bearing {$bearing} from {$station}.
+wg-ads-challenge-launched = Перехоплювач ADS прямує до {$callsign}, оскаржуючи простір фракції {$holder}. {$range} км за пеленгом {$bearing} від {$station}.
 wg-ads-challenge-won = {$callsign} перейшов до Автоматизованої системи оборони.
 wg-ads-challenge-lost = Перехоплювач ADS відходить від {$callsign}.
-wg-ads-challenge-destroyed = ADS interdictor destroyed at {$callsign}. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-challenge-destroyed = Перехоплювач ADS знищено в {$callsign}. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
-wg-ads-picket-destroyed = The ADS picket holding {$callsign} is destroyed. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-picket-destroyed = Заслін ADS, що утримував {$callsign}, знищено. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
 
 # $cells is a list of callsigns
-wg-ads-clearing = ADS space at {$cells} is clearing. Drone activity returns in { $minutes ->
-        [one] {$minutes} minute
-       *[other] {$minutes} minutes
-    }. Clear the area.
-wg-ads-retaken = {$callsign} retaken from the Automated Defense System. { $paid ->
-        [0] No bounty was claimed.
-       *[other] Bounty {$bounty} { $bounty ->
-            [one] thaler
-           *[other] thalers
-        } paid.
+wg-ads-clearing = Простір ADS у {$cells} звільняється. Активність дронів повернеться через { $minutes ->
+        [one] {$minutes} хвилину
+        [few] {$minutes} хвилини
+       *[other] {$minutes} хвилин
+    }. Покиньте зону.
+wg-ads-retaken = {$callsign} відбито в Автоматизованої системи оборони. { $paid ->
+        [0] Нагороду ніхто не отримав.
+       *[other] Виплачено нагороду: {$bounty} { $bounty ->
+            [one] талер
+            [few] талери
+           *[other] талерів
+        }.
     }
 wg-ads-retake-name = повернення {$callsign}
 
 # Map legend line
 wg-ads-legend = {$faction}: {$tier}, { $nodes ->
-        [one] {$nodes} node
-       *[other] {$nodes} nodes
+        [one] {$nodes} вузол
+        [few] {$nodes} вузли
+       *[other] {$nodes} вузлів
     }, { $cells ->
-        [one] {$cells} cell
-       *[other] {$cells} cells
-    }, bounty {$bounty}
+        [one] {$cells} клітинка
+        [few] {$cells} клітинки
+       *[other] {$cells} клітинок
+    }, нагорода {$bounty}
 wg-ads-legend-dormant = {$faction}: сплячий, вузлів немає
-wg-ads-legend-finished = {$faction}: finished, { $nodes ->
-        [one] {$nodes} node
-       *[other] {$nodes} nodes
-    } left, { $cells ->
-        [one] {$cells} cell
-       *[other] {$cells} cells
+wg-ads-legend-finished = {$faction}: знищено, лишилося: { $nodes ->
+        [one] {$nodes} вузол
+        [few] {$nodes} вузли
+       *[other] {$nodes} вузлів
+    }, { $cells ->
+        [one] {$cells} клітинка
+        [few] {$cells} клітинки
+       *[other] {$cells} клітинок
     }
 
-wg-ads-round-end = The Automated Defense System held up to { $peak ->
-        [one] {$peak} cell
-       *[other] {$peak} cells
-    }. It brought { $founded ->
-        [one] {$founded} node
-       *[other] {$founded} nodes
-    } online, { $broken ->
-        [one] {$broken} was
-       *[other] {$broken} were
-    } broken, { $sweeps ->
-        [one] {$sweeps} sweep or sentinel was
-       *[other] {$sweeps} sweeps and sentinels were
-    } destroyed and { $deployments ->
-        [one] {$deployments} deployment was
-       *[other] {$deployments} deployments were
-    } stopped. Players retook { $retaken ->
-        [one] {$retaken} cell
-       *[other] {$retaken} cells
+wg-ads-round-end = Автоматизована система оборони утримувала до { $peak ->
+        [one] {$peak} клітинки
+        [few] {$peak} клітинок
+       *[other] {$peak} клітинок
+    }. Запущено { $founded ->
+        [one] {$founded} вузол
+        [few] {$founded} вузли
+       *[other] {$founded} вузлів
+    }, знищено { $broken ->
+        [one] {$broken}
+        [few] {$broken}
+       *[other] {$broken}
+    }, ліквідовано { $sweeps ->
+        [one] {$sweeps} зачистку чи вартового
+        [few] {$sweeps} зачистки та вартових
+       *[other] {$sweeps} зачисток і вартових
+    } і зупинено { $deployments ->
+        [one] {$deployments} розгортання
+        [few] {$deployments} розгортання
+       *[other] {$deployments} розгортань
+    }. Гравці відбили { $retaken ->
+        [one] {$retaken} клітинку
+        [few] {$retaken} клітинки
+       *[other] {$retaken} клітинок
     }.
-wg-ads-round-end-challenges = The ADS challenged { $challenged ->
-        [one] {$challenged} cell
-       *[other] {$challenged} cells
-    }: it won {$won} and lost {$lost}.
-wg-ads-round-end-dormant = The ADS went dormant { $count ->
-        [one] once
-       *[other] {$count} times
+wg-ads-round-end-challenges = Система ADS оскаржила { $challenged ->
+        [one] {$challenged} клітинку
+        [few] {$challenged} клітинки
+       *[other] {$challenged} клітинок
+    }: перемог {$won}, поразок {$lost}.
+wg-ads-round-end-dormant = Система ADS засинала { $count ->
+        [one] {$count} раз
+        [few] {$count} рази
+       *[other] {$count} разів
     }.
-wg-ads-round-end-dreadnought = The ADS activated { $activated ->
-        [one] {$activated} dreadnought
-       *[other] {$activated} dreadnoughts
-    }: {$destroyed} destroyed, { $strongholds ->
-        [one] {$strongholds} Reaver stronghold
-       *[other] {$strongholds} Reaver strongholds
-    } broken with one among the attackers.
+wg-ads-round-end-dreadnought = Система ADS активувала { $activated ->
+        [one] {$activated} дредноут
+        [few] {$activated} дредноути
+       *[other] {$activated} дредноутів
+    }: знищено {$destroyed}, розбито { $strongholds ->
+        [one] {$strongholds} твердиню Reavers
+        [few] {$strongholds} твердині Reavers
+       *[other] {$strongholds} твердинь Reavers
+    }, коли серед нападників був дредноут.
 wg-ads-round-end-finished = ADS заснула назавжди, коли її дредноут було знищено.
 
 # wg_ads command
 cmd-wg_ads-desc = Показує й керує вторгненням Автоматизованої системи оборони.
 cmd-wg_ads-help = Використання: {$command} status | found [x y] | deploy | sentinel <node uid> | tier <n> | spread | sweep | interdict <grid uid> | challenge [q r] | dreadnought | pause | resume | clear
     found одразу ставить вузол (адмінський ярлик); deploy відправляє його з наявного вузла, як робить кампанія; sentinel одразу дає вузлу наступного вартового; challenge відправляє перехоплювач проти клітинки іншої фракції; dreadnought активує дредноут зараз на будь-якому рівні, по одному.
-    found places a node at once, an admin shortcut; deploy sends one out from a standing node, as the campaign does; sentinel sends a node its next sentinel now; challenge sends an interdictor against a cell another faction holds; dreadnought activates the dreadnought now at any tier, one at a time.
+    found одразу ставить вузол (адмінське скорочення); deploy відправляє розгортання з наявного вузла, як у кампанії; sentinel негайно посилає вузлу наступного вартового; challenge посилає перехоплювач на клітинку іншої фракції; dreadnought негайно активує дредноут на будь-якому рівні, по одному.
 cmd-wg_ads-hint-sub = Підкоманда
 cmd-wg_ads-hint-x = Координата x карти в метрах
 cmd-wg_ads-hint-y = Координата y карти в метрах
@@ -268,49 +302,56 @@ cmd-wg_ads-hint-grid = UID сітки судна для перехоплення
 cmd-wg_ads-hint-node = UID вузла
 cmd-wg_ads-no-campaign = За поточного пресета кампанія ADS не працює.
 cmd-wg_ads-no-node = Жоден вузол не стоїть. Запусти wg_ads found, щоб поставити його зараз.
-cmd-wg_ads-status-header = Campaign {$campaign}: running {$running}, paused {$paused}, tier {$tier}, score {$score}.
+cmd-wg_ads-status-header = Кампанія {$campaign}: працює {$running}, на паузі {$paused}, рівень {$tier}, рахунок {$score}.
 cmd-wg_ads-status-counts = { $nodes ->
-        [one] {$nodes} node
-       *[other] {$nodes} nodes
+        [one] {$nodes} вузол
+        [few] {$nodes} вузли
+       *[other] {$nodes} вузлів
     }, { $cells ->
-        [one] {$cells} cell
-       *[other] {$cells} cells
+        [one] {$cells} клітинка
+        [few] {$cells} клітинки
+       *[other] {$cells} клітинок
     }, { $sweeps ->
-        [one] {$sweeps} sweep
-       *[other] {$sweeps} sweeps
+        [one] {$sweeps} зачистка
+        [few] {$sweeps} зачистки
+       *[other] {$sweeps} зачисток
     }, { $challenges ->
-        [one] {$challenges} challenge
-       *[other] {$challenges} challenges
+        [one] {$challenges} виклик
+        [few] {$challenges} виклики
+       *[other] {$challenges} викликів
     }, { $pickets ->
-        [one] {$pickets} picket
-       *[other] {$pickets} pickets
+        [one] {$pickets} заслін
+        [few] {$pickets} заслони
+       *[other] {$pickets} заслонів
     }.
-cmd-wg_ads-status-clocks = Seconds to next spread: {$spread}. Seconds to next challenge: {$challenge}.
-cmd-wg_ads-status-node = Node {$uid} at {$callsign}: {$hits} hits, {$sweeps} sweeps, {$sentinels} sentinels{$inbound}.
-cmd-wg_ads-status-node-inbound = , one inbound
-cmd-wg_ads-status-deployment = Deployment {$uid} bound for {$callsign}: {$range} km to go, under way {$seconds} s.
-cmd-wg_ads-status-challenge = Interdictor {$uid} challenging {$callsign}: arrived {$arrived}, decided in {$seconds} s.
-cmd-wg_ads-status-interdict = Sweep {$sweep} interdicting {$ship} ({$uid}) for {$seconds} s.
-cmd-wg_ads-status-switch-off = No node stands and none will be founded: {$cvar} is off. Run wg_ads found to place one anyway.
-cmd-wg_ads-status-mode-off = No node stands and none will be founded: the ADS rule is not running. Admins can force it with {$cvar} or by adding the rule (addgamerule WGAdsCampaignRule).
-cmd-wg_ads-status-not-in-round = No node stands and none will be founded: no round is in progress.
-cmd-wg_ads-status-paused = No node stands and none will be founded: the campaign is paused. Run wg_ads resume.
-cmd-wg_ads-status-runner-paused = No node stands and none will be founded: the event runner is paused, which holds the campaign too. Unpause it in the Encounters window.
-cmd-wg_ads-status-first-due = No node stands. The first is due in { $minutes ->
-        [one] {$minutes} minute
-       *[other] {$minutes} minutes
-    }. Run wg_ads found to place one now.
-cmd-wg_ads-status-regroup-due = No node stands. The ADS wakes again in { $minutes ->
-        [one] {$minutes} minute
-       *[other] {$minutes} minutes
-    }. Run wg_ads found to place one now.
-cmd-wg_ads-status-founding-overdue = No node stands. A founding is due now and retries every minute until a cell qualifies. Run wg_ads found to place one now.
-cmd-wg_ads-status-founding-untimed = No node stands and the founding clock has not started. Run wg_ads found to place one now.
-cmd-wg_ads-status-finished = The ADS is finished: its dreadnought was destroyed. Nothing more is founded, launched or sent this round; what stands fights on until broken. Run wg_ads clear to lift it.
-cmd-wg_ads-status-dreadnought-due = At Overrun: the dreadnought activates in {$seconds} s, once a node has clear space beside it.
-cmd-wg_ads-status-dreadnought-hunting = Dreadnought {$uid} hunting {$target}, {$range} km off, out {$seconds} s.
-cmd-wg_ads-status-dreadnought-holding = Dreadnought {$uid} holding by {$target} with no Reaver stronghold standing, {$range} km off, out {$seconds} s.
-cmd-wg_ads-status-deployment-out = A deployment is under way; the next founding waits until it arrives or is stopped.
+cmd-wg_ads-status-clocks = Секунд до наступного поширення: {$spread}. Секунд до наступного виклику: {$challenge}.
+cmd-wg_ads-status-node = Вузол {$uid} у {$callsign}: влучань {$hits}, зачисток {$sweeps}, вартових {$sentinels}{$inbound}.
+cmd-wg_ads-status-node-inbound = , один у дорозі
+cmd-wg_ads-status-deployment = Розгортання {$uid} до {$callsign}: лишилося {$range} км, у дорозі {$seconds} с.
+cmd-wg_ads-status-challenge = Перехоплювач {$uid} оскаржує {$callsign}: прибув {$arrived}, вирішиться через {$seconds} с.
+cmd-wg_ads-status-interdict = Зачистка {$sweep} перехоплює {$ship} ({$uid}) протягом {$seconds} с.
+cmd-wg_ads-status-switch-off = Вузлів немає й не буде: {$cvar} вимкнено. Виконай wg_ads found, щоб усе одно поставити вузол.
+cmd-wg_ads-status-mode-off = Вузлів немає й не буде: правило ADS не запущене. Адміни можуть увімкнути його через {$cvar} або додавши правило (addgamerule WGAdsCampaignRule).
+cmd-wg_ads-status-not-in-round = Вузлів немає й не буде: раунд не триває.
+cmd-wg_ads-status-paused = Вузлів немає й не буде: кампанія на паузі. Виконай wg_ads resume.
+cmd-wg_ads-status-runner-paused = Вузлів немає й не буде: запуск подій на паузі, що зупиняє й кампанію. Зніми паузу у вікні Encounters.
+cmd-wg_ads-status-first-due = Вузлів немає. Перший з'явиться через { $minutes ->
+        [one] {$minutes} хвилину
+        [few] {$minutes} хвилини
+       *[other] {$minutes} хвилин
+    }. Виконай wg_ads found, щоб поставити зараз.
+cmd-wg_ads-status-regroup-due = Вузлів немає. Система ADS знову прокинеться через { $minutes ->
+        [one] {$minutes} хвилину
+        [few] {$minutes} хвилини
+       *[other] {$minutes} хвилин
+    }. Виконай wg_ads found, щоб поставити вузол зараз.
+cmd-wg_ads-status-founding-overdue = Вузлів немає. Час заснування настав; спроба повторюється щохвилини, доки не знайдеться придатна клітинка. Виконай wg_ads found, щоб поставити зараз.
+cmd-wg_ads-status-founding-untimed = Вузлів немає, а відлік до заснування ще не почався. Виконай wg_ads found, щоб поставити зараз.
+cmd-wg_ads-status-finished = Системі ADS кінець: її дредноут знищено. У цьому раунді нічого не засновується, не запускається й не надсилається; те, що лишилося, б'ється до знищення. Виконай wg_ads clear, щоб прибрати.
+cmd-wg_ads-status-dreadnought-due = На рівні Overrun: дредноут активується через {$seconds} с, щойно біля якогось вузла буде вільний простір.
+cmd-wg_ads-status-dreadnought-hunting = Дредноут {$uid} полює на {$target}, відстань {$range} км, у вильоті {$seconds} с.
+cmd-wg_ads-status-dreadnought-holding = Дредноут {$uid} чекає біля {$target}, твердинь Reavers немає, відстань {$range} км, у вильоті {$seconds} с.
+cmd-wg_ads-status-deployment-out = Триває розгортання; наступне заснування чекає, доки воно прибуде або буде зупинене.
 cmd-wg_ads-founded = Засновано вузол {$uid} у {$callsign}.
 cmd-wg_ads-found-failed = Там не вдалося заснувати вузол.
 cmd-wg_ads-deploy = Розгортання {$uid} відправлено заснувати вузол у {$callsign}.

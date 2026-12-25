@@ -1,5 +1,5 @@
 # Ported from HardLight
-metabolizer-type-avali = Avali
-metabolizer-type-resomi = Resomi
-metabolizer-type-synth = Synth
-metabolizer-type-thaven = Thaven
+metabolizer-type-avali = Авалі
+metabolizer-type-resomi = Резомі
+metabolizer-type-synth = Синт
+metabolizer-type-thaven = Тавен

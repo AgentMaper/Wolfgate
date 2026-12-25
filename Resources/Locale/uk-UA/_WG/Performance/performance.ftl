@@ -1,6 +1,6 @@
-wg-asteroid-field-name = asteroid field
-wg-shipyard-preparing = Preparing the {$vessel}. It docks in a moment.
-wg-shipyard-preparing-busy = This console is already preparing a ship.
-wg-shipyard-preparing-failed = The shipyard couldn't prepare that ship. Nothing was charged.
-wg-trader-used-preparing = Let me bring it round from the back lot.
-wg-trader-used-preparing-busy = Hold on, I'm already fetching one.
+wg-asteroid-field-name = астероїдне поле
+wg-shipyard-preparing = Готуємо {$vessel}. За мить пристикується.
+wg-shipyard-preparing-busy = Ця консоль уже готує корабель.
+wg-shipyard-preparing-failed = Верф не змогла підготувати цей корабель. Нічого не списано.
+wg-trader-used-preparing = Зараз прижену його із заднього двору.
+wg-trader-used-preparing-busy = Зачекайте, я вже веду один.

@@ -1,11 +1,11 @@
-wg-jetpack-atmosphere = The jetpack cannot hold you up in atmosphere
+wg-jetpack-atmosphere = Реактивний ранець не втримає тебе в атмосфері
 
 # Atmospheric jetpack: why it will not light, or why it cut out.
-wg-jetpack-atmospheric-no-air = The jetpack has no air to burn here
-wg-jetpack-atmospheric-too-heavy = The gravity is too heavy here; the jetpack cannot lift you
-wg-jetpack-atmospheric-no-fuel = The jetpack is out of welding fuel
-wg-jetpack-atmospheric-refueled = Refueled!
-wg-jetpack-atmospheric-full = The jetpack is already full.
-wg-jetpack-atmospheric-tank-empty = { THE($tank) } is empty.
-wg-jetpack-atmospheric-bad-fuel = { THE($tank) } holds something other than welding fuel.
-wg-jetpack-atmospheric-examine = It holds [color=orange]{ $fuel }/{ $max }[/color] units of welding fuel.
+wg-jetpack-atmospheric-no-air = Тут ранцю нема в чому спалювати паливо
+wg-jetpack-atmospheric-too-heavy = Гравітація тут надто сильна; ранець тебе не підніме
+wg-jetpack-atmospheric-no-fuel = У ранці скінчилося зварювальне паливо
+wg-jetpack-atmospheric-refueled = Заправлено!
+wg-jetpack-atmospheric-full = Ранець уже повний.
+wg-jetpack-atmospheric-tank-empty = { THE($tank) }: порожньо.
+wg-jetpack-atmospheric-bad-fuel = { THE($tank) }: там не зварювальне паливо.
+wg-jetpack-atmospheric-examine = Зварювального палива: [color=orange]{ $fuel }/{ $max }[/color] од.

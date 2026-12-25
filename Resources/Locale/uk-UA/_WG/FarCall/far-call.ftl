@@ -1,14 +1,14 @@
-wg-far-call-where = from the { $direction }, { $distance ->
-    [near] close by
-    [off] some way off
-   *[far] far away
+wg-far-call-where = з напрямку { $direction }, { $distance ->
+    [near] неподалік
+    [off] віддалік
+   *[far] здалеку
 }
-wg-far-call-where-here = from right beside you
-wg-far-call-someone = Someone unseen
-wg-far-call-unheard = Whoever called is too far off to hear you now.
+wg-far-call-where-here = зовсім поруч із тобою
+wg-far-call-someone = Хтось невидимий
+wg-far-call-unheard = Той, хто гукав, тепер задалеко, щоб тебе почути.
 
-wg-far-call-refuse-out = You can't call out like this.
-wg-far-call-refuse-down = You have to be on your feet to call that loud.
-wg-far-call-refuse-cuffed = You can't fill your lungs with your arms bound.
-wg-far-call-refuse-mouth = Your mouth has to be free for that.
-wg-far-call-refuse-air = There is no air here to carry your voice.
+wg-far-call-refuse-out = Так гукати ти зараз не можеш.
+wg-far-call-refuse-down = Щоб так гучно кликати, треба стояти на ногах.
+wg-far-call-refuse-cuffed = Зі зв'язаними руками не набрати повні груди повітря.
+wg-far-call-refuse-mouth = Для цього рот має бути вільним.
+wg-far-call-refuse-air = Тут немає повітря, щоб донести твій голос.

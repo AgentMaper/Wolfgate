@@ -1,3 +1,3 @@
-ui-lobby-customize-nav-button = Character
-ui-lobby-ahelp-nav-button = Admin Help
-ui-lobby-leave-nav-button = Leave Server
+ui-lobby-customize-nav-button = Персонаж
+ui-lobby-ahelp-nav-button = Допомога адміна
+ui-lobby-leave-nav-button = Покинути сервер

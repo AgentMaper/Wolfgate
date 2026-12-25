@@ -1,10 +1,10 @@
-ent-WGActionGhilliePreparePosition = Prepare position
-    .desc = Settle into cover with your ghillie suit and all but vanish until you move.
+ent-WGActionGhilliePreparePosition = Зайняти позицію
+    .desc = Залягти в укритті в маскхалаті й майже зникнути, доки не поворухнешся.
 
-wg-ghillie-activate-self = You get down and start adjusting your ghillie suit.
-wg-ghillie-activate-others = {CAPITALIZE(THE($user))} gets down and starts adjusting {POSS-ADJ($user)} ghillie suit.
-wg-ghillie-fail-self = Your camouflage fails!
-wg-ghillie-fail-others = {CAPITALIZE(THE($user))}'s camouflage fails!
-wg-role-whitelist-loadout-invalid = Only for: {$roles}
-wg-camo-verb-category = Pattern
-wg-ghillie-already-hidden = You are already concealed.
+wg-ghillie-activate-self = Ти лягаєш і починаєш поправляти маскхалат.
+wg-ghillie-activate-others = {CAPITALIZE(THE($user))} лягає й починає поправляти маскхалат.
+wg-ghillie-fail-self = Твоє маскування порушено!
+wg-ghillie-fail-others = Маскування { THE($user) } порушено!
+wg-role-whitelist-loadout-invalid = Лише для: {$roles}
+wg-camo-verb-category = Візерунок
+wg-ghillie-already-hidden = Ти вже замаскований.

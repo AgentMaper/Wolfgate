@@ -1,1 +1,1 @@
-wg-construction-condition-apc-face-free = There is already an APC on this side of the wall.
+wg-construction-condition-apc-face-free = На цьому боці стіни вже є APC.

@@ -1,1 +1,1 @@
-wg-gun-link-refused = [color=crimson]Not linked: needs { $cost }, server has { $free } free.[/color]
+wg-gun-link-refused = [color=crimson]Не під'єднано: потрібно { $cost }, на сервері вільно { $free }.[/color]

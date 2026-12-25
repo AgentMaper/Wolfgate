@@ -1,8 +1,8 @@
-ent-WGXenoArtifactEffectCreationGasBZ = effect
-    .desc = Expels BZ
-ent-WGXenoArtifactEffectCreationGasHealium = effect
-    .desc = Expels healium
-ent-WGXenoArtifactEffectCreationGasNitrium = effect
-    .desc = Expels nitrium
-ent-WGXenoArtifactEffectCreationGasPluoxium = effect
-    .desc = Expels pluoxium
+ent-WGXenoArtifactEffectCreationGasBZ = ефект
+    .desc = Випускає BZ
+ent-WGXenoArtifactEffectCreationGasHealium = ефект
+    .desc = Випускає хіліум
+ent-WGXenoArtifactEffectCreationGasNitrium = ефект
+    .desc = Випускає нітрій
+ent-WGXenoArtifactEffectCreationGasPluoxium = ефект
+    .desc = Випускає плюоксій

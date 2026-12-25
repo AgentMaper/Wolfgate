@@ -1,1 +1,1 @@
-wg-xenonids-entity-category = Xenonids
+wg-xenonids-entity-category = Ксеноніди

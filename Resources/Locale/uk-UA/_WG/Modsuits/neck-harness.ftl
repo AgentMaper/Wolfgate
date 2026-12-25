@@ -1,2 +1,2 @@
-ent-WGClothingNeckMagneticHarness = magnetic harness
-    .desc = A strap with a magnet in it. Drop your gun and it flies back to your suit storage, or to your back.
+ent-WGClothingNeckMagneticHarness = магнітна портупея
+    .desc = Ремінь із магнітом. Впусти зброю — і вона прилетить назад у сховище скафандра чи за спину.

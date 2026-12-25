@@ -1,1 +1,1 @@
-guide-entry-wg-homestead = Homestead
+guide-entry-wg-homestead = Садиба

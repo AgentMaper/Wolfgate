@@ -1,11 +1,11 @@
 wg-reagent-effect-condition-guidebook-restores-blood =
-    the chemical { $restores ->
-        [true] rebuilds
-       *[false] doesn't rebuild
-    } the target's kind of blood
+    хімікат { $restores ->
+        [true] відновлює
+       *[false] не відновлює
+    } кров типу цілі
 
 wg-reagent-effect-condition-guidebook-blood-reagent =
-    the target's blood { $shouldhave ->
-        [true] is
-       *[false] isn't
+    кров цілі { $shouldhave ->
+        [true] є
+       *[false] не є
     } { $name }

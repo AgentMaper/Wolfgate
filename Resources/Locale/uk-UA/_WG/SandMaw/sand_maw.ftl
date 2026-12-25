@@ -1,6 +1,6 @@
-wg-sand-maw-swallowed = The sand gives way and something swallows you whole!
-wg-sand-maw-escaped = You tear your way out and crawl back into the light.
-wg-sand-maw-belly = Sand maw belly
-wg-sand-maw-grabbed = A tentacle bursts from the sand and coils round you! Slash it free!
-wg-sand-maw-severed = The tentacle is cut and whips back into the sand.
-wg-sand-maw-tentacle = tentacle
+wg-sand-maw-swallowed = Пісок осипається, і щось ковтає тебе цілим!
+wg-sand-maw-escaped = Ти прориваєшся назовні й виповзаєш на світло.
+wg-sand-maw-belly = Черево піщаної пащі
+wg-sand-maw-grabbed = З піску вистрілює щупальце й обвиває тебе! Розрубай його!
+wg-sand-maw-severed = Щупальце перерубано, і воно ховається в пісок.
+wg-sand-maw-tentacle = щупальце

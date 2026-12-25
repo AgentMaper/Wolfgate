@@ -1,4 +1,4 @@
-reagent-name-wg-root-mint-brew = root-mint brew
-reagent-desc-wg-root-mint-brew = Root beer stirred with minty muli juice.
+reagent-name-wg-root-mint-brew = коренево-м'ятний напій
+reagent-desc-wg-root-mint-brew = Кореневе пиво, розмішане з м'ятним соком мулі.
 
-wg-flavor-complex-root-mint-brew = like cold mint and root beer
+wg-flavor-complex-root-mint-brew = наче холодна м'ята й кореневе пиво

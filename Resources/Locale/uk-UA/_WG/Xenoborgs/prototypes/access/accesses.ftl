@@ -1,2 +1,2 @@
-id-card-access-level-basic-xenoborg = Xenoborg
-id-card-access-level-basic-mothership = Mothership
+id-card-access-level-basic-xenoborg = Ксеноборг
+id-card-access-level-basic-mothership = Материнський корабель

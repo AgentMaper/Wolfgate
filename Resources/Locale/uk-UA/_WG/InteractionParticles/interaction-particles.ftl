@@ -1,7 +1,7 @@
-ui-options-interaction-particles = Interaction Particles:
-ui-options-interaction-particles-all = All
-ui-options-interaction-particles-without-inhand = Except In-Hand
-ui-options-interaction-particles-none = None
+ui-options-interaction-particles = Частинки взаємодій:
+ui-options-interaction-particles-all = Усі
+ui-options-interaction-particles-without-inhand = Крім предметів у руках
+ui-options-interaction-particles-none = Жодних
 ui-options-interaction-particles-tooltip =
-    In-hand and inventory particles are only shown for actions performed by your character.
-strip-menu-viewing-message = {$user} inspects your equipment
+    Частинки для предметів у руках та інвентарі показуються лише для дій твого персонажа.
+strip-menu-viewing-message = {$user} оглядає твоє спорядження

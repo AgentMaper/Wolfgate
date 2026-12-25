@@ -1,21 +1,21 @@
 ## Guidebook entries
 
-guide-entry-wg-mapping-guide = Mapping Server
-guide-entry-wg-mapping-guide-start = Getting Started
-guide-entry-wg-mapping-guide-modes = Build Modes
-guide-entry-wg-mapping-guide-placing = Placing Things
-guide-entry-wg-mapping-guide-selecting = Selecting and Editing
-guide-entry-wg-mapping-guide-shapes = Shapes, Fill and Erase
-guide-entry-wg-mapping-guide-pipes = Atmos and Pipes
-guide-entry-wg-mapping-guide-wiring = Wiring
-guide-entry-wg-mapping-guide-zlevels = Z-Levels
-guide-entry-wg-mapping-guide-templates = Templates and References
-guide-entry-wg-mapping-guide-saving = Saving, Library and Downloads
-guide-entry-wg-mapping-guide-together = Playing Together
-guide-entry-wg-mapping-guide-limits = Limits and Rules
-guide-entry-wg-mapping-guide-admins = For Admins
+guide-entry-wg-mapping-guide = Сервер мапінгу
+guide-entry-wg-mapping-guide-start = Перші кроки
+guide-entry-wg-mapping-guide-modes = Режими будівництва
+guide-entry-wg-mapping-guide-placing = Розміщення об'єктів
+guide-entry-wg-mapping-guide-selecting = Виділення та редагування
+guide-entry-wg-mapping-guide-shapes = Фігури, заливка й стирання
+guide-entry-wg-mapping-guide-pipes = Атмосфера та труби
+guide-entry-wg-mapping-guide-wiring = Проводка
+guide-entry-wg-mapping-guide-zlevels = Рівні по висоті
+guide-entry-wg-mapping-guide-templates = Шаблони та зразки
+guide-entry-wg-mapping-guide-saving = Збереження, бібліотека й завантаження
+guide-entry-wg-mapping-guide-together = Спільна гра
+guide-entry-wg-mapping-guide-limits = Обмеження та правила
+guide-entry-wg-mapping-guide-admins = Для адмінів
 
 ## Buttons that open the guide
 
-wg-mapping-guide-button = Guide
-wg-mapping-guide-button-tooltip = Open the mapping server guide.
+wg-mapping-guide-button = Посібник
+wg-mapping-guide-button-tooltip = Відкрити посібник сервера мапінгу.

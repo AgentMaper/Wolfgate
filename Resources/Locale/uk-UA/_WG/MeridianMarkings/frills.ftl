@@ -1,21 +1,21 @@
-marking-WGMeridianFrillsAquaticDualTone = Aquatic Dual-Tone Frills
-marking-WGMeridianFrillsAquaticDualTone-aquatic_dual_tone_primary = Aquatic Dual-Tone Frills (Primary)
-marking-WGMeridianFrillsAquaticDualTone-aquatic_dual_tone_secondary = Aquatic Dual-Tone Frills (Secondary)
+marking-WGMeridianFrillsAquaticDualTone = Двотонні водяні гребені
+marking-WGMeridianFrillsAquaticDualTone-aquatic_dual_tone_primary = Двотонні водяні гребені (основний)
+marking-WGMeridianFrillsAquaticDualTone-aquatic_dual_tone_secondary = Двотонні водяні гребені (другорядний)
 
-marking-WGMeridianFrillsHorns = Horns Frills
-marking-WGMeridianFrillsHorns-horns = Horns Frills
+marking-WGMeridianFrillsHorns = Рогові гребені
+marking-WGMeridianFrillsHorns-horns = Рогові гребені
 
-marking-WGMeridianFrillsNeckFrills = Neck Frills
-marking-WGMeridianFrillsNeckFrills-neck_frills = Neck Frills
+marking-WGMeridianFrillsNeckFrills = Шийні гребені
+marking-WGMeridianFrillsNeckFrills-neck_frills = Шийні гребені
 
-marking-WGMeridianFrillsRamatan = Ramatan Frills
-marking-WGMeridianFrillsRamatan-ramatan_primary = Ramatan Frills
+marking-WGMeridianFrillsRamatan = Гребені раматан
+marking-WGMeridianFrillsRamatan-ramatan_primary = Гребені раматан
 
-marking-WGMeridianFrillsRamatanFluffy = Ramatan Frills (Fluffy)
-marking-WGMeridianFrillsRamatanFluffy-ramatan_fluffy_secondary = Ramatan Frills (Fluffy)
+marking-WGMeridianFrillsRamatanFluffy = Гребені раматан (пухнасті)
+marking-WGMeridianFrillsRamatanFluffy-ramatan_fluffy_secondary = Гребені раматан (пухнасті)
 
-marking-WGMeridianFrillsRamatanSharp = Ramatan Frills (Sharp)
-marking-WGMeridianFrillsRamatanSharp-ramatan_sharp_primary = Ramatan Frills (Sharp)
+marking-WGMeridianFrillsRamatanSharp = Гребені раматан (гострі)
+marking-WGMeridianFrillsRamatanSharp-ramatan_sharp_primary = Гребені раматан (гострі)
 
-marking-WGMeridianFrillsSplit = Split Frills
-marking-WGMeridianFrillsSplit-split = Split Frills
+marking-WGMeridianFrillsSplit = Розділені гребені
+marking-WGMeridianFrillsSplit-split = Розділені гребені

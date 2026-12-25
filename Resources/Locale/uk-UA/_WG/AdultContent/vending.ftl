@@ -1,9 +1,9 @@
 ent-WGVendingMachineAdult = торговий автомат
-    .desc = Торговий автомат без бренду. An unbranded vending machine.
-ent-WGAdultBedFlatpack = звичайний плоский пакет
-    .desc = Плоский пакет у звичайній обгортці. A flatpack in plain wrapping.
+    .desc = Торговий автомат без бренду.
+ent-WGAdultBedFlatpack = проста пакована конструкція
+    .desc = Пакована конструкція в простій обгортці.
 
-wg-adult-item-WGVendingMachineAdult = СЕКС-АВТОМАТ
-    .desc = Продає секс і секс-аксесуари. Vends sex and sex accessories.
-wg-adult-item-WGAdultBedFlatpack = Плоский пакет ліжка BDSM
-    .desc = Плоский пакет для ліжка BDSM. A flatpack for the BDSM bed.
+wg-adult-item-WGVendingMachineAdult = THE SEXVEND
+    .desc = Продає секс і секс-аксесуари.
+wg-adult-item-WGAdultBedFlatpack = пакунок BDSM-ліжка
+    .desc = Пакована конструкція BDSM-ліжка.

@@ -1,11 +1,11 @@
-ent-WGActionWarcry = Warcry
-    .desc = Cry out and rally every marine in earshot. For half a minute they shrug off pain and exhaustion. Anyone who answers needs five minutes before another cry can move them.
+ent-WGActionWarcry = Бойовий клич
+    .desc = Крикни й згуртуй усіх морпіхів, які чують. Пів хвилини вони не зважають на біль і втому. Хто відгукнувся, той п'ять хвилин не піддасться новому кличу.
 
-wg-warcry-rallied = The cry goes through you. You can take more than this.
-wg-warcry-faded = The cry's strength leaves you.
-wg-warcry-unanswered = Nobody near you has it in them to answer.
-wg-warcry-cannot = You cannot cry out.
+wg-warcry-rallied = Клич пронизує тебе. Ти здатен витримати більше.
+wg-warcry-faded = Сила клича тебе полишає.
+wg-warcry-unanswered = Ні в кого поруч немає сил відгукнутися.
+wg-warcry-cannot = Ти не можеш крикнути.
 
-wg-warcry-tsf-shout-1 = TERRA WAITS!
-wg-warcry-tsf-shout-2 = HOLD THE LINE!
-wg-warcry-tsf-shout-3 = FOR EARTH!
+wg-warcry-tsf-shout-1 = ТЕРРА ЧЕКАЄ!
+wg-warcry-tsf-shout-2 = ТРИМАТИ СТРІЙ!
+wg-warcry-tsf-shout-3 = ЗА ЗЕМЛЮ!

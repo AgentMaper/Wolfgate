@@ -1,5 +1,5 @@
-wg-company-command-radio = Company command
-wg-company-command-radio-channel = Command · { $tag }
+wg-company-command-radio = Командування компанії
+wg-company-command-radio-channel = Командування · { $tag }
 
-wg-company-permission-commandradio = Command radio
-wg-company-permission-commandradio-help = Talk and listen on the company's command channel. Type :5 before a message to use it.
+wg-company-permission-commandradio = Командне радіо
+wg-company-permission-commandradio-help = Говорити та слухати на командному каналі компанії. Щоб скористатися, напиши :5 перед повідомленням.

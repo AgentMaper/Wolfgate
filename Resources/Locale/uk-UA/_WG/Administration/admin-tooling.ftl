@@ -47,7 +47,7 @@ shipyard-console-class-Mercenary = Найманець
 ## spawnvessel command
 cmd-spawnvessel-desc = Спавнить сітку прототипу судна на твоїй позиції з його слотами пізнього приєднання, за бажанням реєструє її гравцю (його акаунту й ID-картці, яку він носить, як купчу) і дає назву.
 cmd-spawnvessel-help = Використання: {$command} <vessel ID> [owner username, or - for none] [ship name] [preset:<name>, a commanded ship's preset to apply]
-cmd-spawnvessel-hint = <vessel ID>
+cmd-spawnvessel-hint = <ID судна>
 cmd-spawnvessel-owner-hint = [owner username, or - for none]
 cmd-spawnvessel-name-hint = [ship name]
 cmd-spawnvessel-name-too-long = Назви кораблів можуть мати щонайбільше {$max} символів.
@@ -69,8 +69,8 @@ cmd-spawnvessel-owner-failed = Не вдалося присвоїти купчу
 ## renamevessel command
 cmd-renamevessel-desc = Перейменовує судно: його сітку, станцію пізнього приєднання й усі купчі на нього.
 cmd-renamevessel-help = Використання: {$command} <grid entity> <new name>
-cmd-renamevessel-grid-hint = <grid entity>
-cmd-renamevessel-name-hint = <new name>
+cmd-renamevessel-grid-hint = <сутність ґріда>
+cmd-renamevessel-name-hint = <нова назва>
 cmd-renamevessel-invalid-args = Очікується сутність сітки й назва.
 cmd-renamevessel-not-grid = "{$uid}" не є сіткою.
 cmd-renamevessel-bad-name = Назви кораблів мають мати від 1 до {$max} символів.
@@ -109,8 +109,8 @@ wg-spawn-outfit-set-confirm = Застосувати до {$name}
 ## spawnoutfit command
 cmd-spawnoutfit-desc = Спавнить гуманоїда у стартовому спорядженні біля цілі.
 cmd-spawnoutfit-help = Використання: {$command} <target entity> <starting gear ID> [take control: true/false] [body: Random/Default/Own]
-cmd-spawnoutfit-hint-target = <target entity>
-cmd-spawnoutfit-hint-gear = <starting gear ID>
+cmd-spawnoutfit-hint-target = <цільова сутність>
+cmd-spawnoutfit-hint-gear = <ID стартового спорядження>
 cmd-spawnoutfit-hint-control = [true/false]
 cmd-spawnoutfit-hint-body = [Random/Default/Own]
 cmd-spawnoutfit-invalid-args = Очікується від двох до чотирьох аргументів.

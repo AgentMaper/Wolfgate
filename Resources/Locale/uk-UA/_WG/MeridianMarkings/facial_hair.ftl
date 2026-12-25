@@ -1,23 +1,23 @@
-marking-WGMeridianFacialHairChinHorns = Chin Horns
-marking-WGMeridianFacialHairChinHorns-chin_horns = Chin Horns
+marking-WGMeridianFacialHairChinHorns = Роги на підборідді
+marking-WGMeridianFacialHairChinHorns-chin_horns = Роги на підборідді
 
-marking-WGMeridianFacialHairGoatee = Goatee
-marking-WGMeridianFacialHairGoatee-goatee = Goatee
+marking-WGMeridianFacialHairGoatee = Еспаньйолка
+marking-WGMeridianFacialHairGoatee-goatee = Еспаньйолка
 
-marking-WGMeridianFacialHairHornadorns = Hornadorns
-marking-WGMeridianFacialHairHornadorns-hornadorns = Hornadorns
+marking-WGMeridianFacialHairHornadorns = Рогові прикраси
+marking-WGMeridianFacialHairHornadorns-hornadorns = Рогові прикраси
 
-marking-WGMeridianFacialHairMoustacheHandlebar = Moustache (Handlebar)
-marking-WGMeridianFacialHairMoustacheHandlebar-moustache_handlebar = Moustache (Handlebar)
+marking-WGMeridianFacialHairMoustacheHandlebar = Вуса (кермом)
+marking-WGMeridianFacialHairMoustacheHandlebar-moustache_handlebar = Вуса (кермом)
 
-marking-WGMeridianFacialHairMoustacheSelleckAlt = Moustache (Selleck - Alt)
-marking-WGMeridianFacialHairMoustacheSelleckAlt-moustache_selleck_alt = Moustache (Selleck - Alt)
+marking-WGMeridianFacialHairMoustacheSelleckAlt = Вуса (Селлек, альт.)
+marking-WGMeridianFacialHairMoustacheSelleckAlt-moustache_selleck_alt = Вуса (Селлек, альт.)
 
-marking-WGMeridianFacialHairNeckfluff = Neckfluff
-marking-WGMeridianFacialHairNeckfluff-neckfluff = Neckfluff
+marking-WGMeridianFacialHairNeckfluff = Пух на шиї
+marking-WGMeridianFacialHairNeckfluff-neckfluff = Пух на шиї
 
-marking-WGMeridianFacialHairTentacleBeard = Tentacle Beard
-marking-WGMeridianFacialHairTentacleBeard-tentacle_beard = Tentacle Beard
+marking-WGMeridianFacialHairTentacleBeard = Щупальцева борода
+marking-WGMeridianFacialHairTentacleBeard-tentacle_beard = Щупальцева борода
 
-marking-WGMeridianFacialHairTriBeard = Tri-beard
-marking-WGMeridianFacialHairTriBeard-tri_beard = Tri-beard
+marking-WGMeridianFacialHairTriBeard = Потрійна борода
+marking-WGMeridianFacialHairTriBeard-tri_beard = Потрійна борода

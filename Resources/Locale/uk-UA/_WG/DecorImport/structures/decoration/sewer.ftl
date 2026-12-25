@@ -1,2 +1,2 @@
-ent-MojaveSewerFloor = sewer floor
-    .desc = Hard concrete sewer flooring, built to last.
+ent-MojaveSewerFloor = підлога каналізації
+    .desc = Тверда бетонна підлога каналізації, збудована на віки.

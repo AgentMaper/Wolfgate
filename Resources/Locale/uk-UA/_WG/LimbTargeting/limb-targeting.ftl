@@ -1,3 +1,3 @@
 wg-limb-targeting-limb = { $part } { $limb }
-wg-limb-targeting-tail = Lower body
-wg-limb-targeting-lost = { $limb } is missing. Aim: { $part }
+wg-limb-targeting-tail = Нижня частина тіла
+wg-limb-targeting-lost = { $limb } відсутня. Ціль: { $part }

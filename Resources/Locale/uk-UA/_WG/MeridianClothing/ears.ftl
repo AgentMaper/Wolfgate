@@ -1,4 +1,4 @@
-ent-WGMeridianClothingEarsDormsHeadphones = padded headphones
-    .desc = Protects your ears from loud noises - it has a little switch on the right-hand side.
-ent-WGMeridianClothingEarsEarmuffs = earmuffs
-    .desc = Protects your hearing from loud noises, and quiet ones as well.
+ent-WGMeridianClothingEarsDormsHeadphones = м'які навушники
+    .desc = Захищають вуха від гучних звуків. Праворуч є маленький перемикач.
+ent-WGMeridianClothingEarsEarmuffs = захисні навушники
+    .desc = Захищають слух від гучних звуків, а заодно й від тихих.

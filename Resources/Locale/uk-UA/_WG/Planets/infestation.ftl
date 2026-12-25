@@ -1,4 +1,4 @@
-wg-carcinoma-tethered = Hull held by { $count } flesh tendril(s). Cut or destroy them before liftoff.
+wg-carcinoma-tethered = Корпус тримають щупальця плоті ({ $count }). Розріж або знищ їх перед зльотом.
 
-ent-WGCarcinomaHullTendril = anchoring flesh tendril
-    .desc = A knot of sinew binds the hull to the ground. Sever every tendril to free the ship.
+ent-WGCarcinomaHullTendril = якірне щупальце плоті
+    .desc = Вузол жил приковує корпус до землі. Переріж усі щупальця, щоб звільнити корабель.

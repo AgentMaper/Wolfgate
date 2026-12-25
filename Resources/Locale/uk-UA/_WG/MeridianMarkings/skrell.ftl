@@ -1,20 +1,20 @@
-marking-WGMeridianSkrellHairBackwater = Backwater Skrell Hair
-marking-WGMeridianSkrellHairBackwater-backwater = Backwater Skrell Hair
+marking-WGMeridianSkrellHairBackwater = Волосся скрелла «Затока»
+marking-WGMeridianSkrellHairBackwater-backwater = Волосся скрелла «Затока»
 
-marking-WGMeridianSkrellHairHoop = Hoop Skrell Hair
-marking-WGMeridianSkrellHairHoop-hoop = Hoop Skrell Hair
+marking-WGMeridianSkrellHairHoop = Волосся скрелла з кільцем
+marking-WGMeridianSkrellHairHoop-hoop = Волосся скрелла з кільцем
 
-marking-WGMeridianSkrellHairLongMidBun = Long Mid Bun Skrell Hair
-marking-WGMeridianSkrellHairLongMidBun-long_mid_bun = Long Mid Bun Skrell Hair
+marking-WGMeridianSkrellHairLongMidBun = Волосся скрелла з довгим пучком
+marking-WGMeridianSkrellHairLongMidBun-long_mid_bun = Волосся скрелла з довгим пучком
 
-marking-WGMeridianSkrellHairReef = Reef Skrell Hair
-marking-WGMeridianSkrellHairReef-reef = Reef Skrell Hair
+marking-WGMeridianSkrellHairReef = Волосся скрелла «Риф»
+marking-WGMeridianSkrellHairReef-reef = Волосся скрелла «Риф»
 
-marking-WGMeridianSkrellHairTucked = Tucked Skrell Hair
-marking-WGMeridianSkrellHairTucked-tucked = Tucked Skrell Hair
+marking-WGMeridianSkrellHairTucked = Заправлене волосся скрелла
+marking-WGMeridianSkrellHairTucked-tucked = Заправлене волосся скрелла
 
-marking-WGMeridianSkrellHairVeryLong = Very Long Skrell Hair
-marking-WGMeridianSkrellHairVeryLong-very_long = Very Long Skrell Hair
+marking-WGMeridianSkrellHairVeryLong = Дуже довге волосся скрелла
+marking-WGMeridianSkrellHairVeryLong-very_long = Дуже довге волосся скрелла
 
-marking-WGMeridianSkrellHairVeryShort = Very short Skrell Hair
-marking-WGMeridianSkrellHairVeryShort-very_short = Very short Skrell Hair
+marking-WGMeridianSkrellHairVeryShort = Дуже коротке волосся скрелла
+marking-WGMeridianSkrellHairVeryShort-very_short = Дуже коротке волосся скрелла

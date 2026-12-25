@@ -1,7 +1,7 @@
-ent-WGWeaponTurretHowitzer = 90 mm howitzer
-    .desc = A fast-loading ship gun for picking off engines and turrets. Its armor-piercing shells burst when they stop. The light turns green when the next round is ready.
-    .suffix = Medium, T3
-ent-WGHowitzerShell = 90 mm armor-piercing shell
-    .desc = A high-velocity penetrator with a small explosive charge.
-ent-WGFlatpackTurretHowitzer = 90 mm howitzer flatpack
-    .desc = Unpacks into a 90 mm howitzer for a medium ballistic hardpoint.
+ent-WGWeaponTurretHowitzer = 90-мм гаубиця
+    .desc = Швидкозарядна корабельна гармата для вибивання двигунів і турелей. Її бронебійні снаряди вибухають, коли зупиняються. Лампочка стає зеленою, коли готовий наступний набій.
+    .suffix = Середня, T3
+ent-WGHowitzerShell = 90-мм бронебійний снаряд
+    .desc = Високошвидкісний пенетратор із невеликим вибуховим зарядом.
+ent-WGFlatpackTurretHowitzer = пакована 90-мм гаубиця
+    .desc = Розпаковується в 90-мм гаубицю для середньої балістичної точки кріплення.

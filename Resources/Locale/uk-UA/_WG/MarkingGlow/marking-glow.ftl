@@ -1,8 +1,8 @@
-wg-marking-glow-toggle = Glow
-wg-marking-glow-tooltip = Draw this marking unshaded, so it stays bright in the dark.
-wg-marking-glow-color-tooltip = Draw this color unshaded, so it stays bright in the dark.
-wg-marking-glow-eyes = Glowing Eyes
-wg-marking-glow-eyes-tooltip = Draw the eyes unshaded, so they stay bright in the dark.
-wg-marking-glow-hair = Glowing Hair
-wg-marking-glow-facial-hair = Glowing Facial Hair
-wg-marking-glow-hair-tooltip = Draw this hair unshaded, so it stays bright in the dark.
+wg-marking-glow-toggle = Світіння
+wg-marking-glow-tooltip = Малювати цю мітку без затінення, щоб вона лишалася яскравою в темряві.
+wg-marking-glow-color-tooltip = Малювати цей колір без затінення, щоб він лишався яскравим у темряві.
+wg-marking-glow-eyes = Сяючі очі
+wg-marking-glow-eyes-tooltip = Малювати очі без затінення, щоб вони лишалися яскравими в темряві.
+wg-marking-glow-hair = Сяюче волосся
+wg-marking-glow-facial-hair = Сяюча борода
+wg-marking-glow-hair-tooltip = Малювати це волосся без затінення, щоб воно лишалося яскравим у темряві.

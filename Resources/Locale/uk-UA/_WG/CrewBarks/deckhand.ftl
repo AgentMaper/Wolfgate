@@ -1,15 +1,15 @@
 # Deckhands (WGCrewDeckhand): said along with the common lines.
 
-wg-crew-bark-deckhand-struck-1 = Boss! I'll mop faster, Boss!
-wg-crew-bark-deckhand-struck-2 = Thank you, Boss! I'll sweep that up.
-wg-crew-bark-deckhand-struck-3 = I'll get that spot, Boss!
+wg-crew-bark-deckhand-struck-1 = Бос! Я мититиму швидше, Бос!
+wg-crew-bark-deckhand-struck-2 = Дякую, Бос! Зараз замету.
+wg-crew-bark-deckhand-struck-3 = Зараз відмию ту пляму, Бос!
 
-wg-crew-bark-deckhand-greet-boss-1 = Just finished up here, Boss.
-wg-crew-bark-deckhand-greet-boss-2 = Boss! Mind the wet deck!
+wg-crew-bark-deckhand-greet-boss-1 = Щойно тут закінчив, Бос.
+wg-crew-bark-deckhand-greet-boss-2 = Бос! Обережно, палуба мокра!
 
-wg-crew-bark-deckhand-idle-1 = Who keeps tracking plasma through the mess?
-wg-crew-bark-deckhand-idle-2 = Could you walk round the wet bit for once?
-wg-crew-bark-deckhand-idle-3 = Next payday I'm buying insoles.
-wg-crew-bark-deckhand-idle-4 = Anyone missing a sock? Found one behind the vending machine.
+wg-crew-bark-deckhand-idle-1 = Хто це постійно тягає плазму по їдальні?
+wg-crew-bark-deckhand-idle-2 = Хоч раз можна обійти мокре?
+wg-crew-bark-deckhand-idle-3 = З наступної зарплати куплю устілки.
+wg-crew-bark-deckhand-idle-4 = Хтось губив шкарпетку? Знайшов одну за торговим автоматом.
 
-wg-crew-bark-deckhand-stood-down-1 = Someone put the mop away for me, will you?
+wg-crew-bark-deckhand-stood-down-1 = Приберіть хтось за мене швабру, гаразд?

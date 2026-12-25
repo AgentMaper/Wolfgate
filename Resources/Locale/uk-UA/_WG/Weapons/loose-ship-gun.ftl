@@ -1,2 +1,2 @@
-wg-loose-ship-gun-other-grid = You have to stand on the same hull as the gun.
-wg-loose-ship-gun-no-room = There's no clear spot near you that the gun fits in.
+wg-loose-ship-gun-other-grid = Треба стояти на тому самому корпусі, що й гармата.
+wg-loose-ship-gun-no-room = Поруч немає вільного місця, де гармата поміститься.

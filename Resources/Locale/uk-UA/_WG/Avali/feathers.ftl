@@ -1,13 +1,13 @@
-ent-AvaliFeather = feather
-    .desc = Probably not ethically sourced.
+ent-AvaliFeather = пір'їна
+    .desc = Навряд чи здобута етично.
 
-preening-action-verb = Preen
+preening-action-verb = Чистити пір'я
 
-preening-popup-self = You begin to preen your feathers...
-preening-popup-other = You begin to preen { CAPITALIZE(THE($preenee)) }'s feathers...
-preening-popup-self-recipient = { CAPITALIZE(THE($preener)) } begins to preen your feathers!
+preening-popup-self = Ти починаєш чистити своє пір'я...
+preening-popup-other = Ти починаєш чистити пір'я { THE($preenee) }...
+preening-popup-self-recipient = { CAPITALIZE(THE($preener)) } починає чистити твоє пір'я!
 
-preening-feather-dropped-injured = You feel a feather get torn off!
+preening-feather-dropped-injured = Ти відчуваєш, як виривається пір'їна!
 
-feather-bloody-name-modifier = bloody {$item}
-feather-bloody-desc = DEFINITELY not ethically sourced.
+feather-bloody-name-modifier = закривавлена {$item}
+feather-bloody-desc = ТОЧНО здобута неетично.

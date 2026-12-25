@@ -1,2 +1,2 @@
-ent-WGClothingUnderTacticalMaid = mercenary maid uniform
-    .desc = Unlike a normal maid uniform, this one is made of high-performance durathread weave.
+ent-WGClothingUnderTacticalMaid = уніформа покоївки-найманки
+    .desc = На відміну від звичайної уніформи покоївки, ця зіткана з високоякісної дюраткані.

@@ -1,4 +1,4 @@
-wg-planet-fervidus-surface = Fervidus
-wg-planet-merak-surface = Merak
-wg-planet-aerumna-surface = Aerumna
-wg-planet-thrascias-surface = Thrascias
+wg-planet-fervidus-surface = Фервідус
+wg-planet-merak-surface = Мерак
+wg-planet-aerumna-surface = Аерумна
+wg-planet-thrascias-surface = Траскіас

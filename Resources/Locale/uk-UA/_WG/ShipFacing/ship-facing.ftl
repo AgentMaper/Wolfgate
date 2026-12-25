@@ -1,1 +1,1 @@
-ui-options-function-wg-shuttle-face-cursor = Turn Toward Cursor (Hold)
+ui-options-function-wg-shuttle-face-cursor = Повертати до курсора (утримувати)

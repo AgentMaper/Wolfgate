@@ -1,12 +1,12 @@
-wolfmed-crew-sort-department = Sort: Department
-wolfmed-crew-sort-distance = Sort: Nearest First
-wolfmed-crew-sort-condition = Sort: Worst First
+wolfmed-crew-sort-department = Сортування: відділ
+wolfmed-crew-sort-distance = Сортування: спершу найближчі
+wolfmed-crew-sort-condition = Сортування: спершу найтяжчі
 
 wolfmed-crew-distance = { $distance } m
-wolfmed-crew-waypoint = WPT
-wolfmed-crew-waypoint-tooltip = Mark this position on every radar aboard your ship. It stays there if the signal is lost.
+wolfmed-crew-waypoint = МІТ
+wolfmed-crew-waypoint-tooltip = Позначити цю позицію на всіх радарах твого корабля. Мітка лишиться, навіть якщо сигнал зникне.
 
-wolfmed-crew-waypoint-set = { $name }'s position is marked on this ship's radars.
-wolfmed-crew-waypoint-full = This ship's waypoint list is full.
-wolfmed-crew-waypoint-no-ship = You need to be aboard a ship to set a waypoint.
-wolfmed-crew-waypoint-lost = The signal is gone.
+wolfmed-crew-waypoint-set = Позицію { $name } позначено на радарах цього корабля.
+wolfmed-crew-waypoint-full = Список міток цього корабля заповнений.
+wolfmed-crew-waypoint-no-ship = Щоб поставити мітку, треба бути на борту корабля.
+wolfmed-crew-waypoint-lost = Сигнал зник.

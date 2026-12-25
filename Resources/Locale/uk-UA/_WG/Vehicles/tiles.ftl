@@ -1,2 +1,2 @@
-tiles-wg-vehicle-interior-floor = vehicle interior floor
-tiles-wg-vehicle-void = void
+tiles-wg-vehicle-interior-floor = підлога салону машини
+tiles-wg-vehicle-void = порожнеча

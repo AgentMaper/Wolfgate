@@ -1,1 +1,1 @@
-wg-borg-examine-cell = It runs on { INDEFINITE($cell) } [color=yellow]{ $cell }[/color].
+wg-borg-examine-cell = Живиться від: [color=yellow]{ $cell }[/color].

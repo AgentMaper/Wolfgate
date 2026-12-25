@@ -1,4 +1,4 @@
-wg-remade-elite-burns-away = {CAPITALIZE(THE($mob))} burns to nothing.
-wg-remade-elite-held-down = {CAPITALIZE(THE($mob))} stirs, and the stasis bed pushes it back down.
-wg-remade-limb-death = {CAPITALIZE(THE($mob))} shudders and goes limp.
-wg-remade-head-takes-body = {CAPITALIZE(THE($head))} burrows into {THE($body)}!
+wg-remade-elite-burns-away = {CAPITALIZE(THE($mob))} згорає дотла.
+wg-remade-elite-held-down = {CAPITALIZE(THE($mob))} ворушиться, але стазисне ліжко притискає назад.
+wg-remade-limb-death = {CAPITALIZE(THE($mob))} здригається й обм'якає.
+wg-remade-head-takes-body = {CAPITALIZE(THE($head))} вгризається в {THE($body)}!

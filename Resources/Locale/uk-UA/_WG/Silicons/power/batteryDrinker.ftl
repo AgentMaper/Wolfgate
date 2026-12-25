@@ -1,1 +1,1 @@
-battery-drinker-full = Your cell is already full.
+battery-drinker-full = Твоя батарея вже повна.

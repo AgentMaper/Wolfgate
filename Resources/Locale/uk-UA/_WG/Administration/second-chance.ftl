@@ -27,7 +27,7 @@ wg-second-chance-prompt-no = Ні
 cmd-secondchance-desc = Питає гравця тіла, чи хоче він повернутися в нього. Якщо так, його повертають і повністю лікують.
 cmd-secondchance-help = Використання: {$command} <entity>
     Сутність — це тіло або привид гравця.
-    The entity is the body, or the player's ghost.
-cmd-secondchance-hint-entity = <entity>
+    Сутність — це тіло або привид гравця.
+cmd-secondchance-hint-entity = <сутність>
 cmd-secondchance-invalid-args = Очікується одна сутність.
 cmd-secondchance-invalid-entity = {$entity} не є дійсною сутністю.

@@ -1,10 +1,10 @@
-juggling-action-popup = You start juggling!
-juggling-no-gravity = You can't juggle without gravity!
+juggling-action-popup = Ти починаєш жонглювати!
+juggling-no-gravity = Без гравітації жонглювати неможливо!
 
-balloon-twist-verb-category = Twist into...
-balloon-twist-shape-dog = Dog
-balloon-twist-shape-clown = Clown
-balloon-twist-shape-banana = Banana
-balloon-twist-shape-cat = Cat
-balloon-twist-shape-moth = Moth
-balloon-twist-success = You twist the balloon into shape!
+balloon-twist-verb-category = Скрутити в...
+balloon-twist-shape-dog = Собаку
+balloon-twist-shape-clown = Клоуна
+balloon-twist-shape-banana = Банан
+balloon-twist-shape-cat = Кота
+balloon-twist-shape-moth = Міль
+balloon-twist-success = Ти скручуєш кульку в потрібну форму!

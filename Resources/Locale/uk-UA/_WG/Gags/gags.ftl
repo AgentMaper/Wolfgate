@@ -1,14 +1,14 @@
-wg-gags-colors = Colours
-wg-gags-color-tooltip = Colour {$index}
-wg-gags-reset = Reset
-wg-gags-reset-tooltip = Back to the item's own colours.
-wg-gags-colorable = Can be recoloured once picked.
+wg-gags-colors = Кольори
+wg-gags-color-tooltip = Колір {$index}
+wg-gags-reset = Скинути
+wg-gags-reset-tooltip = Повернути рідні кольори предмета.
+wg-gags-colorable = Після вибору можна перефарбувати.
 # WOLFGATE(Gags) START: recolouring clothing in vending machines
-wg-gags-vending-buy = Buy selected item
+wg-gags-vending-buy = Купити вибраний предмет
 # WOLFGATE END
 # WOLFGATE(Gags) START: vending machine clothing return feedback
-wg-gags-vending-return-success = You return the item to its vendor.
-wg-gags-vending-return-wrong-vendor = This item can only be returned to the vendor it came from.
-wg-gags-vending-return-invalid = This vendor can no longer restock this item.
-wg-gags-vending-return-not-empty = Empty it out first.
+wg-gags-vending-return-success = Ти повертаєш предмет в автомат.
+wg-gags-vending-return-wrong-vendor = Цей предмет можна повернути лише в той автомат, з якого його взято.
+wg-gags-vending-return-invalid = Цей автомат більше не може прийняти цей предмет назад.
+wg-gags-vending-return-not-empty = Спершу спорожни його.
 # WOLFGATE END

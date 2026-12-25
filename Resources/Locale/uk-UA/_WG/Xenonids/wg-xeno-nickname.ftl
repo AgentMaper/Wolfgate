@@ -1,5 +1,5 @@
-wg-xeno-nickname-title = Name yourself: up to { $max } letters or digits, once
-wg-xeno-nickname-prompt = Tag
-wg-xeno-nickname-set = The hive knows us as { $name }.
-wg-xeno-nickname-already = We already have a name.
-wg-xeno-nickname-invalid = A name must be 1 to { $max } letters or digits.
+wg-xeno-nickname-title = Назви себе: до { $max } літер чи цифр, один раз
+wg-xeno-nickname-prompt = Позивний
+wg-xeno-nickname-set = Вулик знає нас як { $name }.
+wg-xeno-nickname-already = У нас уже є ім'я.
+wg-xeno-nickname-invalid = Ім'я має містити від 1 до { $max } літер чи цифр.

@@ -1,2 +1,2 @@
-wg-xeno-machine-acid-warning = Acid is eating through the hull! Wipe it off from outside.
-wg-xeno-machine-acid-clean = Wipe off corrosive acid
+wg-xeno-machine-acid-warning = Кислота роз'їдає корпус! Зітріть її ззовні.
+wg-xeno-machine-acid-clean = Стерти їдку кислоту

@@ -1,2 +1,2 @@
-wg-used-ship-unknown-design = unknown design
-wg-used-ship-unknown-seller = an anonymous seller
+wg-used-ship-unknown-design = невідомий проєкт
+wg-used-ship-unknown-seller = анонімний продавець

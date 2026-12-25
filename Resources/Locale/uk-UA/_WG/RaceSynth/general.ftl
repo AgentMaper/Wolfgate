@@ -1,11 +1,11 @@
 # Why a Synth can't use the parts in its chest now.
-wg-synth-refuse-frozen = You're frozen in place.
-wg-synth-refuse-out = You're in no state to do that.
-wg-synth-refuse-stunned = You're stunned.
-wg-synth-refuse-cuffed = You can't do that in cuffs.
-wg-synth-refuse-downed = You're hurt too badly to do that.
-wg-synth-refuse-low-power = Your power cell is too low for that.
-wg-synth-refuse-mech = You can't do that from inside a mech.
+wg-synth-refuse-frozen = Ти заціпенів на місці.
+wg-synth-refuse-out = Ти не в тому стані.
+wg-synth-refuse-stunned = Тебе оглушено.
+wg-synth-refuse-cuffed = У кайданках цього не зробити.
+wg-synth-refuse-downed = Ти надто поранений для цього.
+wg-synth-refuse-low-power = Заряду батареї замало.
+wg-synth-refuse-mech = Зсередини меха цього не зробити.
 
 # The chassis panel's tab for the parts only a Synth has. Caps, like the rest of the panel.
-wg-synth-ui-tab = FITTINGS
+wg-synth-ui-tab = ОСНАЩЕННЯ

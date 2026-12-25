@@ -1,4 +1,4 @@
-tiles-xenoborg-floor = xenoborg tile
-tiles-Malicous-blue-circuit-floor = malicous blue circuit tile
-tiles-Mono-XenoBorg = xenoborg mono-tile
-tiles-Squares-XenoBorg = xenoborg square tiles
+tiles-xenoborg-floor = плитка ксеноборгів
+tiles-Malicous-blue-circuit-floor = зловісна синя схемна плитка
+tiles-Mono-XenoBorg = монолітна плитка ксеноборгів
+tiles-Squares-XenoBorg = квадратна плитка ксеноборгів

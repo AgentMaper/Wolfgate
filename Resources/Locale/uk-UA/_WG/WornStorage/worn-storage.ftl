@@ -1,1 +1,1 @@
-ui-options-wg-worn-storage-click-opens = Clicking Worn or Stored Storage Opens It (drag it onto an empty hand to take it out)
+ui-options-wg-worn-storage-click-opens = Клацання по одягненому чи прибраному сховищу відкриває його (перетягни на порожню руку, щоб вийняти)

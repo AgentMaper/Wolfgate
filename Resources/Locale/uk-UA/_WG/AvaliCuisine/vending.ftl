@@ -1,8 +1,8 @@
 ## Avali Pantry vendor
 
-wg-advertisement-avali-pantry-1 = Fresh kiri, grown in a vat somewhere. Probably.
-wg-advertisement-avali-pantry-2 = Piru bread! Now in a colour you can actually see!
-wg-advertisement-avali-pantry-3 = Nakati spice. A little goes a very long way.
+wg-advertisement-avali-pantry-1 = Свіжі кірі, десь вирощені в чані. Мабуть.
+wg-advertisement-avali-pantry-2 = Хліб піру! Тепер у кольорі, який ви справді бачите!
+wg-advertisement-avali-pantry-3 = Спеція накаті. Трішки вистачає надовго.
 
-wg-thankyou-avali-pantry-1 = Enjoy your meal, feather or no feather.
-wg-thankyou-avali-pantry-2 = Mind the blue stains.
+wg-thankyou-avali-pantry-1 = Смачного, з пір'ям ви чи без.
+wg-thankyou-avali-pantry-2 = Обережно з синіми плямами.

@@ -1,8 +1,8 @@
-ent-YogFoodBiancoBerry = bianco berry
-    .desc = What a pretty berry!
-ent-YogFoodBonjiBerry = bonji berry
-    .desc = What a pretty berry!
-ent-YogFoodKukuBerry = kuku berry
-    .desc = What a pretty berry!
-ent-YogFoodLiberalHat = liberal hat
-    .desc = Hats off madlad, take me and free your mind...
+ent-YogFoodBiancoBerry = ягода б'янко
+    .desc = Яка гарна ягідка!
+ent-YogFoodBonjiBerry = ягода бонджі
+    .desc = Яка гарна ягідка!
+ent-YogFoodKukuBerry = ягода куку
+    .desc = Яка гарна ягідка!
+ent-YogFoodLiberalHat = шапка свободи
+    .desc = Шапку геть, відчайдуху, візьми мене й звільни свій розум...

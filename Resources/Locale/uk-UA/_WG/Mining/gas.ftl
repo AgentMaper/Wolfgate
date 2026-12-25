@@ -1,5 +1,5 @@
-ent-GasSaleConsoleHigh = MMC gas sale console
-    .desc = Sells gas pumped into a linked gas sale port or point. Pays in MMC industrial credits, about 1 MIC per 715 thalers of gas.
+ent-GasSaleConsoleHigh = консоль продажу газу MMC
+    .desc = Продає газ, закачаний у під'єднаний порт чи точку продажу газу. Платить у промислових кредитах MMC: приблизно 1 MIC за 715 талерів газу.
 
 gas-sale-menu-appraisal-currency = { $amount } { $currency }
-gas-sale-worthless = Not enough gas to be worth anything. Pump in more before selling.
+gas-sale-worthless = Газу замало, щоб він чогось коштував. Закачай більше перед продажем.

@@ -1,2 +1,2 @@
-wg-tutor-alert-name = A Patient Tutor
-wg-tutor-alert-desc = Click to let a Skrell teach you to understand a language. You both stay seated for about 10 minutes, and you can stop and pick it up later. You can learn one language a round. Leave it to say no.
+wg-tutor-alert-name = Терплячий учитель
+wg-tutor-alert-desc = Клацни, щоб скрелл навчив тебе розуміти мову. Обоє сидите близько 10 хвилин; можна перерватися й продовжити пізніше. За раунд можна вивчити одну мову. Ігноруй, щоб відмовитися.

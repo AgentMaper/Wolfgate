@@ -1,1 +1,1 @@
-ui-options-wg-default-north = Default to North: face north on every grid I step onto
+ui-options-wg-default-north = Орієнтація на північ: дивитися на північ на кожному ґріді, на який я ступаю

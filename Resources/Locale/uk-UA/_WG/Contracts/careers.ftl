@@ -1,9 +1,9 @@
 ## Careers: lines of work the board can show one at a time.
 
-wg-contract-career-hauler = Hauler
-wg-contract-career-prospector = Prospector
-wg-contract-career-salvager = Salvager
-wg-contract-career-surveyor = Surveyor
-wg-contract-career-marshal = Security
-wg-contract-career-other = Other
-wg-contract-career-other-tip = Odd jobs and story chapters. They belong to no career.
+wg-contract-career-hauler = Перевізник
+wg-contract-career-prospector = Старатель
+wg-contract-career-salvager = Утилізатор
+wg-contract-career-surveyor = Розвідник
+wg-contract-career-marshal = Охорона
+wg-contract-career-other = Інше
+wg-contract-career-other-tip = Випадкові підробітки та сюжетні розділи. Не належать до жодної кар'єри.

@@ -1,5 +1,5 @@
-wg-shipyard-air-label = Air:{" "}
-wg-shipyard-air-normal = Normal (20 °C)
-wg-shipyard-air-cold = Cold (10 °C)
-wg-shipyard-air-warm = Warm (30 °C)
-wg-shipyard-air-tooltip = The temperature of the air your next ship is delivered with. Its heaters and freezers are set to match. Change it later at their thermostats.
+wg-shipyard-air-label = Повітря:{" "}
+wg-shipyard-air-normal = Нормальне (20 °C)
+wg-shipyard-air-cold = Холодне (10 °C)
+wg-shipyard-air-warm = Тепле (30 °C)
+wg-shipyard-air-tooltip = Температура повітря на твоєму наступному кораблі. Нагрівачі та охолоджувачі налаштовуються відповідно. Пізніше змінюється на термостатах.

@@ -1,2 +1,2 @@
-wg-turn-limit-label = Turn limit
-wg-turn-limit-tooltip = The fastest the ship may turn, in degrees a second. It holds for every pilot and for the autopilot. Leave it blank for no limit.
+wg-turn-limit-label = Обмеження повороту
+wg-turn-limit-tooltip = Найбільша швидкість повороту корабля, у градусах за секунду. Діє для всіх пілотів і автопілота. Залиш порожнім, щоб не обмежувати.

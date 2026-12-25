@@ -1,9 +1,9 @@
-ent-NuclearPhaseMobOceanbornHunter = oceanborn hunter
-    .desc = A grotesque creature, born from the darkness.
-ent-NuclearPhaseMobOceanbornScout = oceanborn skirmisher
-    .desc = A grotesque creature, born from the darkness. This one looks really weak but agile.
-ent-NuclearPhaseOceanbornBurrow = darkwater burrow
-    .desc = A large hole in the ground, seemingly dug by something very large... It can probably be closed with a shovel.
+ent-NuclearPhaseMobOceanbornHunter = океанороджений мисливець
+    .desc = Гротескна істота, породжена темрявою.
+ent-NuclearPhaseMobOceanbornScout = океанороджений застрільник
+    .desc = Гротескна істота, породжена темрявою. Ця виглядає дуже кволою, але спритною.
+ent-NuclearPhaseOceanbornBurrow = нора темних вод
+    .desc = Велика діра в землі, вирита чимось дуже великим... Мабуть, її можна засипати лопатою.
 
-reagent-name-nuclearphase-oceanborn-blood = oceanborn blood
-reagent-desc-nuclearphase-oceanborn-blood = Pale purple blood from a darkwater creature.
+reagent-name-nuclearphase-oceanborn-blood = кров океанородженого
+reagent-desc-nuclearphase-oceanborn-blood = Блідо-фіолетова кров істоти темних вод.

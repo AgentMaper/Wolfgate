@@ -1,8 +1,8 @@
-wg-chat-font-label = Chat Font
-wg-chat-font-tooltip = The font your character's speech is shown in, in chat and in speech bubbles. A language with its own script still uses that.
-wg-chat-font-preview = The quick brown fox jumps over the lazy dog.
-wg-chat-font-default = Default
-wg-chat-font-terminal = Terminal
+wg-chat-font-label = Шрифт чату
+wg-chat-font-tooltip = Шрифт мовлення твого персонажа в чаті та бульбашках. Мова з власною писемністю все одно використовує її.
+wg-chat-font-preview = Жебракують філософи при ґанку церкви в Гадячі.
+wg-chat-font-default = Типовий
+wg-chat-font-terminal = Термінал
 wg-chat-font-boxfont = Boxfont Round
 wg-chat-font-iceberg = Iceberg
 wg-chat-font-fondamento = Fondamento

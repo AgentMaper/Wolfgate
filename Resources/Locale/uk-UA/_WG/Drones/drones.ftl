@@ -1,2 +1,2 @@
-wg-drone-console-park = Park selected
-wg-drone-console-park-tooltip = The selected drones cut their engines, stop dodging and brake to a halt, so you can dock with them. They stay put until you give them another order.
+wg-drone-console-park = Припаркувати вибрані
+wg-drone-console-park-tooltip = Вибрані дрони глушать двигуни, припиняють ухилятися й гальмують до повної зупинки, щоб з ними можна було зістикуватися. Вони стоять, доки не отримають новий наказ.

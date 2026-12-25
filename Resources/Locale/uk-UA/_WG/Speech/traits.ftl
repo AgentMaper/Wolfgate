@@ -1,2 +1,2 @@
-trait-neo-french-name = Neo-French accent
-trait-neo-french-desc = Your accent seems to have a certain, more noticable «je ne sais quoi».
+trait-neo-french-name = Неофранцузький акцент
+trait-neo-french-desc = У твоєму акценті є певне, доволі помітне «je ne sais quoi».

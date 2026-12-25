@@ -1,1 +1,1 @@
-wg-flatpack-examine-contents = Builds [color=white]{ $name }[/color]: { $description }
+wg-flatpack-examine-contents = Збирає [color=white]{ $name }[/color]: { $description }

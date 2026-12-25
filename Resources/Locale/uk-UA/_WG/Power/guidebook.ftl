@@ -1,1 +1,1 @@
-guide-entry-wg-large-apc = LAPC Substations
+guide-entry-wg-large-apc = Підстанції LAPC

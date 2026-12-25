@@ -1,1 +1,1 @@
-wg-remade-no-devices = Your claws can't work it.
+wg-remade-no-devices = Твої кігті з цим не впораються.

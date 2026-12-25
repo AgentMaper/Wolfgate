@@ -1,14 +1,14 @@
 # Playtest 5, ITEMS: the synthetic repair kit's lathe entry, named like the other empty kits.
 
-lathe-recipe-WGMedkitSynthetic-name = synthetic repair kit (empty)
+lathe-recipe-WGMedkitSynthetic-name = синтетичний ремонтний набір (порожній)
 
 # Playtest 5: the antiseptic spray on a person (WolfmedAntisepticSpraySystem).
-wolfmed-antiseptic-spray-self = You spray yourself down.
-wolfmed-antiseptic-spray-other = You spray { THE($target) } down.
+wolfmed-antiseptic-spray-self = Ти оббризкуєш себе.
+wolfmed-antiseptic-spray-other = Ти оббризкуєш { THE($target) }.
 
 # Playtest 5: the plain and makeshift suture stacks.
-wolfmed-stack-suture = suture
-wolfmed-stack-makeshift-suture = makeshift suture
+wolfmed-stack-suture = шовний матеріал
+wolfmed-stack-makeshift-suture = саморобний шовний матеріал
 
-ent-ClothingBackpackDuffelSurgeryAdvancedFilled = Type 92-Junyi Field Surgery Duffel Bag
-    .desc = A standard issue duffel bag typically issued to TSF corpsmen filled with surgical essentials. A common sight outside of the TSFMC, as many of those found themselves in the hands of mercenaries galaxy-wide.
+ent-ClothingBackpackDuffelSurgeryAdvancedFilled = польова хірургічна сумка Type 92-Junyi
+    .desc = Стандартна речова сумка санітарів TSF, наповнена хірургічними засобами. Часто трапляється й поза TSFMC, бо багато з них опинилися в руках найманців по всій галактиці.

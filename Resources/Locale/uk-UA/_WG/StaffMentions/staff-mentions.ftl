@@ -1,1 +1,1 @@
-wg-staff-mention-empty = Nothing was sent. Pings are left out of this channel's text, so write something besides the names.
+wg-staff-mention-empty = Нічого не надіслано. Пінги не входять у текст цього каналу, тож напиши щось, крім імен.

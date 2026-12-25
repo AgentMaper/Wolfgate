@@ -1,1 +1,1 @@
-guide-entry-wg-hemophage = Hemophages
+guide-entry-wg-hemophage = Гемофаги

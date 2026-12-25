@@ -1,3 +1,3 @@
-tractor-capture-pilot-warning = TRACTOR BEAM CAPTURE
-    Your ship is being held by: {$ships}
-tractor-capture-unknown-ship = Unidentified vessel
+tractor-capture-pilot-warning = ЗАХОПЛЕННЯ ТЯГОВИМ ПРОМЕНЕМ
+    Твій корабель утримують: {$ships}
+tractor-capture-unknown-ship = Невідоме судно

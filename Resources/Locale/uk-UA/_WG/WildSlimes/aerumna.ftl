@@ -1,4 +1,4 @@
-tiles-wg-aerumna-pink-crystal = pink crystal
+tiles-wg-aerumna-pink-crystal = рожевий кристал
 
-bounty-item-wg-umbral-extract = Umbral Slime Extract
-bounty-item-wg-lumen-extract = Lumen Slime Extract
+bounty-item-wg-umbral-extract = Екстракт тіньового слайма
+bounty-item-wg-lumen-extract = Екстракт люменового слайма

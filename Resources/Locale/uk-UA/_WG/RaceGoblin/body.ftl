@@ -1,2 +1,2 @@
-wg-goblin-cuffed = Not with your hands bound.
-wg-goblin-not-now = You can't do that right now.
+wg-goblin-cuffed = Не зі зв'язаними руками.
+wg-goblin-not-now = Зараз цього зробити не можна.

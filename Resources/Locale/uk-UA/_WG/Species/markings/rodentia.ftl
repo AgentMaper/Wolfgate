@@ -1,3 +1,3 @@
 # Ported from HardLight
-marking-RodentiaHeadTopEarDefault = Rodentia Ears
-marking-RodentiaTailDefault = Rodentia Tail
+marking-RodentiaHeadTopEarDefault = Вуха гризуна
+marking-RodentiaTailDefault = Хвіст гризуна

@@ -1,2 +1,2 @@
-﻿rmc-xeno-communication-tower-taken-over = We have harnessed the tall's communication relay at Shiva's Snowball - North Colony Grounds.
-  We will now grow royal resin from this pylon. Hold it!
+﻿rmc-xeno-communication-tower-taken-over = Ми опанували ретранслятор зв'язку високих на території Північної колонії «Сніжка Шиви».
+  Тепер ми вирощуватимемо королівську смолу з цього пілона. Утримуйте його!

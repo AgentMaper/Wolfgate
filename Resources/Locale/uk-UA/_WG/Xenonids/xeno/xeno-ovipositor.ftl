@@ -1,2 +1,2 @@
-rmc-xeno-queen-attach-ovipositor = The Queen has grown an ovipositor; evolution progress resumed.
-rmc-xeno-queen-shed-ovipositor = The Queen has shed her ovipositor; evolution progress paused.
+rmc-xeno-queen-attach-ovipositor = Королева відростила яйцеклад; еволюція відновилася.
+rmc-xeno-queen-shed-ovipositor = Королева скинула яйцеклад; еволюцію призупинено.

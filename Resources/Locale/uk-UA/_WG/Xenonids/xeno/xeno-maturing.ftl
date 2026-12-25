@@ -1,4 +1,4 @@
-﻿rmc-xeno-immature-prefix = Immature {$baseName}
-rmc-xeno-immature-matures-in-minutes = Matures in {$minutes} minutes {$seconds} seconds
-rmc-xeno-immature-matures-in-seconds = Matures in {$seconds} seconds
-rmc-xeno-immature-mature = You have matured and have access to new abilities.
+﻿rmc-xeno-immature-prefix = Незрілий {$baseName}
+rmc-xeno-immature-matures-in-minutes = Дозріє через {$minutes} хв {$seconds} с
+rmc-xeno-immature-matures-in-seconds = Дозріє через {$seconds} с
+rmc-xeno-immature-mature = Ти дозрів і отримав нові здібності.

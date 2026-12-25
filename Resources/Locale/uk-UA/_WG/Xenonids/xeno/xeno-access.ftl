@@ -1,2 +1,2 @@
-﻿cm-access-xeno = Xenonid
-cm-access-xeno-queen = Xenonid Queen
+﻿cm-access-xeno = Ксенонід
+cm-access-xeno-queen = Королева ксенонідів

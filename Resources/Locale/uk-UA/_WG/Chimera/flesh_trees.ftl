@@ -1,1 +1,1 @@
-wg-pustule-tree-empty = This tree has already been harvested.
+wg-pustule-tree-empty = Урожай із цього дерева вже зібрано.

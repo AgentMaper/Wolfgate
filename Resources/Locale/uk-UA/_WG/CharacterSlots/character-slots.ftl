@@ -1,5 +1,5 @@
-wg-character-slots-sort = Sort A-Z
-wg-character-slots-sort-tooltip = Put your characters in order of their names. You can also drag one by the grip on its left.
-wg-character-slots-grip-tooltip = Drag to move this character in the list.
-wg-character-slots-duplicate-tooltip = Copy this character to a new slot. The copy starts with a new character's money and without bought augments.
-wg-character-slots-duplicate-full = You have no free character slot for a copy.
+wg-character-slots-sort = Сортувати А–Я
+wg-character-slots-sort-tooltip = Упорядкувати персонажів за іменами. Також можна перетягнути персонажа за ручку ліворуч.
+wg-character-slots-grip-tooltip = Перетягни, щоб перемістити персонажа в списку.
+wg-character-slots-duplicate-tooltip = Скопіювати персонажа в нову комірку. Копія починає з грошима нового персонажа та без куплених аугментацій.
+wg-character-slots-duplicate-full = У тебе немає вільної комірки персонажа для копії.

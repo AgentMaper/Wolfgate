@@ -1,4 +1,5 @@
-wg-respawn-too-early = You cannot respawn yet. Wait { $seconds } more { $seconds ->
-    [one] second
-   *[other] seconds
+wg-respawn-too-early = Ще не можна відродитися. Зачекай ще { $seconds } { $seconds ->
+    [one] секунду
+    [few] секунди
+   *[other] секунд
 }.

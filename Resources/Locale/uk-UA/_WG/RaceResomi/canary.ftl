@@ -1,3 +1,3 @@
-wg-resomi-canary-gas = Your feathers rise. There is { $gas } in the air!
-wg-resomi-canary-thin = The air is thin. There is too little oxygen in it!
-wg-resomi-canary-others = { $bird }'s feathers stand on end.
+wg-resomi-canary-gas = Твоє пір'я стає дибки. У повітрі { $gas }!
+wg-resomi-canary-thin = Повітря розріджене. У ньому замало кисню!
+wg-resomi-canary-others = Пір'я { $bird } стає дибки.

@@ -1,1 +1,1 @@
-guide-entry-wg-hunting = Hunting
+guide-entry-wg-hunting = Полювання

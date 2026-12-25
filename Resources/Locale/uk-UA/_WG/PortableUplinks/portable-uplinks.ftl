@@ -1,1 +1,1 @@
-wg-portable-uplink-no-station = No signal. The uplink only works near one of your faction's requisition stations.
+wg-portable-uplink-no-station = Немає сигналу. Аплінк працює лише біля реквізиційних станцій твоєї фракції.

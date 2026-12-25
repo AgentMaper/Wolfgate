@@ -1,12 +1,12 @@
-reagent-name-wg-vitae = vitae
-reagent-desc-wg-vitae = Golden ichor bled by the Fountain of Life on Carcinoma. Ten units heal every wound, break and lost limb at once, even in the dead. Nobody can make more.
-reagent-physical-desc-wg-vitae = warm and faintly pulsing
-wg-vitae-surge = Warmth floods through you. Every wound closes.
+reagent-name-wg-vitae = вітае
+reagent-desc-wg-vitae = Золотий ісор із Фонтану життя на Карциномі. Десять одиниць разом зцілюють усі рани, переломи та втрачені кінцівки, навіть у мертвих. Виробити більше не може ніхто.
+reagent-physical-desc-wg-vitae = теплий і ледь пульсує
+wg-vitae-surge = Тепло розливається тілом. Усі рани затягуються.
 
 reagent-effect-guidebook-wg-life-surge =
     { $chance ->
-        [1] Heals
-       *[other] chance to heal
-    } everything: damage, wounds, organs and lost limbs
+        [1] Зцілює
+       *[other] шанс зцілити
+    } усе: шкоду, рани, органи та втрачені кінцівки
 
-wg-poi-carcinoma-fountain-of-life = Fountain of Life
+wg-poi-carcinoma-fountain-of-life = Фонтан життя

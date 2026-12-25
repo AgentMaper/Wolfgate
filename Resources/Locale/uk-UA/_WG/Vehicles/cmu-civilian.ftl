@@ -1,16 +1,16 @@
 # CMU's civilian vehicles: the emergency lights.
 cmu-emergency-lights-mode = { $mode ->
-    [1] You switch on the emergency lights. (Slow)
-    [2] You speed up the emergency lights. (Medium)
-    [3] You speed up the emergency lights. (Fast)
-   *[other] You switch off the emergency lights.
+    [1] Ти вмикаєш аварійні вогні. (Повільно)
+    [2] Ти пришвидшуєш аварійні вогні. (Середньо)
+    [3] Ти пришвидшуєш аварійні вогні. (Швидко)
+   *[other] Ти вимикаєш аварійні вогні.
 }
 
 # Entity names.
-ent-CMUActionVehicleEmergencyLights = Toggle emergency lights
-    .desc = Cycle the vehicle's red and blue emergency lights between off, slow, medium and fast.
-ent-CMUEmergencyLightbarBase = emergency lightbar
-    .desc = A red and blue lightbar.
+ent-CMUActionVehicleEmergencyLights = Перемкнути аварійні вогні
+    .desc = Перемикає червоно-сині аварійні вогні: вимкнено, повільно, середньо, швидко.
+ent-CMUEmergencyLightbarBase = аварійна світлова балка
+    .desc = Червоно-синя світлова балка.
 ent-CMUEmergencyLightbarSlow = { ent-CMUEmergencyLightbarBase }
     .desc = { ent-CMUEmergencyLightbarBase.desc }
 ent-CMUEmergencyLightbarMedium = { ent-CMUEmergencyLightbarBase }

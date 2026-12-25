@@ -1,3 +1,3 @@
-wg-round-end-name-hidden = an anonymous player
-wg-round-end-name-option = Hide My Account Name at Round End
-wg-round-end-name-option-tooltip = The round end summary and the round's crew list on Discord show your characters without your account name. Admins still see it.
+wg-round-end-name-hidden = анонімний гравець
+wg-round-end-name-option = Ховати ім'я мого акаунта наприкінці раунду
+wg-round-end-name-option-tooltip = У підсумку раунду та списку екіпажу в Discord твої персонажі показуються без імені акаунта. Адміни все одно його бачать.

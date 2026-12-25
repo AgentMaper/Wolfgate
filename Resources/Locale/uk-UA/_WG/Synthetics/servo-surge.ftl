@@ -1,2 +1,2 @@
-wg-servo-surge-refuse = The pump won't surge: the chassis is short of charge, too hot or not running.
-wg-servo-surge-refuse-chassis = The pump needs a synthetic chassis with a power cell.
+wg-servo-surge-refuse = Помпа не дасть ривка: шасі бракує заряду, воно перегріте або не працює.
+wg-servo-surge-refuse-chassis = Помпі потрібне синтетичне шасі з батареєю.

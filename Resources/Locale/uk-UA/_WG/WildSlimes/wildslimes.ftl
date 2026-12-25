@@ -1,6 +1,6 @@
-tiles-wg-flesh-jelly = flesh jelly
+tiles-wg-flesh-jelly = желе з плоті
 
-bounty-item-wg-carcinoma-extract = Carcinoma Slime Extract
-bounty-item-wg-metastatic-extract = Metastatic Slime Extract
+bounty-item-wg-carcinoma-extract = Екстракт слайма карциноми
+bounty-item-wg-metastatic-extract = Екстракт метастатичного слайма
 
-wg-wild-slime-unsettled = [color=#c8a060]It looks listless. It won't grow or split away from its home climate.[/color]
+wg-wild-slime-unsettled = [color=#c8a060]Має млявий вигляд. Не ростиме й не ділитиметься поза рідним кліматом.[/color]

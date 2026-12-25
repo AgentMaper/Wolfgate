@@ -1,2 +1,2 @@
-wg-shadekin-lost-dark-healing = Every Shadekin now heals in the dark as fast as this trait did, so the 2 points it cost are yours to spend again.
-wg-shadekin-lost-light-sensitivity = It gave points but never did anything to a Shadekin, so it is now for other races only. In return every Shadekin heals in the dark, and Extreme Dark Healing costs 3 points instead of 5.
+wg-shadekin-lost-dark-healing = Тепер кожен шейдкін зцілюється в темряві так само швидко, як із цією рисою, тож 2 витрачені на неї очки знову твої.
+wg-shadekin-lost-light-sensitivity = Вона давала очки, але ніяк не впливала на шейдкінів, тому тепер доступна лише іншим расам. Натомість кожен шейдкін зцілюється в темряві, а «Надзвичайне зцілення в темряві» коштує 3 очки замість 5.

@@ -1,2 +1,2 @@
-ent-WGMobFleshTick = flesh tick
-    .desc = A pulsing parasite made from Chimera flesh. It coils its legs before hurling itself at living prey.
+ent-WGMobFleshTick = м'ясний кліщ
+    .desc = Пульсуючий паразит із плоті химери. Він підбирає лапи, перш ніж кинутися на живу здобич.

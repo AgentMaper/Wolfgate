@@ -1,1 +1,1 @@
-wg-ai-shipyard-refused = Shipyards don't serve AIs. An AI that owns its ship can sell it from the helm.
+wg-ai-shipyard-refused = Верфі не обслуговують ШІ. ШІ, що володіє своїм кораблем, може продати його зі штурвала.

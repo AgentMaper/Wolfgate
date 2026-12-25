@@ -1,6 +1,6 @@
-ent-ParaGrilleFlock = grille
-    .desc = A robust framework of gnesis tubules.
-ent-ParaGrilleFlockBroken = grille
-    .desc = A broken framework of gnesis tubules.
-ent-ParaTableFlock = odd slab
-    .desc = It's a flat surface made of a strange material. Despite its alien appearance, there's not many things this could be except a table.
+ent-ParaGrilleFlock = решітка
+    .desc = Міцний каркас із трубочок гнезису.
+ent-ParaGrilleFlockBroken = решітка
+    .desc = Зламаний каркас із трубочок гнезису.
+ent-ParaTableFlock = дивна плита
+    .desc = Пласка поверхня з дивного матеріалу. Попри чужинський вигляд, це навряд чи може бути чимось, крім стола.

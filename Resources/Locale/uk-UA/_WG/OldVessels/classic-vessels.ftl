@@ -1,7 +1,7 @@
-wg-classic-vessel = Classic
-wg-shipyard-classic-description = [color=#f0c060]Classic[/color] · {$description}
+wg-classic-vessel = Класичний
+wg-shipyard-classic-description = [color=#f0c060]Класичний[/color] · {$description}
 
-wg-shipyard-classic-filter-label = Ships:{" "}
-wg-shipyard-classic-filter-all = All
-wg-shipyard-classic-filter-current = Current
-wg-shipyard-classic-filter-classic = Classic
+wg-shipyard-classic-filter-label = Кораблі:{" "}
+wg-shipyard-classic-filter-all = Усі
+wg-shipyard-classic-filter-current = Нинішні
+wg-shipyard-classic-filter-classic = Класичні

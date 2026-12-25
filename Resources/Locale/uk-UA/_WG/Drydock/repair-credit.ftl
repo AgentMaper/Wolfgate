@@ -1,4 +1,4 @@
-wg-drydock-credit-examine = It holds [color=yellow]{ $value }[/color] thalers of repairs to the [color=yellow]{ $ship }[/color].
-wg-drydock-credit-examine-void = It holds no credit for any ship.
-wg-drydock-credit-used = { $credit } thalers paid from repair credit, { $cash } from your bank.
-wg-drydock-credit-returned = { $credit } thalers of repair credit came back for work that wasn't done.
+wg-drydock-credit-examine = Тут кредит на ремонт корабля [color=yellow]{ $ship }[/color]: [color=yellow]{ $value }[/color] талерів.
+wg-drydock-credit-examine-void = Тут немає кредиту на жоден корабель.
+wg-drydock-credit-used = З кредиту на ремонт сплачено { $credit } талерів, з твого банку — { $cash }.
+wg-drydock-credit-returned = За невиконані роботи повернуто { $credit } талерів кредиту на ремонт.

@@ -1,5 +1,5 @@
-ent-WGFleshPustule = Fleshy Postules
-    .desc = A swollen sac of meat, taut with skittering shapes.
+ent-WGFleshPustule = м'ясисті пустули
+    .desc = Набряклий мішок плоті, напнутий від метушливих силуетів.
 
-ent-WGActionPlantFleshPustule = Plant Flesh Pustule
-    .desc = Plant a flesh tick nest on nearby chimera biomass.
+ent-WGActionPlantFleshPustule = Посадити м'ясисту пустулу
+    .desc = Посадити гніздо м'ясних кліщів на біомасу химери поблизу.

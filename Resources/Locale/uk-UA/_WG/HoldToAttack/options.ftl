@@ -1,2 +1,2 @@
-wg-options-hold-to-attack = Hold to Keep Attacking
-wg-options-hold-to-attack-tooltip = Hold the attack button to repeat light swings and semi-automatic shots at the weapon's normal rate. Heavy attacks, launchers and items used up by a swing still need a press each time.
+wg-options-hold-to-attack = Утримувати для безперервної атаки
+wg-options-hold-to-attack-tooltip = Утримуй кнопку атаки, щоб повторювати легкі удари та напівавтоматичні постріли зі звичайним темпом зброї. Важкі атаки, гранатомети та предмети, що витрачаються з ударом, потребують окремого натискання.

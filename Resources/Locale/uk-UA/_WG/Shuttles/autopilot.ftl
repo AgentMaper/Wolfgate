@@ -1,2 +1,2 @@
-wg-autopilot-no-path-braking = No safe path ahead. Autopilot is stopping the ship.
-wg-autopilot-no-path-off = Autopilot off: it can't find a safe way past what's ahead. Fly clear by hand, then set it again.
+wg-autopilot-no-path-braking = Попереду немає безпечного шляху. Автопілот зупиняє корабель.
+wg-autopilot-no-path-off = Автопілот вимкнено: не вдається безпечно обійти перешкоду. Облети вручну й увімкни знову.

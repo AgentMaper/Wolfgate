@@ -1,6 +1,6 @@
-wg-lockon-acquired = Lock acquired: { $target }
-wg-lockon-released = Lock released
-wg-lockon-out-of-range = Target out of lock range
-wg-lockon-status = LOCK: { $target }
-wg-lockon-alert = { $ship } has a firing solution on this vessel.
-wg-lockon-alert-sender = Tactical
+wg-lockon-acquired = Ціль захоплено: { $target }
+wg-lockon-released = Захоплення скинуто
+wg-lockon-out-of-range = Ціль поза дальністю захоплення
+wg-lockon-status = ЗАХОПЛЕННЯ: { $target }
+wg-lockon-alert = { $ship } бере це судно на приціл.
+wg-lockon-alert-sender = Тактика

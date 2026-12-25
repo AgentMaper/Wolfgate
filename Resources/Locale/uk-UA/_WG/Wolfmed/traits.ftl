@@ -1,4 +1,4 @@
-trait-wg-faint-of-heart-name = Faint of Heart
-trait-wg-faint-of-heart-desc = Your heart has always been weak, and it can't take the stress of pain. If pain knocks you down or makes you faint for 15 seconds, your heart stops, and only a defibrillator will start it again. Painkillers that get you back up in time prevent it.
+trait-wg-faint-of-heart-name = Слабке серце
+trait-wg-faint-of-heart-desc = Твоє серце завжди було слабким і не витримує болю. Якщо біль звалить тебе чи ти знепритомнієш на 15 секунд, серце зупиниться, і запустить його лише дефібрилятор. Знеболювальні, що вчасно піднімуть тебе на ноги, цьому запобігають.
 
-wolfmed-faint-heart-warning = Your heart is racing and skipping beats. It won't take much more of this pain!
+wolfmed-faint-heart-warning = Серце калатає й збивається з ритму. Ще трохи болю — і воно не витримає!

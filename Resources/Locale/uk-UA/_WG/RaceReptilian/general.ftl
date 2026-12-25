@@ -1,6 +1,6 @@
 # Why a Reptilian's ability can't be used now.
-wg-reptilian-refuse-out = You're in no state to do that.
-wg-reptilian-refuse-frozen = You're frozen in place.
-wg-reptilian-refuse-stunned = You're stunned.
-wg-reptilian-refuse-cuffed = You can't do that in cuffs.
-wg-reptilian-refuse-downed = You're hurt too badly to do that.
+wg-reptilian-refuse-out = Ти не в тому стані.
+wg-reptilian-refuse-frozen = Ти заціпенів на місці.
+wg-reptilian-refuse-stunned = Тебе оглушено.
+wg-reptilian-refuse-cuffed = У кайданках цього не зробити.
+wg-reptilian-refuse-downed = Ти надто поранений для цього.

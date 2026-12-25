@@ -5,10 +5,10 @@ wg-options-master-wolfgate = Wolfgate
 wg-options-master-tab-matches = { $title } ({ $count })
 
 # Wolfgate tabs and their sections
-wg-options-tab-interface = Interface
-wg-options-tab-chat = Chat
-wg-options-section-ships = Ships
-wg-options-section-chat = Chat
-wg-options-section-chat-input = Chat Input
-wg-options-section-chat-window = Chat Window
-wg-options-section-speech-bubbles = Speech Bubbles
+wg-options-tab-interface = Інтерфейс
+wg-options-tab-chat = Чат
+wg-options-section-ships = Кораблі
+wg-options-section-chat = Чат
+wg-options-section-chat-input = Введення в чат
+wg-options-section-chat-window = Вікно чату
+wg-options-section-speech-bubbles = Бульбашки мовлення

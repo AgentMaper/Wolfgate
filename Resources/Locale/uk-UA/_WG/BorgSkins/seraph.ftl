@@ -1,1 +1,1 @@
-ent-WGBorgChassisPdvMedicalSeraph = Seraph PDV medical cyborg
+ent-WGBorgChassisPdvMedicalSeraph = медичний кіборг Seraph PDV

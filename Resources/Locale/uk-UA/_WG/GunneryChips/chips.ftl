@@ -1,3 +1,3 @@
-wg-gunnery-chip-fitted = Chip fitted: +{ $power } processing power, { $total } in all.
-wg-gunnery-chip-full = This server already has { $max } chips fitted.
-wg-gunnery-chip-examine = Co-processor chips: { $fitted }/{ $max }, adding [color=green]{ $bonus }[/color] processing power.
+wg-gunnery-chip-fitted = Чіп встановлено: +{ $power } обчислювальної потужності, усього { $total }.
+wg-gunnery-chip-full = У цьому сервері вже встановлено чіпів: { $max }.
+wg-gunnery-chip-examine = Чіпи-співпроцесори: { $fitted }/{ $max }, додають [color=green]{ $bonus }[/color] обчислювальної потужності.

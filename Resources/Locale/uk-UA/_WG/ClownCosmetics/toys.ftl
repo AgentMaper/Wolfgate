@@ -1,8 +1,8 @@
-﻿ent-HonkCoFlippo = Honk Co. flippo
-    .desc = A slippery gag lighter produced by Honk Co. hidden inside of a real banana peel.
+﻿ent-HonkCoFlippo = флиппо Honk Co.
+    .desc = Слизька жартівлива запальничка від Honk Co., захована в справжній банановій шкірці.
 
-ent-ChucklefuckPlushie = clown plushie
+ent-ChucklefuckPlushie = плюшевий клоун
     .desc =
-        A friendly looking 'comedic whiteface' clown. You think you've seen this guy on TV.
+        Приязний на вигляд клоун у білому гримі. Здається, ти бачив цього типа по телевізору.
 
-        Made by Honk Co.
+        Виробництво Honk Co.

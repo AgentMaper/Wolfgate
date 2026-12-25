@@ -1,5 +1,5 @@
-ent-TauCetiMobMeatlandBase = insane creature
-    .desc = A sanity-destroying otherthing.
+ent-TauCetiMobMeatlandBase = божевільна істота
+    .desc = Щось чужорідне, що нищить розум.
 ent-TauCetiMobMeatlandCreep = { ent-TauCetiMobMeatlandBase }
     .desc = { ent-TauCetiMobMeatlandBase.desc }
 ent-TauCetiMobMeatlandManiac = { ent-TauCetiMobMeatlandBase }
@@ -8,7 +8,7 @@ ent-TauCetiMobMeatlandChangeling = { ent-TauCetiMobMeatlandBase }
     .desc = { ent-TauCetiMobMeatlandBase.desc }
 ent-TauCetiMobMeatlandFlesh = { ent-TauCetiMobMeatlandBase }
     .desc = { ent-TauCetiMobMeatlandBase.desc }
-ent-TauCetiMeatlandBurrow = cellular horror lair
-    .desc = You don't want to know what this is...
+ent-TauCetiMeatlandBurrow = лігво клітинного жаху
+    .desc = Ти не хочеш знати, що це...
 
-fauna-meatland-blows-apart = The insane creature blows apart!
+fauna-meatland-blows-apart = Божевільну істоту розриває на шматки!

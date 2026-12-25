@@ -1,4 +1,4 @@
-ent-YogTableAltarOfGods = Altar of the Gods
-    .desc = An altar which allows the head of the church to choose a sect of religious teachings as well as provide sacrifices to earn favor.
-ent-CP14VampireStoneAltar = bloody altar
-    .desc = A gruesome stone altar splattered with blood. Doubles the amount of blood essence extracted from vampire victims.
+ent-YogTableAltarOfGods = вівтар богів
+    .desc = Вівтар, що дозволяє главі церкви обрати релігійне вчення та приносити жертви заради прихильності.
+ent-CP14VampireStoneAltar = кривавий вівтар
+    .desc = Моторошний кам'яний вівтар, забризканий кров'ю. Подвоює кількість есенції крові, яку вилучають із жертв вампіра.

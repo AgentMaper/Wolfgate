@@ -1,2 +1,2 @@
-wg-downed-friend-alert-name = Friend down
-wg-downed-friend-alert-desc = Someone you look out for is down close by. The arrow shows which way.
+wg-downed-friend-alert-name = Товариш упав
+wg-downed-friend-alert-desc = Хтось, за ким ти наглядаєш, лежить поблизу. Стрілка показує напрямок.

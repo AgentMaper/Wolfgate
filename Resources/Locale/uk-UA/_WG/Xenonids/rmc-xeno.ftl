@@ -1,4 +1,4 @@
-﻿rmc-host = host
+﻿rmc-host = носій
 rmc-rouny = Rouny
 rmc-wehny = Wehny
-rmc-lesser-carrier = Lesser Carrier
+rmc-lesser-carrier = Менший носій

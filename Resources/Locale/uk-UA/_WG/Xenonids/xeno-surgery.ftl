@@ -1,6 +1,6 @@
-wg-xeno-surgery-larva-removed = The alien growth comes away from the chest.
+wg-xeno-surgery-larva-removed = Чужорідний наріст відділяється від грудей.
 
-surgery-popup-step-WGSurgeryStepCutLarvaRoots = {$user} is cutting the roots of the growth in {$target}'s {$part}.
-surgery-popup-step-WGSurgeryStepRemoveLarva = {$user} is pulling the growth out of {$target}'s {$part}.
-surgery-popup-step-WGSurgeryStepClearBurstChest = {$user} is clearing out {$target}'s burst chest.
-surgery-popup-step-WGSurgeryStepMendBurstChest = {$user} is mending {$target}'s burst chest.
+surgery-popup-step-WGSurgeryStepCutLarvaRoots = {$user} перерізає корені наросту ({$target}, {$part}).
+surgery-popup-step-WGSurgeryStepRemoveLarva = {$user} витягує наріст ({$target}, {$part}).
+surgery-popup-step-WGSurgeryStepClearBurstChest = {$user} вичищає розірвану грудну клітку {$target}.
+surgery-popup-step-WGSurgeryStepMendBurstChest = {$user} лікує розірвану грудну клітку {$target}.

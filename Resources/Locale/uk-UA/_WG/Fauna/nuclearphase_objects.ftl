@@ -1,6 +1,6 @@
-ent-NuclearPhaseFishSkinPurple = fishskin length
-    .desc = A length of fishskin.
-ent-NuclearPhaseFoodSyntiflesh = synthetic meat
-    .desc = A slab of flesh synthetized from reconstituted biomass or artificially grown from chemicals.
+ent-NuclearPhaseFishSkinPurple = шмат риб'ячої шкіри
+    .desc = Шмат риб'ячої шкіри.
+ent-NuclearPhaseFoodSyntiflesh = синтетичне м'ясо
+    .desc = Шмат плоті, синтезованої з відновленої біомаси або штучно вирощеної з хімікатів.
 
-nuclearphase-stack-fish-skin-purple = fishskin
+nuclearphase-stack-fish-skin-purple = риб'яча шкіра

@@ -1,17 +1,17 @@
-marking-WGMeridianXenoDorsalDorsalDown = Dorsal Down Xeno Dorsal Tubes
-marking-WGMeridianXenoDorsalDorsalDown-dorsal_down = Dorsal Down Xeno Dorsal Tubes
-marking-WGMeridianXenoDorsalDorsalDown-dorsal_down_BEHIND = Dorsal Down Xeno Dorsal Tubes
+marking-WGMeridianXenoDorsalDorsalDown = Опущені спинні трубки ксеноса
+marking-WGMeridianXenoDorsalDorsalDown-dorsal_down = Опущені спинні трубки ксеноса
+marking-WGMeridianXenoDorsalDorsalDown-dorsal_down_BEHIND = Опущені спинні трубки ксеноса
 
-marking-WGMeridianXenoHeadRoyal = Royal Xeno Crest
-marking-WGMeridianXenoHeadRoyal-royal_2 = Royal Xeno Crest
+marking-WGMeridianXenoHeadRoyal = Королівський гребінь ксеноса
+marking-WGMeridianXenoHeadRoyal-royal_2 = Королівський гребінь ксеноса
 
-marking-WGMeridianXenoDorsalRoyal = Royal Xeno Dorsal Tubes
-marking-WGMeridianXenoDorsalRoyal-royal = Royal Xeno Dorsal Tubes
-marking-WGMeridianXenoDorsalRoyal-royal_BEHIND = Royal Xeno Dorsal Tubes
+marking-WGMeridianXenoDorsalRoyal = Королівські спинні трубки ксеноса
+marking-WGMeridianXenoDorsalRoyal-royal = Королівські спинні трубки ксеноса
+marking-WGMeridianXenoDorsalRoyal-royal_BEHIND = Королівські спинні трубки ксеноса
 
-marking-WGMeridianXenoHeadStandard = Standard Xeno Crest
-marking-WGMeridianXenoHeadStandard-standard_2 = Standard Xeno Crest
+marking-WGMeridianXenoHeadStandard = Стандартний гребінь ксеноса
+marking-WGMeridianXenoHeadStandard-standard_2 = Стандартний гребінь ксеноса
 
-marking-WGMeridianXenoDorsalStandard = Standard Xeno Dorsal Tubes
-marking-WGMeridianXenoDorsalStandard-standard = Standard Xeno Dorsal Tubes
-marking-WGMeridianXenoDorsalStandard-standard_BEHIND = Standard Xeno Dorsal Tubes
+marking-WGMeridianXenoDorsalStandard = Стандартні спинні трубки ксеноса
+marking-WGMeridianXenoDorsalStandard-standard = Стандартні спинні трубки ксеноса
+marking-WGMeridianXenoDorsalStandard-standard_BEHIND = Стандартні спинні трубки ксеноса

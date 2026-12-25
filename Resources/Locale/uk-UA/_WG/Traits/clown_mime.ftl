@@ -1,5 +1,5 @@
-trait-clown-name = Clown
-trait-clown-desc = You graduated from clown college. It's had some lingering effects...
+trait-clown-name = Клоун
+trait-clown-desc = Ти закінчив клоунський коледж. Це лишило певні наслідки...
 
-trait-mime-name = Mime
-trait-mime-desc = You have taken the mime's vow of silence.
+trait-mime-name = Мім
+trait-mime-desc = Ти склав обітницю мовчання міма.

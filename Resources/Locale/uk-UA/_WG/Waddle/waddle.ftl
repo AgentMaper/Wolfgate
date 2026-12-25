@@ -1,5 +1,5 @@
-﻿ent-ActionToggleWaddling = Toggle Waddling
-    .desc = Toggles your mirthful gait.
+﻿ent-ActionToggleWaddling = Перемкнути перевалку
+    .desc = Перемикає твою веселу ходу.
 
-alerts-waddling-name = Waddling
-alerts-waddling-desc = You are trundling gaily throughout the station.
+alerts-waddling-name = Перевалка
+alerts-waddling-desc = Ти весело чимчикуєш станцією.

@@ -1,4 +1,4 @@
-wg-forage-picked = You gather what you can from {THE($spot)}.
-wg-forage-empty = There was nothing worth taking from {THE($spot)}.
+wg-forage-picked = Ти збираєш, що можеш, із { THE($spot) }.
+wg-forage-empty = У { THE($spot) } не знайшлося нічого вартого.
 
-guide-entry-wg-foraging = Foraging
+guide-entry-wg-foraging = Збиральництво

@@ -1,2 +1,2 @@
-wg-borg-self-install-verb = Install in yourself
-wg-borg-mech-gear-no-melee = Your gripper can carry this, but not swing it.
+wg-borg-self-install-verb = Встановити в себе
+wg-borg-mech-gear-no-melee = Твій захват може це носити, але не бити ним.

@@ -1,1 +1,1 @@
-wg-drone-ring-label = Drone zone { $tier }
+wg-drone-ring-label = Зона дронів { $tier }

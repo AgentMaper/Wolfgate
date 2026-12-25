@@ -1,1 +1,1 @@
-wg-ftl-state-offline = Offline
+wg-ftl-state-offline = Вимкнено

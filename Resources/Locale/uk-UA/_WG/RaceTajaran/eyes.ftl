@@ -1,5 +1,5 @@
 # A cat's own eyes: night vision that shines back (WGEyeShineSystem), and the color picked for it.
-wg-eye-shine-flashed = The flash burns into your open eyes.
+wg-eye-shine-flashed = Спалах обпікає відкриті очі.
 
-trait-wg-golden-night-eyes-name = Golden Night Eyes
-trait-wg-golden-night-eyes-desc = Your night vision is gold instead of silver, and so is the shine of your eyes in someone's light.
+trait-wg-golden-night-eyes-name = Золоті нічні очі
+trait-wg-golden-night-eyes-desc = Твій нічний зір золотий замість срібного, і так само золотом відблискують очі в чужому світлі.

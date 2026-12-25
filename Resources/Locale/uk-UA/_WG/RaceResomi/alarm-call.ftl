@@ -1,7 +1,7 @@
-ent-WGActionAlarmCall = Alarm Call
-    .desc = Point at danger and shriek. Everyone within 10 tiles hears you, enemies too, and sees where you are and which way you point. Those you fussed over this round hear you from 20 tiles.
+ent-WGActionAlarmCall = Сигнал тривоги
+    .desc = Вкажи на небезпеку й заверещи. Усі в межах 10 клітинок чують тебе, вороги теж, і бачать, де ти та куди показуєш. Ті, про кого ти піклувався цього раунду, чують тебе з 20 клітинок.
 
-wg-resomi-call-point = Point somewhere further off.
-wg-resomi-call-self = You shriek and point { $ahead }!
-wg-resomi-call-heard = A shriek of alarm to the { $from }! It points { $ahead }.
-wg-resomi-call-heard-here = A shriek of alarm right beside you! It points { $ahead }.
+wg-resomi-call-point = Вкажи кудись подалі.
+wg-resomi-call-self = Ти верещиш і показуєш { $ahead }!
+wg-resomi-call-heard = Тривожний вереск { $from }! Показує { $ahead }.
+wg-resomi-call-heard-here = Тривожний вереск зовсім поруч! Показує { $ahead }.

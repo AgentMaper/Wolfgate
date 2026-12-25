@@ -1,15 +1,15 @@
-reagent-name-wg-soup-binstew = bottom of the bin stew
-reagent-desc-wg-soup-binstew = Rubbish, boiled until it gave up. A goblin calls it dinner. Anyone else calls it a mistake.
+reagent-name-wg-soup-binstew = юшка з дна смітника
+reagent-desc-wg-soup-binstew = Покидьки, варені, доки не здалися. Гоблін зве це вечерею. Усі інші — помилкою.
 
-wg-cook-tag-trash = any empty rubbish
+wg-cook-tag-trash = будь-яке порожнє сміття
 
-flavor-complex-wg-binstew = like the bottom of a bin
-flavor-complex-wg-binstew-sock = like an old sock
-flavor-complex-wg-binstew-battery = like licking a battery
-flavor-complex-wg-binstew-fish = like fish, and there was no fish
-flavor-complex-wg-binstew-cardboard = like wet cardboard
-flavor-complex-wg-binstew-ashtray = like an ashtray
-flavor-complex-wg-binstew-feet = like feet
-flavor-complex-wg-binstew-crisps = like crisps somebody else has eaten
-flavor-complex-wg-binstew-soap = like soap, sadly
-flavor-complex-wg-binstew-penny = like a penny from a fountain
+flavor-complex-wg-binstew = наче дно смітника
+flavor-complex-wg-binstew-sock = наче стара шкарпетка
+flavor-complex-wg-binstew-battery = наче лизнути батарейку
+flavor-complex-wg-binstew-fish = наче риба, а риби не було
+flavor-complex-wg-binstew-cardboard = наче мокрий картон
+flavor-complex-wg-binstew-ashtray = наче попільничка
+flavor-complex-wg-binstew-feet = наче ноги
+flavor-complex-wg-binstew-crisps = наче кимось уже з'їдені чипси
+flavor-complex-wg-binstew-soap = наче мило, на жаль
+flavor-complex-wg-binstew-penny = наче монетка з фонтана

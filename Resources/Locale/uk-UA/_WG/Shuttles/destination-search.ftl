@@ -1,1 +1,1 @@
-wg-shuttle-destination-search = Search destinations
+wg-shuttle-destination-search = Пошук пунктів призначення

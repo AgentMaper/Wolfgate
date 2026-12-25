@@ -1,6 +1,6 @@
-wg-dwarf-heels-on = You set your jaw. The next job gets finished.
-wg-dwarf-heels-off = You let it go.
-wg-dwarf-heels-in = You dig your heels in.
-wg-dwarf-heels-wait = You aren't ready to dig in again.
-wg-dwarf-heels-gave-up = You give up on the job.
-wg-dwarf-heels-no-heart = You've no heart for another job yet.
+wg-dwarf-heels-on = Ти стискаєш щелепи. Наступну справу буде доведено до кінця.
+wg-dwarf-heels-off = Ти відпускаєш це.
+wg-dwarf-heels-in = Ти впираєшся.
+wg-dwarf-heels-wait = Ти ще не готовий знову впертися.
+wg-dwarf-heels-gave-up = Ти кидаєш справу.
+wg-dwarf-heels-no-heart = Поки що душа не лежить до нової справи.

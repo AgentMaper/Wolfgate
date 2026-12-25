@@ -1,4 +1,4 @@
-tiles-wg-thrascias-rime-ice = rime ice
+tiles-wg-thrascias-rime-ice = наморозний лід
 
-bounty-item-wg-rime-extract = Rime Slime Extract
-bounty-item-wg-aurora-extract = Aurora Slime Extract
+bounty-item-wg-rime-extract = Екстракт наморозного слайма
+bounty-item-wg-aurora-extract = Екстракт авроративного слайма

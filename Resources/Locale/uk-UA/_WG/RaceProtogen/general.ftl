@@ -1,3 +1,3 @@
-wg-protogen-refuse-out = You can't do that while you are out.
-wg-protogen-refuse-down = You can't do that while you are down.
-wg-protogen-refuse-cuffed = You can't do that in cuffs.
+wg-protogen-refuse-out = Непритомним цього не зробити.
+wg-protogen-refuse-down = Лежачи цього не зробити.
+wg-protogen-refuse-cuffed = У кайданках цього не зробити.

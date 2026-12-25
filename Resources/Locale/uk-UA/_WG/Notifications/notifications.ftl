@@ -1,7 +1,7 @@
-ui-options-wg-notifications = Notifications
-ui-options-wg-flash-round-start = Flash the Game Window When the Round Starts
-ui-options-wg-flash-ahelp = Flash the Game Window on an Admin Message
-ui-options-wg-flash-highlight = Flash the Game Window When a Chat Highlight Matches
-ui-options-wg-sound-highlight = Play a Sound When a Chat Highlight Matches
-ui-options-wg-flash-ghost-role = Flash the Game Window When a Ghost Role Opens
-ui-options-wg-sound-ghost-role = Play a Sound When a Ghost Role Opens
+ui-options-wg-notifications = Сповіщення
+ui-options-wg-flash-round-start = Блимати вікном гри на початку раунду
+ui-options-wg-flash-ahelp = Блимати вікном гри при повідомленні від адміна
+ui-options-wg-flash-highlight = Блимати вікном гри при збігу підсвічування чату
+ui-options-wg-sound-highlight = Відтворювати звук при збігу підсвічування чату
+ui-options-wg-flash-ghost-role = Блимати вікном гри, коли відкривається роль привида
+ui-options-wg-sound-ghost-role = Відтворювати звук, коли відкривається роль привида

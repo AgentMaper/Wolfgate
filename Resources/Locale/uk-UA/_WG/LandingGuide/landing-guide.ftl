@@ -1,9 +1,10 @@
-wg-landing-guide-clear = Landing: clear
-wg-landing-guide-blocked = Landing: {$count} blocked
-wg-landing-guide-unknown = Landing: no ground under {$count} {$count ->
-    [one] tile
-   *[other] tiles
+wg-landing-guide-clear = Посадка: вільно
+wg-landing-guide-blocked = Посадка: заблоковано {$count}
+wg-landing-guide-unknown = Посадка: немає ґрунту під {$count} {$count ->
+    [one] клітинка
+    [few] клітинки
+   *[other] клітинок
 }
-wg-landing-guide-on = Landing guide on
-wg-landing-guide-off = Landing guide off
-ui-options-function-wg-toggle-landing-guide = Toggle Landing Guide
+wg-landing-guide-on = Помічник посадки увімкнено
+wg-landing-guide-off = Помічник посадки вимкнено
+ui-options-function-wg-toggle-landing-guide = Перемкнути помічника посадки

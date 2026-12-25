@@ -1,2 +1,2 @@
-wg-mismatched-parts-toggle = Mismatched Parts
-wg-mismatched-parts-tooltip = Lets this character wear every species' markings, hair and facial hair.
+wg-mismatched-parts-toggle = Невідповідні частини
+wg-mismatched-parts-tooltip = Дозволяє персонажу носити мітки, волосся та бороду будь-якого виду.

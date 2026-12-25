@@ -1,2 +1,2 @@
-wg-company-judges-description = The judges of Caelestinus Central. Their patrols circle the station and keep the Reavers, the ADS and the corsairs off its approaches. They leave captains alone.
-wg-encounter-name-judge-patrol = Judge patrol {$designation}
+wg-company-judges-description = Судді Caelestinus Central. Їхні патрулі кружляють навколо станції та не підпускають до неї Reavers, ADS і корсарів. Капітанів вони не чіпають.
+wg-encounter-name-judge-patrol = Патруль суддів {$designation}

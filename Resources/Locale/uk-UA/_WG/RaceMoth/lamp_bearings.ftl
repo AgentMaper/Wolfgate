@@ -1,10 +1,10 @@
 # Feeling for light (WGLampBearingsSystem), and what any of a moth's own actions say when refused (WGMothBodySystem).
-wg-moth-cant = You can't do that now.
-wg-moth-cuffed = You can't do that with your hands bound.
-wg-lamp-bearings-start = You settle and feel for light.
-wg-lamp-bearings-found = Lights glow in the dark around you.
-wg-lamp-bearings-none = There is no lamp or fire near here.
-wg-lamp-bearings-blind = You can't feel for light without your sight.
-wg-lamp-bearings-no-ground = You need ground or a deck under you to settle.
-wg-lamp-bearings-too-soon = Your eyes are still full of the last lights.
-wg-lamp-bearings-flashed = The flash hits you twice as hard while you look for light!
+wg-moth-cant = Зараз цього не зробити.
+wg-moth-cuffed = Зі зв'язаними руками цього не зробити.
+wg-lamp-bearings-start = Ти завмираєш і шукаєш світло.
+wg-lamp-bearings-found = Навколо тебе в темряві сяють вогні.
+wg-lamp-bearings-none = Поблизу немає ламп чи вогню.
+wg-lamp-bearings-blind = Без зору світло не відчути.
+wg-lamp-bearings-no-ground = Щоб завмерти, потрібна земля чи палуба під ногами.
+wg-lamp-bearings-too-soon = В очах ще стоять попередні вогні.
+wg-lamp-bearings-flashed = Поки ти шукаєш світло, спалах б'є вдвічі сильніше!

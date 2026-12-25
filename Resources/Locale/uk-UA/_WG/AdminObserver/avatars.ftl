@@ -28,8 +28,8 @@ wg-observer-preset-pick-outfit-confirm = Використати це споря�
 # The holo-fox avatars. Name and description chosen and written by Kiki (2026-12-01).
 # A child prototype does not inherit its parent's message, so the cyan one points at the green one.
 ent-WGHoloFox = голо-лис
-    .desc = A hardlight shell wrapped in the image of a small holographic fox. It looks rather smug.
-    .suffix = Green
+    .desc = Твердосвітлова оболонка із зображенням маленької голографічної лисиці. Вигляд у неї доволі самовдоволений.
+    .suffix = Зелений
 ent-WGHoloFoxCyan = { ent-WGHoloFox }
     .desc = { ent-WGHoloFox.desc }
-    .suffix = Cyan
+    .suffix = Блакитний

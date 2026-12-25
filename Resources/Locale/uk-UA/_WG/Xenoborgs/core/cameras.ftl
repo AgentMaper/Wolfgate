@@ -1,2 +1,2 @@
-ent-WGActionXenoborgCameras = Xenoborg cameras
-    .desc = Watch through the cameras of your xenoborgs.
+ent-WGActionXenoborgCameras = Камери ксеноборгів
+    .desc = Дивитися через камери своїх ксеноборгів.

@@ -1,15 +1,15 @@
-rope-name-hemp = hemp rope
-rope-name-synthetic = synthetic rope
-rope-name-bungee = bungee cord
-rope-name-steel-cable = steel cable
-rope-name-tow-cable = tow cable
+rope-name-hemp = конопляна мотузка
+rope-name-synthetic = синтетична мотузка
+rope-name-bungee = гумовий трос
+rope-name-steel-cable = сталевий трос
+rope-name-tow-cable = буксирний трос
 
-tether-installer-popup-too-far = That is too far away.
-tether-installer-popup-space = You cannot bolt anything to open space.
-tether-installer-popup-occupied = There is already a tether anchor eye there.
-tether-installer-popup-need-steel = Not enough steel loaded.
-tether-installer-popup-installed = The anchor eye is bolted down.
-tether-installer-examine-remaining = It has enough steel loaded for { $count ->
-    [one] one more install
-   *[other] { $count } more installs
+tether-installer-popup-too-far = Задалеко.
+tether-installer-popup-space = До відкритого космосу нічого не прикрутиш.
+tether-installer-popup-occupied = Тут уже є анкерне вушко.
+tether-installer-popup-need-steel = Завантажено замало сталі.
+tether-installer-popup-installed = Анкерне вушко прикручено.
+tether-installer-examine-remaining = Завантаженої сталі вистачить на { $count ->
+    [one] ще одне встановлення
+   *[other] ще встановлень: { $count }
     }.

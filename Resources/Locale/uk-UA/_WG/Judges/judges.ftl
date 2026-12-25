@@ -1,1 +1,1 @@
-loadout-group-wg-judge-translators = translators
+loadout-group-wg-judge-translators = перекладачі

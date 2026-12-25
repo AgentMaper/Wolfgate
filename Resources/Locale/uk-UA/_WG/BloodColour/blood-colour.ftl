@@ -1,2 +1,2 @@
-wg-blood-colour-toggle = Custom blood colour
-wg-blood-colour-tooltip = Colours your blood, bleeding and wounds. Off uses your species' own.
+wg-blood-colour-toggle = Власний колір крові
+wg-blood-colour-tooltip = Забарвлює кров, кровотечу та рани. Якщо вимкнено, використовується колір твого виду.

@@ -1,4 +1,4 @@
-ent-WGVendingMachineTsfOutfitter = TSFMC field outfitter
-    .desc = Field uniforms, armor, packs and webbing for the corps, in every pattern the theatre calls for.
-ent-WGVendingMachinePdvOutfitter = Vanguard field outfitter
-    .desc = Field uniforms, armor, packs and webbing for the Vanguard's troops.
+ent-WGVendingMachineTsfOutfitter = польовий постачальник TSFMC
+    .desc = Польова форма, броня, ранці та розвантаження корпусу в усіх забарвленнях театру дій.
+ent-WGVendingMachinePdvOutfitter = польовий постачальник Vanguard
+    .desc = Польова форма, броня, ранці та розвантаження для бійців Vanguard.

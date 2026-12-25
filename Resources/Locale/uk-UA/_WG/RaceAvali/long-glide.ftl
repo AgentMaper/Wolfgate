@@ -1,10 +1,10 @@
-ent-WGActionAvaliGlide = Glide
-    .desc = Ready your wings, so that the next time you fall a level or tire in flight, you glide down instead. In the air it folds them, and you fall.
+ent-WGActionAvaliGlide = Планерування
+    .desc = Приготуй крила, щоб при наступному падінні на рівень або втомі в польоті натомість спланувати. У повітрі це складає крила, і ти падаєш.
 
-wg-long-glide-ready = You'll open your wings the next time you fall.
-wg-long-glide-not-ready = You keep your wings folded.
-wg-long-glide-open = You open your wings and glide.
-wg-long-glide-fold = Your wings fold!
-wg-long-glide-trip = You come down badly and trip.
-wg-long-glide-no-climb = You can't climb out of a glide.
-wg-long-glide-too-heavy = You carry too much weight to glide.
+wg-long-glide-ready = При наступному падінні ти розправиш крила.
+wg-long-glide-not-ready = Ти тримаєш крила складеними.
+wg-long-glide-open = Ти розправляєш крила й плануєш.
+wg-long-glide-fold = Твої крила складаються!
+wg-long-glide-trip = Ти невдало приземляєшся й спотикаєшся.
+wg-long-glide-no-climb = Планеруючи, не можна набрати висоту.
+wg-long-glide-too-heavy = Ти несеш забагато ваги, щоб планерувати.

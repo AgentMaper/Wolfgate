@@ -1,3 +1,3 @@
-tiles-green-circuit-floor-modern = green circuit floor (modern)
-tiles-blue-circuit-floor-modern = blue circuit floor (modern)
-tiles-red-circuit-floor-modern = red circuit floor (modern)
+tiles-green-circuit-floor-modern = зелена схемна підлога (сучасна)
+tiles-blue-circuit-floor-modern = синя схемна підлога (сучасна)
+tiles-red-circuit-floor-modern = червона схемна підлога (сучасна)

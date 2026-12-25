@@ -1,4 +1,4 @@
-ent-VoidcrewMobCrystalHivelord = crystal hivelord
-    .desc = A levitating swarm of tiny creatures which act as a single individual. When threatened or hunting they rapidly replicate additional short-lived bodies.
-ent-VoidcrewMobCrystalHivelordBrood = hivelord brood
-    .desc = Short-lived attack form of the hivelord. One isn't much of a threat, but...
+ent-VoidcrewMobCrystalHivelord = кристалічний вулієвладика
+    .desc = Левітуючий рій крихітних істот, що діє як одна особина. Коли їм загрожують або вони полюють, швидко плодять додаткові недовговічні тіла.
+ent-VoidcrewMobCrystalHivelordBrood = виплодок вулієвладики
+    .desc = Недовговічна атакувальна форма вулієвладики. Один — не надто загроза, але...

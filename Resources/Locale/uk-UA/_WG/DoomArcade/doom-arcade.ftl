@@ -1,1 +1,1 @@
-doom-arcade-window-failed = The cabinet crashed. Open it again to restart.
+doom-arcade-window-failed = Автомат зламався. Відкрий його знову, щоб перезапустити.
