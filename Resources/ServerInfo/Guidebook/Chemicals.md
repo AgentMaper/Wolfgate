@@ -1,35 +1,35 @@
-﻿# Chemicals
+# Хімікати
 
-Chemicals are a powerful tool that can cause a variety of effects when consumed. Some can be found in plants, purchased from cargo, or be synthesized through combination with other chemicals.
+Хімікати — потужний інструмент, що може спричиняти різноманітні ефекти при вживанні. Деякі можна знайти в рослинах, купити в карго або синтезувати шляхом поєднання з іншими хімікатами.
 
-Knowing different types of chemicals and their effects is important for being able to manage injury and danger.
+Знання різних типів хімікатів і їхніх ефектів важливе для того, щоб керувати травмами та небезпекою.
 
-## Elements
+## Елементи
 <GuideReagentGroupEmbed Group="Elements"/>
 
-## Medicine
+## Медицина
 <GuideReagentGroupEmbed Group="Medicine"/>
 
-## Narcotics
+## Наркотики
 <GuideReagentGroupEmbed Group="Narcotics"/>
 
-## Pyrotechnics
+## Піротехніка
 <GuideReagentGroupEmbed Group="Pyrotechnic"/>
 
-## Toxins
+## Токсини
 <GuideReagentGroupEmbed Group="Toxins"/>
 
-## Foods
+## Їжа
 <GuideReagentGroupEmbed Group="Foods"/>
 
-## Botanical
+## Ботаніка
 <GuideReagentGroupEmbed Group="Botanical"/>
 
-## Biological
+## Біологічні
 <GuideReagentGroupEmbed Group="Biological"/>
 
-## Special
+## Спеціальні
 <GuideReagentGroupEmbed Group="Special"/>
 
-## Other
+## Інше
 <GuideReagentGroupEmbed Group="Unknown"/>
