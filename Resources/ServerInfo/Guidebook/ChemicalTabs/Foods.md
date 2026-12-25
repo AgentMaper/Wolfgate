@@ -1,6 +1,5 @@
-# Foods
+# Їжа
 
-These reagents are mostly used in the kitchen. Very helpful for Chefs and/or Service Workers.
+Ці реагенти переважно використовуються на кухні. Дуже корисно для Кухарів та/або Працівників сервісу.
 
 <GuideReagentGroupEmbed Group="Foods"/>
-
