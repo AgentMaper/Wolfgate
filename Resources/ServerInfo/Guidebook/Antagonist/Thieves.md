@@ -1,73 +1,73 @@
-  # Thieves
+  # Злодії
   
   <Box>
-    [color=#999999]*"Yoink! I'll be taking that! And that! Ooh, don't mind if I do!"*[/color]
+    [color=#999999]*«Йоінк! Я це заберу! І це! О, не заперечую!»*[/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="ClothingNeckCloakVoid" Caption=""/>
   </Box>
 
-  Thieves are petty yet crafty [color=green]criminals[/color] who can't keep their hands to themselves. You were forcefully given a **pacifism implant** after your last arrest, but you won't let that stop you from trying to add to your collection.
+  Злодії — дрібні, але хитрі [color=green]злочинці[/color], що не можуть втримати руки при собі. Вас примусово імплантували **імплантом пацифізму** після останнього арешту, але ви не дасте цьому зупинити вас від спроб поповнити свою колекцію.
 
-  ## Art of the Steal
-  Unlike other antagonists, **staying out of trouble is almost a requirement for you** because of your implant.
-  You can only run if [color=#cb0000]Security[/color] picks a fight with you, and because you work alone you don't have any friends to pull you out of danger.
+  ## Мистецтво крадіжки
+  На відміну від інших антагоністів, **залишатися поза неприємностями для вас майже вимога** через ваш імплант.
+  Ви можете бігти лише тоді, коли [color=#cb0000]Безпека[/color] починає бійку з вами, і оскільки ви працюєте самотужки, у вас немає друзів, що витягнуть вас із небезпеки.
 
-  But against all odds, you'll sucessfully swipe what you want using determination, sleight of hand, a few tools and your [color=cyan]thieving gloves.[/color]
+  Але всупереч усім шансам, ви успішно вкрадете те, що хочете, використовуючи рішучість, спритність рук, кілька інструментів і ваші [color=cyan]рукавиці злодія.[/color]
 
-  The pair of gloves you have give you a major advantage: **the ability to take things off of people without them even noticing.** With a little practice, you can steal their wallet and keep up a conversation at the same time.
+  Пара рукавиць, що у вас є, дає велику перевагу: **здатність брати речі з людей так, що вони навіть не помітять.** З невеликою практикою ви можете вкрасти їхній гаманець і продовжувати розмову одночасно.
 
-  They're also made of the highest quality **holographic chameleon fibers** you could steal, but while they can take the appearance of insulated gloves you'll still need to find a real pair to keep your hands from burning.
+  Вони також виготовлені з найякісніших **голограмних хамелеонових волокон**, що ви могли вкрасти, але хоча вони можуть набувати вигляду ізольованих рукавиць, вам усе одно доведеться знайти справжню пару, щоб ваші руки не згоріли.
 
   <Box>
-    <GuideEntityEmbed Entity="ClothingHandsChameleonThief" Caption="your thieving gloves"/>
+    <GuideEntityEmbed Entity="ClothingHandsChameleonThief" Caption="ваші рукавиці злодія"/>
   </Box>
 
-  ## Tools of the Trade
-  You've got two more aces up your stolen sleeves: your [color=cyan]beacon[/color] and your [color=cyan]toolbox.[/color]
+  ## Інструменти ремесла
+  У вас є ще два козирі в рукаві: ваш [color=cyan]маяк[/color] і ваш [color=cyan]інструментальний ящик.[/color]
 
-  Your [color=cyan]beacon[/color] provides safe passage home for trinkets that may not be easy to carry with you on the evac shuttle. Simply find a secluded part of the station to unfold the beacon, then set its coordinates to your hideout.
-  Any shinies near it will be **teleported to your vault when the shift ends,** fulfilling your objectives.
+  Ваш [color=cyan]маяк[/color] забезпечує безпечний прохід додому для дрібничок, що можуть бути незручними для перенесення на евакуаційному шатлі. Просто знайдіть усамітнену частину станції, щоб розгорнути маяк, потім задайте його координати до вашого сховку.
+  Будь-які блискучі речі поблизу будуть **телепортовані до вашого сховища, коли зміна завершиться**, виконуючи ваші завдання.
 
-  However, this will instantly out you if found and make it extremely easy for people to reclaim their "missing" possessions. **Make sure to hide it well!**
+  Однак це миттєво видасть вас, якщо маяк знайдуть, і значно полегшить повернення їхніх «загублених» речей. **Переконайтеся, що ви добре його сховали!**
 
   <Box>
     <GuideEntityEmbed Entity="ThiefBeacon"/>
   </Box>
 
-  Your [color=cyan]toolbox[/color] contains... well, whatever you remembered to pack. **You can select two pre-made kits** to help you complete grander heists.
-  Approve your choices in a safe place, as the toolbox will dissolve and the gear will drop at your feet.
+  Ваш [color=cyan]інструментальний ящик[/color] містить... ну, все, що ви не забули покласти. **Ви можете обрати два готові набори**, щоб допомогти вам виконувати масштабніші крадіжки.
+  Затвердіть ваш вибір у безпечному місці, бо інструментальний ящик розчиниться і спорядження випаде до ваших ніг.
 
   <Box>
     <GuideEntityEmbed Entity="ToolboxThief"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="StorageImplanter" Caption="Anatomy"/>
-    <GuideEntityEmbed Entity="C4" Caption="Breacher"/>
-    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Chameleon"/>
-    <GuideEntityEmbed Entity="EncryptionKeyStationMaster" Caption="Communicator"/>
+    <GuideEntityEmbed Entity="StorageImplanter" Caption="Анатомія"/>
+    <GuideEntityEmbed Entity="C4" Caption="Зломщик"/>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Хамелеон"/>
+    <GuideEntityEmbed Entity="EncryptionKeyStationMaster" Caption="Комунікатор"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="NitrousOxideTank" Caption="Sleeper"/>
-    <GuideEntityEmbed Entity="Emag" Caption="Smuggler"/>
-    <GuideEntityEmbed Entity="Telecrystal" Caption="Syndie"/>
+    <GuideEntityEmbed Entity="NitrousOxideTank" Caption="Сплячий"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Контрабандист"/>
+    <GuideEntityEmbed Entity="Telecrystal" Caption="Синдикат"/>
   </Box>
 
-  ## Centerpiece of the Collection
-  Your kleptomania will take you places. One day, you'll feel like stealing a few figurines. Another day, you'll feel like stealing an industrial machine.
+  ## Центральний експонат колекції
+  Ваша клептоманія приведе вас у різні місця. Один день ви захочете вкрасти кілька фігурок. Інший день — промислову машину.
   
-  No matter. They'll all be a part of your collection within a matter of time.
+  Байдуже. Усе це стане частиною вашої колекції за короткий час.
 
-  You can steal items by **having them on your person** when you get to CentComm. Failing this, you can steal larger items by **leaving them by your beacon.**
+  Ви можете вкрасти речі, **маючи їх при собі**, коли дістанетеся до Центрального Командування. Якщо це не вдасться, ви можете вкрасти більші предмети, **залишивши їх біля вашого маяка.**
 
-  Some of the more *animate* objectives may not cooperate with you. Make sure they're alive and with you or your beacon when the shift ends.
+  Деякі з більш *оживлених* завдань можуть не співпрацювати з вами. Переконайтеся, що вони живі і з вами або вашим маяком, коли зміна завершується.
 
-  Things that you may desire include but are not limited to:
+  Речі, що ви можете забажати, включають, але не обмежуються:
   
   <Box>
-   <GuideEntityEmbed Entity="ToyFigurineGreytider" Caption="Figurines"/>
-   <GuideEntityEmbed Entity="PassengerIDCard" Caption="ID cards"/>
-   <GuideEntityEmbed Entity="ChemDispenser" Caption="Structures"/>
-   <GuideEntityEmbed Entity="MobCorgiIan" Caption="Animals/Pets"/>
+   <GuideEntityEmbed Entity="ToyFigurineGreytider" Caption="Фігурки"/>
+   <GuideEntityEmbed Entity="PassengerIDCard" Caption="ID-картки"/>
+   <GuideEntityEmbed Entity="ChemDispenser" Caption="Споруди"/>
+   <GuideEntityEmbed Entity="MobCorgiIan" Caption="Тварини/Улюбленці"/>
   </Box>
   
