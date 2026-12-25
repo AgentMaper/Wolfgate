@@ -1,45 +1,45 @@
-  # Forensics
+  # Криміналістика
 
-  There are a lot of tools to help you gather and examine the evidence at your disposal
+  Є багато інструментів, що допомагають вам збирати і досліджувати докази у вашому розпорядженні
 
-  # Log probe
+  # Лог-зонд
 
-  This little add-on to your PDA is incredibly useful, just install the cartridge and your PDA will acquire the ability to scan anything with access (like airlocks) and see who has used them recently.
+  Цей маленький додаток до вашого КПК надзвичайно корисний, просто встановіть картридж, і ваш КПК отримає можливість сканувати будь-що з доступом (як-от шлюзи) і бачити, хто їх недавно використовував.
 
-  You can normally find it inside the detective locker. After inserting it on your PDA, go to the programs tab and the log probe application should be there, to use the application you just have to interact with anything that requires access with your PDA while the application is open and the information will be instantly displayed in it.
+  Зазвичай його можна знайти в шафці детектива. Після встановлення в КПК перейдіть на вкладку програм, і там має бути додаток лог-зонда; щоб використати додаток, просто взаємодійте з будь-чим, що вимагає доступу, вашим КПК, поки додаток відкритий, і інформація миттєво відобразиться в ньому.
 
-  It should be noted that the name shown in the application is not to be trusted 100% of the time since it gets the name from the identification card of whoever used the thing we are scanning, so if for example someone opened an airlock with no card the application would display "Unknown" as the name.
+  Варто зауважити, що ім'я, показане в додатку, не на 100% надійне, бо воно отримує ім'я з ідентифікаційної картки того, хто використовував річ, що ми скануємо, тож, наприклад, якщо хтось відкрив шлюз без картки, додаток покаже «Невідомий» як ім'я.
 
   <Box>
     <GuideEntityEmbed Entity="LockerDetective"/>
     <GuideEntityEmbed Entity="LogProbeCartridge"/>
   </Box>
 
-  # DNA and Fingerprints
+  # ДНК і відбитки пальців
 
-  ## How to get someone’s DNA?
+  ## Як отримати чиєсь ДНК?
 
-  You can scan blood puddles, vomit, glasses, bottles, cans and other liquid containers using the [color=#a4885c]forensic scanner[/color] to get DNA of any person.
+  Ви можете сканувати калюжі крові, блювотину, окуляри, пляшки, банки і інші контейнери для рідин за допомогою [color=#a4885c]криміналістичного сканера[/color], щоб отримати ДНК будь-якої особи.
   <Box>
     <GuideEntityEmbed Entity="ForensicScanner"/>
   </Box>
-  So be careful before fighting with someone.
+  Тож будьте обережні перед тим, як битися з кимось.
 
-  Same scanner can also get fingerprint information about who touched pretty much any object. If the possible perpetrator was using gloves, then your scanner will print out which fibers were left on the crimescene.
+  Той самий сканер також може отримати інформацію про відбитки пальців щодо того, хто торкався майже будь-якого предмета. Якщо можливий злочинець користувався рукавичками, ваш сканер покаже, які волокна залишилися на місці злочину.
 
-  ## I got DNA. How do I recognize whose it is?
+  ## Я отримав ДНК. Як дізнатися, чиє воно?
 
-  You can print the forensic information of the object you scanned so you never miss it. Now with the paper containing DNA you can simply find a [color=#a4885c]Station Records Computer[/color] and look for a person whose DNA matches. Same applies to finding whose fingerprint is is.
+  Ви можете роздрукувати криміналістичну інформацію про просканований об'єкт, щоб нічого не пропустити. Тепер, маючи папір з ДНК, ви можете просто знайти [color=#a4885c]Комп'ютер станційних записів[/color] і шукати особу, чиє ДНК збігається. Те саме стосується пошуку, чиї це відбитки пальців.
 
-  ## Taking Fingerprints
-  It is also possible to take someone's fingerprints while on scene if you make them take off their gloves and apply a forensic pad to their fingers. No need to run back to [color=#a4885c]Station Records Computer[/color] to check if the butler did it!
+  ## Зняття відбитків пальців
+  Також можна зняти чиїсь відбитки пальців на місці, якщо змусити їх зняти рукавички і прикласти криміналістичну підкладку до їхніх пальців. Не треба бігти назад до [color=#a4885c]Комп'ютера станційних записів[/color], щоб перевірити, чи дворецький це зробив!
 
   <GuideEntityEmbed Entity="ForensicPad"/>
 
-  ## Fibers
-  Whenenever people wearing gloves touch anything on the station, they are bound to leave behind some fibers. This complicates things, but nothing is unsolvable for a real detective.
+  ## Волокна
+  Коли люди в рукавичках торкаються будь-чого на станції, вони обов'язково залишають волокна. Це ускладнює справи, але нічого нерозв'язного для справжнього детектива.
 
-  There are up to [color=red]26[/color] different types of fibers possible. Can that stop you from solving the case?
+  Можливі до [color=red]26[/color] різних типів волокон. Чи може це зупинити вас у розслідуванні?
 
   <Box>
     <GuideEntityEmbed Entity="ComputerStationRecords"/>
