@@ -1,43 +1,43 @@
-# Jobs
+# Роботи
 
-SS14 has a large number of jobs, divided into seven major departments:
+SS14 має велику кількість робіт, розділених на сім основних відділів:
 
-## Service
-[color=#9fed58]Service[/color] is a diverse department that includes the head of personnel and other jobs who exist to serve the station.
+## Сервіс
+[color=#9fed58]Сервіс[/color] — різноманітний відділ, що включає голову персоналу та інших працівників, які існують для обслуговування станції.
 
-It primarily functions as folks who entertain, clean, and serve the rest of the crew, with the exception of passengers who have no particular job beyond getting lost in maintenance.
+Він переважно функціонує як люди, що розважають, прибирають і обслуговують решту екіпажу, за винятком пасажирів, які не мають конкретної роботи, окрім як губитися в технічних коридорах.
 
-## Cargo
-[color=#b18644]Cargo[/color] consists of the cargo technicians, salvage specialists, and the quartermaster. As a department, it responsible resource distribution and trade, capable of buying and selling things on the galactic market.
+## Карго
+[color=#b18644]Карго[/color] складається з карго-техніків, спеціалістів із рятування та квартирмейстера. Як відділ, він відповідає за розподіл ресурсів і торгівлю, здатний купувати й продавати речі на галактичному ринку.
 
-For the most part, this means they scrounge around the station and assorted wrecks to find materials to sell and redistribute, and purchase materials other departments request.
+Здебільшого це означає, що вони риються по станції та різних уламках, щоб знайти матеріали для продажу й перерозподілу, і купують матеріали, які запитують інші відділи.
 
-## Medical
-[color=#5b97bc]Medical[/color] consists of the medical interns, chemists, medical doctors, and the chief medical officer. As a department it is responsible for taking care of the crew, treat and/or clone the wounded and dead, treat disease, and prevent everyone from dying a horrible, bloody death in a closet somewhere.
+## Медицина
+[color=#5b97bc]Медицина[/color] складається з медичних інтернів, хіміків, лікарів і головного лікаря. Як відділ, він відповідає за догляд за екіпажем, лікування та/або клонування поранених і мертвих, лікування хвороб і запобігання тому, щоб усі не померли жахливою кривавою смертю в якомусь закутку.
 
-Medical is one of the more well-equipped departments, with the ability to locate injured crew using the crew monitor, a nigh infinite supply of chems should chemistry be on-par, and the ability to rapidly diagnose and vaccinate contagious diseases.
+Медицина — один із найкраще оснащених відділів, здатний знаходити поранених членів екіпажу за допомогою монітора екіпажу, практично нескінченним запасом хімікатів за умови належної роботи хімії, і швидко діагностувати й вакцинувати заразні хвороби.
 
-## Science
-[color=#c96dbf]Science[/color] consists of research assistants, scientists, and the research director. As a department it is responsible for researching technologies and artifacts, upgrading machines, and printing new and useful devices.
+## Наука
+[color=#c96dbf]Наука[/color] складається з дослідницьких асистентів, науковців і директора з досліджень. Як відділ, він відповідає за дослідження технологій і артефактів, покращення машин і друк нових корисних пристроїв.
 
-Scientists should seek out new artifacts to study, as well as solicit departments to help upgrade their machines.
+Науковці повинні шукати нові артефакти для вивчення, а також звертатися до відділів із пропозицією покращити їхні машини.
 
-## Engineering
-[color=#f39f27]Engineering[/color] consists of technical assistants, station engineers, atmospheric technicians, and the chief engineer. As a department it is responsible for keeping the station powered, its structure intact and its air supply working.
+## Інженерія
+[color=#f39f27]Інженерія[/color] складається з технічних асистентів, станційних інженерів, атмосферних техніків і головного інженера. Як відділ, він відповідає за підтримання живлення станції, цілісності її структури та роботи системи повітропостачання.
 
-Engineering is readily equipped to go safely into space, and as such they should always attempt to repair uninhabitable parts of the station.
+Інженерія готова безпечно працювати у відкритому космосі, і тому її працівники завжди повинні намагатися ремонтувати непридатні для життя частини станції.
 
-## Security
-[color=#cb0000]Security[/color] consists of the security cadets, lawyers, detective, security officers, warden, and the head of security. As a department it is responsible for dealing with troublemakers and non-humanoid threats like giant rats and carp.
+## Безпека
+[color=#cb0000]Безпека[/color] складається з кадетів безпеки, юристів, детектива, офіцерів безпеки, наглядача й голови безпеки. Як відділ, він відповідає за роботу з бешкетниками та не-гуманоїдними загрозами на кшталт гігантських щурів і коропів.
 
-As a result of this, and the need to walk a fine line, security sometimes is overwhelmed by angry crew (don't kill the clown), and it is important for its members to try and stay on their best behavior.
+Через це, а також через необхідність балансувати на тонкій межі, безпека іноді буває перевантажена злими членами екіпажу (не вбивайте клоуна), і важливо, щоб її члени намагалися поводитися якнайкраще.
 
-## Command
-[color=#1b67a5]Command[/color] consists of every department head. It is responsible for keeping the station and its departments running efficiently.
+## Командування
+[color=#1b67a5]Командування[/color] складається з голів усіх відділів. Він відповідає за ефективну роботу станції та її відділів.
 
-Command members should always be relatively competent in their respective departments and attempt to delegate responsibility and direct work.
+Члени командування завжди повинні бути відносно компетентними у своїх відділах і намагатися делегувати обов'язки та спрямовувати роботу.
 
-# Getting Your Job Changed
-The [color=#9fed58]Head of Personnel[/color] is the person in charge of changing ID accesses and handing out encryption keys. Head over to their office and let them know what job you'd like to work instead.
+# Зміна роботи
+[color=#9fed58]Голова персоналу[/color] — особа, відповідальна за зміну доступу ID-карт і видачу ключів шифрування. Підіть до його офісу й повідомте, яку роботу ви хотіли б виконувати замість цієї.
 
-Often, they'll want you to go get a paper [color=#a4885c]stamped[/color] by a department head. Don't sweat it, just find them and hand them the paper.
+Часто він попросить вас отримати папір, [color=#a4885c]завірений[/color] печаткою голови відділу. Не хвилюйтеся, просто знайдіть його й передайте папір.
