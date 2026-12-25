@@ -1,6 +1,6 @@
-﻿ghost-command-description = Give up on life and become a ghost.
-ghost-command-help-text = The ghost command turns you into a ghost and makes the character you played permanently catatonic.
-                          Please note that you cannot return to your character's body after ghosting.
-ghost-command-no-session = You have no session, you can't ghost.
-ghost-command-denied = You cannot ghost right now.
-ghost-command-error-lobby = You can't ghost right now. You are not in the game!
+ghost-command-description = Здатися і стати привидом.
+ghost-command-help-text = Команда ghost перетворює вас на привида і робить персонажа, яким ви грали, назавжди кататонічним.
+                          Зверніть увагу, що після перетворення на привида ви не зможете повернутися в тіло свого персонажа.
+ghost-command-no-session = У вас немає сесії, ви не можете стати привидом.
+ghost-command-denied = Ви не можете стати привидом зараз.
+ghost-command-error-lobby = Ви не можете стати привидом зараз. Ви не в грі!
