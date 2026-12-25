@@ -1,7 +1,7 @@
 
-# Special
+# Спеціальні
 
-These reagents either have exotic sources, unique properties, or both.
+Ці реагенти мають або екзотичні джерела, або унікальні властивості, або те й інше.
 
 <GuideReagentGroupEmbed Group="Special"/>
 
