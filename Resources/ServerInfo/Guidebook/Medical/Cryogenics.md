@@ -1,17 +1,17 @@
-# Cryogenics
-Cryogenics can be a bit daunting to understand, but hopefully, quick run through of this diagram, you'll learn how to work it! So, let's go over what each part does:
+# Кріогеніка
+Кріогеніка може здатися трохи складною для розуміння, але, сподіваюся, швидкий огляд цієї схеми допоможе вам навчитися з нею працювати! Отже, розглянемо, що робить кожна частина:
 
-- Air in: Air comes in here through the distro or an air tank, giving those inside something to breathe, and the freezer something to chill.
-- Gas pump: Limits the network pressure, so those in the tube aren't crushed.
-- Freezer: Chills the air, and by extension, patients in the tube, so Cryoxadone can activate.
-- Gas filters: Removes waste gas (Carbon Dioxide and Nitrous Oxide) from the loop.
-- Air out: Waste gasses go here, either into a storage tank, or into the waste network.
+- Вхід повітря: Повітря надходить сюди через розподіл або балон з повітрям, даючи тим, хто всередині, чим дихати, а морозильнику — що охолоджувати.
+- Газовий насос: Обмежує тиск у мережі, щоб тих, хто в трубі, не розчавило.
+- Морозильник: Охолоджує повітря і, відповідно, пацієнтів у трубі, щоб Cryoxadone міг активуватися.
+- Газові фільтри: Видаляють відпрацьований газ (вуглекислий газ і закис азоту) з петлі.
+- Вихід повітря: Відпрацьовані гази йдуть сюди, або в балон для зберігання, або в мережу відходів.
 <Box>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="0"/>
-<GuideEntityEmbed Entity="CryoPod" Caption="cryo pod" Rotation="0"/>
+<GuideEntityEmbed Entity="CryoPod" Caption="кріо-капсула" Rotation="0"/>
 <GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Rotation="0"/>
 </Box>
 <Box>
@@ -23,26 +23,26 @@ Cryogenics can be a bit daunting to understand, but hopefully, quick run through
 <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="270"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="GasPort" Caption="air out" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPort" Caption="вихід повітря" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
-<GuideEntityEmbed Entity="GasPort" Caption="air in" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPort" Caption="вхід повітря" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPressurePump" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
 </Box>
 
-Not every network will look like this, but hopefully, it's enough to give you the basic gist of how it's functioning.
+Не кожна мережа виглядатиме так, але, сподіваюся, цього достатньо, щоб дати вам загальне уявлення про те, як вона функціонує.
 
-An important thing to note, winter clothing (and hardsuits) will make cryogenic treatment less, or completely ineffective. Be sure to remove cold preventative clothing before placing people in the pod.
+Важливе зауваження: зимовий одяг (і бронескафандри) зроблять кріогенне лікування менш ефективним або повністю неефективним. Переконайтеся, що ви зняли одяг, що захищає від холоду, перш ніж поміщати людей у капсулу.
 
-## Using the Pod
-Once things have been set up, you're going to require a specific medication, Cryoxadone. Cryoxadone heals all damage types when a patient is chilled, and can either be pre-administered (with a pill), or loaded into the cell directly with a beaker. Do note, patients won't begin to heal until they've chilled to the appropriate temperature, it may be worthwhile to wait a bit before placing a beaker inside.
+## Використання капсули
+Коли все налаштовано, вам знадобиться конкретний медикамент — Cryoxadone. Cryoxadone зцілює всі типи ушкоджень, коли пацієнт охолоджений, і його можна або попередньо ввести (пігулкою), або завантажити безпосередньо в капсулу за допомогою стакана. Зауважте, що пацієнти не почнуть зцілюватися, поки не охолонуть до потрібної температури, можливо, варто трохи почекати перед тим, як поміщати стакан всередину.
 
-<!-- WOLFGATE(Wolfmed): cryoxadone closes bleeds -->In a chilled patient, Cryoxadone also closes bleeding wounds, a cut artery included, and mends damaged organs that still work. It is slow: a cut artery takes about a minute, and the patient keeps bleeding until then. Put a tourniquet on a badly bleeding limb first. It doesn't stop internal bleeding, replace lost blood, set bones or bring back a limb.
+<!-- WOLFGATE(Wolfmed): кріоксадон закриває кровотечі -->В охолодженого пацієнта Cryoxadone також закриває кровоточиві рани, включно з перерізаною артерією, і відновлює пошкоджені органи, що ще працюють. Він діє повільно: перерізана артерія займає приблизно хвилину, і пацієнт продовжує кровоточити до того часу. Спершу накладіть джгут на сильно кровоточиву кінцівку. Він не зупиняє внутрішню кровотечу, не замінює втрачену кров, не зростає кістки і не повертає кінцівку.
 
-## Additional Information:
+## Додаткова інформація:
 
-The standard pressure for a gas pump is 100.325 kpa. Cryoxadone works at under 170K, but it is standard practice to set the freezer to 100K for faster freezing.
+Стандартний тиск для газового насоса — 100.325 кПа. Cryoxadone працює при температурі нижче 170K, але стандартною практикою є встановлення морозильника на 100K для швидшого охолодження.
 
 <GuideReagentEmbed Reagent="Aloxadone"/>
 <GuideReagentEmbed Reagent="Cryoxadone"/>
