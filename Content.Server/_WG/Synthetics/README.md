@@ -146,6 +146,7 @@ the character's profile. Nothing keys on a species or a mob prototype.
   - the slowdowns alone, for a surge pump, which replaces the boosts
 - [`Content.Shared/Speech/Components/DamagedSiliconAccentComponent.cs`](../../../Content.Shared/Speech/Components/DamagedSiliconAccentComponent.cs): a dead zone, so a scratched chassis still speaks clearly.
 - [`Resources/Locale/en-US/_Mono/reagents/technological.ftl`](../../../Resources/Locale/en-US/_Mono/reagents/technological.ftl): named apart from the nanites that repair a Synth
+- [`Resources/Locale/uk-UA/_Mono/reagents/technological.ftl`](../../../Resources/Locale/uk-UA/_Mono/reagents/technological.ftl): named apart from the nanites that repair a Synth
 - [`Resources/Prototypes/_EinsteinEngines/Body/Organs/ipc.yml`](../../../Resources/Prototypes/_EinsteinEngines/Body/Organs/ipc.yml): the pump processes contaminants such as Letoferol; the chassis filter flushes all else
 - [`Resources/Prototypes/_EinsteinEngines/Body/Parts/ipc.yml`](../../../Resources/Prototypes/_EinsteinEngines/Body/Parts/ipc.yml)
   - the radiation collector's slot

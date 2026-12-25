@@ -112,7 +112,7 @@ public sealed partial class WGGuidebookWindow
                 continue;
 
             var icon = TreeBuilder.IconFor?.Invoke(entry) is { } sprite ? sprites.Frame0(sprite) : null;
-            var tile = new WGGuideHomeTile(root, Loc.GetString(entry.Name), CountSectionRows(shape, root), icon);
+            var tile = new WGGuideHomeTile(root, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry), CountSectionRows(shape, root), icon);
             tile.OnPressed += _ => Navigate(root);
             _homeTiles.AddChild(tile);
         }
@@ -170,7 +170,7 @@ public sealed partial class WGGuidebookWindow
         if (IsLoreEntry(id) || !TryGetEntry(id, out var entry))
             return null;
 
-        var name = Loc.GetString(entry.Name);
+        var name = Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry);
         return string.IsNullOrWhiteSpace(name) ? null : name;
     }
 

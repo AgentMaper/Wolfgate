@@ -67,6 +67,7 @@ is left in it stays for the others. Going to cryo reopens the job as before.
   - ships recruit through Crew Setup, so they have no slots to open
   - ship consoles offer no job slots or adverts
 - [`Resources/Locale/en-US/_Mono/rank/ranks.ftl`](../../../Resources/Locale/en-US/_Mono/rank/ranks.ftl): a second E-8 choice
+- [`Resources/Locale/uk-UA/_Mono/rank/ranks.ftl`](../../../Resources/Locale/uk-UA/_Mono/rank/ranks.ftl): a second E-8 choice
 - [`Resources/Prototypes/_Mono/Entities/Structures/Machines/uplinks.yml`](../../../Resources/Prototypes/_Mono/Entities/Structures/Machines/uplinks.yml): staff can clock out early with their cut of the credits in the kiosk
 - [`Resources/Prototypes/_Mono/Loadouts/MMC/role_loadouts_mmc.yml`](../../../Resources/Prototypes/_Mono/Loadouts/MMC/role_loadouts_mmc.yml): gas masks
 - [`Resources/Prototypes/_Mono/Loadouts/MMC/universal_groups.yml`](../../../Resources/Prototypes/_Mono/Loadouts/MMC/universal_groups.yml): more choice, from the mercenary lists

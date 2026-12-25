@@ -228,6 +228,22 @@ doesn't occur.
 - [`Resources/Locale/en-US/xenoarchaeology/artifact-hints.ftl`](../../../Resources/Locale/en-US/xenoarchaeology/artifact-hints.ftl): wizden's xenoarch rework
 - [`Resources/Locale/en-US/xenoarchaeology/misc-artifact.ftl`](../../../Resources/Locale/en-US/xenoarchaeology/misc-artifact.ftl): wizden's xenoarch rework
 - [`Resources/Locale/en-US/xenoarchaeology/node-scanner.ftl`](../../../Resources/Locale/en-US/xenoarchaeology/node-scanner.ftl): wizden's xenoarch rework
+- [`Resources/Locale/uk-UA/_NF/xenoarchaeology/artifact-analyzer.ftl`](../../../Resources/Locale/uk-UA/_NF/xenoarchaeology/artifact-analyzer.ftl): Frontier's xenoarch rework strings
+- [`Resources/Locale/uk-UA/_NF/xenoarchaeology/artifact-component.ftl`](../../../Resources/Locale/uk-UA/_NF/xenoarchaeology/artifact-component.ftl): Frontier's xenoarch rework strings
+- [`Resources/Locale/uk-UA/commands/toolshed-commands.ftl`](../../../Resources/Locale/uk-UA/commands/toolshed-commands.ftl): moved to commands/toolshed/xenoartifact-command.ftl with the xenoarch rework
+- [`Resources/Locale/uk-UA/commands/toolshed/xenoartifact-command.ftl`](../../../Resources/Locale/uk-UA/commands/toolshed/xenoartifact-command.ftl): wizden's xenoartifact toolshed commands
+- [`Resources/Locale/uk-UA/entity-categories.ftl`](../../../Resources/Locale/uk-UA/entity-categories.ftl)
+- [`Resources/Locale/uk-UA/flavors/flavor-profiles.ftl`](../../../Resources/Locale/uk-UA/flavors/flavor-profiles.ftl)
+- [`Resources/Locale/uk-UA/guidebook/chemistry/effects.ftl`](../../../Resources/Locale/uk-UA/guidebook/chemistry/effects.ftl)
+- [`Resources/Locale/uk-UA/guidebook/guides.ftl`](../../../Resources/Locale/uk-UA/guidebook/guides.ftl): wizden's xenoarch guidebook pages replaced Artifact Reports
+- [`Resources/Locale/uk-UA/reagents/meta/chemicals.ftl`](../../../Resources/Locale/uk-UA/reagents/meta/chemicals.ftl)
+- [`Resources/Locale/uk-UA/reagents/meta/physical-desc.ftl`](../../../Resources/Locale/uk-UA/reagents/meta/physical-desc.ftl)
+- [`Resources/Locale/uk-UA/xenoarchaeology/artifact-analyzer.ftl`](../../../Resources/Locale/uk-UA/xenoarchaeology/artifact-analyzer.ftl): wizden's xenoarch rework
+- [`Resources/Locale/uk-UA/xenoarchaeology/artifact-component.ftl`](../../../Resources/Locale/uk-UA/xenoarchaeology/artifact-component.ftl): wizden's xenoarch rework
+- [`Resources/Locale/uk-UA/xenoarchaeology/artifact-crusher.ftl`](../../../Resources/Locale/uk-UA/xenoarchaeology/artifact-crusher.ftl): wizden's xenoarch rework
+- [`Resources/Locale/uk-UA/xenoarchaeology/artifact-hints.ftl`](../../../Resources/Locale/uk-UA/xenoarchaeology/artifact-hints.ftl): wizden's xenoarch rework
+- [`Resources/Locale/uk-UA/xenoarchaeology/misc-artifact.ftl`](../../../Resources/Locale/uk-UA/xenoarchaeology/misc-artifact.ftl): wizden's xenoarch rework
+- [`Resources/Locale/uk-UA/xenoarchaeology/node-scanner.ftl`](../../../Resources/Locale/uk-UA/xenoarchaeology/node-scanner.ftl): wizden's xenoarch rework
 - [`Resources/Maps/elkridge.yml`](../../../Resources/Maps/elkridge.yml): Removed the mapped artifact's BiasedArtifact component, which no longer exists.
 - [`Resources/Maps/Shuttles/ShuttleEvent/incorporation.yml`](../../../Resources/Maps/Shuttles/ShuttleEvent/incorporation.yml): Mapped artifacts use XenoArtifact; BiasedArtifact no longer exists.
 - [`Resources/migration.yml`](../../../Resources/migration.yml): wizden xenoarch rework replaced the old artifact types

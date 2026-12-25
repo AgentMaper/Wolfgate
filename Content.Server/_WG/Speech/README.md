@@ -64,6 +64,7 @@ systems in `_Impstation`, are ported from [Impstation](https://github.com/impsta
   - a speaker who can only whisper, such as a Vox with its throat shut
   - permissive, so a stray [ in a whisper no longer throws and drops the message
 - [`Resources/Locale/en-US/_Impstation/traits/traits.ftl`](../../../Resources/Locale/en-US/_Impstation/traits/traits.ftl): ported from Impstation (AGPL-3.0)
+- [`Resources/Locale/uk-UA/_Impstation/traits/traits.ftl`](../../../Resources/Locale/uk-UA/_Impstation/traits/traits.ftl): ported from Impstation (AGPL-3.0)
 - [`Resources/Prototypes/_Impstation/Traits/speech.yml`](../../../Resources/Prototypes/_Impstation/Traits/speech.yml): ported from Impstation (AGPL-3.0)
 
 <!-- WOLFGATE-GENERATED END -->

@@ -1905,6 +1905,26 @@ Skipped ("dirty-disposed").
   - on a wound host it clots down to an artery's floor, and its overdose bloodloss is toxin load.
   - its overdose brute is toxin load on a wound host, more than the overdose still flushes.
 - [`Resources/Locale/en-US/traits/traits.ftl`](../../../Resources/Locale/en-US/traits/traits.ftl): a numb body still goes down from pain it can't feel.
+- [`Resources/Locale/uk-UA/_Mono/reagents/medicine.ftl`](../../../Resources/Locale/uk-UA/_Mono/reagents/medicine.ftl): its cold and shock are toxin load on a wound host, not burns.
+- [`Resources/Locale/uk-UA/_Onyx/entity-categories.ftl`](../../../Resources/Locale/uk-UA/_Onyx/entity-categories.ftl)
+- [`Resources/Locale/uk-UA/_Onyx/guidebook/entity-effects.ftl`](../../../Resources/Locale/uk-UA/_Onyx/guidebook/entity-effects.ftl): keys renamed from Onyx's `entity-effect-guidebook-*` to Wolfgate's `reagent-effect-guidebook-*`
+- [`Resources/Locale/uk-UA/_Onyx/medical/fractures.ftl`](../../../Resources/Locale/uk-UA/_Onyx/medical/fractures.ftl): ported from Onyx for Wolfmed.
+- [`Resources/Locale/uk-UA/_Onyx/medical/health-analyzer-component.ftl`](../../../Resources/Locale/uk-UA/_Onyx/medical/health-analyzer-component.ftl): ported from Onyx for Wolfmed.
+- [`Resources/Locale/uk-UA/_Onyx/medical/health-examinable.ftl`](../../../Resources/Locale/uk-UA/_Onyx/medical/health-examinable.ftl): ported from Onyx for Wolfmed.
+- [`Resources/Locale/uk-UA/_Onyx/medical/medical_patch.ftl`](../../../Resources/Locale/uk-UA/_Onyx/medical/medical_patch.ftl): ported from Onyx for Wolfmed.
+- [`Resources/Locale/uk-UA/_Onyx/medical/tourniquet.ftl`](../../../Resources/Locale/uk-UA/_Onyx/medical/tourniquet.ftl): ported from Onyx for Wolfmed.
+- [`Resources/Locale/uk-UA/_Onyx/prototypes/wounds/wounds.ftl`](../../../Resources/Locale/uk-UA/_Onyx/prototypes/wounds/wounds.ftl): ported from Onyx for Wolfmed.
+- [`Resources/Locale/uk-UA/_Onyx/reagents/medicine.ftl`](../../../Resources/Locale/uk-UA/_Onyx/reagents/medicine.ftl): the ten Tier-A keys from ONYX Resources/Locale/en-US/_Onyx/reagents/medicine.ftl (pin 2f5bab9).
+- [`Resources/Locale/uk-UA/_Onyx/targeting/targeting.ftl`](../../../Resources/Locale/uk-UA/_Onyx/targeting/targeting.ftl): D9: Onyx's `chest` is Wolfgate's `torso`, and `groin` is omitted - GetValidParts() has it
+- [`Resources/Locale/uk-UA/_Onyx/traits/quirks.ftl`](../../../Resources/Locale/uk-UA/_Onyx/traits/quirks.ftl): WP10-3: only the HighPainThreshold keys are ported; the rest of Onyx's quirks.ftl belongs to traits not in scope.
+- [`Resources/Locale/uk-UA/_Shitmed/surgery/surgery-popup.ftl`](../../../Resources/Locale/uk-UA/_Shitmed/surgery/surgery-popup.ftl): one close chain serves every part, so the ribcage was named on heads and limbs too
+- [`Resources/Locale/uk-UA/damage/damage-command.ftl`](../../../Resources/Locale/uk-UA/damage/damage-command.ftl): P6, optional body part.
+- [`Resources/Locale/uk-UA/Goobstation/reagents/meta/medicine.ftl`](../../../Resources/Locale/uk-UA/Goobstation/reagents/meta/medicine.ftl): its overdose brute is toxin load on a wound host, a toxic coma within seconds rather than torn limbs.
+- [`Resources/Locale/uk-UA/reagents/meta/medicine.ftl`](../../../Resources/Locale/uk-UA/reagents/meta/medicine.ftl)
+  - its bloodloss healing is bookkeeping on a wound host; lost blood is the blood level, which it never raises.
+  - on a wound host it clots down to an artery's floor, and its overdose bloodloss is toxin load.
+  - its overdose brute is toxin load on a wound host, more than the overdose still flushes.
+- [`Resources/Locale/uk-UA/traits/traits.ftl`](../../../Resources/Locale/uk-UA/traits/traits.ftl): a numb body still goes down from pain it can't feel.
 - [`Resources/Maps/_NF/POI/medical.yml`](../../../Resources/Maps/_NF/POI/medical.yml): An autodoc pod placed in the medical POI.
 - [`Resources/migration.yml`](../../../Resources/migration.yml): the placeholder Shitmed autodoc and its boards become the real autodoc
 - [`Resources/Prototypes/_DV/Body/Organs/chitinid.yml`](../../../Resources/Prototypes/_DV/Body/Organs/chitinid.yml): Wolfmed liver data, so the organ can be hurt, scanned and treated
@@ -2420,8 +2440,8 @@ Skipped ("dirty-disposed").
 - [`Resources/Prototypes/SoundCollections/gun_impacts.yml`](../../../Resources/Prototypes/SoundCollections/gun_impacts.yml): playtest 4, the owner's Bob flesh impacts replace the Skyrat ones (WOLFGATE(Weapons))
 - [`Resources/Prototypes/SoundCollections/punching.yml`](../../../Resources/Prototypes/SoundCollections/punching.yml): playtest 4, the owner's Bob punches replace the Skyrat ones (WOLFGATE(Weapons))
 - [`Resources/Prototypes/Traits/disabilities.yml`](../../../Resources/Prototypes/Traits/disabilities.yml): pain the body can't feel still Downs and faints it.
-- [`Resources/ServerInfo/Guidebook/Medical/AdvancedBrute.md`](../../../Resources/ServerInfo/Guidebook/Medical/AdvancedBrute.md): the wounds each one closes
-- [`Resources/ServerInfo/Guidebook/Medical/Cryogenics.md`](../../../Resources/ServerInfo/Guidebook/Medical/Cryogenics.md): cryoxadone closes bleeds
+- [`Resources/ServerInfo/Guidebook/Medical/AdvancedBrute.md`](../../../Resources/ServerInfo/Guidebook/Medical/AdvancedBrute.md): рани, які кожен з них закриває
+- [`Resources/ServerInfo/Guidebook/Medical/Cryogenics.md`](../../../Resources/ServerInfo/Guidebook/Medical/Cryogenics.md): кріоксадон закриває кровотечі
 - [`Resources/Textures/_Onyx/`](../../../Resources/Textures/_Onyx/): Space Onyx wound-system sprites (wound and fracture states, alerts, medical items) ported with Wolfmed.
 
 <!-- WOLFGATE-GENERATED END -->

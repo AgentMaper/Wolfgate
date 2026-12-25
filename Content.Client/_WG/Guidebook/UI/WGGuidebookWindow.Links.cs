@@ -118,7 +118,7 @@ public sealed partial class WGGuidebookWindow
             return null;
 
         var page = _pages.Get(entry);
-        var title = Loc.GetString(entry.Name);
+        var title = Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry);
         if (WGGuideLinkIndex.TargetAnchor(link) is { } anchor)
         {
             foreach (var heading in page.Headings)
@@ -318,7 +318,7 @@ public sealed partial class WGGuidebookWindow
 
                 var id = guide;
                 embed.AddChild(new WGGuideFooterLink(
-                    Loc.GetString("wg-guidebook-links-card", ("page", Loc.GetString(target.Name))),
+                    Loc.GetString("wg-guidebook-links-card", ("page", Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(target))),
                     () => Navigate(id))
                 {
                     Name = CardLinkName,
@@ -394,7 +394,7 @@ public sealed partial class WGGuidebookWindow
             if (IsLoreEntry(id) || !TryGetEntry(id, out var entry))
                 continue;
 
-            titles.Add(new WGGuideAutoLinkTitle(entry.Id, Loc.GetString(entry.Name), entry.AutoLink));
+            titles.Add(new WGGuideAutoLinkTitle(entry.Id, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry), entry.AutoLink));
         }
 
         return new WGGuideAutoLinkTitles(titles);
@@ -411,7 +411,7 @@ public sealed partial class WGGuidebookWindow
 
     private string EntryName(ProtoId<GuideEntryPrototype> id)
     {
-        return TryGetEntry(id, out var entry) ? Loc.GetString(entry.Name) : id.Id;
+        return TryGetEntry(id, out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : id.Id;
     }
 
     private bool IsLoreEntry(ProtoId<GuideEntryPrototype> id)

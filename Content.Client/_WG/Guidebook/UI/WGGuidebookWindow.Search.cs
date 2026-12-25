@@ -373,7 +373,7 @@ public sealed partial class WGGuidebookWindow
             if (i > 0)
                 builder.Append(' ').Append(separator).Append(' ');
 
-            builder.Append(TryGetEntry(path[i], out var entry) ? Loc.GetString(entry.Name) : path[i].Id);
+            builder.Append(TryGetEntry(path[i], out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : path[i].Id);
         }
 
         return builder.ToString();

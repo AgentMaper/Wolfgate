@@ -93,7 +93,7 @@ public sealed partial class WGGuideEditorWindow : FancyWindow
         _edits = entMan.System<WGGuideEditClientSystem>();
         _pages = entMan.System<WGGuidebookPages>();
 
-        Title = Loc.GetString("wg-guidebook-edit-title", ("page", Loc.GetString(entry.Name)));
+        Title = Loc.GetString("wg-guidebook-edit-title", ("page", Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry)));
         SetSize = new Vector2(1200, 760);
         MinSize = new Vector2(720, 420);
         Resizable = true;
@@ -575,7 +575,7 @@ public sealed partial class WGGuideEditorWindow : FancyWindow
 
         var sent = new WGGuideEditorDialog(
             Loc.GetString("wg-guidebook-edit-sent-title"),
-            Loc.GetString("wg-guidebook-edit-sent-text", ("page", Loc.GetString(_entry.Name))),
+            Loc.GetString("wg-guidebook-edit-sent-text", ("page", Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(_entry))),
             Loc.GetString("wg-guidebook-edit-sent-ok"));
         sent.OpenCentered();
         Close();

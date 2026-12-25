@@ -1004,7 +1004,7 @@ public sealed partial class WGGuideEditSystem : EntitySystem
         if (!_players.TryGetSessionById(new NetUserId(author), out var session) || session.Status != SessionStatus.InGame)
             return;
 
-        var title = _proto.TryIndex<GuideEntryPrototype>(page, out var entry) ? Loc.GetString(entry.Name) : page;
+        var title = _proto.TryIndex<GuideEntryPrototype>(page, out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : page;
         var message = Loc.GetString(locId, ("page", FormattedMessage.EscapeText(title)));
         if (note != null)
             message = Loc.GetString("wg-guidebook-edit-notice-note", ("message", message), ("note", FormattedMessage.EscapeText(note)));

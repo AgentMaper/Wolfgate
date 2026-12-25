@@ -50,7 +50,7 @@ public sealed partial class WGGuidebookWindow
             headings.Add((heading.Text, heading.Slug));
         }
 
-        var window = new WGGuideReportWindow(entry.Id, page.HashHex, Loc.GetString(entry.Name), headings, SignalsSection());
+        var window = new WGGuideReportWindow(entry.Id, page.HashHex, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry), headings, SignalsSection());
         window.Sent += (section, text) =>
         {
             if (!_reports.Submit(window.Page, window.Hash, section, text))
@@ -85,7 +85,7 @@ public sealed partial class WGGuidebookWindow
     private string ReportPageName(string id)
     {
         return TryGetEntry(new ProtoId<GuideEntryPrototype>(id), out var entry) && entry != null
-            ? Loc.GetString(entry.Name)
+            ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry)
             : id;
     }
 

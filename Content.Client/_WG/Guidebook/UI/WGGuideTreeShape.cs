@@ -51,7 +51,7 @@ public sealed class WGGuideTreeShape
             .Where(entries.ContainsKey)
             .Select(id => entries[id])
             .OrderBy(e => e.Priority)
-            .ThenBy(e => Loc.GetString(e.Name))
+            .ThenBy(e => Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(e))
             .Select(e => new ProtoId<GuideEntryPrototype>(e.Id));
 
         if (forceRoot is { } forced && entries.ContainsKey(forced))

@@ -460,6 +460,68 @@ counts toward a Shadekin's light exposure; its drawn light stays client-side.
 - [`Resources/Locale/en-US/markings/anthro.ftl`](../../../Resources/Locale/en-US/markings/anthro.ftl): ported from HardLight
 - [`Resources/Locale/en-US/markings/earrings.ftl`](../../../Resources/Locale/en-US/markings/earrings.ftl): ported from HardLight
 - [`Resources/Locale/en-US/markings/face.ftl`](../../../Resources/Locale/en-US/markings/face.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_CD/markings/moth.ftl`](../../../Resources/Locale/uk-UA/_CD/markings/moth.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_CD/markings/reptilian.ftl`](../../../Resources/Locale/uk-UA/_CD/markings/reptilian.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_CD/markings/synthetic.ftl`](../../../Resources/Locale/uk-UA/_CD/markings/synthetic.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_DV/markings/kitsune.ftl`](../../../Resources/Locale/uk-UA/_DV/markings/kitsune.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_DV/markings/thaven.ftl`](../../../Resources/Locale/uk-UA/_DV/markings/thaven.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_FarHorizons/markings/protogen_markings.ftl`](../../../Resources/Locale/uk-UA/_FarHorizons/markings/protogen_markings.ftl)
+  - ported from HardLight
+  - ported from HardLight - Protogen subspecies markings.
+  - per-layer names for the only two-layer marking of the 60.
+- [`Resources/Locale/uk-UA/_FarHorizons/radio/channels.ftl`](../../../Resources/Locale/uk-UA/_FarHorizons/radio/channels.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Funkystation/datasets/names/thaven_names.ftl`](../../../Resources/Locale/uk-UA/_Funkystation/datasets/names/thaven_names.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/accessories/human-hair.ftl`](../../../Resources/Locale/uk-UA/_HL/accessories/human-hair.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/chat/emotes.ftl`](../../../Resources/Locale/uk-UA/_HL/chat/emotes.ftl): ported from HardLight, display strings for the Marr emote
+- [`Resources/Locale/uk-UA/_HL/markings/felionoid.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/felionoid.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/generic.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/generic.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/protogen.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/protogen.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/reptilian.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/reptilian.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/shadekin.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/shadekin.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/synth.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/synth.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/tattoo.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/tattoo.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/vulpkanin.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/vulpkanin.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/markings/wings.ftl`](../../../Resources/Locale/uk-UA/_HL/markings/wings.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/reagents/biological.ftl`](../../../Resources/Locale/uk-UA/_HL/reagents/biological.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/reagents/nanites.ftl`](../../../Resources/Locale/uk-UA/_HL/reagents/nanites.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/species/species.ftl`](../../../Resources/Locale/uk-UA/_HL/species/species.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_HL/traits/traits.ftl`](../../../Resources/Locale/uk-UA/_HL/traits/traits.ftl): ported from HardLight (Shadekin traits)
+- [`Resources/Locale/uk-UA/_Impstation/accent/nocontractions.ftl`](../../../Resources/Locale/uk-UA/_Impstation/accent/nocontractions.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/accessories/thaven-hair.ftl`](../../../Resources/Locale/uk-UA/_Impstation/accessories/thaven-hair.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/flavors/flavor-profiles.ftl`](../../../Resources/Locale/uk-UA/_Impstation/flavors/flavor-profiles.ftl): strings for the Impstation Thaven flavors.
+- [`Resources/Locale/uk-UA/_Impstation/markings/thaven.ftl`](../../../Resources/Locale/uk-UA/_Impstation/markings/thaven.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/reagents/biological.ftl`](../../../Resources/Locale/uk-UA/_Impstation/reagents/biological.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/species/species.ftl`](../../../Resources/Locale/uk-UA/_Impstation/species/species.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/thavens/horny.ftl`](../../../Resources/Locale/uk-UA/_Impstation/thavens/horny.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/thavens/no-and.ftl`](../../../Resources/Locale/uk-UA/_Impstation/thavens/no-and.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/thavens/shared.ftl`](../../../Resources/Locale/uk-UA/_Impstation/thavens/shared.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/thavens/ui.ftl`](../../../Resources/Locale/uk-UA/_Impstation/thavens/ui.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/thavens/wildcard.ftl`](../../../Resources/Locale/uk-UA/_Impstation/thavens/wildcard.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Impstation/thavens/yes-and.ftl`](../../../Resources/Locale/uk-UA/_Impstation/thavens/yes-and.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_NF/accessories/human-hair.ftl`](../../../Resources/Locale/uk-UA/_NF/accessories/human-hair.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_RMC14/chat/species-emotes.ftl`](../../../Resources/Locale/uk-UA/_RMC14/chat/species-emotes.ftl): ported from HardLight (Skrell)
+- [`Resources/Locale/uk-UA/_RMC14/chat/speech.ftl`](../../../Resources/Locale/uk-UA/_RMC14/chat/speech.ftl): ported from HardLight (Skrell)
+- [`Resources/Locale/uk-UA/_RMC14/markings/avali.ftl`](../../../Resources/Locale/uk-UA/_RMC14/markings/avali.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_RMC14/markings/reptilian.ftl`](../../../Resources/Locale/uk-UA/_RMC14/markings/reptilian.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_RMC14/species/skrells/names_first.ftl`](../../../Resources/Locale/uk-UA/_RMC14/species/skrells/names_first.ftl): ported from HardLight (Skrell)
+- [`Resources/Locale/uk-UA/_RMC14/species/skrells/names_last.ftl`](../../../Resources/Locale/uk-UA/_RMC14/species/skrells/names_last.ftl): ported from HardLight (Skrell)
+- [`Resources/Locale/uk-UA/_RMC14/species/skrells/skrell.ftl`](../../../Resources/Locale/uk-UA/_RMC14/species/skrells/skrell.ftl): ported from HardLight (Skrell)
+- [`Resources/Locale/uk-UA/_Starlight/accessories/avali-crest.ftl`](../../../Resources/Locale/uk-UA/_Starlight/accessories/avali-crest.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Starlight/Avali/stasis.ftl`](../../../Resources/Locale/uk-UA/_Starlight/Avali/stasis.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Starlight/chat/managers/chat-manager.ftl`](../../../Resources/Locale/uk-UA/_Starlight/chat/managers/chat-manager.ftl): ported from HardLight (Thaven speech verb)
+- [`Resources/Locale/uk-UA/_Starlight/Language/languages.ftl`](../../../Resources/Locale/uk-UA/_Starlight/Language/languages.ftl): Scratch's strings live in _WG/Species, where Avali share it
+- [`Resources/Locale/uk-UA/_Starlight/markings/avali.ftl`](../../../Resources/Locale/uk-UA/_Starlight/markings/avali.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Starlight/markings/shadekin.ftl`](../../../Resources/Locale/uk-UA/_Starlight/markings/shadekin.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Starlight/markings/vulpkanin.ftl`](../../../Resources/Locale/uk-UA/_Starlight/markings/vulpkanin.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Starlight/reagents/biological.ftl`](../../../Resources/Locale/uk-UA/_Starlight/reagents/biological.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Starlight/species/shadekin.ftl`](../../../Resources/Locale/uk-UA/_Starlight/species/shadekin.ftl)
+  - ported from HardLight
+  - the dark heals nothing without a trait
+- [`Resources/Locale/uk-UA/_Starlight/species/species.ftl`](../../../Resources/Locale/uk-UA/_Starlight/species/species.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/Floof/markings/reptilian.ftl`](../../../Resources/Locale/uk-UA/Floof/markings/reptilian.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/markings/anthro.ftl`](../../../Resources/Locale/uk-UA/markings/anthro.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/markings/earrings.ftl`](../../../Resources/Locale/uk-UA/markings/earrings.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/markings/face.ftl`](../../../Resources/Locale/uk-UA/markings/face.ftl): ported from HardLight
 - [`Resources/Prototypes/_CD/Entities/Mobs/Customization/Markings/moth.yml`](../../../Resources/Prototypes/_CD/Entities/Mobs/Customization/Markings/moth.yml)
   - ported from HardLight
   - Wolfgate species in the list

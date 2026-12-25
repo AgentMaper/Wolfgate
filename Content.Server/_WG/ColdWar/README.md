@@ -77,6 +77,21 @@ the same level through `declaredWar` in `wgStanding` and `requiresWar` on its en
   - was "glassing whatever hostile approaches"
   - Caelestinus Accord tips
 - [`Resources/Locale/en-US/alert-levels/alert-levels.ftl`](../../../Resources/Locale/en-US/alert-levels/alert-levels.ftl): the cold level is the Caelestinus Accord, not only a ceasefire on base strikes
+- [`Resources/Locale/uk-UA/_Mono/gamerules/gamemodes.ftl`](../../../Resources/Locale/uk-UA/_Mono/gamerules/gamemodes.ftl)
+  - the default round opens under the Caelestinus Accord
+  - both sides hold the Lattice together
+- [`Resources/Locale/uk-UA/_Mono/poi/stations.ftl`](../../../Resources/Locale/uk-UA/_Mono/poi/stations.ftl): the Jupiter only spawns in Hyperwar, where the Accord has broken
+- [`Resources/Locale/uk-UA/_Mono/war-declarator/war-declarator.ftl`](../../../Resources/Locale/uk-UA/_Mono/war-declarator/war-declarator.ftl): one declaration is an ultimatum the other side has to answer
+- [`Resources/Locale/uk-UA/_NF/job/job-description.ftl`](../../../Resources/Locale/uk-UA/_NF/job/job-description.ftl)
+  - the peace with the Vanguard, not executions
+  - hold the line, not hunt the PDV
+  - hunt Reavers and pirates, not the PDV
+  - the Vanguard holds the line under the Sultan's peace; was "a theocratic insurgency"
+  - the Colonel keeps the peace with the Vanguard
+- [`Resources/Locale/uk-UA/_NF/tips.ftl`](../../../Resources/Locale/uk-UA/_NF/tips.ftl)
+  - was "glassing whatever hostile approaches"
+  - Caelestinus Accord tips
+- [`Resources/Locale/uk-UA/alert-levels/alert-levels.ftl`](../../../Resources/Locale/uk-UA/alert-levels/alert-levels.ftl): the cold level is the Caelestinus Accord, not only a ceasefire on base strikes
 - [`Resources/Prototypes/_Mono/Entities/Objects/Devices/Misc/faction_war_declarator.yml`](../../../Resources/Prototypes/_Mono/Entities/Objects/Devices/Misc/faction_war_declarator.yml): the declarator also withdraws a declaration and calls a war off
 - [`Resources/Prototypes/_Mono/Guidebook/factions.yml`](../../../Resources/Prototypes/_Mono/Guidebook/factions.yml): the Vanguard's standing orders page
 - [`Resources/Prototypes/_Mono/Guidebook/rules.yml`](../../../Resources/Prototypes/_Mono/Guidebook/rules.yml)

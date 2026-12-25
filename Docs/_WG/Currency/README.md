@@ -42,6 +42,25 @@ the number itself, not a preformatted string.
 - [`Resources/Locale/en-US/job/department-desc.ftl`](../../../Resources/Locale/en-US/job/department-desc.ftl): the currency is thalers
 - [`Resources/Locale/en-US/nyanotrasen/mail.ftl`](../../../Resources/Locale/en-US/nyanotrasen/mail.ftl): the currency is thalers
 - [`Resources/Locale/en-US/thief/backpack.ftl`](../../../Resources/Locale/en-US/thief/backpack.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_DV/cartridge-loader/cartridges.ftl`](../../../Resources/Locale/uk-UA/_DV/cartridge-loader/cartridges.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_Goobstation/round-end/round-end-summary-window.ftl`](../../../Resources/Locale/uk-UA/_Goobstation/round-end/round-end-summary-window.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_Mono/cargo/mmc-bounties.ftl`](../../../Resources/Locale/uk-UA/_Mono/cargo/mmc-bounties.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_Mono/currency/server-currency.ftl`](../../../Resources/Locale/uk-UA/_Mono/currency/server-currency.ftl): amounts carry the thaler sign
+- [`Resources/Locale/uk-UA/_Mono/store/pdv-uplink-catalog.ftl`](../../../Resources/Locale/uk-UA/_Mono/store/pdv-uplink-catalog.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_Mono/store/tsfmc-uplink-catalog.ftl`](../../../Resources/Locale/uk-UA/_Mono/store/tsfmc-uplink-catalog.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_Mono/store/uplink-catalog.ftl`](../../../Resources/Locale/uk-UA/_Mono/store/uplink-catalog.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_NF/accent/caveman.ftl`](../../../Resources/Locale/uk-UA/_NF/accent/caveman.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_NF/accent/goblin_accent.ftl`](../../../Resources/Locale/uk-UA/_NF/accent/goblin_accent.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_NF/accent/streetpunk_accent.ftl`](../../../Resources/Locale/uk-UA/_NF/accent/streetpunk_accent.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_NF/adventure/adventure.ftl`](../../../Resources/Locale/uk-UA/_NF/adventure/adventure.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_NF/advertisements/vending/mailvend.ftl`](../../../Resources/Locale/uk-UA/_NF/advertisements/vending/mailvend.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/_NF/seeds/seeds.ftl`](../../../Resources/Locale/uk-UA/_NF/seeds/seeds.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/barsign/barsign-component.ftl`](../../../Resources/Locale/uk-UA/barsign/barsign-component.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/cargo/cargo-console-component.ftl`](../../../Resources/Locale/uk-UA/cargo/cargo-console-component.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/cargo/price-gun-component.ftl`](../../../Resources/Locale/uk-UA/cargo/price-gun-component.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/job/department-desc.ftl`](../../../Resources/Locale/uk-UA/job/department-desc.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/nyanotrasen/mail.ftl`](../../../Resources/Locale/uk-UA/nyanotrasen/mail.ftl): the currency is thalers
+- [`Resources/Locale/uk-UA/thief/backpack.ftl`](../../../Resources/Locale/uk-UA/thief/backpack.ftl): the currency is thalers
 - [`Resources/Prototypes/_NF/Catalog/Fills/Items/briefcases.yml`](../../../Resources/Prototypes/_NF/Catalog/Fills/Items/briefcases.yml): the currency is thalers
 - [`Resources/Prototypes/_NF/Entities/Markers/Spawners/Random/dungeon_items_general.yml`](../../../Resources/Prototypes/_NF/Entities/Markers/Spawners/Random/dungeon_items_general.yml): the currency is thalers
 - [`Resources/Prototypes/_NF/Entities/Objects/Devices/cartridges.yml`](../../../Resources/Prototypes/_NF/Entities/Objects/Devices/cartridges.yml): the currency is thalers

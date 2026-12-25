@@ -148,6 +148,7 @@ CC-BY-SA-3.0.
   - a running energy field meets the beam before anything worn or held turns it
   - a running energy field meets the round before anything worn or held turns it
 - [`Resources/Locale/en-US/_Mono/store/uplink-catalog.ftl`](../../../Resources/Locale/en-US/_Mono/store/uplink-catalog.ftl): suit shields are retired; it carries trauma gel instead.
+- [`Resources/Locale/uk-UA/_Mono/store/uplink-catalog.ftl`](../../../Resources/Locale/uk-UA/_Mono/store/uplink-catalog.ftl): suit shields are retired; it carries trauma gel instead.
 - [`Resources/migration.yml`](../../../Resources/migration.yml): suit-integrated shields gave way to worn energy shield emitters
 - [`Resources/Prototypes/_Mono/Entities/Clothing/OuterClothing/Hardsuits/phaethon_dynasty.yml`](../../../Resources/Prototypes/_Mono/Entities/Clothing/OuterClothing/Hardsuits/phaethon_dynasty.yml)
   - suit shields are retired; worn energy shield emitters replace them.

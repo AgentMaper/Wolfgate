@@ -382,7 +382,7 @@ public sealed partial class WGGuideReviewWindow : FancyWindow
 
     private string PageTitle(string page)
     {
-        return _proto.TryIndex<GuideEntryPrototype>(page, out var entry) ? Loc.GetString(entry.Name) : page;
+        return _proto.TryIndex<GuideEntryPrototype>(page, out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : page;
     }
 
     private static string Age(TimeSpan age)

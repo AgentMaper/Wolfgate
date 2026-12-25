@@ -334,6 +334,9 @@ bag is, at the same price (#33, #962).
 - [`Resources/Locale/en-US/paper/paper-misc.ftl`](../../../Resources/Locale/en-US/paper/paper-misc.ftl)
   - the alt depot manifest lists the chemical supplies it makes medical supplies from
   - the CC manifest lists the merged Caelestinus chute table
+- [`Resources/Locale/uk-UA/paper/paper-misc.ftl`](../../../Resources/Locale/uk-UA/paper/paper-misc.ftl)
+  - the alt depot manifest lists the chemical supplies it makes medical supplies from
+  - the CC manifest lists the merged Caelestinus chute table
 - [`Resources/Maps/_Mono/Outpost/caelestinus_central.yml`](../../../Resources/Maps/_Mono/Outpost/caelestinus_central.yml): Both Exped chutes become CC chutes, so every chute on the station pays from one table.
 - [`Resources/Maps/_Mono/POI/Dungeons/zvezda.yml`](../../../Resources/Maps/_Mono/POI/Dungeons/zvezda.yml): A trade-goods vendor in the cargo bay, beside the turn-in chute.
 - [`Resources/Maps/_Mono/POI/hokkaido.yml`](../../../Resources/Maps/_Mono/POI/hokkaido.yml): A turn-in chute and a trade goods vendor in the north cargo room, so the station is a market.

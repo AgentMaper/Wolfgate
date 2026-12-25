@@ -63,6 +63,8 @@ refills the cell in its battery organ slot (`SynthBatteryPowerSystem`, `Rejuvena
 - [`Content.Shared/_HL/UI/BatteryStatusComponent.cs`](../../../Content.Shared/_HL/UI/BatteryStatusComponent.cs): synth battery alert, ported from HardLight
 - [`Resources/Locale/en-US/_EinsteinEngines/power/batteryDrinker.ftl`](../../../Resources/Locale/en-US/_EinsteinEngines/power/batteryDrinker.ftl): fixed upstream typo (was CAPATALIZE)
 - [`Resources/Locale/en-US/_EinsteinEngines/power/silicons.ftl`](../../../Resources/Locale/en-US/_EinsteinEngines/power/silicons.ftl): reworded (was "You charged a litte of your battery.")
+- [`Resources/Locale/uk-UA/_EinsteinEngines/power/batteryDrinker.ftl`](../../../Resources/Locale/uk-UA/_EinsteinEngines/power/batteryDrinker.ftl): fixed upstream typo (was CAPATALIZE)
+- [`Resources/Locale/uk-UA/_EinsteinEngines/power/silicons.ftl`](../../../Resources/Locale/uk-UA/_EinsteinEngines/power/silicons.ftl): reworded (was "You charged a litte of your battery.")
 - [`Resources/Prototypes/_HL/Entities/Mobs/Species/synth.yml`](../../../Resources/Prototypes/_HL/Entities/Mobs/Species/synth.yml): drain APCs and loose power cells to recharge.
 - [`Resources/Prototypes/Entities/Objects/Power/powercells.yml`](../../../Resources/Prototypes/Entities/Objects/Power/powercells.yml): lets synths and IPCs eat a charged cell.
 

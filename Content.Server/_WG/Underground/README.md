@@ -96,6 +96,8 @@ Admins can use `contractlist` to inspect jobs and `contractpost WGContractHollow
   - order savings adjustments with Blackwire transfers
 - [`Resources/Locale/en-US/_Mono/job/department.ftl`](../../../Resources/Locale/en-US/_Mono/job/department.ftl): retire the Underground department description
 - [`Resources/Locale/en-US/_Mono/poi/stations.ftl`](../../../Resources/Locale/en-US/_Mono/poi/stations.ftl): replace the wanted-role notice with the cantina listing
+- [`Resources/Locale/uk-UA/_Mono/job/department.ftl`](../../../Resources/Locale/uk-UA/_Mono/job/department.ftl): retire the Underground department description
+- [`Resources/Locale/uk-UA/_Mono/poi/stations.ftl`](../../../Resources/Locale/uk-UA/_Mono/poi/stations.ftl): replace the wanted-role notice with the cantina listing
 - [`Resources/Maps/_Mono/POI/underground.yml`](../../../Resources/Maps/_Mono/POI/underground.yml): Refit the southern cantina, private ledger and meeting rooms, remove faction spawns and locks, and link a cargo order console to the telepad.
 - [`Resources/Prototypes/_Mono/Catalogs/uplink_catalog.yml`](../../../Resources/Prototypes/_Mono/Catalogs/uplink_catalog.yml): sell the Codespeak translator without the retired Godfather job
 - [`Resources/Prototypes/_Mono/Guidebook/factions.yml`](../../../Resources/Prototypes/_Mono/Guidebook/factions.yml): point the existing guide ID to the cantina

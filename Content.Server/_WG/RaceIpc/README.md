@@ -151,6 +151,6 @@ Tests: `LiveScreenTest`, `MachineReadingTest`, `PatchThroughTest`, `PatchThrough
 - [`Resources/Prototypes/_HL/Entities/Mobs/Player/synth.yml`](../../../Resources/Prototypes/_HL/Entities/Mobs/Player/synth.yml): readings, lines, the service record and maker kits
 - [`Resources/Prototypes/Entities/Structures/Machines/lathe.yml`](../../../Resources/Prototypes/Entities/Structures/Machines/lathe.yml): limb kits from the seven chassis makers
 - [`Resources/Prototypes/Guidebook/species.yml`](../../../Resources/Prototypes/Guidebook/species.yml): what IPCs, Synths and Protogens share
-- [`Resources/ServerInfo/Guidebook/Mobs/IPCs.md`](../../../Resources/ServerInfo/Guidebook/Mobs/IPCs.md): what only an IPC can do
+- [`Resources/ServerInfo/Guidebook/Mobs/IPCs.md`](../../../Resources/ServerInfo/Guidebook/Mobs/IPCs.md): що може робити лише IPC
 
 <!-- WOLFGATE-GENERATED END -->

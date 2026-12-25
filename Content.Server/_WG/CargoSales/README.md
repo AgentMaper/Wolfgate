@@ -49,5 +49,6 @@ Entry points: `CargoSystem.WgRefuseOverLimit`, called from `SellPallets` and `Up
   - the pallet sale event names who sold
   - what the sale's handlers held back
 - [`Resources/Locale/en-US/_Mono/cargo/sell-alert.ftl`](../../../Resources/Locale/en-US/_Mono/cargo/sell-alert.ftl): names the item and the limit
+- [`Resources/Locale/uk-UA/_Mono/cargo/sell-alert.ftl`](../../../Resources/Locale/uk-UA/_Mono/cargo/sell-alert.ftl): names the item and the limit
 
 <!-- WOLFGATE-GENERATED END -->

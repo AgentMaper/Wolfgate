@@ -222,7 +222,7 @@ public sealed partial class WGGuidebookWindow
         for (var i = 0; i < shown.Count; i++)
         {
             var (id, entry) = shown[i];
-            var name = Loc.GetString(entry.Name);
+            var name = Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry);
             var icon = AccountIcon(entry);
             var target = id;
 
@@ -259,7 +259,7 @@ public sealed partial class WGGuidebookWindow
         foreach (var (id, mark) in _account.Marked())
         {
             if (TryGetEntry(id, out var entry))
-                marked.Add((id, mark, Loc.GetString(entry.Name), entry));
+                marked.Add((id, mark, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry), entry));
         }
 
         if (marked.Count == 0)

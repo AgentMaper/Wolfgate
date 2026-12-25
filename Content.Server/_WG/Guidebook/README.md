@@ -330,6 +330,7 @@ A bad parameter is a 400 `{ "error": "bad_request", "message" }`.
 - [`Content.Shared/_WG/Guidebook/Signals/WGGuideSignalMessages.cs`](../../../Content.Shared/_WG/Guidebook/Signals/WGGuideSignalMessages.cs)
 - [`Content.Shared/_WG/Guidebook/Signals/WGGuideSignalRules.cs`](../../../Content.Shared/_WG/Guidebook/Signals/WGGuideSignalRules.cs)
 - [`Content.Shared/_WG/Guidebook/WGGuidebookCVars.cs`](../../../Content.Shared/_WG/Guidebook/WGGuidebookCVars.cs)
+- [`Content.Shared/_WG/Guidebook/WGGuidebookEntryName.cs`](../../../Content.Shared/_WG/Guidebook/WGGuidebookEntryName.cs)
 - [`Content.Shared/_WG/Guidebook/WGGuidebookKeys.cs`](../../../Content.Shared/_WG/Guidebook/WGGuidebookKeys.cs)
 - [`Content.Shared/_WG/Guidebook/WGGuidebookServerCVars.cs`](../../../Content.Shared/_WG/Guidebook/WGGuidebookServerCVars.cs)
 - [`Content.Shared/_WG/Guidebook/WGGuidebookSettingsCVars.cs`](../../../Content.Shared/_WG/Guidebook/WGGuidebookSettingsCVars.cs)
@@ -462,7 +463,9 @@ A bad parameter is a 400 `{ "error": "bad_request", "message" }`.
 
 ## Non-modular edits
 
-- [`Content.Client/Guidebook/Controls/GuidebookWindow.xaml.cs`](../../../Content.Client/Guidebook/Controls/GuidebookWindow.xaml.cs): Markdown pages
+- [`Content.Client/Guidebook/Controls/GuidebookWindow.xaml.cs`](../../../Content.Client/Guidebook/Controls/GuidebookWindow.xaml.cs)
+  - Markdown pages
+  - entry names may be plain text, not loc keys
 - [`Content.Client/Guidebook/DocumentParsingManager.cs`](../../../Content.Client/Guidebook/DocumentParsingManager.cs): Markdown pages
 - [`Content.Client/Guidebook/Richtext/TextLinkTag.cs`](../../../Content.Client/Guidebook/Richtext/TextLinkTag.cs)
   - supplies a link's hover preview: the label and its link target
@@ -485,6 +488,9 @@ A bad parameter is a 400 `{ "error": "bad_request", "message" }`.
 - [`Resources/Locale/en-US/_NF/guidebook/guides.ftl`](../../../Resources/Locale/en-US/_NF/guidebook/guides.ftl): server name
 - [`Resources/Locale/en-US/guidebook/guidebook.ftl`](../../../Resources/Locale/en-US/guidebook/guidebook.ftl): matches the Title Case entry name
 - [`Resources/Locale/en-US/guidebook/guides.ftl`](../../../Resources/Locale/en-US/guidebook/guides.ftl): Title Case entry name
+- [`Resources/Locale/uk-UA/_NF/guidebook/guides.ftl`](../../../Resources/Locale/uk-UA/_NF/guidebook/guides.ftl): server name
+- [`Resources/Locale/uk-UA/guidebook/guidebook.ftl`](../../../Resources/Locale/uk-UA/guidebook/guidebook.ftl): matches the Title Case entry name
+- [`Resources/Locale/uk-UA/guidebook/guides.ftl`](../../../Resources/Locale/uk-UA/guidebook/guides.ftl): Title Case entry name
 - [`Resources/Prototypes/_CE/Guidebook/flight.yml`](../../../Resources/Prototypes/_CE/Guidebook/flight.yml): Markdown page
 - [`Resources/Prototypes/_DV/Guidebook/species.yml`](../../../Resources/Prototypes/_DV/Guidebook/species.yml): Markdown page
 - [`Resources/Prototypes/_FarHorizons/Guidebook/engineering.yml`](../../../Resources/Prototypes/_FarHorizons/Guidebook/engineering.yml): Markdown page

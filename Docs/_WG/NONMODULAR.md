@@ -504,6 +504,7 @@ Only files under the Starlight License or MPL-2.0 must mark every edit, so for o
   - copies keep the company
   - Synths name themselves like IPCs
   - digits and apostrophes are allowed in names, as the validation regex above already allows them
+  - allow Cyrillic letters in character names
   - count downsides first so a positive trait isn't dropped by set order
   - MemberwiseEquals - Equals(other) resolved to this override and recursed forever.
   - hash only what MemberwiseEquals compares by value
@@ -588,6 +589,32 @@ Only files under the Starlight License or MPL-2.0 must mark every edit, so for o
 - [`Resources/Locale/en-US/objectives/conditions/steal-target-groups.ftl`](../../Resources/Locale/en-US/objectives/conditions/steal-target-groups.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
 - [`Resources/Locale/en-US/paper/paper-misc.ftl`](../../Resources/Locale/en-US/paper/paper-misc.ftl): the engine is the IRE everywhere else in game, so this note says IRE too
 - [`Resources/Locale/en-US/tips.ftl`](../../Resources/Locale/en-US/tips.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/_EinsteinEngines/chat/managers/chat-language.ftl`](../../Resources/Locale/uk-UA/_EinsteinEngines/chat/managers/chat-language.ftl): dropped a removed language
+- [`Resources/Locale/uk-UA/_Everdream/accessories/hair.ftl`](../../Resources/Locale/uk-UA/_Everdream/accessories/hair.ftl): Everdream hair port
+- [`Resources/Locale/uk-UA/_Goobstation/guidebook/guides.ftl`](../../Resources/Locale/uk-UA/_Goobstation/guidebook/guides.ftl): restore the licence header removed by Kill Spdx
+- [`Resources/Locale/uk-UA/_Mono/guidebook/guides.ftl`](../../Resources/Locale/uk-UA/_Mono/guidebook/guides.ftl): was Monolith Rules
+- [`Resources/Locale/uk-UA/_Mono/job/job-description.ftl`](../../Resources/Locale/uk-UA/_Mono/job/job-description.ftl): fugitives are wanted for arrest, not kill on sight
+- [`Resources/Locale/uk-UA/_Mono/metabolizer-types.ftl`](../../Resources/Locale/uk-UA/_Mono/metabolizer-types.ftl): dropped a removed species
+- [`Resources/Locale/uk-UA/_Mono/poi/stations.ftl`](../../Resources/Locale/uk-UA/_Mono/poi/stations.ftl): keeps [bold]; upstream's [color=bold] tag is unbalanced
+- [`Resources/Locale/uk-UA/_Mono/prototypes/access/accesses.ftl`](../../Resources/Locale/uk-UA/_Mono/prototypes/access/accesses.ftl): Monolith#4816 shipped the Underground access levels without names
+- [`Resources/Locale/uk-UA/_Mono/reagents/medicine.ftl`](../../Resources/Locale/uk-UA/_Mono/reagents/medicine.ftl): dropped a removed species from the description
+- [`Resources/Locale/uk-UA/_Mono/store/currency-injection.ftl`](../../Resources/Locale/uk-UA/_Mono/store/currency-injection.ftl): the UN fleet's credit is UNMC; the faction rewrite never calls the TSF the Federation
+- [`Resources/Locale/uk-UA/_Mono/store/pdv-uplink-catalog.ftl`](../../Resources/Locale/uk-UA/_Mono/store/pdv-uplink-catalog.ftl): the uplink had no 5.56 for the Vympel it sells
+- [`Resources/Locale/uk-UA/_Mono/weapons/gun.ftl`](../../Resources/Locale/uk-UA/_Mono/weapons/gun.ftl): Caelestinus Expansion I (#675) reverted
+- [`Resources/Locale/uk-UA/_NF/advertisements/vending/fuelvend.ftl`](../../Resources/Locale/uk-UA/_NF/advertisements/vending/fuelvend.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/_NF/cargo/price-gun-component.ftl`](../../Resources/Locale/uk-UA/_NF/cargo/price-gun-component.ftl): the UN fleet's credit is UNMC; the faction rewrite never calls the TSF the Federation
+- [`Resources/Locale/uk-UA/_NF/contraband/contraband-exchange-console.ftl`](../../Resources/Locale/uk-UA/_NF/contraband/contraband-exchange-console.ftl): the UN fleet's credit is UNMC; the faction rewrite never calls the TSF the Federation
+- [`Resources/Locale/uk-UA/_NF/shipyard/shipyard-console-component.ftl`](../../Resources/Locale/uk-UA/_NF/shipyard/shipyard-console-component.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/_NF/store/currency.ftl`](../../Resources/Locale/uk-UA/_NF/store/currency.ftl): the UN fleet's credit; the faction rewrite never calls the TSF the Federation
+- [`Resources/Locale/uk-UA/ame/components/ame-controller-component.ftl`](../../Resources/Locale/uk-UA/ame/components/ame-controller-component.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/cargo/bounties.ftl`](../../Resources/Locale/uk-UA/cargo/bounties.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/construction/conditions/wallmount.ftl`](../../Resources/Locale/uk-UA/construction/conditions/wallmount.ftl): say the ghost must face the builder, the usual reason a wallmount is refused
+- [`Resources/Locale/uk-UA/datasets/figurines.ftl`](../../Resources/Locale/uk-UA/datasets/figurines.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/holopad/holopad.ftl`](../../Resources/Locale/uk-UA/holopad/holopad.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/navmap-beacons/station-beacons.ftl`](../../Resources/Locale/uk-UA/navmap-beacons/station-beacons.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/objectives/conditions/steal-target-groups.ftl`](../../Resources/Locale/uk-UA/objectives/conditions/steal-target-groups.ftl): the engine is the IRE everywhere else in game, so these lines say IRE too
+- [`Resources/Locale/uk-UA/paper/paper-misc.ftl`](../../Resources/Locale/uk-UA/paper/paper-misc.ftl): the engine is the IRE everywhere else in game, so this note says IRE too
+- [`Resources/Locale/uk-UA/tips.ftl`](../../Resources/Locale/uk-UA/tips.ftl): двигун — це IRE всюди в грі, тому ці рядки теж кажуть IRE
 - [`Resources/Maps/_Mono/Bluespace/prefracture.yml`](../../Resources/Maps/_Mono/Bluespace/prefracture.yml): Hardpoints mapped under the Unidentified Vessel's Scythe, Sunder and Flayer guns so gunnery links them.
 - [`Resources/Maps/_Mono/Crocus/jianghui_industrial_0.yml`](../../Resources/Maps/_Mono/Crocus/jianghui_industrial_0.yml): Removed every chasm.
 - [`Resources/Maps/_Mono/Crocus/jianghui_industrial_1.yml`](../../Resources/Maps/_Mono/Crocus/jianghui_industrial_1.yml): Removed every chasm.

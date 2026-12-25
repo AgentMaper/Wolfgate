@@ -32,6 +32,7 @@ its lobby text calls it a derelict (`Resources/Locale/en-US/_WG/Station/lobby.ft
 - [`Content.Server/Station/Systems/StationJobsSystem.cs`](../../Station/Systems/StationJobsSystem.cs): only Vagrant is handed out as overflow
 - [`Content.Server/Station/Systems/StationJobsSystem.Roundstart.cs`](../../Station/Systems/StationJobsSystem.Roundstart.cs): no Vagrant slot anywhere; tell them instead of leaving them silently in the lobby
 - [`Resources/Locale/en-US/preferences/ui/humanoid-profile-editor.ftl`](../../../Resources/Locale/en-US/preferences/ui/humanoid-profile-editor.ftl): overflow is Vagrant only
+- [`Resources/Locale/uk-UA/preferences/ui/humanoid-profile-editor.ftl`](../../../Resources/Locale/uk-UA/preferences/ui/humanoid-profile-editor.ftl): overflow is Vagrant only
 - [`Resources/Prototypes/_Mono/PointsOfInterest/Dungeon/zvezda.yml`](../../../Resources/Prototypes/_Mono/PointsOfInterest/Dungeon/zvezda.yml): Zvezda is listed last among the joinable stations and described as a derelict
 - [`Resources/Prototypes/Maps/debug.yml`](../../../Resources/Prototypes/Maps/debug.yml): overflow is Vagrant only, so test players need a slot
 

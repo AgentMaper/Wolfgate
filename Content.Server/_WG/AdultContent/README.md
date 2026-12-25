@@ -133,6 +133,10 @@ without them.
 - [`Resources/Locale/en-US/_Floof/flavors/flavor-profiles-adult.ftl`](../../../Resources/Locale/en-US/_Floof/flavors/flavor-profiles-adult.ftl): flavours of those drinks
 - [`Resources/Locale/en-US/_Floof/reagents/alcohol-adult.ftl`](../../../Resources/Locale/en-US/_Floof/reagents/alcohol-adult.ftl): bar drinks from Floof, through Panta-Rhei
 - [`Resources/Locale/en-US/_Floof/reagents/alcohol-blood.ftl`](../../../Resources/Locale/en-US/_Floof/reagents/alcohol-blood.ftl): bar drinks from Floof, through Panta-Rhei
+- [`Resources/Locale/uk-UA/_Floof/adult-items.ftl`](../../../Resources/Locale/uk-UA/_Floof/adult-items.ftl): adult items from Panta-Rhei
+- [`Resources/Locale/uk-UA/_Floof/flavors/flavor-profiles-adult.ftl`](../../../Resources/Locale/uk-UA/_Floof/flavors/flavor-profiles-adult.ftl): flavours of those drinks
+- [`Resources/Locale/uk-UA/_Floof/reagents/alcohol-adult.ftl`](../../../Resources/Locale/uk-UA/_Floof/reagents/alcohol-adult.ftl): bar drinks from Floof, through Panta-Rhei
+- [`Resources/Locale/uk-UA/_Floof/reagents/alcohol-blood.ftl`](../../../Resources/Locale/uk-UA/_Floof/reagents/alcohol-blood.ftl): bar drinks from Floof, through Panta-Rhei
 - [`Resources/Prototypes/_Floof/Entities/Objects/Lewd/condoms.yml`](../../../Resources/Prototypes/_Floof/Entities/Objects/Lewd/condoms.yml): adult items from Panta-Rhei
 - [`Resources/Prototypes/_Floof/Entities/Objects/Lewd/dildos.yml`](../../../Resources/Prototypes/_Floof/Entities/Objects/Lewd/dildos.yml): adult items from Panta-Rhei
 - [`Resources/Prototypes/_Floof/Entities/Objects/Lewd/vibes.yml`](../../../Resources/Prototypes/_Floof/Entities/Objects/Lewd/vibes.yml): adult items from Panta-Rhei

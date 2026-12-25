@@ -64,5 +64,6 @@ wrap of its own.
   - the player's maximum bubble length
 - [`Content.Client/UserInterface/Systems/Chat/ChatUIController.cs`](../../../Content.Client/UserInterface/Systems/Chat/ChatUIController.cs): the player's speech bubble toggles
 - [`Resources/Locale/en-US/_EinsteinEngines/language/languages-sign.ftl`](../../../Resources/Locale/en-US/_EinsteinEngines/language/languages-sign.ftl): italic closes outside the bubble text, where it opened; closed inside, sign had no bubble
+- [`Resources/Locale/uk-UA/_EinsteinEngines/language/languages-sign.ftl`](../../../Resources/Locale/uk-UA/_EinsteinEngines/language/languages-sign.ftl): italic closes outside the bubble text, where it opened; closed inside, sign had no bubble
 
 <!-- WOLFGATE-GENERATED END -->

@@ -953,6 +953,7 @@ left dirty, and built again when someone comes near or a path is asked for acros
 - [`Content.Shared/Weather/SharedWeatherSystem.cs`](../../../Content.Shared/Weather/SharedWeatherSystem.cs): on a planet, roofs decide rather than the tile, and a vessel is always under cover.
 - [`Resources/ConfigPresets/Build/development.toml`](../../../Resources/ConfigPresets/Build/development.toml): planet networks are on in development builds.
 - [`Resources/Locale/en-US/_Mono/guidebook/planets.ftl`](../../../Resources/Locale/en-US/_Mono/guidebook/planets.ftl): Asclepiu is called Verda
+- [`Resources/Locale/uk-UA/_Mono/guidebook/planets.ftl`](../../../Resources/Locale/uk-UA/_Mono/guidebook/planets.ftl): Asclepiu is called Verda
 - [`Resources/Maps/_Mono/Outpost/caelestinus_central.yml`](../../../Resources/Maps/_Mono/Outpost/caelestinus_central.yml): A weather forecast computer beside the station radar console.
 - [`Resources/Prototypes/_DV/Entities/Mobs/Species/harpy.yml`](../../../Resources/Prototypes/_DV/Entities/Mobs/Species/harpy.yml): z-level flight is back on, which Monolith#4812 turned off
 - [`Resources/Prototypes/_FarHorizons/Entities/Objects/StarSystem/star_system.yml`](../../../Resources/Prototypes/_FarHorizons/Entities/Objects/StarSystem/star_system.yml): a hull that passes over it would carry it along

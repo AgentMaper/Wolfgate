@@ -42,6 +42,9 @@ None.
 - [`Resources/Locale/en-US/_DV/flavors/flavor-profiles.ftl`](../../../Resources/Locale/en-US/_DV/flavors/flavor-profiles.ftl): frozen treat flavors from Delta-V
 - [`Resources/Locale/en-US/flavors/flavor-profiles.ftl`](../../../Resources/Locale/en-US/flavors/flavor-profiles.ftl): upstream cocktails (space-station-14#33570)
 - [`Resources/Locale/en-US/reagents/meta/consumable/drink/alcohol.ftl`](../../../Resources/Locale/en-US/reagents/meta/consumable/drink/alcohol.ftl): upstream cocktails (space-station-14#33570)
+- [`Resources/Locale/uk-UA/_DV/flavors/flavor-profiles.ftl`](../../../Resources/Locale/uk-UA/_DV/flavors/flavor-profiles.ftl): frozen treat flavors from Delta-V
+- [`Resources/Locale/uk-UA/flavors/flavor-profiles.ftl`](../../../Resources/Locale/uk-UA/flavors/flavor-profiles.ftl): upstream cocktails (space-station-14#33570)
+- [`Resources/Locale/uk-UA/reagents/meta/consumable/drink/alcohol.ftl`](../../../Resources/Locale/uk-UA/reagents/meta/consumable/drink/alcohol.ftl): upstream cocktails (space-station-14#33570)
 - [`Resources/Prototypes/_DV/Entities/Objects/Consumable/Drinks/drinks_bottles.yml`](../../../Resources/Prototypes/_DV/Entities/Objects/Consumable/Drinks/drinks_bottles.yml): our caramel
 - [`Resources/Prototypes/_DV/Reagents/Consumable/Drink/frozen_treats.yml`](../../../Resources/Prototypes/_DV/Reagents/Consumable/Drink/frozen_treats.yml)
   - FootstepSlime isn't in this repository

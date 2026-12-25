@@ -180,5 +180,18 @@ the Character Creator. Their strings follow the rules in
 - [`Resources/Locale/en-US/preferences/ui/character-setup-gui.ftl`](../../../Resources/Locale/en-US/preferences/ui/character-setup-gui.ftl): title case
 - [`Resources/Locale/en-US/preferences/ui/humanoid-profile-editor.ftl`](../../../Resources/Locale/en-US/preferences/ui/humanoid-profile-editor.ftl): title case
 - [`Resources/Locale/en-US/voting/ui/vote-call-menu-button.ftl`](../../../Resources/Locale/en-US/voting/ui/vote-call-menu-button.ftl): title case
+- [`Resources/Locale/uk-UA/_Common/consent.ftl`](../../../Resources/Locale/uk-UA/_Common/consent.ftl): title case
+- [`Resources/Locale/uk-UA/_DV/escape-menu/options-menu.ftl`](../../../Resources/Locale/uk-UA/_DV/escape-menu/options-menu.ftl): title case
+- [`Resources/Locale/uk-UA/_EinsteinEngines/language/language-menu.ftl`](../../../Resources/Locale/uk-UA/_EinsteinEngines/language/language-menu.ftl): title case
+- [`Resources/Locale/uk-UA/_FarHorizons/escape-menu/options-menu.ftl`](../../../Resources/Locale/uk-UA/_FarHorizons/escape-menu/options-menu.ftl): title case
+- [`Resources/Locale/uk-UA/_Mono/escape-menu/ui/options-menu.ftl`](../../../Resources/Locale/uk-UA/_Mono/escape-menu/ui/options-menu.ftl): title case
+- [`Resources/Locale/uk-UA/_NF/escape-menu/ui/options-menu.ftl`](../../../Resources/Locale/uk-UA/_NF/escape-menu/ui/options-menu.ftl): title case
+- [`Resources/Locale/uk-UA/_white/escape-menu/options-menu.ftl`](../../../Resources/Locale/uk-UA/_white/escape-menu/options-menu.ftl): title case
+- [`Resources/Locale/uk-UA/escape-menu/ui/options-menu.ftl`](../../../Resources/Locale/uk-UA/escape-menu/ui/options-menu.ftl): title case
+- [`Resources/Locale/uk-UA/job/role-requirements.ftl`](../../../Resources/Locale/uk-UA/job/role-requirements.ftl): title case
+- [`Resources/Locale/uk-UA/preferences/loadouts.ftl`](../../../Resources/Locale/uk-UA/preferences/loadouts.ftl): title case
+- [`Resources/Locale/uk-UA/preferences/ui/character-setup-gui.ftl`](../../../Resources/Locale/uk-UA/preferences/ui/character-setup-gui.ftl): title case
+- [`Resources/Locale/uk-UA/preferences/ui/humanoid-profile-editor.ftl`](../../../Resources/Locale/uk-UA/preferences/ui/humanoid-profile-editor.ftl): title case
+- [`Resources/Locale/uk-UA/voting/ui/vote-call-menu-button.ftl`](../../../Resources/Locale/uk-UA/voting/ui/vote-call-menu-button.ftl): title case
 
 <!-- WOLFGATE-GENERATED END -->

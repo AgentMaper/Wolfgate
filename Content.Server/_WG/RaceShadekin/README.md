@@ -144,6 +144,7 @@ leave the eyes free, and Low stays Low here too. Nothing adds up: the hood count
   - the refresh still finds the component, and would keep its overlay
   - something over the eyes keeps every kind of it from showing
 - [`Resources/Locale/en-US/_HL/traits/traits.ftl`](../../../Resources/Locale/en-US/_HL/traits/traits.ftl): every Shadekin heals in the dark, so this says what the trait adds
+- [`Resources/Locale/uk-UA/_HL/traits/traits.ftl`](../../../Resources/Locale/uk-UA/_HL/traits/traits.ftl): every Shadekin heals in the dark, so this says what the trait adds
 - [`Resources/Prototypes/_HL/Traits/shadekin.yml`](../../../Resources/Prototypes/_HL/Traits/shadekin.yml)
   - LightSensitivitySystem leaves the race to ShadekinSystem, so it paid Shadekin for nothing
   - every Shadekin has the ShadekinRegenerationComponent these gave, at the rate of the first.

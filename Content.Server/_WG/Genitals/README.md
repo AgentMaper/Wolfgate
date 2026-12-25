@@ -385,6 +385,12 @@ setting, and others read about it only while nothing covers it. The JSON stores 
 - [`Resources/Locale/en-US/_RMC14/markings/undershirt.ftl`](../../../Resources/Locale/en-US/_RMC14/markings/undershirt.ftl): ported from HardLight
 - [`Resources/Locale/en-US/_RMC14/markings/underwear.ftl`](../../../Resources/Locale/en-US/_RMC14/markings/underwear.ftl): ported from HardLight
 - [`Resources/Locale/en-US/markings/undergarment.ftl`](../../../Resources/Locale/en-US/markings/undergarment.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_Common/consent.ftl`](../../../Resources/Locale/uk-UA/_Common/consent.ftl)
+  - consent system ported from HardLight.
+  - GenitalMarkings is the adult content master switch.
+- [`Resources/Locale/uk-UA/_RMC14/markings/undershirt.ftl`](../../../Resources/Locale/uk-UA/_RMC14/markings/undershirt.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/_RMC14/markings/underwear.ftl`](../../../Resources/Locale/uk-UA/_RMC14/markings/underwear.ftl): ported from HardLight
+- [`Resources/Locale/uk-UA/markings/undergarment.ftl`](../../../Resources/Locale/uk-UA/markings/undergarment.ftl): ported from HardLight
 - [`Resources/Prototypes/_CD/Entities/Mobs/Customization/Markings/reptilian.yml`](../../../Resources/Prototypes/_CD/Entities/Mobs/Customization/Markings/reptilian.yml)
   - the south frame draws behind the body, so the tail never covers anatomy
   - both halves of a tail share one colour

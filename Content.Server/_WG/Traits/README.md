@@ -137,6 +137,7 @@ other open one with its control name (`WGClosedTraitWindow.NoticeName`), so two 
 - [`Content.Shared/Preferences/HumanoidCharacterProfile.cs`](../../../Content.Shared/Preferences/HumanoidCharacterProfile.cs): drop a trait whose known conditions the character does not meet
 - [`Content.Shared/Traits/TraitPrototype.cs`](../../../Content.Shared/Traits/TraitPrototype.cs): effect-only traits have no components list
 - [`Resources/Locale/en-US/_Mono/traits/traits.ftl`](../../../Resources/Locale/en-US/_Mono/traits/traits.ftl): renamed due to misspelling (Spinarette) - not changing the internal name to avoid the trait being deselected on existing characters
+- [`Resources/Locale/uk-UA/_Mono/traits/traits.ftl`](../../../Resources/Locale/uk-UA/_Mono/traits/traits.ftl): renamed due to misspelling (Spinarette) - not changing the internal name to avoid the trait being deselected on existing characters
 - [`Resources/Prototypes/_EinsteinEngines/Traits/categories.yml`](../../../Resources/Prototypes/_EinsteinEngines/Traits/categories.yml): was 1; two extra languages
 - [`Resources/Prototypes/_Mono/Roles/Jobs/Crocus/infantry_pdv.yml`](../../../Resources/Prototypes/_Mono/Roles/Jobs/Crocus/infantry_pdv.yml): the Bionic Legs trait is removed.
 - [`Resources/Prototypes/_Mono/Roles/Jobs/Crocus/infantry_tsf.yml`](../../../Resources/Prototypes/_Mono/Roles/Jobs/Crocus/infantry_tsf.yml): the Bionic Legs trait is removed.

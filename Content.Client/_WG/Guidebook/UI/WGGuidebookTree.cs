@@ -148,7 +148,7 @@ public sealed partial class WGGuidebookTree
 
         var item = _tree.AddItem(parent);
         item.Metadata = entry;
-        item.Label.Text = Loc.GetString(entry.Name);
+        item.Label.Text = Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry);
         item.Icon.MouseFilter = Control.MouseFilterMode.Pass;
         item.Icon.OnKeyBindDown += args => OnArrowDown(item, args);
         _items[id] = item;

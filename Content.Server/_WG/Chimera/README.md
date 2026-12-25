@@ -117,6 +117,7 @@ Entry points: `WGFleshPustuleSystem` (bursting and planting), `WGFleshPustuleTre
   - members hear a mind before they've spoken
 - [`Content.Shared/Chat/SharedChatSystem.cs`](../../../Content.Shared/Chat/SharedChatSystem.cs): with a default mind a key needs a space after it, so "+look" isn't sent as "ook"
 - [`Resources/Locale/en-US/_Mono/radio.ftl`](../../../Resources/Locale/en-US/_Mono/radio.ftl): the radio channel is gone; chimeras talk on the Letoferol collective mind
+- [`Resources/Locale/uk-UA/_Mono/radio.ftl`](../../../Resources/Locale/uk-UA/_Mono/radio.ftl): the radio channel is gone; chimeras talk on the Letoferol collective mind
 - [`Resources/Prototypes/_HL/Entities/Mobs/Species/synth.yml`](../../../Resources/Prototypes/_HL/Entities/Mobs/Species/synth.yml): every other playable species has it; Letoferol only turns Humanoid-tagged mobs
 - [`Resources/Prototypes/_Mono/Entities/Mobs/Chimera/chimera.yml`](../../../Resources/Prototypes/_Mono/Entities/Mobs/Chimera/chimera.yml)
   - 20% more health and slowdown points to match (Mono: 500 crit, 600 dead, slow at 250/325/400)

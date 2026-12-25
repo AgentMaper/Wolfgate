@@ -198,5 +198,8 @@ Entry points: `ChatSystem.WgSafeSpeech` and `ChatSystem.ConvertCustomEmphasisToB
 - [`Resources/Locale/en-US/chat/managers/chat-manager.ftl`](../../../Resources/Locale/en-US/chat/managers/chat-manager.ftl)
   - unescaped message for emphasis BBCode
   - bold name, in a Name tag when it is a proper name so the client colours it
+- [`Resources/Locale/uk-UA/chat/managers/chat-manager.ftl`](../../../Resources/Locale/uk-UA/chat/managers/chat-manager.ftl)
+  - unescaped message for emphasis BBCode
+  - bold name, in a Name tag when it is a proper name so the client colours it
 
 <!-- WOLFGATE-GENERATED END -->

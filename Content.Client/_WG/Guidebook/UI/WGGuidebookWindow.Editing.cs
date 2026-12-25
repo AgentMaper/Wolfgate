@@ -119,7 +119,7 @@ public sealed partial class WGGuidebookWindow
     {
         return _proto.EnumeratePrototypes<GuideEntryPrototype>()
             .Where(entry => IsLoreEntry(entry.ID))
-            .Select(entry => (entry.ID, Loc.GetString(entry.Name)))
+            .Select(entry => (entry.ID, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry)))
             .ToList();
     }
 

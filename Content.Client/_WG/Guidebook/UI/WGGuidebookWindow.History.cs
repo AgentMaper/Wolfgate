@@ -153,7 +153,7 @@ public sealed partial class WGGuidebookWindow
             }
 
             var id = path[i];
-            var name = TryGetEntry(id, out var entry) ? Loc.GetString(entry.Name) : id.Id;
+            var name = TryGetEntry(id, out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : id.Id;
             BreadcrumbBar.AddChild(i == path.Count - 1 ? new Label { Text = name, ClipText = true } : Crumb(name, id));
         }
     }

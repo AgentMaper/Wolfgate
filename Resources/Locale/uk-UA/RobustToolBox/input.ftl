@@ -90,3 +90,18 @@ input-key-Paste = Вставити
 input-key-Find = Знайти
 
 input-key-unknown = <невідома клавіша>
+
+
+# Bare labels used as localization ids by UI code
+F10 = F10
+F7 = F7
+F1 = F1
+Tab = Tab
+0 = 0
+С = С
+Н = Н
+П = П
+Л = Л
+Д = Д
+И = И
+Е = Е

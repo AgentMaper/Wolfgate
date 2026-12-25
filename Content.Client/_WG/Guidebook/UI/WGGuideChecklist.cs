@@ -69,7 +69,7 @@ public sealed class WGGuideChecklist : BoxContainer
             if (isRead)
                 done++;
 
-            _rows.AddChild(Row(id, Loc.GetString(entry.Name), isRead));
+            _rows.AddChild(Row(id, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry), isRead));
         }
 
         _progress.Text = Loc.GetString("wg-guidebook-checklist-progress", ("read", done), ("total", total));

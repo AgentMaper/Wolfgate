@@ -65,5 +65,6 @@ the window). UI files match wizden 2d25896763.
   - wizden#41272 MIDI min volume.
   - wizden#41272
 - [`Resources/Locale/en-US/instruments/instruments-component.ftl`](../../../Resources/Locale/en-US/instruments/instruments-component.ftl): wizden#41604 instrument UI overhaul and follow-ups, ported whole.
+- [`Resources/Locale/uk-UA/instruments/instruments-component.ftl`](../../../Resources/Locale/uk-UA/instruments/instruments-component.ftl): wizden#41604 instrument UI overhaul and follow-ups, ported whole.
 
 <!-- WOLFGATE-GENERATED END -->

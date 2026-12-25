@@ -184,7 +184,7 @@ public sealed partial class WGGuideSearchIndex
                 }
             }
 
-            _docs.Add(new WGGuideSearchDoc(entry, page, Loc.GetString(entry.Name), keywords, items));
+            _docs.Add(new WGGuideSearchDoc(entry, page, Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry), keywords, items));
         }
 
         Built = true;

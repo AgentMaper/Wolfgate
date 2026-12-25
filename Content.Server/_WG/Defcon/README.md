@@ -79,5 +79,7 @@ without an announcement, unlock, bias the score, score it now, and see each sour
   - the sector DEFCON replaces the legacy alert level while it is on
 - [`Resources/Locale/en-US/alert-levels/alert-levels.ftl`](../../../Resources/Locale/en-US/alert-levels/alert-levels.ftl): legacy alert levels are plain colour alerts, the sector DEFCON is its own
 - [`Resources/Locale/en-US/pda/pda-component.ftl`](../../../Resources/Locale/en-US/pda/pda-component.ftl): the line names either a plain colour alert or the sector DEFCON, which carries its own number
+- [`Resources/Locale/uk-UA/alert-levels/alert-levels.ftl`](../../../Resources/Locale/uk-UA/alert-levels/alert-levels.ftl): legacy alert levels are plain colour alerts, the sector DEFCON is its own
+- [`Resources/Locale/uk-UA/pda/pda-component.ftl`](../../../Resources/Locale/uk-UA/pda/pda-component.ftl): the line names either a plain colour alert or the sector DEFCON, which carries its own number
 
 <!-- WOLFGATE-GENERATED END -->

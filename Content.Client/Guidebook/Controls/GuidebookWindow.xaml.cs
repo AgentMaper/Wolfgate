@@ -155,7 +155,7 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler
         return rootEntries
             .Select(rootEntryId => _entries[rootEntryId])
             .OrderBy(rootEntry => rootEntry.Priority)
-            .ThenBy(rootEntry => Loc.GetString(rootEntry.Name));
+            .ThenBy(rootEntry => Loc.TryGetString(rootEntry.Name, out var n) ? n : rootEntry.Name); // WOLFGATE(Guidebook): entry names may be plain text, not loc keys
     }
 
     private void RepopulateTree(List<ProtoId<GuideEntryPrototype>>? roots = null,
@@ -195,7 +195,7 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler
 
         var item = Tree.AddItem(parent);
         item.Metadata = entry;
-        var name = Loc.GetString(entry.Name);
+        var name = Loc.TryGetString(entry.Name, out var localized) ? localized : entry.Name; // WOLFGATE(Guidebook): entry names may be plain text, not loc keys
         item.Label.Text = name;
 
         foreach (var child in entry.Children)

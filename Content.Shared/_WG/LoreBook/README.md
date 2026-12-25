@@ -140,6 +140,28 @@ in the upstream `_Mono` lore, factions and star system pages.
 - [`Resources/Locale/en-US/job/job-description.ftl`](../../../Resources/Locale/en-US/job/job-description.ftl): the UN name
 - [`Resources/Locale/en-US/station-events/events/cargo-gifts.ftl`](../../../Resources/Locale/en-US/station-events/events/cargo-gifts.ftl): the UN name
 - [`Resources/Locale/en-US/store/uplink-catalog.ftl`](../../../Resources/Locale/en-US/store/uplink-catalog.ftl): the red S is a Syndicate trophy, not the Sultan's mark
+- [`Resources/Locale/uk-UA/_Crescent/devices/device-network.ftl`](../../../Resources/Locale/uk-UA/_Crescent/devices/device-network.ftl): the UN name
+- [`Resources/Locale/uk-UA/_EinsteinEngines/language/languages.ftl`](../../../Resources/Locale/uk-UA/_EinsteinEngines/language/languages.ftl): the UN name; was "Trans-Solar Federation"
+- [`Resources/Locale/uk-UA/_EinsteinEngines/traits/language-traits.ftl`](../../../Resources/Locale/uk-UA/_EinsteinEngines/traits/language-traits.ftl): the UN name; was "Trans-Solar Federation"
+- [`Resources/Locale/uk-UA/_Mono/companies/companies.ftl`](../../../Resources/Locale/uk-UA/_Mono/companies/companies.ftl): Winter Solstice is the UN programme, not a high command
+- [`Resources/Locale/uk-UA/_Mono/gamerules/gamemodes.ftl`](../../../Resources/Locale/uk-UA/_Mono/gamerules/gamemodes.ftl)
+  - war rounds are the Accord breaking
+  - the war is over and both hold the Lattice
+- [`Resources/Locale/uk-UA/_Mono/job/job-description.ftl`](../../../Resources/Locale/uk-UA/_Mono/job/job-description.ftl)
+  - the sector's threats, not the opposition
+  - the Sultan is a woman, and her son alone sees her
+- [`Resources/Locale/uk-UA/_Mono/language/languages.ftl`](../../../Resources/Locale/uk-UA/_Mono/language/languages.ftl): the UN name; was "Trans-Solarian Federation"
+- [`Resources/Locale/uk-UA/_Mono/store/pdv-uplink-catalog.ftl`](../../../Resources/Locale/uk-UA/_Mono/store/pdv-uplink-catalog.ftl): the Sultan is a woman
+- [`Resources/Locale/uk-UA/_Mono/traits/traits.ftl`](../../../Resources/Locale/uk-UA/_Mono/traits/traits.ftl): heresy now means the Choir's song
+- [`Resources/Locale/uk-UA/_NF/adventure/adventure.ftl`](../../../Resources/Locale/uk-UA/_NF/adventure/adventure.ftl): war rounds are the Accord breaking
+- [`Resources/Locale/uk-UA/_NF/advertisements/vending/lesslethalvend.ftl`](../../../Resources/Locale/uk-UA/_NF/advertisements/vending/lesslethalvend.ftl): the UN name
+- [`Resources/Locale/uk-UA/_NF/bluespace-events/events.ftl`](../../../Resources/Locale/uk-UA/_NF/bluespace-events/events.ftl): the UN name
+- [`Resources/Locale/uk-UA/_NF/job/department-desc.ftl`](../../../Resources/Locale/uk-UA/_NF/job/department-desc.ftl): the UN name
+- [`Resources/Locale/uk-UA/_NF/job/job-description.ftl`](../../../Resources/Locale/uk-UA/_NF/job/job-description.ftl): the Spasaka listen for heretics now the war is over
+- [`Resources/Locale/uk-UA/_NF/job/job-names.ftl`](../../../Resources/Locale/uk-UA/_NF/job/job-names.ftl): Rahkshan spelling
+- [`Resources/Locale/uk-UA/job/job-description.ftl`](../../../Resources/Locale/uk-UA/job/job-description.ftl): the UN name
+- [`Resources/Locale/uk-UA/station-events/events/cargo-gifts.ftl`](../../../Resources/Locale/uk-UA/station-events/events/cargo-gifts.ftl): the UN name
+- [`Resources/Locale/uk-UA/store/uplink-catalog.ftl`](../../../Resources/Locale/uk-UA/store/uplink-catalog.ftl): the red S is a Syndicate trophy, not the Sultan's mark
 - [`Resources/Maps/_Mono/POI/pdvhelios.yml`](../../../Resources/Maps/_Mono/POI/pdvhelios.yml): The Vanguard oath papers name the Sultan as a woman and the Choir as heresy.
 - [`Resources/Prototypes/_Goobstation/Entities/Clothing/Head/hats.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Clothing/Head/hats.yml): the UN name; was "Trans Solar Federation"
 - [`Resources/Prototypes/_Mono/companies.yml`](../../../Resources/Prototypes/_Mono/companies.yml): the UN name; was "Trans-Solarian Federation"

@@ -133,7 +133,7 @@ public sealed partial class WGGuideSettingsWindow : FancyWindow
         var hidden = WGGuideSettings.ParseHidden(_cfg.GetCVar(WGGuidebookSettingsCVars.HiddenSections), ids);
         foreach (var id in ids)
         {
-            var name = _proto.TryIndex<GuideEntryPrototype>(id, out var entry) ? Loc.GetString(entry.Name) : id;
+            var name = _proto.TryIndex<GuideEntryPrototype>(id, out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : id;
             var box = new CheckBox { Text = name, Pressed = !hidden.Contains(id) };
             box.OnToggled += args => SetSectionShown(id, args.Pressed);
             _sections.AddChild(box);

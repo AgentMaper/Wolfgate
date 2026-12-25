@@ -29,7 +29,7 @@ public sealed class WGGuideHiddenSectionsOption : BaseOption
         container.RemoveAllChildren();
         foreach (var section in sections)
         {
-            var name = prototypes.TryIndex(section, out var entry) ? Loc.GetString(entry.Name) : section.Id;
+            var name = prototypes.TryIndex(section, out var entry) ? Content.Shared._WG.Guidebook.WGGuidebookEntryName.Get(entry) : section.Id;
             var box = new CheckBox { Text = name, Pressed = true };
             box.OnToggled += _ => ValueChanged();
             container.AddChild(box);

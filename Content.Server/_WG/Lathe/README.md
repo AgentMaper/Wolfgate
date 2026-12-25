@@ -141,6 +141,9 @@ use, editing queued totals), `FabricationSiloMenu` and `LatheMenu.Wolfgate`.
 - [`Resources/Locale/en-US/lathe/ui/lathe-menu.ftl`](../../../Resources/Locale/en-US/lathe/ui/lathe-menu.ftl)
   - skip no longer drops blocked jobs
   - name the ore silo now that lathes link several silos
+- [`Resources/Locale/uk-UA/lathe/ui/lathe-menu.ftl`](../../../Resources/Locale/uk-UA/lathe/ui/lathe-menu.ftl)
+  - skip no longer drops blocked jobs
+  - name the ore silo now that lathes link several silos
 - [`Resources/Prototypes/_Mono/Entities/Structures/Machines/lathe.yml`](../../../Resources/Prototypes/_Mono/Entities/Structures/Machines/lathe.yml)
   - a robotic arm can feed parts into the storage that higher-tier recipes draw from
   - parts go in by use

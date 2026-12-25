@@ -1,5 +1,5 @@
 game-hud-open-escape-menu-button-tooltip = Відкрити меню паузи.
-game-hud-open-guidebook-menu-button-tooltip = Відкрити довідник.
+game-hud-open-guide-menu-button-tooltip = Відкрити довідник.
 game-hud-open-character-menu-button-tooltip = Відкрити меню персонажа.
 game-hud-open-emotes-menu-button-tooltip = Відкрити меню емоцій.
 game-hud-open-inventory-menu-button-tooltip = Відкрити інвентар.

@@ -13,6 +13,7 @@ tile-spawn-window-mirror-button-text = Відзеркалити
 ## Console
 
 console-line-edit-placeholder = Введіть команду
+console-hide = Сховати
 
 ## OutputPanel
 
