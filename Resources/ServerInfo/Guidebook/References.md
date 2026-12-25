@@ -1,2 +1,2 @@
-  # Reference Tables
-  This entry is made to contain information that you might have to come back to over and over again. Use as necessary.
+  # Довідкові таблиці
+  Цей запис створено для місткості інформації, до якої вам доведеться повертатися знову й знову. Використовуйте за потреби.
