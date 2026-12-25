@@ -1,40 +1,40 @@
-# Medical Doctor
-It's time to heal. Or at least, try to heal, anyway. Medical Doctors are the primary caretakers of every boo boo and ouchie crewmembers get on the station, be it a small scratch, or boiled skin.
+# Медичний лікар
+Час лікувати. Або, принаймні, намагатися лікувати. Медичні лікарі — основні доглядачі за кожною садною і болячкою членів екіпажу, будь то маленька подряпина або зварена шкіра.
 
-This guide will give you a basic outline of the treatment options you have available, triage, and other avenues of care.
+Цей гайд дасть вам базовий опис варіантів лікування, сортування і інших видів догляду.
 
-## The Basics
-There are two ways to tell what's ailing someone: Taking a scan (with a health analyzer or a medical PDA), or examining them, with a shift-click, and clicking the heart symbol.
+## Основи
+Є два способи дізнатися, що не так з кимось: зробити скан (за допомогою аналізатора здоров'я або медичного КПК) або оглянути їх, Shift-клікнувши і натиснувши символ серця.
 
-Using a health analyzer is often more powerful than examination, as some things (such as poison, or radiation) don't show up on examination. However, using an analyzer has its drawbacks, as it makes noise and uses up a battery.
+Використання аналізатора здоров'я часто потужніше за огляд, оскільки деякі речі (такі як отрута або радіація) не показуються при огляді. Однак використання аналізатора має свої недоліки: він шумить і витрачає батарею.
 <Box>
-<GuideEntityEmbed Entity="SignExamroom" Caption="examine patient"/>
+<GuideEntityEmbed Entity="SignExamroom" Caption="оглянути пацієнта"/>
 <GuideEntityEmbed Entity="MedicalPDA"/>
-<GuideEntityEmbed Entity="MedicalInternPDA" Caption="intern PDA"/>
+<GuideEntityEmbed Entity="MedicalInternPDA" Caption="КПК інтерна"/>
 <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
 </Box>
 
-## Medication and Treatment Options
-Before we go any further, it's probably a good idea to go over damage types, and what will heal them. The wiki has more extensive info available, but these are commonly used.
+## Медикаменти і варіанти лікування
+Перш ніж йти далі, варто розглянути типи ушкоджень і те, що їх зцілює. У вікі є детальніша інформація, але це ті, що використовуються найчастіше.
 
-An important note: Most medication has an overdose level, which will cause harm to your patient. Chemicals also take time to metabolise in pill form, if you want things to act quickly, use a syringe.
+Важлива примітка: більшість медикаментів має рівень передозування, що спричинить шкоду пацієнту. Хімікати також метаболізуються певний час у формі пігулок; якщо хочете, щоб вони діяли швидко, використовуйте шприц.
 
-- Brute Damage: Bicaridine or Bruise Packs
-- Burn Damage: Dermaline or Ointment
-- Toxin (Poison): Dylovene
-- Toxin (Radiation) Hyronalin or Arithrazine
-- Airloss: Dexaline or Inaprovaline
-- Bloodloss: Dexaline (Examine the patient, if pale, they still need blood or iron.)
-- Bleeding: Tranexamic acid and Gauze (Bleeding can also be cauterized with burn damage.)
+- Шкода від ударів: Бікарідин або Бруїз-пакети
+- Шкода від опіків: Дермалін або Мазь
+- Токсини (отрута): Діловен
+- Токсини (радіація): Гіроналін або Арітразин
+- Втрата повітря: Дексалін або Інапровалін
+- Втрата крові: Дексалін (Огляньте пацієнта, якщо він блідий, йому все ще потрібна кров або залізо.)
+- Кровотеча: Транексамова кислота і марля (кровотечу також можна припекти шкодою від опіків.)
 
-Many stations are stocked with kits in storage, and all medics have some equipment in their starting belt.
+Багато станцій мають набори в сховищі, і всі медики мають трохи спорядження у стартовому поясі.
 
 <Box>
 <GuideEntityEmbed Entity="MedkitFilled"/>
-<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="brute kit"/>
-<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="radiation kit"/>
-<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="burn kit"/>
-<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="toxin kit"/>
+<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="набір від ударів"/>
+<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="набір від радіації"/>
+<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="набір від опіків"/>
+<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="набір від токсинів"/>
 </Box>
 
 <Box>
@@ -45,27 +45,27 @@ Many stations are stocked with kits in storage, and all medics have some equipme
 <GuideEntityEmbed Entity="Gauze"/>
 </Box>
 
-## Basic Treatment and Triage
-Examine your patient, and note down the important details: Are they alive? Bleeding? What type of damage?
+## Базове лікування і сортування
+Огляньте вашого пацієнта і запишіть важливі деталі: Він живий? Кровоточить? Який тип ушкодження?
 
-If alive, treat them as best as you can. Patients are in critical condition at 100 damage, and dead at 200. Keep this in mind when choosing how to treat them. Emergency Pens and Epinephrine are often used to keep patients stable.
+Якщо живий, лікуйте якнайкраще. Пацієнти в критичному стані при 100 одиницях ушкодження і мертві при 200. Майте це на увазі, обираючи, як їх лікувати. Екстрені ручки і Епінефрин часто використовують для підтримання пацієнтів у стабільному стані.
 
-If possible, buckle them to a medical bed, if you need time to treat them, strap them to a stasis bed instead. Just keep in mind that metabolism (and by extension, healing chemicals) are slowed to a crawl when on stasis, they'll need to be taken off of it for the medicine to be effective. (But Universal Globin Packs, Ointment, and Brute packs all work as normal.)
+Якщо можливо, пристебніть їх до медичного ліжка; якщо вам потрібен час для лікування, прив'яжіть їх до стазис-ліжка. Просто пам'ятайте, що метаболізм (і, відповідно, зцілюючі хімікати) сповільнюється до мінімуму на стазисі, їх потрібно зняти з нього, щоб ліки були ефективними. (Але Універсальні глобінові пакети, Мазь і Бруїз-пакети працюють як зазвичай.)
 <Box>
 <GuideEntityEmbed Entity="MedicalBed"/>
 <GuideEntityEmbed Entity="StasisBed"/>
 </Box>
-## Assessing Corpses
-You can't save them all, sometimes, death happens. Depending on the [color=#a4885c]status[/color] of the body, there are a few things that can be done.
+## Оцінка трупів
+Ви не зможете врятувати всіх, іноді смерть трапляється. Залежно від [color=#a4885c]стану[/color] тіла, можна зробити кілька речей.
 
-1. Do they have a soul attached? You can tell if, when examining, the following phrase is displayed: "Their soul has departed." If this isn't displayed, there is still a player who can be revived.
+1. Чи є душа, прикріплена до них? Ви можете визначити це, якщо при огляді відображається така фраза: «Їхня душа відлетіла.» Якщо це не відображається, є ще гравець, якого можна реанімувати.
 
-2. Is the body rotting? If it is, sadly, they'll have to be cloned. A rotting body can't be brought back with a defibrillator. (See Cloning)
+2. Чи гниє тіло? Якщо так, на жаль, їх доведеться клонувати. Гниюче тіло не можна повернути за допомогою дефібрилятора. (Див. Клонування)
 
-3. If they have a soul, and aren't rotten, it's possible to revive them. Consider storing the body in a morgue tray if you don't have enough time to revive someone, as the body will rot if you wait too long.
+3. Якщо вони мають душу і не гнилі, їх можна реанімувати. Варто зберігати тіло в лотку моргу, якщо у вас немає часу реанімувати когось, оскільки тіло згниє, якщо чекати занадто довго.
 
-## Revival
-Not counting airloss, Defibrillator's can be used to revive patients under 200 total damage. Chemicals don't metabolise in the dead, but brute packs and ointment can still patch them up. Use them to bring their numbers down enough for revival.
+## Реанімація
+Не рахуючи втрати повітря, Дефібрилятори можна використовувати для реанімації пацієнтів з менше ніж 200 одиниць загального ушкодження. Хімікати не метаболізуються в мертвих, але бруїз-пакети і мазь все ще можуть їх підлатати. Використовуйте їх, щоб знизити показники достатньо для реанімації.
 
 <Box>
 <GuideEntityEmbed Entity="Brutepack"/>
