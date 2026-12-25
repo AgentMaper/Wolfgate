@@ -1,19 +1,19 @@
-# Cloning
-If all else fails, patients will need to be cloned. This should only be used as a last resort, if recovery is impossible. This is most often the case when the body has started to rot, or if they have excessive amounts of damage.
+# Клонування
+Якщо все інше не вдається, пацієнтів доведеться клонувати. Це слід використовувати лише як останній засіб, якщо відновлення неможливе. Найчастіше це випадок, коли тіло почало гнити або має надмірну кількість ушкоджень.
 
-Cloning itself is relatively simple. (Assuming the network is set.) Just drag a body into the scanner, check the cloning console, and clone! If they've taken cellular damage, or have rotted for too long, the results can be... less than pleasant.
+Саме клонування відносно просте. (За умови, що мережа налаштована.) Просто перетягніть тіло в сканер, перевірте консоль клонування і клонуйте! Якщо вони отримали клітинні ушкодження або гнили занадто довго, результат може бути... менш ніж приємним.
 
-As a note: Cloning isn't always available, and it would be best not to rely on it. 
+Як примітка: клонування доступне не завжди, і краще не покладатися на нього.
 <Box>
-<GuideEntityEmbed Entity="ComputerCloningConsole" Caption="cloning console"/>
+<GuideEntityEmbed Entity="ComputerCloningConsole" Caption="консоль клонування"/>
 <GuideEntityEmbed Entity="MedicalScanner"/>
 <GuideEntityEmbed Entity="CloningPod"/>
 <GuideEntityEmbed Entity="NetworkConfigurator"/>
 </Box>
-## Biomass
-Creating a clone requires biomass, which, gruesomely, involves recycling organic material. Be it crew members without a soul, station pets, or hostile creatures that have been 'taken care of', things can often be recycled.
+## Біомаса
+Створення клону вимагає біомаси, що, жахливо, передбачає переробку органічного матеріалу. Будь то члени екіпажу без душі, домашні тварини станції або ворожі істоти, що були «впорядковані», все це можна переробити.
 
-Dragging a body onto the biomass reclaimer (with your cursor) will mulch it for re-use. If it's a crew member, it's common practice to strip the body and return departmental gear before doing such.
+Перетягнувши тіло на переробник біомаси (курсором), ви подрібните його для повторного використання. Якщо це член екіпажу, звичною практикою є зняти з тіла спорядження відділу і повернути його, перш ніж робити це.
 <Box>
 <GuideEntityEmbed Entity="BiomassReclaimer"/>
 <GuideEntityEmbed Entity="MaterialBiomass"/>
