@@ -1,37 +1,37 @@
-  # Diona
+  # Діона
 
   <Box>
     <GuideEntityEmbed Entity="MobDiona" Caption=""/>
   </Box>
 
-  They can wear shoes, are not slowed by Kudzu, and don't fall over when a ship jumps to FTL.
-  They get hungry and thirsty slower.
-  Their "blood" is tree sap and can't be metabolised from Iron.
-  Being plants, Weed Killer poisons them, while Robust Harvest heals them (but not without risk when overused!)
+  Вони можуть носити взуття, не сповільнюються Кудзу і не падають, коли корабель стрибає в FTL.
+  Вони повільніше голодують і спрагляють.
+  Їхня «кров» — деревний сік і не метаболізується залізом.
+  Будучи рослинами, Засіб від бур'янів отруює їх, тоді як Міцний урожай зцілює (але не без ризику при надмірному використанні!)
 
-  They take [color=#1e90ff]30% less Blunt damage, 20% less Slash damage, and 10% less Piercing damage[/color];
-  but [color=#ffa500]50% more Heat damage, 20% more Shock damage, and they can easily
-  catch on fire when receiving enough Heat damage from \*any\* source.[/color]
+  Вони отримують [color=#1e90ff]на 30% менше шкоди від тупих ударів, на 20% менше від різання і на 10% менше від проникання[/color];
+  але [color=#ffa500]на 50% більше шкоди від тепла, на 20% більше від шоку і можуть легко
+  спалахнути, отримуючи достатньо шкоди від тепла з \*будь-якого\* джерела.[/color]
 
-  ## Make Like A Tree And Leave
+  ## Зроби як дерево і йди
   <Box>
     <GuideEntityEmbed Entity="FloraTree" Caption=""/>
   </Box>
-  Being exposed to too much Robust Harvest will cause a Diona to grow out of control, turning into an immobile tree (dropping all their equipment).
-  Cutting down the tree will "restore" the Diona to their mobile state.
+  Піддаючись надмірному впливу Міцного урожаю, Діона виростає неконтрольовано, перетворюючись на нерухоме дерево (скидаючи все спорядження).
+  Зрізавши дерево, ви «відновите» Діону до її мобільного стану.
 
-  ## Diona Nymphs
+  ## Німфи Діони
   <Box>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
   </Box>
-  After death, a Diona can voluntarily destroy their own body, releasing their "internal organs" as three Nymphs,
-  with the player taking control of the Brain Nymph.
-  It can talk but has no hands or inventory, and can't do much.
+  Після смерті Діона може добровільно знищити своє тіло, випустивши свої «внутрішні органи» у вигляді трьох Німф,
+  і гравець бере під контроль Німфу-мозок.
+  Вона може говорити, але не має рук або інвентарю і не може багато чого робити.
 
-  After 10 minutes, a Nymph can reform into a whole Diona. On its own it becomes a new randomised body with a random name,
-  and there will be little to no evidence beyond their word about who they were before. With its other two Nymphs beside it,
-  it comes back with its own name and look.
+  Через 10 хвилин Німфа може реформуватися у цілу Діону. Сама по собі вона стає новим випадковим тілом з випадковим ім'ям,
+  і буде мало або взагалі не буде доказів, крім її слів, про те, ким вона була раніше. З двома іншими Німфами поруч із нею,
+  вона повертається зі своїм власним ім'ям і виглядом.
 
 
