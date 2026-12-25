@@ -16,8 +16,8 @@ wg-ghost-offer-error-unavailable = Роль привида на {$entity} зай
 
 ## Ghost sign-up prompt
 wg-ghost-offer-prompt-title = Пропозиція ролі привида
-wg-ghost-offer-prompt-raffle = Запис ставить тебе в короткий розіграш.
-wg-ghost-offer-prompt-first-come = Забирає перший привид, що запишеться.
+wg-ghost-offer-prompt-raffle = Реєстрація додає тебе до короткого розіграшу.
+wg-ghost-offer-prompt-first-come = Роль отримує перший привид, який зареєструється.
 wg-ghost-offer-prompt-sign-up = Записатися
 wg-ghost-offer-prompt-follow = Стежити
 wg-ghost-offer-prompt-all-roles = Усі ролі привидів
