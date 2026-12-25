@@ -1,7 +1,7 @@
 
-# Elements
+# Елементи
 
-This list contains all the basic reagents used to make other chemicals.
+Цей список містить усі базові реагенти, що використовуються для виготовлення інших хімікатів.
 
 <GuideReagentGroupEmbed Group="Elements"/>
 
