@@ -1,8 +1,8 @@
-# Service
-[color=#9fed58]Service[/color] keeps the station clean, efficient and sane so that all other departments can do their jobs better and keep their staff happy. They also end up doing most of the paperwork on the station.
+  # Служба
+  [color=#9fed58]Служба[/color] підтримує станцію чистою, ефективною і здоровою, щоб усі інші відділи могли краще виконувати свою роботу і тримати свій персонал щасливим. Вони також беруть на себе більшість паперової роботи на станції.
 
-## Personnel
-[color=#9fed58]Service[/color]'s staff is made up of Service Workers, Chefs, Botanists, Bartenders, Janitors, Chaplains, Clowns, Mimes, Musicians, Lawyers, Librarians and Passengers. Service is run by the Head of Personnel.
+  ## Персонал
+  Персонал [color=#9fed58]Служби[/color] складається з працівників служби, кухарів, ботаніків, барменів, прибиральників, капеланів, клоунів, мімів, музикантів, юристів, бібліотекарів і пасажирів. Службою керує голова персоналу.
 
   <Box>
     <GuideEntityEmbed Entity="ToyFigurineChef" Caption="Chef"/>
@@ -23,10 +23,10 @@
     <GuideEntityEmbed Entity="ToyFigurineHeadOfPersonnel" Caption="HoP"/>
   </Box>
 
-## Working Together
-[color=#9fed58]Service[/color], despite being the most diverse, tends to be the most [color=#a4885c]interlinked[/color] department by far.
-Most [color=#9fed58]Service[/color] jobs require [color=#a4885c]cooperation[/color] between workers.
-Chefs often need ingredients that only botanists can grow efficiently. The bartender may request bananas that only clowns carry in abundance.
-The lawyer may invite the mime to play charades to convince the judge that their client is innocent.
+  ## Спільна робота
+  [color=#9fed58]Служба[/color], попри те що є найрізноманітнішою, часто є найбільш [color=#a4885c]взаємопов'язаним[/color] відділом.
+  Більшість робіт [color=#9fed58]Служби[/color] вимагають [color=#a4885c]співпраці[/color] між працівниками.
+  Кухарям часто потрібні інгредієнти, які ефективно можуть виростити лише ботаніки. Бармен може просити банани, які клоуни мають у великій кількості.
+  Юрист може запросити міма зіграти в «Пантоміму», щоб переконати суддю у невинності свого клієнта.
 
-A lot of [color=#a4885c]collaboration[/color] is necessary within and without [color=#9fed58]Service[/color]. Often times, [color=#9fed58]Service[/color] is required by other departments, so be on your toes.
+  Багато [color=#a4885c]співпраці[/color] необхідно як усередині, так і поза [color=#9fed58]Службою[/color]. Часто [color=#9fed58]Служба[/color] потрібна іншим відділам, тож будьте напоготові.
