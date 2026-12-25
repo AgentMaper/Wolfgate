@@ -1,8 +1,7 @@
-wolfmed-item-cant-treat-part = { $item }: цим нічого не вилікувати на цій частині тіла.
-wolfmed-healing-next-part = Переходимо далі: {THE($part)}.
-wolfmed-healing-arterial-hint = Пов'язка сповільнює, але ця кровотеча не спиниться без джгута чи операції.
+wolfmed-item-cant-treat-part = { $item } не може лікувати нічого на цій частині тіла.
+wolfmed-healing-next-part = Переходимо до {THE($part)}.
+wolfmed-healing-arterial-hint = Пов'язка сповільнює, але ця кровотеча не зупиниться без джгута або хірургії.
 
-# A healing item on a wound host, aimed with the targeting doll: the patient lacks the part, or the item cannot
-# work on it (a flesh dressing on a chassis limb, or the reverse).
-targeting-selected-part-missing = Вибраної частини тіла немає.
-targeting-selected-part-incompatible = Це не можна застосувати до вибраної частини тіла.
+# Лікувальний предмет на носії ран, наведений за допомогою кукли: частини немає або предмет не може на неї діяти (пов'язка з плоті на кінцівці шасі або навпаки).
+targeting-selected-part-missing = Вибрана частина тіла відсутня.
+targeting-selected-part-incompatible = Це не можна використати на вибраній частині тіла.

@@ -1,52 +1,52 @@
-wolfmed-death-banner = YOU DIED
-wolfmed-death-banner-sub = Your body has given out.
+wolfmed-death-banner = ВИ ПОМЕРЛИ
+wolfmed-death-banner-sub = Ваше тіло відмовило.
 
-# BRAIN: the banner for the minutes between a stopped heart and brain death.
-wolfmed-arrest-banner = YOUR HEART HAS STOPPED
-wolfmed-arrest-banner-sub = Minutes left. Someone has to find you.
+# BRAIN: банер на хвилини між зупинкою серця і смертю мозку.
+wolfmed-arrest-banner = ВАШЕ СЕРЦЕ ЗУПИНИЛОСЯ
+wolfmed-arrest-banner-sub = Залишилися хвилини. Хтось має вас знайти.
 
-# The seconds between a stopped heart and the collapse.
-wolfmed-arrest-collapse-start = Your chest seizes. Your heart has stopped!
-wolfmed-arrest-collapse-numb = Your hands go cold and numb.
-wolfmed-arrest-collapse-legs = Your legs are giving out.
+# Секунди між зупинкою серця і колапсом.
+wolfmed-arrest-collapse-start = Ваша грудна клітка стискається. Серце зупинилося!
+wolfmed-arrest-collapse-numb = Руки холодніють і німіють.
+wolfmed-arrest-collapse-legs = Ноги підкошуються.
 
-# Admin smite.
-wolfmed-smite-heart-attack-name = Heart attack
-wolfmed-smite-heart-attack-description = Stops their heart. They fade on their feet for a while, then collapse and need a defibrillator.
+# Адмінське покарання.
+wolfmed-smite-heart-attack-name = Серцевий напад
+wolfmed-smite-heart-attack-description = Зупиняє серце. Вони слабшають на ногах деякий час, потім падають і потребують дефібрилятора.
 
-# BRAIN: what the paddles say.
-wolfmed-defib-success = Sinus rhythm restored.
-wolfmed-defib-no-response = No response. Charge again.
-wolfmed-defib-no-response-popup = The rhythm didn't catch. Shock again.
-wolfmed-defib-not-monitored = Shock refused: no vital signs this device can read.
-wolfmed-defib-no-brain = No neural activity. Nothing to restart.
-wolfmed-defib-no-blood = Shock refused: blood {$percent}%. Transfuse ≈ {$units} u first; ≈ {$safe} u to {$line}%.
-# Playtest 5: a repaired brain's trauma, told to the patient when it starts and when it lifts.
-wolfmed-brain-trauma-start = Your thoughts drag and the room swims: brain trauma from the repair, about { $minutes } minutes.
-wolfmed-brain-trauma-end = Your head clears.
+# BRAIN: що кажуть лопатки.
+wolfmed-defib-success = Синусовий ритм відновлено.
+wolfmed-defib-no-response = Немає відповіді. Зарядіть знову.
+wolfmed-defib-no-response-popup = Ритм не спіймався. Шокніть знову.
+wolfmed-defib-not-monitored = Шок відхилено: немає життєвих показників, які цей пристрій може зчитати.
+wolfmed-defib-no-brain = Немає нейронної активності. Нічого перезапускати.
+wolfmed-defib-no-blood = Шок відхилено: кров {$percent}%. Спочатку перелийте ≈ {$units} од.; ≈ {$safe} од. до {$line}%.
+# Playtest 5: травма відремонтованого мозку, повідомляється пацієнту при початку і при зникненні.
+wolfmed-brain-trauma-start = Думки тягнуться, кімната пливе: травма мозку від ремонту, приблизно { $minutes } хвилин.
+wolfmed-brain-trauma-end = Голова прояснюється.
 
-# Playtest 5: only a destroyed positronic core hears this; a destroyed brain comes back damaged.
-wolfmed-defib-brain-dead = Core destroyed. Repair the core first.
+# Playtest 5: лише знищене позитронне ядро чує це; знищений мозок повертається пошкодженим.
+wolfmed-defib-brain-dead = Ядро знищено. Спочатку відремонтуйте ядро.
 
-# M1a: the shared refusals. A shock succeeds on a roll, so nothing here promises it will work.
-wolfmed-defib-no-heart = Shock refused: no working heart.
-wolfmed-defib-burst-chest = Shock refused. Chest cavity ruptured.
-wolfmed-defib-pulse-present = Shock refused: pulse present.
+# M1a: спільні відмови. Шок вдається з певною ймовірністю, тому тут нічого не обіцяє.
+wolfmed-defib-no-heart = Шок відхилено: немає робочого серця.
+wolfmed-defib-burst-chest = Шок відхилено. Грудна клітка розірвана.
+wolfmed-defib-pulse-present = Шок відхилено: пульс присутній.
 
-# M1a: the analyzer's line after a successful shock (plan §7.1).
-wolfmed-analyzer-post-shock = Revived: blood {$percent}%. Transfuse ≈ {$units} u within {$seconds} s to keep the heart going; ≈ {$safe} u to {$line}% to stop the brain injury.
-wolfmed-analyzer-post-shock-late = Revived: blood {$percent}%. Transfuse ≈ {$safe} u to {$line}% to stop the brain injury.
+# M1a: рядок аналізатора після вдалого шоку (план §7.1).
+wolfmed-analyzer-post-shock = Відновлено: кров {$percent}%. Перелийте ≈ {$units} од. протягом {$seconds} с, щоб підтримати серце; ≈ {$safe} од. до {$line}%, щоб зупинити пошкодження мозку.
+wolfmed-analyzer-post-shock-late = Відновлено: кров {$percent}%. Перелийте ≈ {$safe} од. до {$line}%, щоб зупинити пошкодження мозку.
 
-# M1a: Succumb, Last Words and the ghost command (plan §5.4). Exact consequences, [OD1 wording].
-wolfmed-succumb-dialog-title = Let go?
-wolfmed-succumb-dialog-text = Your heart has stopped ({ $cause }). Let go and you die now: catastrophic brain injury. Your brain stays; a defibrillator brings you back with major brain damage, until the brain is repaired, for about { $minutes } minutes. You will be asked to return.
-wolfmed-succumb-dialog-text-no-decay = Your heart has stopped ({ $cause }). Let go and you die now: catastrophic brain injury. Your brain stays; a defibrillator brings you back with major brain damage, until the brain is repaired. You will be asked to return.
-wolfmed-succumb-dialog-accept = Let go
-wolfmed-succumb-dialog-deny = Keep fighting
-wolfmed-leave-dialog-title = Leave your body?
-wolfmed-leave-dialog-text = Your body is left alive and empty. No coming back.
-wolfmed-leave-dialog-accept = Leave
-wolfmed-leave-dialog-deny = Stay
-wolfmed-last-words-title = Last words
-wolfmed-last-words-prompt = Whisper, if you want to (max { $max } chars)
+# M1a: Здатися, Останні слова і команда привида (план §5.4). Точні наслідки, [OD1 формулювання].
+wolfmed-succumb-dialog-title = Відпустити?
+wolfmed-succumb-dialog-text = Ваше серце зупинилося ({ $cause }). Відпустіть, і ви помрете зараз: катастрофічне пошкодження мозку. Ваш мозок залишається; дефібрилятор поверне вас з великим пошкодженням мозку, доки мозок не відремонтують, приблизно на { $minutes } хвилин. Вас попросять повернутися.
+wolfmed-succumb-dialog-text-no-decay = Ваше серце зупинилося ({ $cause }). Відпустіть, і ви помрете зараз: катастрофічне пошкодження мозку. Ваш мозок залишається; дефібрилятор поверне вас з великим пошкодженням мозку, доки мозок не відремонтують. Вас попросять повернутися.
+wolfmed-succumb-dialog-accept = Відпустити
+wolfmed-succumb-dialog-deny = Боротися далі
+wolfmed-leave-dialog-title = Покинути тіло?
+wolfmed-leave-dialog-text = Ваше тіло залишається живим і порожнім. Повернення немає.
+wolfmed-leave-dialog-accept = Покинути
+wolfmed-leave-dialog-deny = Залишитися
+wolfmed-last-words-title = Останні слова
+wolfmed-last-words-prompt = Прошепчіть, якщо хочете (макс. { $max } символів)
 wolfmed-last-words-whisper = { $words }...

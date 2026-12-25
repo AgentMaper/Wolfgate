@@ -1,82 +1,80 @@
-# M2: arrest, revival and medic information (plan §3.4, §5.2-5.5, §7.2).
+# M2: арешт, відновлення і медична інформація (план §3.4, §5.2-5.5, §7.2).
 
-# Sedation (plan §3.4, OD14).
-wolfmed-sedation-warn-1 = You feel heavy and drowsy.
-wolfmed-sedation-warn-2 = Your breathing slows. Another dose could stop it.
-wolfmed-sedation-warn-3 = You can barely stay awake.
+# Седація (план §3.4, OD14).
+wolfmed-sedation-warn-1 = Вам важко і сонливо.
+wolfmed-sedation-warn-2 = Ваше дихання сповільнюється. Ще одна доза може його зупинити.
+wolfmed-sedation-warn-3 = Ви ледве тримаєтеся на ногах.
 
-reagent-name-wolfmed-naloxone = naloxone
-reagent-desc-wolfmed-naloxone = An opioid antagonist. Reverses a painkiller overdose and gets the patient breathing. Wears off before the painkiller does.
+reagent-name-wolfmed-naloxone = налоксон
+reagent-desc-wolfmed-naloxone = Опіоїдний антагоніст. Знімає передозування знеболювальним і повертає дихання. Діє коротше за знеболювальне.
 reagent-effect-guidebook-wolfmed-reverse-sedation =
     { $chance ->
-        [1] Takes
-       *[other] chance to take
-    } { $amount }% of sedation off per unit, and holds it off while it lasts.
+        [1] Знімає
+       *[other] шанс зняти
+    } { $amount }% седації за одиницю і утримує її, поки діє.
 
-# The restart button on a chassis (plan §7.2, OD10). Read what the machine needs, never a damage total.
-wolfmed-restart-no-head = { CAPITALIZE(THE($target)) } buzzes: no head. Restart refused.
-wolfmed-restart-no-core = { CAPITALIZE(THE($target)) } buzzes: no positronic core. Restart refused.
-wolfmed-restart-core-destroyed = { CAPITALIZE(THE($target)) } buzzes: core destroyed. Core repair surgery first.
-wolfmed-restart-no-pump = { CAPITALIZE(THE($target)) } buzzes: no coolant pump. Restart refused.
-wolfmed-restart-no-power = { CAPITALIZE(THE($target)) } buzzes: no power. Charge or replace the cell.
-health-analyzer-wound-brain-dead-core = [color=#d63c2c]CORE FAILURE[/color] - core destroyed. Core repair surgery, then the restart button.
+# Кнопка перезапуску на шасі (план §7.2, OD10). Читайте, що потрібно машині, а не загальне пошкодження.
+wolfmed-restart-no-head = { CAPITALIZE(THE($target)) } гуде: немає голови. Перезапуск відхилено.
+wolfmed-restart-no-core = { CAPITALIZE(THE($target)) } гуде: немає позитронного ядра. Перезапуск відхилено.
+wolfmed-restart-core-destroyed = { CAPITALIZE(THE($target)) } гуде: ядро знищено. Спочатку хірургія ядра.
+wolfmed-restart-no-pump = { CAPITALIZE(THE($target)) } гуде: немає охолоджувальної помпи. Перезапуск відхилено.
+wolfmed-restart-no-power = { CAPITALIZE(THE($target)) } гуде: немає живлення. Зарядіть або замініть акумулятор.
+health-analyzer-wound-brain-dead-core = [color=#d63c2c]ВІДМОВА ЯДРА[/color] - ядро знищено. Хірургія ядра, потім кнопка перезапуску.
 
-# "Can't breathe: {source}" in place of the stock low-oxygen alert on a wound host (plan §3.3).
-alerts-wolfmed-cant-breathe-air-name = Can't breathe: no air
-alerts-wolfmed-cant-breathe-air-desc = Nothing breathable reaches your lungs. Find air, or put on internals.
-alerts-wolfmed-cant-breathe-lungs-name = Can't breathe: no lungs
-alerts-wolfmed-cant-breathe-lungs-desc = You have no working lungs. You need new ones; a ventilator, an autodoc or CPR buys time.
+# "Не можу дихати: {source}" замість стандартного повідомлення про низький кисень на носії ран (план §3.3).
+alerts-wolfmed-cant-breathe-air-name = Не можу дихати: немає повітря
+alerts-wolfmed-cant-breathe-air-desc = До легень не доходить нічого придатного. Знайдіть повітря або вдягніть внутрішнє дихання.
+alerts-wolfmed-cant-breathe-lungs-name = Не можу дихати: немає легень
+alerts-wolfmed-cant-breathe-lungs-desc = У вас немає робочих легень. Потрібні нові; вентилятор, автодок або СЛР купують час.
 
-# The explanation card on the unconscious screen (plan §5.2, §2.3). No numbers.
-wolfmed-card-blockers = Also holding you down: { $blockers }.
-wolfmed-card-cpr = Someone is giving you CPR.
-wolfmed-card-examined = A medic is examining you.
-wolfmed-card-bar = Time your brain has
-# Playtest 3: the countdown row under the title, and the breath and the blood as the patient feels them. The
-# countdown's seconds are the card's only number.
-wolfmed-card-countdown = COMING ROUND IN { $seconds } S
-wolfmed-card-countdown-none = COMING ROUND: ∞
-wolfmed-card-breathing-depressed = Breathing depressed
-wolfmed-card-breathing-gasping = Gasping for air
-wolfmed-card-breathing-none = Not breathing
-wolfmed-card-breathing-laboured = Breathing laboured
-wolfmed-card-blood-low = Blood low
-wolfmed-card-blood-weak = Blood very low
-wolfmed-card-blood-critical = Blood critically low
+# Пояснювальна картка на екрані непритомності (план §5.2, §2.3). Без цифр.
+wolfmed-card-blockers = Також вас тримає: { $blockers }.
+wolfmed-card-cpr = Хтось робить вам СЛР.
+wolfmed-card-examined = Медик вас оглядає.
+wolfmed-card-bar = Час, який має ваш мозок
+# Playtest 3: рядок відліку під заголовком, і подих та кров, як пацієнт їх відчуває. Секунди відліку — єдине число на картці.
+wolfmed-card-countdown = ПРИХОДЖУ ДО ТЯМИ ЧЕРЕЗ { $seconds } С
+wolfmed-card-countdown-none = ПРИХОДЖУ ДО ТЯМИ: ∞
+wolfmed-card-breathing-depressed = Дихання пригнічене
+wolfmed-card-breathing-gasping = Хапає повітря
+wolfmed-card-breathing-none = Не дихає
+wolfmed-card-breathing-laboured = Дихання утруднене
+wolfmed-card-blood-low = Кров низька
+wolfmed-card-blood-weak = Кров дуже низька
+wolfmed-card-blood-critical = Кров критично низька
 
-# The crawling stage (plan §5.3, OD20).
-wolfmed-play-dead-start = You lie still and play dead.
-wolfmed-play-dead-stop = You stop playing dead.
-wolfmed-check-yourself-popup = You check yourself over.
+# Стадія повзання (план §5.3, OD20).
+wolfmed-play-dead-start = Ви лежите нерухомо і прикидаєтеся мертвим.
+wolfmed-play-dead-stop = Ви припиняєте прикидатися мертвим.
+wolfmed-check-yourself-popup = Ви оглядаєте себе.
 
-# Wait as a ghost (OD8 (b), plan §5.4). The dialog text is the plan's, exactly.
-wolfmed-dormant-dialog-title = Wait as a ghost?
-wolfmed-dormant-dialog-text = Your body is stable for now ({ $cause }). It stays where it is. If someone wakes or repairs you, you will be offered the chance to return. If your body starts getting worse, you will be told.
-wolfmed-dormant-dialog-accept = Wait as a ghost
-wolfmed-dormant-dialog-deny = Stay
-wolfmed-dormant-worse = Your body is getting worse: { $route }. You can return to it now.
-wolfmed-dormant-route-bleeding = bleeding
-wolfmed-dormant-route-internalbleeding = internal bleeding
-wolfmed-dormant-route-burnfluid = burns weeping fluid
-wolfmed-dormant-route-arrest = your heart has stopped
-wolfmed-dormant-route-airway = you are suffocating
-wolfmed-dormant-route-lungs = your lungs are failing
-wolfmed-dormant-route-circulation = too little blood for your brain
-wolfmed-dormant-route-sepsis = sepsis
-wolfmed-dormant-route-sedation = an overdose is slowing your breathing
-wolfmed-dormant-route-tissueloss = your brain is starving of oxygen
-wolfmed-dormant-route-vacuum = you are out in vacuum with no suit
+# Чекати привидом (OD8 (b), план §5.4). Текст діалогу — точно з плану.
+wolfmed-dormant-dialog-title = Чекати привидом?
+wolfmed-dormant-dialog-text = Ваше тіло стабільне зараз ({ $cause }). Воно залишається там, де є. Якщо хтось вас розбудить або відремонтує, вам запропонують повернутися. Якщо тіло почне погіршуватися, вам повідомлять.
+wolfmed-dormant-dialog-accept = Чекати привидом
+wolfmed-dormant-dialog-deny = Залишитися
+wolfmed-dormant-worse = Ваше тіло погіршується: { $route }. Ви можете повернутися до нього зараз.
+wolfmed-dormant-route-bleeding = кровотеча
+wolfmed-dormant-route-internalbleeding = внутрішня кровотеча
+wolfmed-dormant-route-burnfluid = опіки випускають рідину
+wolfmed-dormant-route-arrest = серце зупинилося
+wolfmed-dormant-route-airway = ви задихаєтеся
+wolfmed-dormant-route-lungs = легені відмовляють
+wolfmed-dormant-route-circulation = замало крові для мозку
+wolfmed-dormant-route-sepsis = сепсис
+wolfmed-dormant-route-sedation = передозування сповільнює дихання
+wolfmed-dormant-route-tissueloss = мозок недоотримує кисень
+wolfmed-dormant-route-vacuum = ви у вакуумі без скафандра
 
-## Space exposure
+## Вплив космосу
 
-wolfmed-vacuum-exposed = Vacuum! Without a pressure suit you will black out in seconds.
+wolfmed-vacuum-exposed = Вакуум! Без скафандра ви втратите свідомість за секунди.
 
 ## Playtest 4, SEPSIS
 
-wolfmed-dormant-route-sepsisorgans = sepsis is damaging your organs
+wolfmed-dormant-route-sepsisorgans = сепсис пошкоджує ваші органи
 
-# CPR with no lungs at one end (WolfmedRevivalSystem.GetCprKind): chest compressions alone, and the refusal for a
-# body with nothing to press on.
-wolfmed-cpr-refused = { CAPITALIZE(THE($entity)) } has no circulatory system to compress, try something else!
-wolfmed-cpr-start-compressions = You begin compression only CPR on { THE($target) }. It is less effective.
-wolfmed-cpr-start-compressions-patient = { CAPITALIZE(THE($user)) } starts chest compressions on you.
+# СЛР без легень на одному кінці (WolfmedRevivalSystem.GetCprKind): лише компресії грудної клітки, і відмова для тіла, до якого нічого стискати.
+wolfmed-cpr-refused = { CAPITALIZE(THE($entity)) } не має кровообігу для стискання, спробуйте щось інше!
+wolfmed-cpr-start-compressions = Ви починаєте СЛР лише компресіями грудної клітки на { THE($target) }. Вона менш ефективна.
+wolfmed-cpr-start-compressions-patient = { CAPITALIZE(THE($user)) } починає компресії грудної клітки на вас.

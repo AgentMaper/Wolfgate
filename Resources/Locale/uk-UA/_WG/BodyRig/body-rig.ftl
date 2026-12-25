@@ -1,252 +1,252 @@
-## Character creator
+## Редактор персонажа
 
-wg-body-rig-creator-button-none = Custom Body...
-wg-body-rig-creator-button-worn = Custom Body (Worn)...
-wg-body-rig-creator-tooltip = Open the character studio. You can change the shape of your body there. The species still sets the voice, the diet and the biology.
-wg-body-rig-creator-underwear = Use standard garments on this body
-wg-body-rig-creator-underwear-tooltip = Applies to all three slots. If an older body has underwear painted into its parts, remove that artwork in the studio first.
-wg-body-rig-creator-markings = This custom body keeps hair, facial hair and underwear separate. Edit other species markings as parts in Character Studio. For older bodies, remove any underwear painted into the body before enabling standard garments.
+wg-body-rig-creator-button-none = Власне тіло...
+wg-body-rig-creator-button-worn = Власне тіло (вдягнене)...
+wg-body-rig-creator-tooltip = Відкрити студію персонажа. Там можна змінити форму тіла. Вид усе ще задає голос, дієту і біологію.
+wg-body-rig-creator-underwear = Використовувати стандартний одяг на цьому тілі
+wg-body-rig-creator-underwear-tooltip = Застосовується до всіх трьох слотів. Якщо на старому тілі білизна намальована в його частинах, спочатку видаліть це оформлення в студії.
+wg-body-rig-creator-markings = Це власне тіло тримає волосся, рослинність на обличчі і білизну окремо. Інші видові позначки редагуйте як частини в Character Studio. Для старих тіл видаліть будь-яку білизну, намальовану в тілі, перед увімкненням стандартного одягу.
 
-## Body stats
+## Стати тіла
 
-wg-body-rig-stats = Body Stats
-wg-body-rig-stats-tooltip = Show what this body changes in the game.
-wg-body-rig-stats-note = A comparison with the human body. Green is better, red is worse. Point at a line to read more.
-wg-body-rig-stats-none = This body has the same stats as the human body.
-wg-body-rig-stats-loading = Loading...
-wg-body-rig-stats-missing = The server does not have this body.
-wg-body-rig-stats-size = Size
-wg-body-rig-stats-body = Body
-wg-body-rig-stats-limbs = Limbs: damage before loss
+wg-body-rig-stats = Стати тіла
+wg-body-rig-stats-tooltip = Показати, що змінює це тіло в грі.
+wg-body-rig-stats-note = Порівняння з людським тілом. Зелене — краще, червоне — гірше. Наведіть на рядок, щоб прочитати більше.
+wg-body-rig-stats-none = Це тіло має ті самі стати, що й людське.
+wg-body-rig-stats-loading = Завантаження...
+wg-body-rig-stats-missing = Сервер не має цього тіла.
+wg-body-rig-stats-size = Розмір
+wg-body-rig-stats-body = Тіло
+wg-body-rig-stats-limbs = Кінцівки: шкода до втрати
 
-wg-body-rig-stat-target = Target size
+wg-body-rig-stat-target = Розмір цілі
 wg-body-rig-stat-target-value = { $number }%
-wg-body-rig-stat-target-tooltip = The radius of the area in which shots and swings hit you, compared with your species. It depends on the visible pixels and the width and height sliders. Your reach stays the same.
-wg-body-rig-stat-weight = Weight
+wg-body-rig-stat-target-tooltip = Радіус області, в яку потрапляють постріли і удари, порівняно з вашим видом. Залежить від видимих пікселів і повзунків ширини і висоти. Ваш досяг не змінюється.
+wg-body-rig-stat-weight = Вага
 wg-body-rig-stat-weight-value = { $number }%
-wg-body-rig-stat-weight-tooltip = { $number }% of the weight of your species.
-wg-body-rig-stat-food = Food and water
+wg-body-rig-stat-weight-tooltip = { $number }% ваги вашого виду.
+wg-body-rig-stat-food = Їжа і вода
 wg-body-rig-stat-food-value = { $number }%
-wg-body-rig-stat-food-tooltip = You use { $number }% of what a human uses.
-wg-body-rig-stat-air = Tank air and jetpack fuel
+wg-body-rig-stat-food-tooltip = Ви використовуєте { $number }% від того, що використовує людина.
+wg-body-rig-stat-air = Повітря балона і паливо джетпака
 wg-body-rig-stat-air-value = { $number }%
-wg-body-rig-stat-air-tooltip = You use { $number }% of the air and jetpack fuel that a human uses. A small body uses the same amount of air as a human.
-wg-body-rig-stat-burden = Slowdown from gear
+wg-body-rig-stat-air-tooltip = Ви використовуєте { $number }% повітря і палива джетпака, що використовує людина. Маленьке тіло використовує стільки ж повітря, як людина.
+wg-body-rig-stat-burden = Уповільнення від спорядження
 wg-body-rig-stat-burden-value = { $number }%
-wg-body-rig-stat-burden-tooltip = Clothing and held items that slow a human slow you by { $number }% of that.
-wg-body-rig-stat-shove = Shove resistance
+wg-body-rig-stat-burden-tooltip = Одяг і предмети в руках, що уповільнюють людину, уповільнюють вас на { $number }% від цього.
+wg-body-rig-stat-shove = Опір поштовху
 wg-body-rig-stat-shove-value = { $sign ->
     [minus] -
    *[plus] +
 }{ $number }%
-wg-body-rig-stat-shove-tooltip = This is added to the chance that a human fails to shove you. When you shove a human, your chance to fail changes by the opposite.
+wg-body-rig-stat-shove-tooltip = Це додається до шансу, що людина не зможе вас поштовхнути. Коли ви штовхаєте людину, ваш шанс невдачі змінюється на протилежний.
 
-wg-body-rig-stat-speed = Speed
+wg-body-rig-stat-speed = Швидкість
 wg-body-rig-stat-speed-value = { $number }%
-wg-body-rig-stat-speed-tooltip = { $number }% of the speed of your species. Size and more legs do not change it.
-wg-body-rig-stat-legs = Support parts
+wg-body-rig-stat-speed-tooltip = { $number }% швидкості вашого виду. Розмір і більше ніг не змінюють її.
+wg-body-rig-stat-legs = Опорні частини
 wg-body-rig-stat-legs-value = { $number }
-wg-body-rig-stat-legs-tooltip = Legs, and other parts that support the body.
-wg-body-rig-stat-leg-loss = Speed after one is lost
+wg-body-rig-stat-legs-tooltip = Ноги та інші частини, що підтримують тіло.
+wg-body-rig-stat-leg-loss = Швидкість після втрати однієї
 wg-body-rig-stat-leg-loss-value = { $number }%
-wg-body-rig-stat-leg-loss-tooltip = Your speed if you lose one of the support parts. A human keeps 50%. At 0% you can only crawl.
-wg-body-rig-stat-no-legs = Support parts
-wg-body-rig-stat-no-legs-value = none
-wg-body-rig-stat-no-legs-tooltip = You cannot lose what supports your body, so the loss of a limb does not stop you. Your speed is lower for it.
-wg-body-rig-stat-hands = Hands
+wg-body-rig-stat-leg-loss-tooltip = Ваша швидкість, якщо ви втратите одну з опорних частин. Людина зберігає 50%. При 0% ви можете лише повзати.
+wg-body-rig-stat-no-legs = Опорні частини
+wg-body-rig-stat-no-legs-value = немає
+wg-body-rig-stat-no-legs-tooltip = Ви не можете втратити те, що підтримує тіло, тож втрата кінцівки не зупинить вас. Швидкість за це нижча.
+wg-body-rig-stat-hands = Руки
 wg-body-rig-stat-hands-value = { $number }
-wg-body-rig-stat-hands-tooltip = How many items you can hold. One pair of handcuffs holds all of your hands. More hands do not make you work faster.
-wg-body-rig-stat-implants = Torso implant slots
+wg-body-rig-stat-hands-tooltip = Скільки предметів ви можете тримати. Одні кайданки тримають усі ваші руки. Більше рук не робить вас швидшим.
+wg-body-rig-stat-implants = Слоти імплантів торса
 wg-body-rig-stat-implants-value = -{ $number }
-wg-body-rig-stat-implants-tooltip = Each hand after the second uses one implant slot of the torso.
-wg-body-rig-stat-no-hats = Hats and helmets
-wg-body-rig-stat-no-hats-value = cannot wear
-wg-body-rig-stat-no-hats-tooltip = A body without a head has nothing to wear them on. Masks, glasses and headsets stay.
-wg-body-rig-stat-no-helmet = Helmet in a vacuum
-wg-body-rig-stat-no-helmet-value = not necessary
-wg-body-rig-stat-no-helmet-tooltip = A body without a head needs a suit in a vacuum, but no helmet.
-wg-body-rig-stat-hidden-head = Head
-wg-body-rig-stat-hidden-head-value = in the torso
-wg-body-rig-stat-hidden-head-tooltip = { $number }% of the hits aimed at the torso or the head hit the head. The armor of the torso protects it, and it cannot be cut off.
-wg-body-rig-stat-no-gloves = Gloves
-wg-body-rig-stat-no-gloves-value = cannot wear
-wg-body-rig-stat-no-gloves-tooltip = No part of the body holds items.
-wg-body-rig-stat-no-shoes = Shoes
-wg-body-rig-stat-no-shoes-value = cannot wear
-wg-body-rig-stat-no-shoes-tooltip = No part supports the body.
-wg-body-rig-stat-no-armband = Armband
-wg-body-rig-stat-no-armband-value = cannot wear
-wg-body-rig-stat-no-armband-tooltip = You cannot wear an armband on a side without an arm.
+wg-body-rig-stat-implants-tooltip = Кожна рука після другої використовує один слот імплантів торса.
+wg-body-rig-stat-no-hats = Шапки і шоломи
+wg-body-rig-stat-no-hats-value = не можна носити
+wg-body-rig-stat-no-hats-tooltip = Тілу без голови немає на чому їх носити. Маски, окуляри і гарнітури залишаються.
+wg-body-rig-stat-no-helmet = Шолом у вакуумі
+wg-body-rig-stat-no-helmet-value = не потрібен
+wg-body-rig-stat-no-helmet-tooltip = Тілу без голови потрібен скафандр у вакуумі, але не шолом.
+wg-body-rig-stat-hidden-head = Голова
+wg-body-rig-stat-hidden-head-value = в торсі
+wg-body-rig-stat-hidden-head-tooltip = { $number }% ударів, спрямованих у торс або голову, потрапляють у голову. Броня торса захищає її, і її не можна відтяти.
+wg-body-rig-stat-no-gloves = Рукавички
+wg-body-rig-stat-no-gloves-value = не можна носити
+wg-body-rig-stat-no-gloves-tooltip = Жодна частина тіла не тримає предметів.
+wg-body-rig-stat-no-shoes = Взуття
+wg-body-rig-stat-no-shoes-value = не можна носити
+wg-body-rig-stat-no-shoes-tooltip = Жодна частина не підтримує тіло.
+wg-body-rig-stat-no-armband = Нарукавна пов'язка
+wg-body-rig-stat-no-armband-value = не можна носити
+wg-body-rig-stat-no-armband-tooltip = Ви не можете носити нарукавну пов'язку на боці без руки.
 
-wg-body-rig-stat-limb-share = Arms and legs
-wg-body-rig-stat-limb-share-value = { $number }%, included
-wg-body-rig-stat-limb-share-tooltip = The numbers below already include this. Arms, hands, legs and feet share the toughness of the limbs of a human. Yours are more or larger, so each takes { $number }% of what it would. Tails and body segments do not share it, but a tail made of legs does.
+wg-body-rig-stat-limb-share = Руки і ноги
+wg-body-rig-stat-limb-share-value = { $number }%, включено
+wg-body-rig-stat-limb-share-tooltip = Числа нижче вже враховують це. Руки, кисті, ноги і ступні ділять міцність кінцівок людини. Ваші більші або численніші, тож кожна тримає { $number }% від того, що мала б. Хвости і сегменти тіла не ділять її, але хвіст з ніг — так.
 wg-body-rig-stat-limb = { $name }
 wg-body-rig-stat-limb-value = { $number }%
-wg-body-rig-stat-limb-tooltip = It takes { $number }% of the damage that this limb of a human takes before it comes off. Its size to aim at is { $extra }%.
+wg-body-rig-stat-limb-tooltip = Вона тримає { $number }% від того, що тримає ця кінцівка людини, перш ніж відірветься. Її розмір для прицілу — { $extra }%.
 wg-body-rig-stat-limb-bare = { $name }
-wg-body-rig-stat-limb-bare-value = { $number }%, no armor
-wg-body-rig-stat-limb-bare-tooltip = It takes { $number }% of the damage that this limb of a human takes before it comes off. Its size to aim at is { $extra }%. No outer clothing is drawn on it, so body armor does not protect it. Use the Clothing mode to dress it.
+wg-body-rig-stat-limb-bare-value = { $number }%, без броні
+wg-body-rig-stat-limb-bare-tooltip = Вона тримає { $number }% від того, що тримає ця кінцівка людини, перш ніж відірветься. Її розмір для прицілу — { $extra }%. На неї не малюється зовнішній одяг, тож броня тіла її не захищає. Одягніть її в режимі Одягу.
 
-## A species' parts
+## Частини виду
 
-wg-body-rig-default-name = My body
+wg-body-rig-default-name = Моє тіло
 
-wg-body-rig-human-torso-m = Torso
-wg-body-rig-human-head-m = Head
-wg-body-rig-human-r-arm = Right arm
-wg-body-rig-human-l-arm = Left arm
-wg-body-rig-human-r-leg = Right leg
-wg-body-rig-human-l-leg = Left leg
-wg-body-rig-human-l-foot = Left foot
-wg-body-rig-human-r-foot = Right foot
-wg-body-rig-human-l-hand = Left hand
-wg-body-rig-human-r-hand = Right hand
-wg-body-rig-look-eyes = Eyes
-wg-body-rig-look-other = Feature
+wg-body-rig-human-torso-m = Торс
+wg-body-rig-human-head-m = Голова
+wg-body-rig-human-r-arm = Права рука
+wg-body-rig-human-l-arm = Ліва рука
+wg-body-rig-human-r-leg = Права нога
+wg-body-rig-human-l-leg = Ліва нога
+wg-body-rig-human-l-foot = Ліва ступня
+wg-body-rig-human-r-foot = Права ступня
+wg-body-rig-human-l-hand = Ліва кисть
+wg-body-rig-human-r-hand = Права кисть
+wg-body-rig-look-eyes = Очі
+wg-body-rig-look-other = Риса
 
-## Errors
+## Помилки
 
-wg-body-rig-error-invalid = The body data is not correct.
-wg-body-rig-error-canvas = The canvas must be 32x32 or 64x64 pixels.
-wg-body-rig-error-frame = The frame must be inside the canvas.
-wg-body-rig-error-parts = A body must have 1 to { $parts } parts.
-wg-body-rig-error-loop = Parts cannot attach to each other in a loop.
-wg-body-rig-error-torso = A body must have one torso.
-wg-body-rig-error-torso-part = You cannot save a torso as a part. Save the full body.
-wg-body-rig-error-head = A body can have only one head.
-wg-body-rig-error-holders = A maximum of { $holders } parts can hold items, pockets included.
-wg-body-rig-error-segments = A maximum of { $segments } parts can be body segments.
-wg-body-rig-error-movers = A maximum of { $movers } parts can support the body.
-wg-body-rig-error-budget = The body costs too many points. A body can cost a maximum of { $budget } points.
-wg-body-rig-error-mounts = The body has too many gear mounts for this server.
-wg-body-rig-error-core = You can attach the torso and the head only to each other, to decorations, or to body segments. These body segments must not hold items or support the body.
-wg-body-rig-error-crowded = Each side can have a maximum of { $limbs } limbs of one type: arms, hands, legs or feet. A body can have a maximum of { $limbs } tails and body segments together.
-wg-body-rig-error-mount = A part has a gear mount that is not available.
-wg-body-rig-error-abilities = A decoration, the torso or the head cannot hold items or support the body.
-wg-body-rig-error-anchor = An anchor is too far from its initial position.
-wg-body-rig-error-blank = The part has no art.
-wg-body-rig-error-small = In each facing, draw a minimum of { $pixels } pixels in the frame. Pixels with less than 50% opacity do not count.
-wg-body-rig-error-small-core = In each facing, the body without its limbs must have a minimum of { $core } pixels in the frame.
-wg-body-rig-error-small-frame = In each frame of the animation, each facing must have a minimum of { $pixels } pixels.
-wg-body-rig-error-frames = The animation has too many frames for this server.
-wg-body-rig-error-frames-off = Animations are off on this server. Remove the frames.
-wg-body-rig-error-poses = The body has too many poses for this server.
-wg-body-rig-error-poses-off = Poses are off on this server. Remove the poses.
-wg-body-rig-error-total-frames = The walk, the talk and the poses together can have a maximum of { $frames } frames.
-wg-body-rig-error-pose-name = Give each pose and each loop a different name.
-wg-body-rig-error-loops = The body has too many loops for this server.
-wg-body-rig-error-loops-off = Loops are off on this server. Remove the loops.
-wg-body-rig-error-total-loop-frames = The loops together can have a maximum of { $loopframes } frames.
-wg-body-rig-error-loop-sheets = The loops are too complex. Use fewer frames, or give the parts of each loop the same depth and order.
-wg-body-rig-error-loop-torso = A loop cannot move the torso. Select a different part.
-wg-body-rig-error-loop-nested = A part above or below this part has a loop. Use one loop for all these parts.
-wg-body-rig-error-loop-clothing = A part that wears clothing cannot have a loop. In Clothing mode, set the part to Bare or Under. You can also set its depth to Behind or Front in all facings.
-wg-body-rig-error-small-loop = In each facing, the body without its loops must have a minimum of { $pixels } pixels in the frame.
-wg-body-rig-error-redrawn = The animations have too much new art. In all the frames together, you can redraw a maximum of { $redrawn } parts.
-wg-body-rig-error-size = The body is { $size } KiB, and this server takes at most { $maxsize } KiB. Remove parts or frames, or use fewer colors.
-wg-body-rig-error-missing = The saved body is not available.
-wg-body-rig-error-full = Your library has no space for more bodies. Delete a body first.
-wg-body-rig-error-full-parts = Your library has no space for more parts. Delete a part first.
-wg-body-rig-error-blocked = An admin blocked this body.
-wg-body-rig-error-daily = You cannot save more new bodies or parts today. Try again tomorrow, or replace a saved item.
-wg-body-rig-error-unlisted = An admin removed this item from the shared library. You cannot share it.
-wg-body-rig-error-banned = An admin does not let you share bodies and parts.
-wg-body-rig-error-disabled = Custom bodies are off on this server.
-wg-body-rig-error-cooldown = You did that too quickly. Wait, then try again.
-wg-body-rig-error-failed = The server did not save the body. Try again.
+wg-body-rig-error-invalid = Дані тіла неправильні.
+wg-body-rig-error-canvas = Полотно має бути 32x32 або 64x64 пікселів.
+wg-body-rig-error-frame = Кадр має бути всередині полотна.
+wg-body-rig-error-parts = Тіло має мати від 1 до { $parts } частин.
+wg-body-rig-error-loop = Частини не можуть приєднуватися одна до одної в цикл.
+wg-body-rig-error-torso = Тіло має мати один торс.
+wg-body-rig-error-torso-part = Ви не можете зберегти торс як частину. Збережіть повне тіло.
+wg-body-rig-error-head = Тіло може мати лише одну голову.
+wg-body-rig-error-holders = Максимум { $holders } частин можуть тримати предмети, включно з кишенями.
+wg-body-rig-error-segments = Максимум { $segments } частин можуть бути сегментами тіла.
+wg-body-rig-error-movers = Максимум { $movers } частин можуть підтримувати тіло.
+wg-body-rig-error-budget = Тіло коштує забагато очок. Тіло може коштувати максимум { $budget } очок.
+wg-body-rig-error-mounts = У тіла забагато кріплень спорядження для цього сервера.
+wg-body-rig-error-core = Ви можете приєднувати торс і голову лише один до одного, до декорацій або до сегментів тіла. Ці сегменти тіла не повинні тримати предмети або підтримувати тіло.
+wg-body-rig-error-crowded = Кожен бік може мати максимум { $limbs } кінцівок одного типу: рук, кистей, ніг або ступень. Тіло може мати максимум { $limbs } хвостів і сегментів тіла разом.
+wg-body-rig-error-mount = Частини має кріплення спорядження, що недоступне.
+wg-body-rig-error-abilities = Декорація, торс або голова не можуть тримати предмети або підтримувати тіло.
+wg-body-rig-error-anchor = Якір занадто далеко від початкової позиції.
+wg-body-rig-error-blank = Частини немає оформлення.
+wg-body-rig-error-small = У кожному ракурсі намалюйте мінімум { $pixels } пікселів у кадрі. Пікселі з непрозорістю менше 50% не рахуються.
+wg-body-rig-error-small-core = У кожному ракурсі тіло без кінцівок має мати мінімум { $core } пікселів у кадрі.
+wg-body-rig-error-small-frame = У кожному кадрі анімації кожен ракурс має мати мінімум { $pixels } пікселів.
+wg-body-rig-error-frames = Анімація має забагато кадрів для цього сервера.
+wg-body-rig-error-frames-off = Анімації вимкнено на цьому сервері. Видаліть кадри.
+wg-body-rig-error-poses = У тіла забагато поз для цього сервера.
+wg-body-rig-error-poses-off = Пози вимкнено на цьому сервері. Видаліть пози.
+wg-body-rig-error-total-frames = Хода, розмова і пози разом можуть мати максимум { $frames } кадрів.
+wg-body-rig-error-pose-name = Дайте кожній позі і кожному циклу різні назви.
+wg-body-rig-error-loops = У тіла забагато циклів для цього сервера.
+wg-body-rig-error-loops-off = Цикли вимкнено на цьому сервері. Видаліть цикли.
+wg-body-rig-error-total-loop-frames = Цикли разом можуть мати максимум { $loopframes } кадрів.
+wg-body-rig-error-loop-sheets = Цикли занадто складні. Використовуйте менше кадрів або дайте частинам кожного циклу однакову глибину і порядок.
+wg-body-rig-error-loop-torso = Цикл не може рухати торс. Оберіть іншу частину.
+wg-body-rig-error-loop-nested = Частина вище або нижче цієї має цикл. Використовуйте один цикл для всіх цих частин.
+wg-body-rig-error-loop-clothing = Частина, що носить одяг, не може мати цикл. У режимі Одягу встановіть частину на "Голе" або "Нижнє". Також можна встановити її глибину на "За" або "Спереду" у всіх ракурсах.
+wg-body-rig-error-small-loop = У кожному ракурсі тіло без циклів має мати мінімум { $pixels } пікселів у кадрі.
+wg-body-rig-error-redrawn = Анімації мають забагато нового оформлення. У всіх кадрах разом можна перемалювати максимум { $redrawn } частин.
+wg-body-rig-error-size = Тіло має { $size } КіБ, а цей сервер приймає щонайбільше { $maxsize } КіБ. Видаліть частини або кадри, або використовуйте менше кольорів.
+wg-body-rig-error-missing = Збережене тіло недоступне.
+wg-body-rig-error-full = Ваша бібліотека не має місця для більше тіл. Спочатку видаліть тіло.
+wg-body-rig-error-full-parts = Ваша бібліотека не має місця для більше частин. Спочатку видаліть частину.
+wg-body-rig-error-blocked = Адмін заблокував це тіло.
+wg-body-rig-error-daily = Сьогодні ви не можете зберегти більше нових тіл або частин. Спробуйте завтра або замініть збережений предмет.
+wg-body-rig-error-unlisted = Адмін видалив цей предмет зі спільної бібліотеки. Ви не можете його поширювати.
+wg-body-rig-error-banned = Адмін не дозволяє вам поширювати тіла і частини.
+wg-body-rig-error-disabled = Власні тіла вимкнено на цьому сервері.
+wg-body-rig-error-cooldown = Ви зробили це занадто швидко. Зачекайте, потім спробуйте знову.
+wg-body-rig-error-failed = Сервер не зберіг тіло. Спробуйте знову.
 
-## Admin
+## Адміністрація
 
-wg-body-rig-admin-remove = Remove custom body
-wg-body-rig-admin-block = Block custom body
+wg-body-rig-admin-remove = Видалити власне тіло
+wg-body-rig-admin-block = Заблокувати власне тіло
 
-cmd-bodyrigblock-desc = Blocks a custom body by its hash and removes it from all characters, or removes the block.
-cmd-bodyrigblock-help = Usage: { $command } <hash> [blocked: true/false]
-cmd-bodyrigblock-invalid-args = Give a body hash from the admin log. You can also give true or false.
-cmd-bodyrigblock-unknown = No body has that hash.
-cmd-bodyrigblock-failed = The database did not accept the change. The cause is in the log.
-cmd-bodyrigblock-blocked = Body blocked.
-cmd-bodyrigblock-unblocked = Body unblocked.
+cmd-bodyrigblock-desc = Блокує власне тіло за його хешем і видаляє його з усіх персонажів, або знімає блокування.
+cmd-bodyrigblock-help = Використання: { $command } <hash> [blocked: true/false]
+cmd-bodyrigblock-invalid-args = Дайте хеш тіла з адмін-журналу. Також можна дати true або false.
+cmd-bodyrigblock-unknown = Тіла з таким хешем немає.
+cmd-bodyrigblock-failed = База даних не прийняла зміну. Причина в журналі.
+cmd-bodyrigblock-blocked = Тіло заблоковано.
+cmd-bodyrigblock-unblocked = Тіло розблоковано.
 
-cmd-bodyriglibrary-desc = Opens the admin library of custom bodies and parts. Use it to find and remove bad items.
-cmd-bodyriglibrary-help = Usage: { $command }
+cmd-bodyriglibrary-desc = Відкриває адмін-бібліотеку власних тіл і частин. Використовуйте її, щоб знайти і видалити погані предмети.
+cmd-bodyriglibrary-help = Використання: { $command }
 
-## Admin library
+## Адмін-бібліотека
 
-wg-body-rig-admin-title = Custom bodies and parts
-wg-body-rig-admin-parts = Parts
-wg-body-rig-admin-bodies = Bodies
-wg-body-rig-admin-filter-shared = Shared
-wg-body-rig-admin-filter-saved = In any library
-wg-body-rig-admin-filter-unlisted = Removed
-wg-body-rig-admin-filter-blocked = Blocked
-wg-body-rig-admin-search = Search names, players and hashes
-wg-body-rig-admin-newer = Newer
-wg-body-rig-admin-older = Older
-wg-body-rig-admin-refresh = Refresh
-wg-body-rig-admin-loading = Loading...
-wg-body-rig-admin-none = No items found.
-wg-body-rig-admin-page = Page { $page } (newest first)
-wg-body-rig-admin-error = The command failed. Refresh the list and try again. The cause is in the server log.
-wg-body-rig-admin-pick = Select an item on the left to see its data.
-wg-body-rig-admin-unnamed = (in no library)
-wg-body-rig-admin-by = By { $player }, { $time } UTC
-wg-body-rig-admin-by-banned = By { $player } (cannot share), { $time } UTC
-wg-body-rig-admin-use = In { $kept ->
-    [one] { $kept } library
-   *[other] { $kept } libraries
-}, worn by { $worn ->
-    [one] { $worn } saved character
-   *[other] { $worn } saved characters
+wg-body-rig-admin-title = Власні тіла і частини
+wg-body-rig-admin-parts = Частини
+wg-body-rig-admin-bodies = Тіла
+wg-body-rig-admin-filter-shared = Спільні
+wg-body-rig-admin-filter-saved = У будь-якій бібліотеці
+wg-body-rig-admin-filter-unlisted = Видалені
+wg-body-rig-admin-filter-blocked = Заблоковані
+wg-body-rig-admin-search = Пошук назв, гравців і хешів
+wg-body-rig-admin-newer = Новіші
+wg-body-rig-admin-older = Старіші
+wg-body-rig-admin-refresh = Оновити
+wg-body-rig-admin-loading = Завантаження...
+wg-body-rig-admin-none = Нічого не знайдено.
+wg-body-rig-admin-page = Сторінка { $page } (спочатку найновіші)
+wg-body-rig-admin-error = Команда не вдалася. Оновіть список і спробуйте знову. Причина в серверному журналі.
+wg-body-rig-admin-pick = Оберіть предмет ліворуч, щоб побачити його дані.
+wg-body-rig-admin-unnamed = (не в жодній бібліотеці)
+wg-body-rig-admin-by = Від { $player }, { $time } UTC
+wg-body-rig-admin-by-banned = Від { $player } (не може поширювати), { $time } UTC
+wg-body-rig-admin-use = У { $kept ->
+    [one] { $kept } бібліотеці
+   *[other] { $kept } бібліотеках
+}, носить { $worn ->
+    [one] { $worn } збережений персонаж
+   *[other] { $worn } збережених персонажів
 }
-wg-body-rig-admin-state-shared = shared
-wg-body-rig-admin-state-unlisted = removed
-wg-body-rig-admin-state-blocked = blocked
-wg-body-rig-admin-unlist = Remove from shared
-wg-body-rig-admin-unlist-tooltip = Removes the item and all its copies from the shared library. Players cannot share it again. They keep the copies that they have.
-wg-body-rig-admin-list = Let owners share
-wg-body-rig-admin-list-tooltip = Lets the owners of this item share it again.
-wg-body-rig-admin-block-art = Block
-wg-body-rig-admin-block-art-tooltip = Removes the item from all characters. Players cannot use it again. Other bodies can also contain a blocked part. Block those bodies separately.
-wg-body-rig-admin-unblock-art = Unblock
-wg-body-rig-admin-unblock-art-tooltip = Lets players save and wear the item again.
-wg-body-rig-admin-ban = Stop player from sharing
-wg-body-rig-admin-ban-tooltip = Removes all the items of { $player } from the shared library. { $player } cannot share more items. Players keep the copies that they have.
-wg-body-rig-admin-unban = Let player share
-wg-body-rig-admin-unban-tooltip = Lets { $player } share bodies and parts again.
-wg-body-rig-admin-sure = Confirm?
-wg-body-rig-admin-missing = The art is missing or damaged.
-wg-body-rig-admin-whole = Full body
-wg-body-rig-admin-walk = Walk
-wg-body-rig-admin-frame = { $animation }, frame { $number }
-wg-body-rig-admin-frame-part = { $name }, redrawn in { $animation }, frame { $number }
+wg-body-rig-admin-state-shared = спільний
+wg-body-rig-admin-state-unlisted = видалений
+wg-body-rig-admin-state-blocked = заблокований
+wg-body-rig-admin-unlist = Видалити зі спільного
+wg-body-rig-admin-unlist-tooltip = Видаляє предмет і всі його копії зі спільної бібліотеки. Гравці не зможуть поширювати його знову. Вони зберігають копії, що мають.
+wg-body-rig-admin-list = Дозволити власникам поширювати
+wg-body-rig-admin-list-tooltip = Дозволяє власникам цього предмета поширювати його знову.
+wg-body-rig-admin-block-art = Заблокувати
+wg-body-rig-admin-block-art-tooltip = Видаляє предмет з усіх персонажів. Гравці не зможуть використовувати його знову. Інші тіла також можуть містити заблоковану частину. Блокуйте ті тіла окремо.
+wg-body-rig-admin-unblock-art = Розблокувати
+wg-body-rig-admin-unblock-art-tooltip = Дозволяє гравцям зберігати і носити предмет знову.
+wg-body-rig-admin-ban = Заборонити гравцеві поширювати
+wg-body-rig-admin-ban-tooltip = Видаляє всі предмети { $player } зі спільної бібліотеки. { $player } не зможе поширювати більше предметів. Гравці зберігають копії, що мають.
+wg-body-rig-admin-unban = Дозволити гравцеві поширювати
+wg-body-rig-admin-unban-tooltip = Дозволяє { $player } поширювати тіла і частини знову.
+wg-body-rig-admin-sure = Підтвердити?
+wg-body-rig-admin-missing = Оформлення відсутнє або пошкоджене.
+wg-body-rig-admin-whole = Повне тіло
+wg-body-rig-admin-walk = Хода
+wg-body-rig-admin-frame = { $animation }, кадр { $number }
+wg-body-rig-admin-frame-part = { $name }, перемальовано в { $animation }, кадр { $number }
 wg-body-rig-admin-part-name = { $name } ({ $kind })
 
-wg-body-rig-surgery-misfit = This limb does not fit on the patient.
-wg-body-rig-surgery-misfit-missing = This limb does not fit. The patient needs: { $limbs }.
+wg-body-rig-surgery-misfit = Ця кінцівка не підходить пацієнту.
+wg-body-rig-surgery-misfit-missing = Ця кінцівка не підходить. Пацієнту потрібно: { $limbs }.
 wg-body-rig-surgery-missing = { $surgery }: { $limbs }
 wg-body-rig-limb = { $name } ({ $kind })
 wg-body-rig-limb-kind = { $side ->
-    [left] left { $kind ->
-        [arm] arm
-        [hand] hand
-        [leg] leg
-       *[foot] foot
+    [left] лівий { $kind ->
+        [arm] рука
+        [hand] кисть
+        [leg] нога
+       *[foot] ступня
     }
-    [right] right { $kind ->
-        [arm] arm
-        [hand] hand
-        [leg] leg
-       *[foot] foot
+    [right] правий { $kind ->
+        [arm] рука
+        [hand] кисть
+        [leg] нога
+       *[foot] ступня
     }
    *[none] { $kind ->
-        [tail] tail
-       *[segment] body segment
+        [tail] хвіст
+       *[segment] сегмент тіла
     }
 }
-surgery-popup-step-WGSurgeryStepReattachLimb = {$user} attaches a limb to {$target}'s {$part}.
-surgery-popup-step-WGSurgeryStepSealLimb = {$user} seals the wounds on {$target}'s {$part}.
+surgery-popup-step-WGSurgeryStepReattachLimb = {$user} приєднує кінцівку до {$part} {$target}.
+surgery-popup-step-WGSurgeryStepSealLimb = {$user} запечатує рани на {$part} {$target}.
 
-wg-body-rig-spawn-wait = The server did not load your custom body yet. You join the round when the body is ready.
-wg-body-rig-slot-closed = This body has no part that can wear that.
+wg-body-rig-spawn-wait = Сервер ще не завантажив ваше власне тіло. Ви приєднаєтеся до раунду, коли тіло буде готове.
+wg-body-rig-slot-closed = У цього тіла немає частини, що може носити це.

@@ -1,39 +1,39 @@
 # The guidebook's recipe cards (WGRecipeEmbed).
-wg-recipe-board = [bold]Prep board:[/bold] {$items}.
-wg-recipe-then-bake = [bold]Then:[/bold] bake it in the oven, and it becomes {$result}.
-wg-recipe-then-fry = [bold]Then:[/bold] fry it in a pan, and it becomes {$result}.
-wg-recipe-then-cook = [bold]Then:[/bold] bake it in a hearth's oven or cook it in a pan.
-wg-recipe-ready = Ready as soon as it's put together.
-wg-recipe-heat-alone = It can also go straight into the oven or a pan, no board needed.
-wg-recipe-secret = Only a hearth that knows this recipe, like a Donk Co. microwave or range, will make it.
-wg-recipe-fry = [bold]Pan:[/bold] fry {$items}.
-wg-recipe-bake = [bold]Oven:[/bold] bake {$items}.
-wg-recipe-chop = [bold]Prep board:[/bold] chop {$items} with a knife, for {$count ->
-    [one] one piece
-   *[other] {$count} pieces
+wg-recipe-board = [bold]Дошка для підготовки:[/bold] {$items}.
+wg-recipe-then-bake = [bold]Потім:[/bold] випечіть у печі, і стане {$result}.
+wg-recipe-then-fry = [bold]Потім:[/bold] обсмажте на сковороді, і стане {$result}.
+wg-recipe-then-cook = [bold]Потім:[/bold] випечіть у печі вогнища або приготуйте на сковороді.
+wg-recipe-ready = Готово, як тільки поєднано.
+wg-recipe-heat-alone = Можна також відразу в піч або на сковороду, без дошки.
+wg-recipe-secret = Лише вогнище, що знає цей рецепт, як мікрохвильовка Donk Co. або плита, приготує його.
+wg-recipe-fry = [bold]Сковорода:[/bold] обсмажте {$items}.
+wg-recipe-bake = [bold]Піч:[/bold] випечіть {$items}.
+wg-recipe-chop = [bold]Дошка для підготовки:[/bold] ріжте {$items} ножем, на {$count ->
+    [one] один шматок
+   *[other] {$count} шматків
 }.
-wg-recipe-chop-bonus = Now and then you'll find {$bonus} inside.
-wg-recipe-stew = [bold]Pot:[/bold] add {$items} to a pot of boiling water.
-wg-recipe-stew-combine = [bold]Pot:[/bold] stew {$items} together in a pot of boiling water.
-wg-recipe-stew-serve = Ladle it out with a bowl.
-wg-recipe-brew-items = [bold]Kettle:[/bold] drop {$items} into a boiling kettle.
-wg-recipe-brew-powder = [bold]Kettle:[/bold] spoon a little {$powder} into a boiling kettle.
+wg-recipe-chop-bonus = Час від часу ви знайдете {$bonus} всередині.
+wg-recipe-stew = [bold]Каструля:[/bold] додайте {$items} у каструлю з окропом.
+wg-recipe-stew-combine = [bold]Каструля:[/bold] тушкуйте {$items} разом у каструлі з окропом.
+wg-recipe-stew-serve = Черпайте мискою.
+wg-recipe-brew-items = [bold]Чайник:[/bold] кидайте {$items} у киплячий чайник.
+wg-recipe-brew-powder = [bold]Чайник:[/bold] всипте трохи {$powder} у киплячий чайник.
 
 # What a recipe that takes anything with a tag calls it.
-wg-cook-tag-wgfish = any fish
-wg-cook-tag-wgshellfish = any shellfish
-wg-cook-tag-wggamemeat = any game meat
-wg-cook-tag-wgmeattough = tough game meat
-wg-cook-tag-wgprizedcut = a prized cut
-wg-cook-tag-fruit = any fruit
-wg-cook-tag-wheat = wheat
+wg-cook-tag-wgfish = будь-яка риба
+wg-cook-tag-wgshellfish = будь-які молюски
+wg-cook-tag-wggamemeat = будь-яке дичинне м'ясо
+wg-cook-tag-wgmeattough = жорстке дичинне м'ясо
+wg-cook-tag-wgprizedcut = відбірний шматок
+wg-cook-tag-fruit = будь-який фрукт
+wg-cook-tag-wheat = пшениця
 
-guide-entry-wg-recipes = Recipes
-guide-entry-wg-recipes-soups = Soups and Stews
-guide-entry-wg-recipes-brews = Brews
-guide-entry-wg-recipes-classics = Station Classics
-guide-entry-wg-recipes-savory = Savoury Dishes
-guide-entry-wg-recipes-breads = Breads and Breakfasts
-guide-entry-wg-recipes-soups-pasta = Soups, Salads and Pasta
-guide-entry-wg-recipes-sweets = Sweets and Bakes
-guide-entry-wg-recipes-odds = Odds and Ends
+guide-entry-wg-recipes = Рецепти
+guide-entry-wg-recipes-soups = Супи і рагу
+guide-entry-wg-recipes-brews = Заварювання
+guide-entry-wg-recipes-classics = Класика станції
+guide-entry-wg-recipes-savory = Пікантні страви
+guide-entry-wg-recipes-breads = Хліб і сніданки
+guide-entry-wg-recipes-soups-pasta = Супи, салати і паста
+guide-entry-wg-recipes-sweets = Солодощі і випічка
+guide-entry-wg-recipes-odds = Різне

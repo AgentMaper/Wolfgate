@@ -1,19 +1,19 @@
-wg-crew-role-chef = Chef
+wg-crew-role-chef = Шеф-кухар
 
-ent-WGMobCrewChef = chef
-    .desc = Keeps a close eye on the knives.
-ent-WGCrewChefPantry = galley pantry
-    .desc = A freezer for the galley. The cook restocks it from the ship's provisions while cooking.
+ent-WGMobCrewChef = кухар
+    .desc = Слідкує за ножами.
+ent-WGCrewChefPantry = комора кухні
+    .desc = Морозильник для кухні. Кухар поповнює його з провізії корабля під час готування.
 ent-WGCrewChefPantryFilled = { ent-WGCrewChefPantry }
     .desc = { ent-WGCrewChefPantry.desc }
-    .suffix = Filled
-ent-WGCrewChefServeSpot = chef serving spot
-    .desc = The chef sets meals out here and checks how many are left.
+    .suffix = Наповнена
+ent-WGCrewChefServeSpot = місце подачі шефа
+    .desc = Шеф викладає тут страви й перевіряє, скільки залишилося.
 
-# What the chef says over the counter
-wg-crew-chef-served = Order up: {$dish}!
-wg-crew-chef-greet-1 = Hungry? We've got {$dish}.
-wg-crew-chef-greet-2 = Help yourself to the {$dish}.
-wg-crew-chef-greet-3 = Fresh {$dish}! Grab a plate.
-wg-crew-chef-greet-cooking = Kitchen's open. Give me a minute to get the first batch out.
-wg-crew-chef-ruined = That one's no good. Starting again.
+# Що шеф каже через прилавок
+wg-crew-chef-served = Замовлення готове: {$dish}!
+wg-crew-chef-greet-1 = Голодні? У нас є {$dish}.
+wg-crew-chef-greet-2 = Пригощайтеся {$dish}.
+wg-crew-chef-greet-3 = Свіжий {$dish}! Беріть тарілку.
+wg-crew-chef-greet-cooking = Кухня відкрита. Дайте хвилину, щоб винести першу партію.
+wg-crew-chef-ruined = Цей не вийшов. Починаю заново.

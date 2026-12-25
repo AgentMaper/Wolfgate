@@ -1,199 +1,199 @@
-# NPC traders (Docs/Wolfgate/Traders/plan.md)
+# NPC-торговці (Docs/Wolfgate/Traders/plan.md)
 
-## Conversation
-trader-busy = One moment, please.
-trader-put-on-table = Put it on the table, please.
-trader-not-your-id = This isn't your ID.
-trader-short = You're { $amount } short.
-trader-request-item = I'll need your { $thing }, please.
-trader-thing-payment = ID or cash
-trader-thing-id = ID
-trader-thing-id-voucher = ID or ship voucher
-trader-thing-deed-id = ship's ID
-trader-cannot-help = I can't help you with that.
-trader-wont-trade = The trader wants nothing to do with you.
-trader-verb-talk = Talk
-trader-confirm-yes = Yes, go ahead.
-trader-confirm-no = Never mind.
+## Розмова
+trader-busy = Хвилинку, будь ласка.
+trader-put-on-table = Покладіть на прилавок, будь ласка.
+trader-not-your-id = Це не ваше посвідчення.
+trader-short = Вам бракує { $amount }.
+trader-request-item = Мені знадобиться ваш { $thing }, будь ласка.
+trader-thing-payment = посвідчення або готівка
+trader-thing-id = посвідчення
+trader-thing-id-voucher = посвідчення або ваучер корабля
+trader-thing-deed-id = посвідчення корабля
+trader-cannot-help = Я не можу вам з цим допомогти.
+trader-wont-trade = Торговець не хоче з вами мати справ.
+trader-verb-talk = Говорити
+trader-confirm-yes = Так, давайте.
+trader-confirm-no = Неважливо.
 
-## Windows
-trader-dialogue-window-title = Conversation
-trader-shop-window-title = For Sale
-trader-shop-zone-cash = Cash on counter: { $amount }
-trader-shop-zone-id = ID on counter: { $name }
-trader-shop-zone-none = The counter is empty.
-trader-shop-balance = Bank balance: { $amount }
-trader-shop-basket-title = Your order
-trader-shop-basket-empty = Your order is empty.
-trader-shop-total = Total: { $amount }
-trader-shop-purchase = Purchase
-trader-shop-clear = Clear
-trader-shop-search = Search...
-trader-shop-search-empty = No matching items.
-trader-shop-stock-left = { $name } ({ $count } left)
+## Вікна
+trader-dialogue-window-title = Розмова
+trader-shop-window-title = На продаж
+trader-shop-zone-cash = Готівка на прилавку: { $amount }
+trader-shop-zone-id = Посвідчення на прилавку: { $name }
+trader-shop-zone-none = Прилавок порожній.
+trader-shop-balance = Баланс банку: { $amount }
+trader-shop-basket-title = Ваше замовлення
+trader-shop-basket-empty = Ваше замовлення порожнє.
+trader-shop-total = Разом: { $amount }
+trader-shop-purchase = Купити
+trader-shop-clear = Очистити
+trader-shop-search = Пошук...
+trader-shop-search-empty = Немає відповідних предметів.
+trader-shop-stock-left = { $name } (залишилося { $count })
 
-trader-wanderer-greeting = Got a minute before I pack up?
-trader-wanderer-farewell = See you next time I'm in port.
-trader-wanderer-prompt-shop = What have you got?
-trader-wanderer-response-shop = Depends how far down the crate you're willing to dig.
-trader-wanderer-prompt-who = Where do you get all this?
-trader-wanderer-response-who = Estate sales, mostly. Won a whole cargo hold at cards once.
-trader-shop-empty = Nothing in stock right now.
-trader-shop-thanks = Pleasure doing business.
+trader-wanderer-greeting = Хвилинка до того, як я згортаюся?
+trader-wanderer-farewell = Побачимось, коли знову буду в порту.
+trader-wanderer-prompt-shop = Що в тебе є?
+trader-wanderer-response-shop = Залежить від того, наскільки глибоко в ящик готові копати.
+trader-wanderer-prompt-who = Де ти береш усе це?
+trader-wanderer-response-who = Розпродажі майна, переважно. Одного разу виграв цілий вантажний відсік у карти.
+trader-shop-empty = Зараз нічого в наявності.
+trader-shop-thanks = Приємно було мати справу.
 
-## Parcels
-trader-parcel-open-verb = Open
-trader-parcel-examine = There { $count ->
-    [one] is one item
-   *[other] are { $count } items
-} inside.
+## Посилки
+trader-parcel-open-verb = Відкрити
+trader-parcel-examine = Усередині { $count ->
+    [one] один предмет
+   *[other] { $count } предметів
+}.
 
-## Shop receipt
-trader-shop-receipt-name = Sales Receipt
+## Квитанція магазину
+trader-shop-receipt-name = Квитанція продажу
 trader-shop-receipt-header = [head=2]{ $trader }[/head]
-    Sold to: { $customer }
+    Продано: { $customer }
     { $time }
 trader-shop-receipt-line = { $count }x { $item } - { $price }
 trader-shop-receipt-total =
-    Total: { $total }
-    Paid: { $paid }
-    Change: { $change }
+    Разом: { $total }
+    Сплачено: { $paid }
+    Решта: { $change }
 
-## Refuelling
-trader-refuel-not-docked = Your ship isn't docked here.
-trader-refuel-no-ship = I don't see your ship.
-trader-refuel-full = Your tanks are already full.
-trader-refuel-quote = { $count } generators, { $cost }.
-trader-refuel-done = All done.
-trader-refuel-receipt-name = Refuelling Receipt
+## Заправка
+trader-refuel-not-docked = Ваш корабель не пристикований тут.
+trader-refuel-no-ship = Не бачу вашого корабля.
+trader-refuel-full = Ваші баки вже повні.
+trader-refuel-quote = { $count } генераторів, { $cost }.
+trader-refuel-done = Усе готово.
+trader-refuel-receipt-name = Квитанція заправки
 trader-refuel-receipt-header = [head=2]{ $trader }[/head]
-    Serviced for: { $customer }
-    Ship: { $ship }
+    Обслуговано: { $customer }
+    Корабель: { $ship }
     { $time }
-trader-refuel-receipt-line = { $generator }: { $amount } units { $fuel } - { $price }
+trader-refuel-receipt-line = { $generator }: { $amount } одиниць { $fuel } - { $price }
 trader-refuel-receipt-total =
-    Total: { $total }
-    Paid: { $paid }
-    Change: { $change }
+    Разом: { $total }
+    Сплачено: { $paid }
+    Решта: { $change }
 
-## Shipyard dealer
-trader-shipyard-no-selling = I only sell new ships. Benny handles trade-ins.
-trader-shipyard-prompt-unassign = I'd like to give up ownership of my ship.
-trader-shipyard-response-unassign = Let me see the card.
-trader-shipyard-unassign-confirm = Give up ownership of the { $ship }? The ship stays where it is, but your ID will no longer open its doors.
-trader-shipyard-unassigned = I've taken the { $ship } off your ID. You can buy another ship now.
-trader-shipyard-prompt-rename = I'd like to rename my ship.
-trader-shipyard-response-rename = Sure. Can I see your ID?
-trader-shipyard-rename-ask = What would you like to call the { $ship }?
-trader-shipyard-rename-placeholder = New ship name
-trader-shipyard-rename-cancelled = Keeping the old name, then.
-trader-shipyard-renamed = Done. She's the { $ship } now.
-trader-shipyard-papers-refused = I can't change those papers right now.
-trader-shipyard-papers-refused-reason = I can't change those papers right now. { $reason }
-trader-text-submit = Confirm
-trader-shipyard-sold = She's all yours. Fly her carefully.
-trader-shipyard-cash-only = I can't charge your account. Put the full amount on the counter and I'll give you your change.
-trader-shipyard-counter-cash-label = On the counter:{" "}
-trader-shipyard-unknown-design = Unknown design
-trader-shipyard-receipt-name = Vessel Purchase Receipt
+## Торговець верфі
+trader-shipyard-no-selling = Я продаю лише нові кораблі. Обмінами займається Бенні.
+trader-shipyard-prompt-unassign = Хочу відмовитися від власності на свій корабель.
+trader-shipyard-response-unassign = Давайте подивлюся картку.
+trader-shipyard-unassign-confirm = Відмовитися від власності на { $ship }? Корабель залишається там, де є, але ваше посвідчення більше не відкриватиме його двері.
+trader-shipyard-unassigned = Я зняв { $ship } з вашого посвідчення. Тепер можете купити інший корабель.
+trader-shipyard-prompt-rename = Хочу перейменувати свій корабель.
+trader-shipyard-response-rename = Звісно. Можу побачити ваше посвідчення?
+trader-shipyard-rename-ask = Як бажаєте назвати { $ship }?
+trader-shipyard-rename-placeholder = Нова назва корабля
+trader-shipyard-rename-cancelled = Залишаємо стару назву.
+trader-shipyard-renamed = Готово. Тепер вона { $ship }.
+trader-shipyard-papers-refused = Зараз не можу змінити ці папери.
+trader-shipyard-papers-refused-reason = Зараз не можу змінити ці папери. { $reason }
+trader-text-submit = Підтвердити
+trader-shipyard-sold = Тепер вона ваша. Літайте обережно.
+trader-shipyard-cash-only = Не можу списати з вашого рахунку. Покладіть повну суму на прилавок, і я видам решту.
+trader-shipyard-counter-cash-label = На прилавку:{" "}
+trader-shipyard-unknown-design = Невідомий проект
+trader-shipyard-receipt-name = Квитанція купівлі судна
 trader-shipyard-receipt-header = [head=2]{ $trader }[/head]
-    Sold to: { $customer }
+    Продано: { $customer }
     { $time }
 trader-shipyard-receipt-line = { $ship } ({ $design }) - { $price }
 
-## Used ships
-trader-used-window-title = Used ships
-trader-used-empty = Nothing on the lot right now. Come back when somebody trades one in.
-trader-used-buy = Buy
-trader-used-row-detail = { $design } (seller: { $seller })
-trader-used-no-ship = I don't see a ship on that ID.
-trader-used-quote = I can give you { $amount } for the { $ship }.
-trader-used-sale-refused = Can't take her like that, I'm afraid.
-trader-used-sale-refused-reason = Can't take her like that, I'm afraid. { $reason }
-trader-used-sale-done = I've paid { $amount } into your account.
-trader-used-sale-done-cash = There's { $amount } on the counter for you.
-trader-used-quote-voucher = You used a voucher for the { $ship }. I can take her back, but you won't get paid. Still want to sell?
-trader-used-sale-done-voucher = All done. She's off your voucher.
-trader-used-gone = Somebody beat you to that one.
-trader-used-load-failed = She won't come out of the yard. Your money's back on the table.
-trader-used-sold = Sold! The { $ship } is yours.
-trader-used-no-session = I need a real buyer to put on the paperwork.
-trader-used-deed-failed = Couldn't transfer the deed. I've refunded your account and kept the ship on the lot.
-trader-used-deed-failed-cash = Couldn't transfer the deed. Your cash is back on the counter and the ship's still on the lot.
-trader-used-new-stock = Fresh on the lot: the { $ship }, a { $design } - { $price }.
-trader-used-sale-receipt-name = Vessel Trade-In Receipt
+## Вживані кораблі
+trader-used-window-title = Вживані кораблі
+trader-used-empty = Зараз на майданчику нічого немає. Повертайтеся, коли хтось здасть.
+trader-used-buy = Купити
+trader-used-row-detail = { $design } (продавець: { $seller })
+trader-used-no-ship = Не бачу корабля на цьому посвідченні.
+trader-used-quote = Можу дати { $amount } за { $ship }.
+trader-used-sale-refused = Не можу взяти її в такому стані, на жаль.
+trader-used-sale-refused-reason = Не можу взяти її в такому стані, на жаль. { $reason }
+trader-used-sale-done = Я перерахував { $amount } на ваш рахунок.
+trader-used-sale-done-cash = На прилавку { $amount } для вас.
+trader-used-quote-voucher = Ви використали ваучер на { $ship }. Можу забрати її назад, але грошей не отримаєте. Все одно продаєте?
+trader-used-sale-done-voucher = Готово. Вона знята з вашого ваучера.
+trader-used-gone = Хтось випередив вас.
+trader-used-load-failed = Вона не виходить із майданчика. Ваші гроші повернулися на прилавок.
+trader-used-sold = Продано! { $ship } тепер ваша.
+trader-used-no-session = Мені потрібен реальний покупець для паперів.
+trader-used-deed-failed = Не вдалося передати купчу. Я повернув гроші на рахунок і залишив корабель на майданчику.
+trader-used-deed-failed-cash = Не вдалося передати купчу. Ваша готівка повернулася на прилавок, а корабель залишився на майданчику.
+trader-used-new-stock = Нове на майданчику: { $ship }, { $design } - { $price }.
+trader-used-sale-receipt-name = Квитанція прийому судна
 trader-used-sale-receipt-header = [head=2]{ $trader }[/head]
-    Bought from: { $seller }
+    Куплено у: { $seller }
     { $time }
 trader-used-sale-receipt-line = { $ship } - { $amount }
-trader-used-buy-receipt-name = Used Vessel Receipt
+trader-used-buy-receipt-name = Квитанція купівлі вживаного судна
 trader-used-buy-receipt-header = [head=2]{ $trader }[/head]
-    Sold to: { $customer }
+    Продано: { $customer }
     { $time }
-trader-used-buy-receipt-line = { $ship } ({ $design }), formerly of { $seller } - { $price }
+trader-used-buy-receipt-line = { $ship } ({ $design }), раніше { $seller } - { $price }
 
-## Corwin Ashgrove - shipyard dealer (shipyard_dealer.yml)
-trader-shipyard-greeting = Buying a ship today?
-trader-shipyard-farewell = Safe flight.
-trader-shipyard-prompt-civilian = What ships have you got for sale?
-trader-shipyard-response-civilian = Here's the civilian catalogue.
-trader-shipyard-prompt-expedition = Anything outfitted for expeditions?
-trader-shipyard-response-expedition = These are our expedition ships.
-trader-shipyard-prompt-sr = Can I see the Colonial staff list?
-trader-shipyard-response-sr = Here you go. These are for Colonial staff.
-trader-shipyard-prompt-who = What do you do?
-trader-shipyard-response-who = Corwin Ashgrove. I sell new ships and handle the deeds. If you're trading one in, you want Benny down the concourse.
+## Корвін Ешгроув - торговець верфі (shipyard_dealer.yml)
+trader-shipyard-greeting = Купуєте корабель сьогодні?
+trader-shipyard-farewell = Щасливого польоту.
+trader-shipyard-prompt-civilian = Які кораблі у вас на продаж?
+trader-shipyard-response-civilian = Ось цивільний каталог.
+trader-shipyard-prompt-expedition = Є щось споряджене для експедицій?
+trader-shipyard-response-expedition = Це наші експедиційні кораблі.
+trader-shipyard-prompt-sr = Можу побачити список персоналу Колонії?
+trader-shipyard-response-sr = Ось, будь ласка. Це для персоналу Колонії.
+trader-shipyard-prompt-who = Чим ви займаєтеся?
+trader-shipyard-response-who = Корвін Ешгроув. Я продаю нові кораблі і оформлюю купчі. Якщо здаєте — вам до Бенні в кінець коридору.
 
-## Benny Sokolov - used ship salesman (used_ship_salesman.yml)
-trader-used-greeting = Buying or selling?
-trader-used-farewell = You know where to find me.
-trader-used-prompt-lot = What have you got on the lot?
-trader-used-response-lot = Have a look. Every one of them flew in here under her own power.
-trader-used-prompt-sell = I'd like to sell my ship.
-trader-used-response-sell = Let's see what she's worth.
-trader-used-prompt-who = What do you do?
-trader-used-response-who = Benny Sokolov. Dock here and I'll give you a price. Take your things off first, though. Whoever buys her gets everything on board. I sell as is, no refunds.
+## Бенні Соколов - продавець вживаних кораблів (used_ship_salesman.yml)
+trader-used-greeting = Купуєте чи продаєте?
+trader-used-farewell = Знаєте, де мене знайти.
+trader-used-prompt-lot = Що в вас на майданчику?
+trader-used-response-lot = Подивіться. Кожен із них прилетів сюди на власному ходу.
+trader-used-prompt-sell = Хочу продати свій корабель.
+trader-used-response-sell = Подивимося, що він вартий.
+trader-used-prompt-who = Чим ви займаєтеся?
+trader-used-response-who = Бенні Соколов. Пристикуйтеся тут, і я назву ціну. Спочатку приберіть свої речі. Хто купить — отримає все на борту. Продаю як є, без повернення.
 
-## Dara Voss - fuel dock trader (fuel_technician.yml)
-trader-fuel-tech-greeting = What can I get you?
-trader-fuel-tech-farewell = Mind the fumes on your way out.
-trader-fuel-tech-prompt-shop = What have you got for sale?
-trader-fuel-tech-response-shop = I've got generator fuel, IRE jars and welding fuel.
-trader-fuel-tech-prompt-refuel = Can you refuel my ship?
-trader-fuel-tech-response-refuel = Let me take a look at her.
-trader-fuel-tech-prompt-who = Who are you?
-trader-fuel-tech-response-who = Dara Voss. I run the fuel dock here at Central. If you're docked, show me your ship's ID and I'll quote you for a full top-up.
-trader-surplus-greeting = Looking for surplus?
-trader-surplus-farewell = Don't point it at me on your way out.
-trader-surplus-response-shop = Mind the old inventory tags. I've marked the prices on the list.
-trader-surplus-response-who = Depot auctions. They sell by the pallet, so I get whatever's in the bottom too.
-trader-curios-greeting = Come in, have a look around.
-trader-curios-farewell = Do stop by again.
-trader-curios-response-shop = Which one caught your eye?
-trader-curios-response-who = Estates, mostly. People die out here and leave the loveliest things.
-trader-medic-greeting = Are you stocking a medbay?
-trader-medic-farewell = Take care of yourself.
-trader-medic-response-shop = Everything's still sealed. You can check the dates.
-trader-medic-response-who = A few clinics sell me their overstock.
-trader-shipwright-greeting = Watch your step. Cables everywhere today.
-trader-shipwright-farewell = Good luck with the refit.
-trader-shipwright-response-shop = Drives, thrusters, gyros. I've got the boards here too.
-trader-shipwright-response-who = I fit out ships. Some crews can't spare the time to come back to the yard, so I bring the parts to them.
-trader-fence-greeting = Keep your voice down. What do you need?
-trader-fence-farewell = Give it a minute before you head out.
-trader-fence-response-shop = Have a look. Leave the tags off, would you?
-trader-fence-response-who = You ask a lot of questions for someone shopping here.
-trader-armourer-greeting = Leave those in the crates, please.
-trader-armourer-farewell = Thanks for stopping by.
-trader-armourer-response-shop = Here's the list. I've only got one of each gun this trip.
-trader-armourer-response-who = I buy up old navy stock when a ship gets scrapped.
-trader-systems-greeting = What are you missing for the refit?
-trader-systems-farewell = Let me know how the refit goes.
-trader-systems-response-shop = Shield generators, drives, thrusters and boards. Just one of each this trip.
-trader-systems-response-who = A couple of yards will sell to me if I pay up front.
+## Дара Восс - торговець паливного доку (fuel_technician.yml)
+trader-fuel-tech-greeting = Чим можу допомогти?
+trader-fuel-tech-farewell = Обережно з парами на виході.
+trader-fuel-tech-prompt-shop = Що ви продаєте?
+trader-fuel-tech-response-shop = У мене є пальне для генераторів, банки IRE і зварювальне пальне.
+trader-fuel-tech-prompt-refuel = Можете заправити мій корабель?
+trader-fuel-tech-response-refuel = Давайте гляну на неї.
+trader-fuel-tech-prompt-who = Хто ви?
+trader-fuel-tech-response-who = Дара Восс. Я веду паливний док тут, у Централі. Якщо пристиковані, покажіть посвідчення корабля, і я назву ціну повного заповнення.
+trader-surplus-greeting = Шукаєте надлишки?
+trader-surplus-farewell = Не направляйте це на мене на виході.
+trader-surplus-response-shop = Обережно зі старими інвентарними ярликами. Я позначив ціни в списку.
+trader-surplus-response-who = Аукціони депо. Продають палетами, тож дістається і те, що на дні.
+trader-curios-greeting = Заходьте, подивіться.
+trader-curios-farewell = Заходьте ще.
+trader-curios-response-shop = Що вас зацікавило?
+trader-curios-response-who = Маєтки, переважно. Люди гинуть тут і залишають найчарівніші речі.
+trader-medic-greeting = Споряджаєте медвідсік?
+trader-medic-farewell = Бережіть себе.
+trader-medic-response-shop = Усе ще запечатано. Можете перевірити дати.
+trader-medic-response-who = Кілька клінік продають мені надлишки.
+trader-shipwright-greeting = Обережно. Сьогодні кабелі скрізь.
+trader-shipwright-farewell = Удачі з переобладнанням.
+trader-shipwright-response-shop = Двигуни, трастери, гіроскопи. І плати тут маю.
+trader-shipwright-response-who = Я споряджаю кораблі. Деякі екіпажі не можуть повернутися на верф, тож я привожу деталі до них.
+trader-fence-greeting = Тихіше. Що вам потрібно?
+trader-fence-farewell = Дайте хвилину перед виходом.
+trader-fence-response-shop = Подивіться. Залиште ярлики, га?
+trader-fence-response-who = Багато запитань для покупця в цьому місці.
+trader-armourer-greeting = Залиште їх у ящиках, будь ласка.
+trader-armourer-farewell = Дякую, що зайшли.
+trader-armourer-response-shop = Ось список. У цей раз лише по одній одиниці кожної зброї.
+trader-armourer-response-who = Я скуповую старі армійські запаси, коли корабель ріжуть на металобрухт.
+trader-systems-greeting = Чого бракує для переобладнання?
+trader-systems-farewell = Дайте знати, як піде переобладнання.
+trader-systems-response-shop = Генератори щитів, двигуни, трастери і плати. Лише по одному цього разу.
+trader-systems-response-who = Кілька верфей продають мені, якщо платжу наперед.
 
-trader-repair-no-vehicle = I don't see your vehicle. Park it out front.
-trader-repair-fine = Nothing wrong with { THE($vehicle) } that I can fix.
-trader-repair-quote = { CAPITALIZE(THE($vehicle)) }, full repair: { $cost }.
-trader-repair-done = { CAPITALIZE(THE($vehicle)) } is good to go.
-trader-devour-start = { CAPITALIZE(THE($trader)) } kneels over { THE($target) } and starts to eat.
+trader-repair-no-vehicle = Не бачу вашого транспорту. Припаркуйте його спереду.
+trader-repair-fine = З { THE($vehicle) } усе гаразд, нічого лагодити.
+trader-repair-quote = { CAPITALIZE(THE($vehicle)) }, повний ремонт: { $cost }.
+trader-repair-done = { CAPITALIZE(THE($vehicle)) } готовий до роботи.
+trader-devour-start = { CAPITALIZE(THE($trader)) } схиляється над { THE($target) } і починає їсти.

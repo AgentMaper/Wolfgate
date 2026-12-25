@@ -1,49 +1,47 @@
-# M4: species and IPC death (plan §3.11, §9, OD3 (b), OD10, OD16).
+# M4: види та смерть ІРС (план §3.11, §9, OD3 (b), OD10, OD16).
 
-## Thermal shutdown: a machine's core past its heat line (plan §3.11). Dying, like arrest.
+## Теплове вимкнення: ядро машини перевищило теплову межу (план §3.11). Вмирання, як зупинка серця.
 
-wolfmed-cause-core-heat = core overheating
-wolfmed-cause-core-heat-title = Thermal shutdown: core overheating
-wolfmed-cause-core-heat-symptom = Your core is overheating. You have shut down to protect it, and it is still cooking.
-wolfmed-cause-core-heat-help-out = Cooling needed: put the fire out, get to cold air. Back online once the core cools. Core damage needs core repair. You may let go.
-wolfmed-cause-core-heat-out = THERMAL SHUTDOWN. Your core is overheating.
-wolfmed-condition-core-cooled = Core temperature back under the line. Systems online.
-wolfmed-condition-core-cooled-still = Core temperature back under the line. Still down: { $cause }.
-wolfmed-synthetic-cause-core-heat = THERMAL SHUTDOWN: CORE DAMAGE
-wolfmed-synthetic-line-core-temp-critical = CORE TEMP CRITICAL
-wolfmed-synthetic-advice-core-temp = EXTINGUISH. SEEK COOLING
-alerts-wolfmed-out-core-heat-name = Thermal shutdown
-alerts-wolfmed-out-core-heat-desc = Core overheating and losing integrity. Cooling brings you back online. You may let go.
+wolfmed-cause-core-heat = перегрів ядра
+wolfmed-cause-core-heat-title = Теплове вимкнення: перегрів ядра
+wolfmed-cause-core-heat-symptom = Ваше ядро перегрівається. Ви вимкнулися, щоб захистити його, а воно все ще нагрівається.
+wolfmed-cause-core-heat-help-out = Потрібне охолодження: загасіть вогонь, знайдіть холодне повітря. Повернення онлайн після охолодження ядра. Пошкодження ядра потребує ремонту ядра. Ви можете відпустити.
+wolfmed-cause-core-heat-out = ТЕПЛОВЕ ВИМКНЕННЯ. Ваше ядро перегрівається.
+wolfmed-condition-core-cooled = Температура ядра повернулася в норму. Системи онлайн.
+wolfmed-condition-core-cooled-still = Температура ядра повернулася в норму. Все ще вимкнено: { $cause }.
+wolfmed-synthetic-cause-core-heat = ТЕПЛОВЕ ВИМКНЕННЯ: ПОШКОДЖЕННЯ ЯДРА
+wolfmed-synthetic-line-core-temp-critical = ТЕМПЕРАТУРА ЯДРА КРИТИЧНА
+wolfmed-synthetic-advice-core-temp = ЗАГАСИТИ. ЗНАЙТИ ОХОЛОДЖЕННЯ
+alerts-wolfmed-out-core-heat-name = Теплове вимкнення
+alerts-wolfmed-out-core-heat-desc = Ядро перегрівається і втрачає цілісність. Охолодження поверне вас онлайн. Ви можете відпустити.
+wolfmed-succumb-dialog-text-core = Ваше ядро перегрівається. Відпустіть, і шасі помре зараз: відмова ядра. Ваше ядро залишається в шасі, і ви залишаєтеся собою; технік може повернути вас за допомогою ремонту ядра і кнопки перезапуску приблизно на { $minutes } хвилин. Вас попросять повернутися.
+wolfmed-succumb-dialog-text-core-no-decay = Ваше ядро перегрівається. Відпустіть, і шасі помре зараз: відмова ядра. Ваше ядро залишається в шасі, і ви залишаєтеся собою; технік може повернути вас за допомогою ремонту ядра і кнопки перезапуску. Вас попросять повернутися.
+wolfmed-succumb-dialog-text-shutdown = Ваше шасі вимкнене ({ $reason }). Нічого в ньому не працює і самостійно не ввімкнеться. Відпустіть, і шасі помре зараз: відмова ядра. Ваше ядро залишається в шасі, і ви залишаєтеся собою; технік може повернути вас за допомогою ремонту ядра і кнопки перезапуску приблизно на { $minutes } хвилин. Вас попросять повернутися.
+wolfmed-succumb-dialog-text-shutdown-no-decay = Ваше шасі вимкнене ({ $reason }). Нічого в ньому не працює і самостійно не ввімкнеться. Відпустіть, і шасі помре зараз: відмова ядра. Ваше ядро залишається в шасі, і ви залишаєтеся собою; технік може повернути вас за допомогою ремонту ядра і кнопки перезапуску. Вас попросять повернутися.
 
-wolfmed-succumb-dialog-text-core = Your core is overheating. Let go and your chassis dies now: core failure. Your core stays in your chassis, and you stay you; a technician can bring you back with core repair and the restart button for about { $minutes } minutes. You will be asked to return.
-wolfmed-succumb-dialog-text-core-no-decay = Your core is overheating. Let go and your chassis dies now: core failure. Your core stays in your chassis, and you stay you; a technician can bring you back with core repair and the restart button. You will be asked to return.
-# Playtest 5: a chassis shut down for want of power or a pump can let go too. Nothing in it runs out, but nobody may come.
-wolfmed-succumb-dialog-text-shutdown = Your chassis is shut down ({ $reason }). Nothing in it is running out, and nothing comes back on its own. Let go and your chassis dies now: core failure. Your core stays in your chassis, and you stay you; a technician can bring you back with core repair and the restart button for about { $minutes } minutes. You will be asked to return.
-wolfmed-succumb-dialog-text-shutdown-no-decay = Your chassis is shut down ({ $reason }). Nothing in it is running out, and nothing comes back on its own. Let go and your chassis dies now: core failure. Your core stays in your chassis, and you stay you; a technician can bring you back with core repair and the restart button. You will be asked to return.
+wolfmed-vitals-state-thermalshutdown = ТЕПЛОВЕ ВИМКНЕННЯ: { $cause }
+wolfmed-vitals-cause-coreheat = перегрів ядра
+wolfmed-vitals-cause-shutdown-mechanical = вимкнення
+wolfmed-vitals-temperature = Ядро { $core } К, шасі { $chassis } К
+wolfmed-dormant-route-coreheat = ваше ядро перегрівається
 
-wolfmed-vitals-state-thermalshutdown = THERMAL SHUTDOWN: { $cause }
-wolfmed-vitals-cause-coreheat = core overheating
-wolfmed-vitals-cause-shutdown-mechanical = shutdown
-wolfmed-vitals-temperature = Core { $core } K, chassis { $chassis } K
-wolfmed-dormant-route-coreheat = your core is overheating
+wolfmed-look-too-hot-self = Ви димите, надто гарячі, щоб торкатися.
+wolfmed-look-too-hot-other = { CAPITALIZE(THE($target)) } димить, надто гарячий, щоб торкатися.
 
-wolfmed-look-too-hot-self = You are smoking, too hot to touch.
-wolfmed-look-too-hot-other = { CAPITALIZE(THE($target)) } is smoking, too hot to touch.
+## Циркуляторний колапс (OD16): зупинка виду без серця (Діона, слизи).
 
-## Circulatory collapse (OD16): the arrest of a species with no heart (Diona, the slimes).
+wolfmed-cause-collapse = циркуляторний колапс
+wolfmed-cause-collapse-title = Циркуляторний колапс: { $source }
+wolfmed-cause-collapse-symptom = Ваш кровообіг колапсував.
+wolfmed-cause-collapse-help-out = Потрібен дефібрилятор. Пошкодження мозку приблизно за хвилину без СЛР. Ви можете відпустити.
+wolfmed-cause-collapse-out = Ваш кровообіг колапсує.
+wolfmed-condition-collapse-restart = Ваш кровообіг повертається.
+wolfmed-condition-collapse-restart-still = Ваш кровообіг повертається. Все ще вимкнено: { $cause }. { $help }
+alerts-wolfmed-out-collapse-name = Циркуляторний колапс
+alerts-wolfmed-out-collapse-desc = Кровообіг зупинився. Потрібен дефібрилятор. Пошкодження мозку приблизно за хвилину без СЛР. Ви можете відпустити.
+wolfmed-collapse-banner = ВАШ КРОВООБІГ КОЛАПСУВАВ
 
-wolfmed-cause-collapse = circulatory collapse
-wolfmed-cause-collapse-title = Circulatory collapse: { $source }
-wolfmed-cause-collapse-symptom = Your circulation has collapsed.
-wolfmed-cause-collapse-help-out = Defibrillator needed. Brain injury in about a minute without CPR. You may let go.
-wolfmed-cause-collapse-out = Your circulation collapses.
-wolfmed-condition-collapse-restart = Your circulation returns.
-wolfmed-condition-collapse-restart-still = Your circulation returns. Still down: { $cause }. { $help }
-alerts-wolfmed-out-collapse-name = Circulatory collapse
-alerts-wolfmed-out-collapse-desc = Circulation stopped. Defibrillator needed. Brain injury in about a minute without CPR. You may let go.
-wolfmed-collapse-banner = YOUR CIRCULATION HAS COLLAPSED
+wolfmed-succumb-dialog-text-collapse = Ваш кровообіг колапсував ({ $cause }). Відпустіть, і ви помрете зараз: катастрофічне пошкодження мозку. Ваш мозок залишається; дефібрилятор поверне вас з великим пошкодженням мозку, доки мозок не відремонтують, приблизно на { $minutes } хвилин. Вас попросять повернутися.
+wolfmed-succumb-dialog-text-collapse-no-decay = Ваш кровообіг колапсував ({ $cause }). Відпустіть, і ви помрете зараз: катастрофічне пошкодження мозку. Ваш мозок залишається; дефібрилятор поверне вас з великим пошкодженням мозку, доки мозок не відремонтують. Вас попросять повернутися.
 
-wolfmed-succumb-dialog-text-collapse = Your circulation has collapsed ({ $cause }). Let go and you die now: catastrophic brain injury. Your brain stays; a defibrillator brings you back with major brain damage, until the brain is repaired, for about { $minutes } minutes. You will be asked to return.
-wolfmed-succumb-dialog-text-collapse-no-decay = Your circulation has collapsed ({ $cause }). Let go and you die now: catastrophic brain injury. Your brain stays; a defibrillator brings you back with major brain damage, until the brain is repaired. You will be asked to return.
-
-wolfmed-vitals-state-collapse = CIRCULATORY COLLAPSE: { $cause }
+wolfmed-vitals-state-collapse = ЦИРКУЛЯТОРНИЙ КОЛАПС: { $cause }

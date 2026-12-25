@@ -1,181 +1,181 @@
-## Games NPCs play for a stake (Content.Server/_WG/Minigames).
+## Ігри, в які NPC грають на ставку (Content.Server/_WG/Minigames).
 
-wg-minigame-name-orepiles = Ore Piles
-wg-minigame-name-liarsdice = Liar's Dice
-wg-minigame-name-lockbox = Lockbox
-wg-minigame-name-higherlower = Higher or Lower
-wg-minigame-name-memory = Memory
-wg-minigame-name-riddles = Riddles
+wg-minigame-name-orepiles = Купи руди
+wg-minigame-name-liarsdice = Кістки брехуна
+wg-minigame-name-lockbox = Сейф
+wg-minigame-name-higherlower = Більше чи менше
+wg-minigame-name-memory = Пам'ять
+wg-minigame-name-riddles = Загадки
 
-wg-minigame-difficulty-easy = easy table
-wg-minigame-difficulty-normal = normal table
-wg-minigame-difficulty-hard = high table
+wg-minigame-difficulty-easy = легкий стіл
+wg-minigame-difficulty-normal = звичайний стіл
+wg-minigame-difficulty-hard = високий стіл
 
-## Offer
+## Пропозиція
 
-wg-minigame-offer = {$game} ({$difficulty}). Bet {$stake} to win {$prize}. Play?
-wg-minigame-offer-ladder = {$game} ({$difficulty}). Bet {$stake} to win {$prize} for a full run. You can cash out early for less. Play?
-wg-minigame-declined = Suit yourself.
-wg-minigame-cooldown = Give someone else a turn. Come back in {$minutes ->
-    [one] a minute
-   *[other] {$minutes} minutes
+wg-minigame-offer = {$game} ({$difficulty}). Ставка {$stake}, щоб виграти {$prize}. Граєте?
+wg-minigame-offer-ladder = {$game} ({$difficulty}). Ставка {$stake}, щоб виграти {$prize} за повний забіг. Можна знятися раніше за менше. Граєте?
+wg-minigame-declined = Як хочете.
+wg-minigame-cooldown = Дайте іншому чергу. Повертайтеся через {$minutes ->
+    [one] хвилину
+   *[other] {$minutes} хвилин
 }.
-wg-minigame-house-broke = I've paid out all I can for today. Try me tomorrow.
-wg-minigame-begin = Let's play.
+wg-minigame-house-broke = Я виплатив усе, що міг, на сьогодні. Спробуйте завтра.
+wg-minigame-begin = Граємо.
 wg-minigame-reward-item = {$count ->
     [one] {$item}
    *[other] {$count}x {$item}
 }
 
-## Window
+## Вікно
 
-wg-minigame-window-title = Game
+wg-minigame-window-title = Гра
 wg-minigame-window-header = {$game}, {$difficulty}
-wg-minigame-window-stakes = Stake {$stake}. Prize {$prize}.
-wg-minigame-window-won = You win.
-wg-minigame-window-lost = You lose.
-wg-minigame-window-thinking = They're thinking...
-wg-minigame-line-start = Your move.
+wg-minigame-window-stakes = Ставка {$stake}. Приз {$prize}.
+wg-minigame-window-won = Ви виграли.
+wg-minigame-window-lost = Ви програли.
+wg-minigame-window-thinking = Вони думають...
+wg-minigame-line-start = Ваш хід.
 
-## Ore Piles
+## Купи руди
 
-wg-minigame-ore-rules = Take turns removing 1 to 3 pieces of ore. Whoever takes the last one loses.
-wg-minigame-ore-take = Take {$count}
-wg-minigame-ore-pile = {$pile} ore left
-wg-minigame-ore-start = {$pile} ore on the table. You go first.
-wg-minigame-ore-player-took = You took {$count}. {$pile} left.
-wg-minigame-ore-npc-took = They took {$count}. {$pile} left.
-wg-minigame-ore-player-last = You took the last ore.
-wg-minigame-ore-npc-last = They had to take the last ore.
+wg-minigame-ore-rules = По черзі забирайте від 1 до 3 шматків руди. Хто забере останній — програє.
+wg-minigame-ore-take = Взяти {$count}
+wg-minigame-ore-pile = Залишилося {$pile} руди
+wg-minigame-ore-start = На столі {$pile} руди. Ви ходите першим.
+wg-minigame-ore-player-took = Ви взяли {$count}. Залишилося {$pile}.
+wg-minigame-ore-npc-took = Вони взяли {$count}. Залишилося {$pile}.
+wg-minigame-ore-player-last = Ви взяли останню руду.
+wg-minigame-ore-npc-last = Їм довелося взяти останню руду.
 
-## Liar's Dice
+## Кістки брехуна
 
-wg-minigame-dice-rules = Guess how many dice show the same number across both cups. Raise the bid or call a bluff.
-wg-minigame-dice-bid = Bid
-wg-minigame-dice-call = Liar!
+wg-minigame-dice-rules = Вгадайте, скільки кісток показують однакове число в обох стаканах. Підніміть ставку або киньте виклик.
+wg-minigame-dice-bid = Ставка
+wg-minigame-dice-call = Брехун!
 wg-minigame-dice-pick = {$count} x {$face}
-wg-minigame-dice-round = Round {$round} of {$rounds}
-wg-minigame-dice-yours = Your dice: {$dice}
-wg-minigame-dice-theirs = Their dice: {$count} under the cup
-wg-minigame-dice-theirs-shown = Their dice last round: {$dice}
-wg-minigame-dice-no-bid = No bid yet. You open.
-wg-minigame-dice-your-bid = Your bid: {$count} x {$face}
-wg-minigame-dice-their-bid = Their bid: {$count} x {$face}
-wg-minigame-dice-start = Five dice each, no wilds. Win {$rounds} rounds in a row.
-wg-minigame-dice-player-bid = You bid {$count} x {$face}.
-wg-minigame-dice-npc-bid = They bid {$count} x {$face}.
-wg-minigame-dice-player-called-wrong = You called. There were {$count} x {$face}. The bid stood.
-wg-minigame-dice-npc-called-right = They called. There were only {$count} x {$face}.
-wg-minigame-dice-player-called-right = You called. There were only {$count} x {$face}.
-wg-minigame-dice-npc-called-wrong = They called. There were {$count} x {$face}. Your bid stood.
-wg-minigame-dice-round-won = Round to you: there were {$count} x {$face}. {$won} of {$rounds}. New dice.
+wg-minigame-dice-round = Раунд {$round} з {$rounds}
+wg-minigame-dice-yours = Ваші кістки: {$dice}
+wg-minigame-dice-theirs = Їхні кістки: {$count} під стаканом
+wg-minigame-dice-theirs-shown = Їхні кістки минулого раунду: {$dice}
+wg-minigame-dice-no-bid = Ставки ще немає. Ви відкриваєте.
+wg-minigame-dice-your-bid = Ваша ставка: {$count} x {$face}
+wg-minigame-dice-their-bid = Їхня ставка: {$count} x {$face}
+wg-minigame-dice-start = По п'ять кісток, без джокерів. Виграйте {$rounds} раунди поспіль.
+wg-minigame-dice-player-bid = Ви поставили {$count} x {$face}.
+wg-minigame-dice-npc-bid = Вони поставили {$count} x {$face}.
+wg-minigame-dice-player-called-wrong = Ви кинули виклик. Було {$count} x {$face}. Ставка встояла.
+wg-minigame-dice-npc-called-right = Вони кинули виклик. Було лише {$count} x {$face}.
+wg-minigame-dice-player-called-right = Ви кинули виклик. Було лише {$count} x {$face}.
+wg-minigame-dice-npc-called-wrong = Вони кинули виклик. Було {$count} x {$face}. Ваша ставка встояла.
+wg-minigame-dice-round-won = Раунд за вами: було {$count} x {$face}. {$won} з {$rounds}. Нові кістки.
 
-## Lockbox
+## Сейф
 
-wg-minigame-lock-rules = Guess the code. A hit means the digit is in the right place. A near miss means it belongs somewhere else.
-wg-minigame-lock-placeholder = Code
-wg-minigame-lock-try = Try
+wg-minigame-lock-rules = Вгадайте код. Влучання означає, що цифра на своєму місці. Близьке — що вона десь є.
+wg-minigame-lock-placeholder = Код
+wg-minigame-lock-try = Спробувати
 wg-minigame-lock-tries = {$left ->
-    [one] 1 try left
-   *[other] {$left} tries left
+    [one] 1 спроба залишилася
+   *[other] {$left} спроб залишилося
 }
-wg-minigame-lock-code = The code was {$code}.
-wg-minigame-lock-guess = {$code}: {$hits} hit, {$near} near
-wg-minigame-lock-start = A {$digits}-digit code. You get {$tries} tries.
-wg-minigame-lock-feedback = {$hits} hit, {$near} near. {$left} left.
-wg-minigame-lock-open = It clicks open on try {$tries}.
-wg-minigame-lock-jammed = It jams. The code was {$code}.
+wg-minigame-lock-code = Код був {$code}.
+wg-minigame-lock-guess = {$code}: {$hits} влучань, {$near} близьких
+wg-minigame-lock-start = {$digits}-значний код. У вас {$tries} спроб.
+wg-minigame-lock-feedback = {$hits} влучань, {$near} близьких. Залишилося {$left}.
+wg-minigame-lock-open = Клацає і відкривається зі спроби {$tries}.
+wg-minigame-lock-jammed = Заклинило. Код був {$code}.
 
-## Higher or Lower
+## Більше чи менше
 
-wg-minigame-cards-rules = Call the next card higher or lower. A tie loses. Cash out after any right call.
-wg-minigame-cards-higher = Higher
-wg-minigame-cards-lower = Lower
-wg-minigame-cards-cash-out = Cash out
-wg-minigame-cards-card = {$rank} of {$suit}
-wg-minigame-cards-run = Run {$streak} of {$max}. Next right call pays {$next}x.
-wg-minigame-cards-run-top = Run {$streak}. Top of the ladder.
-wg-minigame-cards-start = Climb the ladder to {$top}x. Fresh deck every card.
-wg-minigame-cards-right = Right. Run of {$streak}, worth {$multiple}x.
-wg-minigame-cards-wrong = Wrong call.
-wg-minigame-cards-tie = Same rank. A tie loses.
-wg-minigame-cards-cashed = You cash out at {$multiple}x.
-wg-minigame-cards-top = Top of the ladder: {$multiple}x.
-wg-minigame-cards-rank-1 = Two
-wg-minigame-cards-rank-2 = Three
-wg-minigame-cards-rank-3 = Four
-wg-minigame-cards-rank-4 = Five
-wg-minigame-cards-rank-5 = Six
-wg-minigame-cards-rank-6 = Seven
-wg-minigame-cards-rank-7 = Eight
-wg-minigame-cards-rank-8 = Nine
-wg-minigame-cards-rank-9 = Ten
-wg-minigame-cards-rank-10 = Jack
-wg-minigame-cards-rank-11 = Queen
-wg-minigame-cards-rank-12 = King
-wg-minigame-cards-rank-13 = Ace
-wg-minigame-cards-suit-0 = Hearts
-wg-minigame-cards-suit-1 = Diamonds
-wg-minigame-cards-suit-2 = Clubs
-wg-minigame-cards-suit-3 = Spades
+wg-minigame-cards-rules = Назвіть наступну карту більшою чи меншою. Нічия програє. Можна знятися після будь-якого вірного виклику.
+wg-minigame-cards-higher = Більше
+wg-minigame-cards-lower = Менше
+wg-minigame-cards-cash-out = Знятися
+wg-minigame-cards-card = {$rank} {$suit}
+wg-minigame-cards-run = Забіг {$streak} з {$max}. Наступний вірний виклик платить {$next}x.
+wg-minigame-cards-run-top = Забіг {$streak}. Вершина драбини.
+wg-minigame-cards-start = Піднімайтеся драбиною до {$top}x. Свіжа колода на кожну карту.
+wg-minigame-cards-right = Вірно. Забіг {$streak}, вартий {$multiple}x.
+wg-minigame-cards-wrong = Невірний виклик.
+wg-minigame-cards-tie = Та сама вартість. Нічия програє.
+wg-minigame-cards-cashed = Ви знялися на {$multiple}x.
+wg-minigame-cards-top = Вершина драбини: {$multiple}x.
+wg-minigame-cards-rank-1 = Двійка
+wg-minigame-cards-rank-2 = Трійка
+wg-minigame-cards-rank-3 = Четвірка
+wg-minigame-cards-rank-4 = П'ятірка
+wg-minigame-cards-rank-5 = Шістка
+wg-minigame-cards-rank-6 = Сімка
+wg-minigame-cards-rank-7 = Вісімка
+wg-minigame-cards-rank-8 = Дев'ятка
+wg-minigame-cards-rank-9 = Десятка
+wg-minigame-cards-rank-10 = Валет
+wg-minigame-cards-rank-11 = Дама
+wg-minigame-cards-rank-12 = Король
+wg-minigame-cards-rank-13 = Туз
+wg-minigame-cards-suit-0 = Черви
+wg-minigame-cards-suit-1 = Бубни
+wg-minigame-cards-suit-2 = Трефи
+wg-minigame-cards-suit-3 = Піки
 
-## Memory
+## Пам'ять
 
-wg-minigame-memory-rules = Watch the pads light up, then press them in the same order.
-wg-minigame-memory-progress = {$entered} of {$length} pressed. Reach {$target} to win.
-wg-minigame-memory-start = Reach a sequence of {$length}.
-wg-minigame-memory-next = Right. Now {$length} of {$target}.
-wg-minigame-memory-wrong = Wrong pad. You got to {$reached}.
-wg-minigame-memory-won = Every one right.
+wg-minigame-memory-rules = Слідкуйте за тим, як загоряються панелі, потім натисніть їх у тому ж порядку.
+wg-minigame-memory-progress = {$entered} з {$length} натиснуто. Дістаньтеся {$target}, щоб виграти.
+wg-minigame-memory-start = Дістаньтеся послідовності з {$length}.
+wg-minigame-memory-next = Вірно. Тепер {$length} з {$target}.
+wg-minigame-memory-wrong = Невірна панель. Ви дійшли до {$reached}.
+wg-minigame-memory-won = Усе вірно.
 
-## Riddles
+## Загадки
 
-wg-minigame-riddle-number = Riddle {$number} of {$total}
-wg-minigame-riddle-start = Solve {$count} riddles in a row.
-wg-minigame-riddle-right = Right. {$left} to go.
-wg-minigame-riddle-wrong = Wrong.
-wg-minigame-riddle-won = Every one right.
+wg-minigame-riddle-number = Загадка {$number} з {$total}
+wg-minigame-riddle-start = Розв'яжіть {$count} загадок поспіль.
+wg-minigame-riddle-right = Вірно. Залишилося {$left}.
+wg-minigame-riddle-wrong = Невірно.
+wg-minigame-riddle-won = Усе вірно.
 
-## Hosts
+## Ведучі
 
-wg-minigame-prompt-rules = How does this work?
+wg-minigame-prompt-rules = Як це працює?
 
-wg-minigame-dealer-greeting = Take a seat. Cards, dice or the lockbox?
-wg-minigame-dealer-farewell = See you at the table.
-wg-minigame-dealer-prompt-cards = Deal me Higher or Lower.
-wg-minigame-dealer-response-cards = Fresh deck, every card.
-wg-minigame-dealer-prompt-dice = Liar's Dice.
-wg-minigame-dealer-response-dice = Shake the cup.
-wg-minigame-dealer-prompt-lock = I'll crack your lockbox.
-wg-minigame-dealer-response-lock = Four digits. Make those guesses count.
-wg-minigame-dealer-response-rules = Cash on the counter, or show me your ID. I'll tell you the payout before we play. Win and you'll have to sit out a while.
+wg-minigame-dealer-greeting = Сідайте. Карти, кістки чи сейф?
+wg-minigame-dealer-farewell = Побачимось за столом.
+wg-minigame-dealer-prompt-cards = Здайте мені "Більше чи менше".
+wg-minigame-dealer-response-cards = Свіжа колода, кожна карта.
+wg-minigame-dealer-prompt-dice = Кістки брехуна.
+wg-minigame-dealer-response-dice = Трясіть стакан.
+wg-minigame-dealer-prompt-lock = Зламаю ваш сейф.
+wg-minigame-dealer-response-lock = Чотири цифри. Нехай кожне припущення рахується.
+wg-minigame-dealer-response-rules = Готівка на прилавку або покажіть посвідчення. Я назву виплату до гри. Виграєте — доведеться посидіти осторонь деякий час.
 
-wg-minigame-sage-greeting = Have you heard any good riddles lately?
-wg-minigame-sage-farewell = Think on it.
-wg-minigame-sage-prompt-riddles = Ask me your riddles.
-wg-minigame-sage-response-riddles = Let's see if you can get three in a row.
-wg-minigame-sage-prompt-memory = The memory game.
-wg-minigame-sage-response-memory = Watch closely.
-wg-minigame-sage-prompt-ore = Ore piles, high stakes.
-wg-minigame-sage-response-ore = You can take the first turn.
-wg-minigame-sage-response-rules = Put your stake on the counter or let me see your ID. If you lose, I keep the stake.
+wg-minigame-sage-greeting = Чули останнім часом хороші загадки?
+wg-minigame-sage-farewell = Подумайте над цим.
+wg-minigame-sage-prompt-riddles = Запитайте мене ваші загадки.
+wg-minigame-sage-response-riddles = Подивимось, чи впораєтеся з трьома поспіль.
+wg-minigame-sage-prompt-memory = Гра на пам'ять.
+wg-minigame-sage-response-memory = Слідкуйте уважно.
+wg-minigame-sage-prompt-ore = Купи руди, високі ставки.
+wg-minigame-sage-response-ore = Ви можете ходити першим.
+wg-minigame-sage-response-rules = Покладіть ставку на прилавок або покажіть посвідчення. Якщо програєте — ставка моя.
 
-wg-minigame-gambler-greeting = Got time for a hand?
-wg-minigame-gambler-farewell = See you down the road.
-wg-minigame-gambler-prompt-ore = Ore piles.
-wg-minigame-gambler-response-ore = Don't get stuck with the last piece.
-wg-minigame-gambler-prompt-dice = Liar's Dice.
-wg-minigame-gambler-response-dice = Give the cup a good shake.
-wg-minigame-gambler-prompt-cards = Higher or Lower.
-wg-minigame-gambler-response-cards = Here's your first card.
-wg-minigame-gambler-response-rules = I pay three to one. Cash on the table or show me your ID.
+wg-minigame-gambler-greeting = Є час на партію?
+wg-minigame-gambler-farewell = Побачимось на дорозі.
+wg-minigame-gambler-prompt-ore = Купи руди.
+wg-minigame-gambler-response-ore = Не залишайтеся з останнім шматком.
+wg-minigame-gambler-prompt-dice = Кістки брехуна.
+wg-minigame-gambler-response-dice = Добре трясіть стакан.
+wg-minigame-gambler-prompt-cards = Більше чи менше.
+wg-minigame-gambler-response-cards = Ось ваша перша карта.
+wg-minigame-gambler-response-rules = Я плачу три до одного. Готівка на столі або покажіть посвідчення.
 
-wg-minigame-miner-greeting = Haven't seen anyone down here in hours. Fancy a game?
-wg-minigame-miner-farewell = Mind the ceiling.
-wg-minigame-miner-prompt-ore-easy = A friendly game of ore piles.
-wg-minigame-miner-response-ore-easy = I'll go easy. Gold and silver if you win.
-wg-minigame-miner-prompt-dice = Liar's Dice for diamonds.
-wg-minigame-miner-response-dice = Diamonds and uranium in the pot.
-wg-minigame-miner-prompt-ore-hard = Ore piles. Your best game.
-wg-minigame-miner-response-ore-hard = I put my diamond drill up for this one.
-wg-minigame-miner-response-rules = Leave the cash on the crate or pay from your account. Depending on the game, you can win ore or my diamond drill.
+wg-minigame-miner-greeting = Нікого не бачив тут годинами. Бажаєте зіграти?
+wg-minigame-miner-farewell = Обережно зі стелею.
+wg-minigame-miner-prompt-ore-easy = Дружня партія куп руди.
+wg-minigame-miner-response-ore-easy = Я піду легко. Золото і срібло, якщо виграєте.
+wg-minigame-miner-prompt-dice = Кістки брехуна за діаманти.
+wg-minigame-miner-response-dice = Діаманти і уран у банку.
+wg-minigame-miner-prompt-ore-hard = Купи руди. Ваша найкраща гра.
+wg-minigame-miner-response-ore-hard = Я поставлю на це свій алмазний бур.
+wg-minigame-miner-response-rules = Залиште готівку на ящику або заплатіть з рахунку. Залежно від гри, можна виграти руду або мій алмазний бур.

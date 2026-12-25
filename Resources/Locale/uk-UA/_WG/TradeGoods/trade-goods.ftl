@@ -1,248 +1,248 @@
-wg-trade-chute-local-goods = This chute only takes goods shipped in from elsewhere.
-wg-trade-chute-not-bought = This chute doesn't buy that. Its manifest lists what it takes.
-wg-trade-refuse-shunned = The merchant won't buy from someone who hurt them.
-wg-trade-refuse-unsealed = The fence only takes sealed freight off the haulers.
-wg-trade-refuse-drop = This chute won't take that crate. Vagrants and Mercenaries can ask Mara at the Filthy Grail where the drop is.
+wg-trade-chute-local-goods = Цей жолоб приймає лише товари, доставлені ззовні.
+wg-trade-chute-not-bought = Цей жолоб цього не купує. Його маніфест перелічує, що він приймає.
+wg-trade-refuse-shunned = Торговець не купуватиме в того, хто його образив.
+wg-trade-refuse-unsealed = Фенс приймає лише запечатаний вантаж з вантажівок.
+wg-trade-refuse-drop = Цей жолоб не прийме цей ящик. Волоцюги і найманці можуть запитати Мару у "Брудному Граалі", де скид.
 
-wg-trade-faction-stock = Kept from sales here, for ship vouchers only: {$materials}.
+wg-trade-faction-stock = Залишено з продажу тут, лише за ваучери корабля: {$materials}.
 wg-trade-faction-stock-item = { $amount ->
-    [1] {$amount} {$unit} of {$material}
-    *[other] {$amount} {MAKEPLURAL($unit)} of {$material}
+    [1] {$amount} {$unit} {$material}
+    *[other] {$amount} {MAKEPLURAL($unit)} {$material}
 }
 
-wg-encounter-name-merchant = Merchant {$designation}
-wg-encounter-announce-merchant = {$name} is in the sector buying luxury goods, medicine, reactor fuel, weapon parts and fabric at a premium. Bring cargo alongside before it moves on.
+wg-encounter-name-merchant = Торговець {$designation}
+wg-encounter-announce-merchant = {$name} у секторі купує предмети розкоші, ліки, реакторне паливо, деталі зброї та тканину за премію. Підведіть вантаж до нього, поки він не рушив далі.
 
-wg-trade-exchange = Sector Exchange
+wg-trade-exchange = Секторальна біржа
 
-## Live prices
+## Поточні ціни
 
-wg-trade-sale = Paying {$amount}.
-wg-trade-sale-low = Paying {$amount}. Best now: {$station}, {$best}.
-wg-trade-examine-header = [color=#d9a441]Live prices:[/color]
-wg-trade-price-line = {$good}: {$amount} {$trend} ({$reason}), {$tonnes}t, {$perTonne}/t
-wg-trade-paper-header = [bold]{$station}: live turn-in prices[/bold]
-wg-trade-paper-footer = Prices follow how full this station's shelves are: they fall as crates come in and rise as they run low. Sector events raise them. The Market app on your PDA has every station's prices.
+wg-trade-sale = Платить {$amount}.
+wg-trade-sale-low = Платить {$amount}. Найкраще зараз: {$station}, {$best}.
+wg-trade-examine-header = [color=#d9a441]Поточні ціни:[/color]
+wg-trade-price-line = {$good}: {$amount} {$trend} ({$reason}), {$tonnes} т, {$perTonne}/т
+wg-trade-paper-header = [bold]{$station}: поточні ціни здачі[/bold]
+wg-trade-paper-footer = Ціни залежать від того, наскільки повні полиці станції: падають, коли надходять ящики, і ростуть, коли запаси міліють. Секторальні події підвищують їх. Застосунок "Ринок" на вашому КПК містить ціни всіх станцій.
 
-wg-trade-reason-steady = steady
-wg-trade-reason-glutted = glutted
-wg-trade-reason-wanted = in demand
-wg-trade-reason-short = short
-wg-trade-reason-boom = boom
-wg-trade-reason-blockade = blockade
-wg-trade-reason-relief = relief
-wg-trade-reason-war = war demand
-wg-trade-reason-raid = raid alert
-wg-trade-reason-rush = rush order
-wg-trade-reason-bulk = bulk order
-wg-trade-reason-sealed = sealed freight
-wg-trade-reason-salvage = salvage bonus
-wg-trade-reason-defector = enemy buyer
-wg-trade-reason-scarce = scarce
-wg-trade-reason-restock = restocking
-wg-trade-reason-sealed-only = sealed only
-wg-trade-reason-heat = heat on you
+wg-trade-reason-steady = стабільно
+wg-trade-reason-glutted = перенасичено
+wg-trade-reason-wanted = у попиті
+wg-trade-reason-short = дефіцит
+wg-trade-reason-boom = бум
+wg-trade-reason-blockade = блокада
+wg-trade-reason-relief = допомога
+wg-trade-reason-war = військовий попит
+wg-trade-reason-raid = тривога рейду
+wg-trade-reason-rush = термінове замовлення
+wg-trade-reason-bulk = велике замовлення
+wg-trade-reason-sealed = запечатаний вантаж
+wg-trade-reason-salvage = бонус утилізації
+wg-trade-reason-defector = ворожий покупець
+wg-trade-reason-scarce = рідкісний
+wg-trade-reason-restock = поповнення запасів
+wg-trade-reason-sealed-only = лише запечатаний
+wg-trade-reason-heat = тиск на вас
 
-wg-trade-goods-medical = medical supplies
-wg-trade-goods-supplies = supplies
-wg-trade-goods-ammo = ammunition
-wg-trade-goods-ship-components = ship components
-wg-trade-goods-chemicals = chemicals
-wg-trade-goods-fuel = reactor fuel
-wg-trade-goods-industrial = industrial goods
-wg-trade-goods-materials = construction materials
-materials-wg-munitions = ammo crate
-materials-wg-reactor-fuel = fission reactor fuel crate
-materials-wg-medical-stock = medical supplies crate
-materials-wg-gun-parts = weapon parts crate
-materials-wg-ship-parts = ship components crate
-materials-unit-wg-crate-share = share
-wg-trade-goods-agriculture = fertilizer
-wg-trade-goods-luxuries = luxury goods
-wg-trade-goods-textiles = fabric
+wg-trade-goods-medical = медичні припаси
+wg-trade-goods-supplies = припаси
+wg-trade-goods-ammo = боєприпаси
+wg-trade-goods-ship-components = компоненти кораблів
+wg-trade-goods-chemicals = хімікати
+wg-trade-goods-fuel = реакторне паливо
+wg-trade-goods-industrial = промислові товари
+wg-trade-goods-materials = будівельні матеріали
+materials-wg-munitions = ящик боєприпасів
+materials-wg-reactor-fuel = ящик ядерного реакторного палива
+materials-wg-medical-stock = ящик медичних припасів
+materials-wg-gun-parts = ящик деталей зброї
+materials-wg-ship-parts = ящик компонентів корабля
+materials-unit-wg-crate-share = частка
+wg-trade-goods-agriculture = добрива
+wg-trade-goods-luxuries = предмети розкоші
+wg-trade-goods-textiles = тканина
 
-## Industries
+## Галузі
 
-wg-trade-industry-agriculture = Agriculture
-wg-trade-industry-chemicals = Chemicals
-wg-trade-industry-pharmaceuticals = Pharmaceuticals
-wg-trade-industry-food = Food
-wg-trade-industry-munitions = Munitions
-wg-trade-industry-refining = Refining
-wg-trade-industry-fabrication = Fabrication
-wg-trade-industry-ship-works = Ship works
-wg-trade-industry-reclamation = Reclamation
-wg-trade-industry-luxury-goods = Luxury goods
-wg-trade-industry-reactors = Reactors
+wg-trade-industry-agriculture = Сільське господарство
+wg-trade-industry-chemicals = Хімія
+wg-trade-industry-pharmaceuticals = Фармацевтика
+wg-trade-industry-food = Харчова промисловість
+wg-trade-industry-munitions = Боєприпаси
+wg-trade-industry-refining = Переробка
+wg-trade-industry-fabrication = Виробництво
+wg-trade-industry-ship-works = Кораблебудування
+wg-trade-industry-reclamation = Утилізація
+wg-trade-industry-luxury-goods = Предмети розкоші
+wg-trade-industry-reactors = Реактори
 
-## Services
+## Послуги
 
-wg-trade-service-drydock = Drydock work
-wg-trade-service-patrols = Patrols
+wg-trade-service-drydock = Роботи в сухому доці
+wg-trade-service-patrols = Патрулі
 
-## Sector Exchange radio
+## Радіо секторальної біржі
 
-wg-trade-shortage-start = {$station} is short of {$goods}: paying {$factor}x for {$minutes} minutes.
-wg-trade-shortage-report = {$station} is short of {$goods}: {$cause}. Paying up to {$factor}x.
-wg-trade-shortage-cause-blockade = the blockade has cut it off
-wg-trade-shortage-cause-lost = a freighter never arrived
-wg-trade-shortage-cause-input = it has no {$input} to make them from
-wg-trade-shortage-cause-supply = supply has fallen behind
-wg-trade-boom-start = {CAPITALIZE($goods)} boom: every station pays {$percent}% more for {$minutes} minutes.
-wg-trade-war-demand = War demand: {$stations} pay {$factor}x for ammunition, weapon parts and medical supplies.
-wg-trade-blockade-landed = {$station} is blockaded. It pays up to {$factor}x for essentials while the blockade holds.
-wg-trade-blockade-broken = The blockade of {$station} was broken by traffic: {$ships}.
-wg-trade-blockade-driven-off = The blockade fleet off {$station} was driven off.
-wg-trade-blockade-withdrawn = The raiders off {$station} have moved on.
-wg-trade-relief-name = running the blockade of {$station}
+wg-trade-shortage-start = {$station} бракує {$goods}: платить {$factor}x протягом {$minutes} хвилин.
+wg-trade-shortage-report = {$station} бракує {$goods}: {$cause}. Платить до {$factor}x.
+wg-trade-shortage-cause-blockade = блокада відрізала її
+wg-trade-shortage-cause-lost = вантажівка так і не прибула
+wg-trade-shortage-cause-input = немає {$input}, щоб їх виготовити
+wg-trade-shortage-cause-supply = постачання відстало
+wg-trade-boom-start = {CAPITALIZE($goods)} бум: кожна станція платить на {$percent}% більше протягом {$minutes} хвилин.
+wg-trade-war-demand = Військовий попит: {$stations} платять {$factor}x за боєприпаси, деталі зброї та медичні припаси.
+wg-trade-blockade-landed = {$station} заблокована. Платить до {$factor}x за essentials, поки триває блокада.
+wg-trade-blockade-broken = Блокаду {$station} прорвано рухом: {$ships}.
+wg-trade-blockade-driven-off = Блокадний флот біля {$station} відігнано.
+wg-trade-blockade-withdrawn = Рейдери біля {$station} пішли.
+wg-trade-relief-name = прорив блокади {$station}
 wg-trade-rush-start = { $bulk ->
-        [true] BULK ORDER
-       *[false] RUSH
-    }: {$station} needs {$count} crates of {$goods} within {$minutes} minutes, paying {$factor}x.
+        [true] ВЕЛИКЕ ЗАМОВЛЕННЯ
+       *[false] ТЕРМІНОВЕ ЗАМОВЛЕННЯ
+    }: {$station} потребує {$count} ящиків {$goods} протягом {$minutes} хвилин, платить {$factor}x.
 wg-trade-rush-filled = { $bulk ->
-        [true] Bulk order
-       *[false] Rush order
-    } filled at {$station}: {$fills}.
-wg-trade-rush-expired = The { $bulk ->
-        [true] bulk order
-       *[false] rush order
-    } for {$goods} at {$station} ran out.
-wg-trade-freight-supplied = {$ship} delivered {$goods} to {$station}.
-wg-trade-freight-lost = {$station}'s {$run} never arrived. Its goods are short there.
+        [true] Велике замовлення
+       *[false] Термінове замовлення
+    } виконано на {$station}: {$fills}.
+wg-trade-rush-expired = { $bulk ->
+        [true] велике замовлення
+       *[false] термінове замовлення
+    } на {$goods} на {$station} вичерпалося.
+wg-trade-freight-supplied = {$ship} доставив {$goods} на {$station}.
+wg-trade-freight-lost = {$run} {$station} так і не прибув. Товарів там бракує.
 
-## War
+## Війна
 
-wg-trade-navy-tsf = the TSF
-wg-trade-navy-pdv = the PDV
-wg-trade-war-effort = War effort: {$navy} adds {$credits} credits.
-wg-trade-defector-warrant = Sold war goods to {$navy} in wartime.
-wg-trade-defector-warrant-paid = Defector warrant on { $name } claimed. { $amount } thlr paid to you.
+wg-trade-navy-tsf = ТСФ
+wg-trade-navy-pdv = ПДВ
+wg-trade-war-effort = Військові зусилля: {$navy} додає {$credits} кредитів.
+wg-trade-defector-warrant = Продано військові товари {$navy} у воєнний час.
+wg-trade-defector-warrant-paid = Ордер на дезертира { $name } стягнуто. Вам виплачено { $amount } талерів.
 
-## Contraband
+## Контрабанда
 
-wg-trade-contraband-drop = The drop has moved to {$station}. For the next {$minutes} minutes, smuggling crates sell there and nowhere else. The buyer pays 3 TC per crate on top of the cash, or 5 TC while Customs is after you and the trail is hot.
-wg-trade-contraband-drop-leak = Customs tip: smugglers are moving their crates through {$station}.
-wg-trade-contraband-tip-goods = smuggling crates
-wg-trade-tip-carrier = Customs traced a shipment of { $goods } sold at { $place } to { INDEFINITE($ship) } { $ship }-class vessel.
-wg-trade-tip-carrier-hot = Customs traced a shipment of { $goods } sold at { $place } to { INDEFINITE($ship) } { $ship }-class vessel. The seller was { $who }.
+wg-trade-contraband-drop = Скид перемістився на {$station}. Протягом наступних {$minutes} хвилин контрабандні ящики продаються там і більше ніде. Покупець платить 3 ТК за ящик понад готівку, або 5 ТК, поки митниця йде по сліду і слід гарячий.
+wg-trade-contraband-drop-leak = Підказка митниці: контрабандисти пропускають ящики через {$station}.
+wg-trade-contraband-tip-goods = контрабандні ящики
+wg-trade-tip-carrier = Митниця простежила партію { $goods }, продану на { $place }, до корабля класу { $ship } ({ INDEFINITE($ship) }).
+wg-trade-tip-carrier-hot = Митниця простежила партію { $goods }, продану на { $place }, до корабля класу { $ship } ({ INDEFINITE($ship) }). Продавцем був { $who }.
 
-## Priority deliveries
+## Пріоритетні доставки
 
-wg-trade-consignment-start = Priority delivery: collect a crate at {$origin} and turn it in at {$station}'s chute within {$minutes} minutes for {$value}.
-wg-trade-consignment-taken = {$ship} picked up the priority delivery for {$station}.
-wg-trade-consignment-delivered = {$ship} made the priority delivery to {$station} on time.
-wg-trade-consignment-examine = [color=#e8c46a]Priority delivery for {$station}.[/color] Turn it in at {$station}'s chute within {$minutes} min for {$value}, less if late. Any other chute pays {$elsewhere}.
-wg-trade-consignment-lapsed = The priority delivery for {$station} ran out of time and was recalled.
-wg-trade-consignment-cancelled = The priority delivery's destination is gone; it was recalled.
-wg-trade-unknown-station = an unknown station
+wg-trade-consignment-start = Пріоритетна доставка: заберіть ящик на {$origin} і здайте на жолобі {$station} протягом {$minutes} хвилин за {$value}.
+wg-trade-consignment-taken = {$ship} забрав пріоритетну доставку для {$station}.
+wg-trade-consignment-delivered = {$ship} вчасно доставив пріоритетний вантаж на {$station}.
+wg-trade-consignment-examine = [color=#e8c46a]Пріоритетна доставка для {$station}.[/color] Здайте на жолобі {$station} протягом {$minutes} хв за {$value}, менше за запізнення. Будь-який інший жолоб платить {$elsewhere}.
+wg-trade-consignment-lapsed = Пріоритетна доставка для {$station} вичерпала час і була відкликана.
+wg-trade-consignment-cancelled = Пункт призначення пріоритетної доставки зник; її відкликано.
+wg-trade-unknown-station = невідома станція
 wg-trade-rush-fill = {$seller} {$count}
 
-## Freight
+## Вантаж
 
-wg-trade-seal-examine = Manifest seal: {$run} freight run, bound for {$station}. Lawful chutes pay {$percent}%; deliver it to {$station} for a salvage bonus.
-wg-trade-thermal-examine = [color=#9aa7b1]Warm: it shows on thermal sensors.[/color]
+wg-trade-seal-examine = Печатка маніфесту: {$run} вантажний рейс, призначений для {$station}. Законні жолоби платять {$percent}%; доставте на {$station} за бонус утилізації.
+wg-trade-thermal-examine = [color=#9aa7b1]Теплий: помітний на теплових сенсорах.[/color]
 
-## Market app
+## Застосунок "Ринок"
 
-wg-market-program-name = Market
-wg-market-title = Sector Exchange
-wg-market-status = {$stations} markets open
-wg-market-tab-prices = Prices
-wg-market-tab-alerts = Alerts
-wg-market-tab-materials = Materials
-wg-market-tab-sector = Sector
-wg-market-sector-stock = {$stock} crates in the sector, {$owed} waiting on freight
-wg-market-sector-flow = {$made} made and {$used} used an hour
-wg-market-sector-short = Short at {$stations}
-wg-market-no-sector = No station is reporting its stocks.
-wg-market-shelf-tooltip = Shelf {$percent}% of target
-wg-market-material-note-sell = Where to sell what you mine or salvage, and where to buy stock to build with.
-wg-market-material-note-spread = Stations charge more than they pay, so buying to resell loses money.
-wg-market-material-pays = Mined some? {$station} pays most: {$amount} each
-wg-market-material-sells = Need some? {$station} is cheapest: {$amount} each, {$stock} in stock
-wg-market-material-no-buyer = No pallet is paying for this.
-wg-market-material-no-stock = No station has this to sell.
-wg-market-no-materials = No station is trading materials.
-wg-market-tab-alerts-count = Alerts ({$count})
-wg-market-filter = Filter goods...
+wg-market-program-name = Ринок
+wg-market-title = Секторальна біржа
+wg-market-status = {$stations} ринків відкрито
+wg-market-tab-prices = Ціни
+wg-market-tab-alerts = Сповіщення
+wg-market-tab-materials = Матеріали
+wg-market-tab-sector = Сектор
+wg-market-sector-stock = {$stock} ящиків у секторі, {$owed} очікують на вантаж
+wg-market-sector-flow = {$made} виготовлено і {$used} використано за годину
+wg-market-sector-short = Дефіцит на {$stations}
+wg-market-no-sector = Жодна станція не звітує про запаси.
+wg-market-shelf-tooltip = Полиця {$percent}% від цілі
+wg-market-material-note-sell = Де продати те, що ви видобули чи утилізували, і де купити запас для будівництва.
+wg-market-material-note-spread = Станції беруть більше, ніж платять, тож купівля для перепродажу збиткова.
+wg-market-material-pays = Видобули? {$station} платить найбільше: {$amount} за одиницю
+wg-market-material-sells = Потрібно? {$station} найдешевша: {$amount} за одиницю, {$stock} на складі
+wg-market-material-no-buyer = Жодна палета не платить за це.
+wg-market-material-no-stock = Жодна станція не має цього на продаж.
+wg-market-no-materials = Жодна станція не торгує матеріалами.
+wg-market-tab-alerts-count = Сповіщення ({$count})
+wg-market-filter = Фільтрувати товари...
 wg-market-price-amount = {$amount}
-wg-market-price-stock = {$stock} left
-wg-market-price-wanted = takes {$count}
-wg-market-price-weight = {$tonnes}t · {$perTonne}/t
-wg-market-station-best = ★ best for {$count}
-wg-market-sell-heading = SELL HERE
-wg-market-buy-heading = BUY HERE
-wg-market-no-stations = No stations are buying right now.
-wg-market-no-match = No market buys that.
-wg-market-best-sale = Best price for {$item}: {$station}, {$amount}.
-wg-market-best-sale-none = No market would buy {$item} from you right now.
-wg-market-best-sale-drop = Only the current drop buys {$item}. Vagrants and Mercenaries can ask Mara at the Filthy Grail for directions.
-wg-market-tab-underground = Underground
-wg-market-underground-title = UNDERGROUND UPLINK
-wg-market-underground-subtitle = Unlisted buyers, cash only.
-wg-market-faction-caelestinus = Caelestinus
-wg-market-faction-tsf = United Nations Trans-Solar Federation
-wg-market-faction-ussp = USSP
-wg-market-faction-pdv = Phaethon Dynasty
-wg-market-faction-underground = The Filthy Grail
-wg-market-faction-independent = Independent
-wg-market-faction-drop = Smuggling drop, moves in {$minutes} min
-wg-market-no-alerts = Nothing happening in the sector right now.
-wg-market-minutes-left = {$minutes} min left
-wg-market-alert-kind-deal = DEAL
-wg-market-alert-kind-traffic = TRAFFIC
-wg-market-alert-kind-warning = WARNING
-wg-market-alert-kind-personal = FOR YOU
+wg-market-price-stock = {$stock} залишилося
+wg-market-price-wanted = приймає {$count}
+wg-market-price-weight = {$tonnes} т · {$perTonne}/т
+wg-market-station-best = ★ найкраще для {$count}
+wg-market-sell-heading = ПРОДАТИ ТУТ
+wg-market-buy-heading = КУПИТИ ТУТ
+wg-market-no-stations = Зараз жодна станція не купує.
+wg-market-no-match = Жоден ринок не купує цього.
+wg-market-best-sale = Найкраща ціна на {$item}: {$station}, {$amount}.
+wg-market-best-sale-none = Жоден ринок не купив би у вас {$item} зараз.
+wg-market-best-sale-drop = Лише поточний скид купує {$item}. Волоцюги і найманці можуть запитати Мару у "Брудному Граалі" дорогу.
+wg-market-tab-underground = Підпілля
+wg-market-underground-title = ПІДПІЛЬНИЙ АПЛІНК
+wg-market-underground-subtitle = Незареєстровані покупці, лише готівка.
+wg-market-faction-caelestinus = Калестінус
+wg-market-faction-tsf = Об'єднані Нації Транс-Солярної Федерації
+wg-market-faction-ussp = УССП
+wg-market-faction-pdv = Династія Фаетон
+wg-market-faction-underground = Брудний Грааль
+wg-market-faction-independent = Незалежний
+wg-market-faction-drop = Контрабандний скид, рухається через {$minutes} хв
+wg-market-no-alerts = Зараз у секторі нічого не відбувається.
+wg-market-minutes-left = {$minutes} хв залишилося
+wg-market-alert-kind-deal = УГОДА
+wg-market-alert-kind-traffic = РУХ
+wg-market-alert-kind-warning = ПОПЕРЕДЖЕННЯ
+wg-market-alert-kind-personal = ДЛЯ ВАС
 wg-market-alert-rush = { $bulk ->
-        [true] BULK ORDER
-       *[false] RUSH
-    } {$station}: {$left} of {$count} crates of {$goods} wanted at {$factor}x
-wg-market-alert-consignment = Priority delivery: collect a crate at {$origin} and take it to {$station}'s chute. Pays {$value} on time.
-wg-market-alert-consignment-carried = Priority delivery to {$station} is aboard {$ship}. Pays {$value} on time.
-wg-market-alert-relief = {$station} pays relief rates ({$factor}x) while the blockade is contested; ships that break it split {$bounty}
-wg-market-alert-raid = Raid on {$station}: ship components and medical supplies pay {$factor}x
-wg-market-alert-blockade = {$station} is blockaded: essentials pay up to {$factor}x
-wg-market-alert-shortage = {$station} is short of {$goods}: {$factor}x
-wg-market-alert-shortage-report = {$station} is short of {$goods}: {$factor}x ({$cause})
-wg-market-alert-waiting = {$station} is waiting on {$goods}
-wg-market-alert-patrols = Patrols are at {$percent}% strength: the sector is short of ammunition
-wg-market-alert-service = {$service} at {$station} costs {$factor}x: short of {$goods}
-wg-market-alert-boom = {CAPITALIZE($goods)} boom: +{$percent}% everywhere
-wg-market-alert-war = War demand: the navies pay {$factor}x for munitions and medicine
-wg-market-alert-freight = Freighter {$ship} inbound to {$station} with {$goods}
-wg-market-alert-merchant = Merchant {$ship} buying near {$cell} until it moves on
-wg-market-alert-drop = Smuggling drop at {$station}: smuggling crates sell there and nowhere else until it moves
-wg-market-alert-shunned = {$station} won't trade with you: you hurt its people
-wg-market-alert-war-effort = War effort: {$navy} pays you {$credits} faction credits a crate for munitions and ship parts
-wg-market-alert-defector = {$navy} pays you {$factor}x for war goods
-wg-market-alert-defector-warrant = {$navy} pays you {$factor}x for war goods, but {$own} posts a {$warrant} warrant on anyone who sells
+        [true] ВЕЛИКЕ ЗАМОВЛЕННЯ
+       *[false] ТЕРМІНОВЕ ЗАМОВЛЕННЯ
+    } {$station}: {$left} з {$count} ящиків {$goods} за {$factor}x
+wg-market-alert-consignment = Пріоритетна доставка: заберіть ящик на {$origin} і віднесіть на жолоб {$station}. Платить {$value} вчасно.
+wg-market-alert-consignment-carried = Пріоритетна доставка на {$station} на борту {$ship}. Платить {$value} вчасно.
+wg-market-alert-relief = {$station} платить за ставками допомоги ({$factor}x), поки блокаду оскаржують; кораблі, що її прорвали, ділять {$bounty}
+wg-market-alert-raid = Рейд на {$station}: компоненти кораблів і медичні припаси платять {$factor}x
+wg-market-alert-blockade = {$station} заблокована: essentials платять до {$factor}x
+wg-market-alert-shortage = {$station} бракує {$goods}: {$factor}x
+wg-market-alert-shortage-report = {$station} бракує {$goods}: {$factor}x ({$cause})
+wg-market-alert-waiting = {$station} чекає на {$goods}
+wg-market-alert-patrols = Патрулі на {$percent}% сили: сектору бракує боєприпасів
+wg-market-alert-service = {$service} на {$station} коштує {$factor}x: бракує {$goods}
+wg-market-alert-boom = {CAPITALIZE($goods)} бум: +{$percent}% скрізь
+wg-market-alert-war = Військовий попит: флоти платять {$factor}x за боєприпаси і ліки
+wg-market-alert-freight = Вантажівка {$ship} прямує на {$station} з {$goods}
+wg-market-alert-merchant = Торговець {$ship} купує біля {$cell}, поки не рушить далі
+wg-market-alert-drop = Контрабандний скид на {$station}: контрабандні ящики продаються там і більше ніде, поки скид не рухається
+wg-market-alert-shunned = {$station} не торгуватиме з вами: ви зашкодили її людям
+wg-market-alert-war-effort = Військові зусилля: {$navy} платить вам {$credits} фракційних кредитів за ящик за боєприпаси і компоненти кораблів
+wg-market-alert-defector = {$navy} платить вам {$factor}x за військові товари
+wg-market-alert-defector-warrant = {$navy} платить вам {$factor}x за військові товари, але {$own} видає {$warrant} ордер на того, хто продає
 
-## wg_trade command
+## Команда wg_trade
 
-cmd-wg_trade-desc = Shows the sector economy and starts trade events: shortages, rush orders and consignments.
-cmd-wg_trade-help = Usage: {$command} status | ledger [station] | shortage [prototype] | rush [prototype] | consignment | clear
-cmd-wg_trade-hint-sub = <subcommand>
-cmd-wg_trade-hint-shortage = [shortage prototype, random if left out]
-cmd-wg_trade-hint-rush = [rush prototype, random if left out]
-cmd-wg_trade-ledger-good = {$good}: {$stock} crates, {$owed} owed, {$made} made and {$used} used an hour, short at {$short} stations.
+cmd-wg_trade-desc = Показує секторальну економіку і запускає торгові події: дефіцити, термінові замовлення і консигнації.
+cmd-wg_trade-help = Використання: {$command} status | ledger [station] | shortage [prototype] | rush [prototype] | consignment | clear
+cmd-wg_trade-hint-sub = <підкоманда>
+cmd-wg_trade-hint-shortage = [прототип дефіциту, випадковий, якщо не вказано]
+cmd-wg_trade-hint-rush = [прототип термінового замовлення, випадковий, якщо не вказано]
+cmd-wg_trade-ledger-good = {$good}: {$stock} ящиків, {$owed} в боргу, {$made} виготовлено і {$used} використано за годину, дефіцит на {$short} станціях.
 cmd-wg_trade-ledger-station = {$station} ({$role}):
-cmd-wg_trade-ledger-row =   {$good}: {$stock} crates, level {$level}, priced at {$priced}, {$owed} owed, {$made} made and {$used} used an hour.
-cmd-wg_trade-status-empty = No shortages, rush orders or consignments right now.
-cmd-wg_trade-status-sector = whole sector
-cmd-wg_trade-status-shortage = Shortage: {$goods} at {$station}, {$factor}x, {$seconds}s left.
-cmd-wg_trade-status-rush = Rush: {$left}/{$count} {$goods} at {$station}, {$factor}x, {$seconds}s left.
-cmd-wg_trade-status-consignment = Consignment for {$station}, carrier {$ship}, {$seconds}s to deadline.
-cmd-wg_trade-status-supply = Supply at {$station}: {$goods} goods, {$soldOut} sold out, lowest stock {$lowest}, {$stops} freighter stops, blockaded {$blockaded}, short {$short}.
-cmd-wg_trade-bad-shortage = {$arg} is not a shortage prototype.
-cmd-wg_trade-bad-rush = {$arg} is not a rush prototype.
-cmd-wg_trade-shortage = Started a {$goods} shortage at {$station}.
-cmd-wg_trade-shortage-failed = No station buys those goods, or each one that does already has that shortage.
-cmd-wg_trade-rush = Posted a rush order for {$goods} at {$station}.
-cmd-wg_trade-rush-failed = No unblockaded station without an open rush buys those goods.
-cmd-wg_trade-consignment = Posted a consignment as {$uid}.
-cmd-wg_trade-consignment-failed = Couldn't post a consignment. It needs two unblockaded chute stations and one that isn't already a destination.
-cmd-wg_trade-cleared = Ended {$shortages} shortages and booms and {$rushes} rush orders.
+cmd-wg_trade-ledger-row =   {$good}: {$stock} ящиків, рівень {$level}, ціна {$priced}, {$owed} в боргу, {$made} виготовлено і {$used} використано за годину.
+cmd-wg_trade-status-empty = Зараз немає дефіцитів, термінових замовлень чи консигнацій.
+cmd-wg_trade-status-sector = увесь сектор
+cmd-wg_trade-status-shortage = Дефіцит: {$goods} на {$station}, {$factor}x, {$seconds} с залишилося.
+cmd-wg_trade-status-rush = Термінове: {$left}/{$count} {$goods} на {$station}, {$factor}x, {$seconds} с залишилося.
+cmd-wg_trade-status-consignment = Консигнація для {$station}, перевізник {$ship}, {$seconds} с до дедлайну.
+cmd-wg_trade-status-supply = Постачання на {$station}: {$goods} товарів, {$soldOut} розпродано, найнижчий запас {$lowest}, {$stops} зупинок вантажівок, заблоковано {$blockaded}, дефіцит {$short}.
+cmd-wg_trade-bad-shortage = {$arg} не є прототипом дефіциту.
+cmd-wg_trade-bad-rush = {$arg} не є прототипом термінового замовлення.
+cmd-wg_trade-shortage = Запущено дефіцит {$goods} на {$station}.
+cmd-wg_trade-shortage-failed = Жодна станція не купує ці товари, або кожна, що купує, вже має цей дефіцит.
+cmd-wg_trade-rush = Опубліковано термінове замовлення на {$goods} на {$station}.
+cmd-wg_trade-rush-failed = Жодна незаблокована станція без відкритого термінового замовлення не купує ці товари.
+cmd-wg_trade-consignment = Опубліковано консигнацію як {$uid}.
+cmd-wg_trade-consignment-failed = Не вдалося опублікувати консигнацію. Потрібні дві незаблоковані станції з жолобами і одна, що ще не є пунктом призначення.
+cmd-wg_trade-cleared = Завершено {$shortages} дефіцитів і бумів і {$rushes} термінових замовлень.
 
-wg-trade-chain-radiation-examine = [color=yellow]Its radiation sets off nearby crates like it. Keep them apart, or a pile of them will explode.[/color]
+wg-trade-chain-radiation-examine = [color=yellow]Його радіація запускає сусідні ящики. Тримайте їх окремо, або купа з них вибухне.[/color]
 
-wg-trade-buyer-cap = This station sells you at most {$count} of these every {$minutes} minutes. Come back later.
+wg-trade-buyer-cap = Ця станція продає вам щонайбільше {$count} таких кожні {$minutes} хвилин. Поверніться пізніше.

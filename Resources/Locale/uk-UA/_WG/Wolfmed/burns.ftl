@@ -1,11 +1,11 @@
-## M1b: burns and caps (plan §3.7, OD11, OD12).
+## M1b: опіки і межі (план §3.7, OD11, OD12).
 
-# A charred hand, foot, arm or leg that kept burning falls away.
-wolfmed-char-crumble = {CAPITALIZE(THE($part))} розсипається на попіл!
+# Обвуглена рука, нога, рука або нога, що продовжувала горіти, відпадає.
+wolfmed-char-crumble = {CAPITALIZE(THE($part))} розсипається в попіл!
 
-# The patient, when their burns start losing fluid.
-wolfmed-burn-fluid-start = З опіків сочиться рідина. Перев'яжи їх; тобі знадобляться рідини.
+# Пацієнт, коли опіки починають втрачати рідину.
+wolfmed-burn-fluid-start = Ваші опіки випускають рідину. Перев'яжіть їх; знадобляться рідини.
 
-# Examine, close up.
-wolfmed-look-weeping-burns-self = З твоїх опіків сочиться рідина.
-wolfmed-look-weeping-burns-other = { CAPITALIZE(THE($target)) } має мокнучі опіки.
+# Огляд зблизька.
+wolfmed-look-weeping-burns-self = Ваші опіки випускають рідину.
+wolfmed-look-weeping-burns-other = { CAPITALIZE(THE($target)) } має опіки, що випускають рідину.

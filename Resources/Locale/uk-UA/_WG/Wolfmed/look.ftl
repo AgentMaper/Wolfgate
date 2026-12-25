@@ -1,402 +1,399 @@
-# LOOK: the health examine read as a visual inspection. Every string here is something an examiner could
-# see on the body in front of them; numbers, rates and severities stay on the health analyzer.
+# LOOK: огляд здоров'я як візуальний огляд. Кожен рядок тут — те, що оглядач міг би побачити на тілі перед собою; числа, швидкості і серйозність залишаються на аналізаторі здоров'я.
 #
-# LOOK2: the examine draws a row per damaged part, so every finding has two strings: the sentence below,
-# which is its tooltip and its plain-text line, and a `-short` label of two to four words for the row
-# itself. The wound data names the short one, the findings the system builds itself find it by suffix.
+# LOOK2: огляд малює рядок на кожну пошкоджену частину, тому кожна знахідка має два рядки: речення нижче, яке є її підказкою і рядком звичайного тексту, і коротку позначку `-short` з двох-чотирьох слів для самого рядка. Дані ран називають коротку, знахідки, які система будує сама, знаходять її за суфіксом.
 
-wolfmed-look-title-self = [font size=11][color=DarkGray]You look yourself over.[/color][/font]
-wolfmed-look-title-other = [font size=11][color=DarkGray]You look { OBJECT($target) } over.[/color][/font]
-wolfmed-look-part-self = [bold]Your { $part }[/bold]: { $findings }.
+wolfmed-look-title-self = [font size=11][color=DarkGray]Ви оглядаєте себе.[/color][/font]
+wolfmed-look-title-other = [font size=11][color=DarkGray]Ви оглядаєте { OBJECT($target) }.[/color][/font]
+wolfmed-look-part-self = [bold]Ваша { $part }[/bold]: { $findings }.
 wolfmed-look-part-other = [bold]{ CAPITALIZE(POSS-ADJ($target)) } { $part }[/bold]: { $findings }.
-wolfmed-look-none-self = [color=DarkGray]You see nothing wrong with yourself.[/color]
-wolfmed-look-none-other = [color=DarkGray]You see no injuries on { OBJECT($target) }.[/color]
-wolfmed-look-covered = [color=DarkGray]The rest is covered by clothing.[/color]
-wolfmed-look-hidden = [color=DarkGray]Nothing shows through { POSS-ADJ($target) } clothing.[/color]
-wolfmed-look-distant = [color=DarkGray]You are too far away to make out more.[/color]
-wolfmed-look-sepsis-self = [color=crimson]You are flushed and sweating.[/color]
-wolfmed-look-sepsis-other = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } flushed and sweating.[/color]
-# INFECTION: septic shock, sepsis past wolfmed.septic_shock_at. Replaces the flush.
-wolfmed-look-septic-shock-self = [color=crimson]You are grey and clammy, and your skin is blotched.[/color]
-wolfmed-look-septic-shock-other = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } grey and clammy, { POSS-ADJ($target) } skin blotched.[/color]
+wolfmed-look-none-self = [color=DarkGray]Ви не бачите нічого неправильного з собою.[/color]
+wolfmed-look-none-other = [color=DarkGray]Ви не бачите ушкоджень на { OBJECT($target) }.[/color]
+wolfmed-look-covered = [color=DarkGray]Решта прикрита одягом.[/color]
+wolfmed-look-hidden = [color=DarkGray]Нічого не видно крізь одяг { POSS-ADJ($target) }.[/color]
+wolfmed-look-distant = [color=DarkGray]Ви занадто далеко, щоб розгледіти більше.[/color]
+wolfmed-look-sepsis-self = [color=crimson]Ви червонієте і пітнієте.[/color]
+wolfmed-look-sepsis-other = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } червоніє і пітніє.[/color]
+# INFECTION: септичний шок, сепсис після wolfmed.septic_shock_at. Замінює почервоніння.
+wolfmed-look-septic-shock-self = [color=crimson]Ви сірі і липкі, а шкіра плямиста.[/color]
+wolfmed-look-septic-shock-other = [color=crimson]{ CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } сірим і липким, шкіра { POSS-ADJ($target) } плямиста.[/color]
 
-# Part names in the lower case the sentences above want.
-wolfmed-look-part-name-head = head
-wolfmed-look-part-name-torso = torso
-wolfmed-look-part-name-groin = groin
-wolfmed-look-part-name-left-arm = left arm
-wolfmed-look-part-name-left-hand = left hand
-wolfmed-look-part-name-right-arm = right arm
-wolfmed-look-part-name-right-hand = right hand
-wolfmed-look-part-name-left-leg = left leg
-wolfmed-look-part-name-left-foot = left foot
-wolfmed-look-part-name-right-leg = right leg
-wolfmed-look-part-name-right-foot = right foot
+# Назви частин у нижньому регістрі, якого хочуть речення вище.
+wolfmed-look-part-name-head = голова
+wolfmed-look-part-name-torso = тулуб
+wolfmed-look-part-name-groin = пах
+wolfmed-look-part-name-left-arm = ліва рука
+wolfmed-look-part-name-left-hand = ліва кисть
+wolfmed-look-part-name-right-arm = права рука
+wolfmed-look-part-name-right-hand = права кисть
+wolfmed-look-part-name-left-leg = ліва нога
+wolfmed-look-part-name-left-foot = ліва стопа
+wolfmed-look-part-name-right-leg = права нога
+wolfmed-look-part-name-right-foot = права стопа
 
-# Blood, and what a chassis leaks instead.
-wolfmed-look-bleed-oozing = [color=red]oozing blood[/color]
-wolfmed-look-bleed-flowing = [color=red]bleeding freely[/color]
-wolfmed-look-bleed-spurting = [color=crimson]spurting blood[/color]
-wolfmed-look-bleed-oozing-mechanical = [color=orange]weeping fluid[/color]
-wolfmed-look-bleed-flowing-mechanical = [color=orange]leaking fluid[/color]
-wolfmed-look-bleed-spurting-mechanical = [color=orange]spraying fluid[/color]
-wolfmed-look-soaking = [color=red]blood soaking through the clothing[/color]
-wolfmed-look-soaking-mechanical = [color=orange]fluid soaking through the clothing[/color]
+# Кров і те, що шасі витікає замість неї.
+wolfmed-look-bleed-oozing = [color=red]капає кров[/color]
+wolfmed-look-bleed-flowing = [color=red]вільно кровоточить[/color]
+wolfmed-look-bleed-spurting = [color=crimson]б'є кров[/color]
+wolfmed-look-bleed-oozing-mechanical = [color=orange]випускає рідину[/color]
+wolfmed-look-bleed-flowing-mechanical = [color=orange]витікає рідина[/color]
+wolfmed-look-bleed-spurting-mechanical = [color=orange]розбризкує рідину[/color]
+wolfmed-look-soaking = [color=red]кров просочується крізь одяг[/color]
+wolfmed-look-soaking-mechanical = [color=orange]рідина просочується крізь одяг[/color]
 
-# Treatment. What is tied, stitched or seared onto the part is as visible as the wound under it.
-wolfmed-look-treatment-bandaged = dressed with a bandage
-wolfmed-look-treatment-clamped = clamped shut
-wolfmed-look-treatment-sutured = stitched shut
-wolfmed-look-treatment-cauterized = seared shut
-wolfmed-look-splint-gauze = wrapped in gauze
-wolfmed-look-splint-splint = held in a splint
-wolfmed-look-splint-splintimprovised = held in an improvised splint
-wolfmed-look-splint-splinttribal = bound in a wooden splint
-wolfmed-look-tourniquet = a tourniquet strapped above it
+# Лікування. Те, що перев'язано, зашито або припечене на частині, видно так само, як і рану під ним.
+wolfmed-look-treatment-bandaged = перев'язано бинтом
+wolfmed-look-treatment-clamped = затиснуто
+wolfmed-look-treatment-sutured = зашито
+wolfmed-look-treatment-cauterized = припечене
+wolfmed-look-splint-gauze = загорнуто в марлю
+wolfmed-look-splint-splint = у шині
+wolfmed-look-splint-splintimprovised = в імпровізованій шині
+wolfmed-look-splint-splinttribal = перев'язано дерев'яною шиною
+wolfmed-look-tourniquet = джгут вище
 
-# Infection, never as a number.
-wolfmed-look-infection-local = [color=orange]red and inflamed[/color]
-wolfmed-look-infection-spreading = [color=red]red streaks running from the wound, weeping[/color]
+# Інфекція, ніколи не числом.
+wolfmed-look-infection-local = [color=orange]червоне і запалене[/color]
+wolfmed-look-infection-spreading = [color=red]червоні смуги від рани, що сочиться[/color]
 
 wolfmed-look-scars = { $count } { $count ->
-    [one] scar
-   *[other] scars
+    [one] шрам
+   *[other] шрамів
 }
-wolfmed-look-numb = you cannot feel it
+wolfmed-look-numb = ви не відчуваєте її
 
-# Bruising and crushing.
-wolfmed-look-bruise-minor = faint bruising
-wolfmed-look-bruise-moderate = dark bruising
-wolfmed-look-bruise-severe = deep purple bruising and swelling
-wolfmed-look-bruise-critical = black, swollen bruising
-wolfmed-look-crush-moderate = crushed and swollen
-wolfmed-look-crush-severe = badly crushed, flattened out of shape
+# Синці і роздавлення.
+wolfmed-look-bruise-minor = легкі синці
+wolfmed-look-bruise-moderate = темні синці
+wolfmed-look-bruise-severe = глибокі фіолетові синці і набряк
+wolfmed-look-bruise-critical = чорні, набряклі синці
+wolfmed-look-crush-moderate = роздавлене і набрякле
+wolfmed-look-crush-severe = сильно роздавлене, сплющене
 
-# Cuts and punctures.
-wolfmed-look-cut-minor = a shallow cut
-wolfmed-look-cut-moderate = a deep cut
-wolfmed-look-cut-severe = a gaping cut
-wolfmed-look-cut-critical = flesh laid open
-wolfmed-look-puncture-minor = a small puncture
-wolfmed-look-puncture-moderate = a deep puncture
-wolfmed-look-puncture-severe = a wide puncture wound
-wolfmed-look-puncture-critical = a wound punched clean through
-wolfmed-look-avulsion-minor = a bite has torn the skin
-wolfmed-look-avulsion-moderate = a bite has torn flesh away
-wolfmed-look-avulsion-severe = a bite has torn a chunk out
-wolfmed-look-claw-minor = raked by claws
-wolfmed-look-claw-moderate = deep, ragged claw gashes
-wolfmed-look-claw-severe = clawed to the meat in long furrows
-wolfmed-look-arterial = [color=crimson]an artery cut open[/color]
-wolfmed-look-incision = an open surgical incision
-wolfmed-look-surgical-scar = a neat surgical scar
+# Порізи і проколи.
+wolfmed-look-cut-minor = неглибокий поріз
+wolfmed-look-cut-moderate = глибокий поріз
+wolfmed-look-cut-severe = зяючий поріз
+wolfmed-look-cut-critical = м'ясо відкрите
+wolfmed-look-puncture-minor = невеликий прокол
+wolfmed-look-puncture-moderate = глибокий прокол
+wolfmed-look-puncture-severe = широка проколота рана
+wolfmed-look-puncture-critical = рана, пробита наскрізь
+wolfmed-look-avulsion-minor = укус відірвав шкіру
+wolfmed-look-avulsion-moderate = укус відірвав м'ясо
+wolfmed-look-avulsion-severe = укус вирвав шматок
+wolfmed-look-claw-minor = подряпане кігтями
+wolfmed-look-claw-moderate = глибокі рвані подряпини від кігтів
+wolfmed-look-claw-severe = розірване кігтями до м'яса довгими борознами
+wolfmed-look-arterial = [color=crimson]артерія розрізана[/color]
+wolfmed-look-incision = відкритий хірургічний розріз
+wolfmed-look-surgical-scar = акуратний хірургічний шрам
 
-# Gunshots. A round still in there reads as a hole with nothing coming back out of it.
-wolfmed-look-graze = a bullet graze
-wolfmed-look-gunshot-minor = a bullet hole
-wolfmed-look-gunshot-moderate = a bullet wound
-wolfmed-look-gunshot-severe = a wide gunshot wound
-wolfmed-look-gunshot-critical = a gunshot wound torn wide open
-wolfmed-look-lodged-round = a bullet hole with no exit
-wolfmed-look-shrapnel-minor = a metal fragment standing out of the skin
-wolfmed-look-shrapnel-moderate = metal fragments standing out of the skin
-wolfmed-look-shrapnel-severe = peppered with metal fragments
+# Поранення кулями. Раунд, що досі всередині, виглядає як отвір, з якого нічого не витікає.
+wolfmed-look-graze = дотичне поранення кулею
+wolfmed-look-gunshot-minor = кульовий отвір
+wolfmed-look-gunshot-moderate = кульове поранення
+wolfmed-look-gunshot-severe = широке кульове поранення
+wolfmed-look-gunshot-critical = кульове поранення, розірване настіж
+wolfmed-look-lodged-round = кульовий отвір без виходу
+wolfmed-look-shrapnel-minor = металевий уламок, що стирчить зі шкіри
+wolfmed-look-shrapnel-moderate = металеві уламки, що стирчать зі шкіри
+wolfmed-look-shrapnel-severe = розсіяне металевими уламками
 
-# Burns, cold and acid.
-wolfmed-look-burn-minor = reddened skin
-wolfmed-look-burn-moderate = blistered skin
-wolfmed-look-burn-severe = a raw, weeping burn
-wolfmed-look-burn-critical = skin burned black
-wolfmed-look-charring-moderate = charred black skin
-wolfmed-look-charring-severe = dead, charred tissue
-wolfmed-look-charring-critical = burnt to a blackened crust
-wolfmed-look-frostbite-minor = pale, waxy skin
-wolfmed-look-frostbite-moderate = white, hard skin
-wolfmed-look-frostbite-severe = grey, hard skin
-wolfmed-look-frostbite-critical = blackened at the extremities
-wolfmed-look-chemical-minor = reddened, raw skin
-wolfmed-look-chemical-moderate = skin eaten away
-wolfmed-look-chemical-severe = skin eaten down through the flesh
-wolfmed-look-electrical-minor = a small scorch mark
-wolfmed-look-electrical-moderate = a blackened entry burn
-wolfmed-look-electrical-severe = a deep electrical burn
-wolfmed-look-electrical-critical = burnt, split skin
-wolfmed-look-internal-burn-self = something burns deep inside
+# Опіки, холод і кислота.
+wolfmed-look-burn-minor = почервоніла шкіра
+wolfmed-look-burn-moderate = пухирчаста шкіра
+wolfmed-look-burn-severe = сирій, що сочиться, опік
+wolfmed-look-burn-critical = шкіра обгоріла чорною
+wolfmed-look-charring-moderate = обгоріла чорна шкіра
+wolfmed-look-charring-severe = мертва, обгоріла тканина
+wolfmed-look-charring-critical = обгоріла до чорної кірки
+wolfmed-look-frostbite-minor = бліда, воскова шкіра
+wolfmed-look-frostbite-moderate = біла, тверда шкіра
+wolfmed-look-frostbite-severe = сіра, тверда шкіра
+wolfmed-look-frostbite-critical = почорніла на кінцівках
+wolfmed-look-chemical-minor = почервоніла, сира шкіра
+wolfmed-look-chemical-moderate = шкіра з'їдена
+wolfmed-look-chemical-severe = шкіра з'їдена до м'яса
+wolfmed-look-electrical-minor = невелика опікова пляма
+wolfmed-look-electrical-moderate = почорнілий вхідний опік
+wolfmed-look-electrical-severe = глибокий електричний опік
+wolfmed-look-electrical-critical = обгоріла, розтріскана шкіра
+wolfmed-look-internal-burn-self = щось пече глибоко всередині
 
-# Bone. Only a bone out of line or through the skin shows; the rest is something you feel.
-wolfmed-look-fracture-displaced = [color=orange]bent at a wrong angle[/color]
-wolfmed-look-fracture-comminuted = [color=crimson]bone showing through the skin[/color]
-wolfmed-look-fracture-ache = it aches deeply when you move it
-wolfmed-look-fracture-ache-bad = it hurts sharply to move
-wolfmed-look-dislocation = [color=orange]sitting out of joint[/color]
-wolfmed-look-tendon-self = it will not answer properly
-wolfmed-look-concussion-self = your head is swimming
-wolfmed-look-concussion-severe = unfocused eyes, slow to follow anything
+# Кістка. Лише кістка, що вийшла з ладу або пройшла крізь шкіру, показується; решта — те, що ви відчуваєте.
+wolfmed-look-fracture-displaced = [color=orange]зігнуте під неправильним кутом[/color]
+wolfmed-look-fracture-comminuted = [color=crimson]кістка показується крізь шкіру[/color]
+wolfmed-look-fracture-ache = болить глибоко при русі
+wolfmed-look-fracture-ache-bad = болить гостро при русі
+wolfmed-look-dislocation = [color=orange]суглоб вивихнутий[/color]
+wolfmed-look-tendon-self = не відповідає належним чином
+wolfmed-look-concussion-self = голова пливе
+wolfmed-look-concussion-severe = не сфокусовані очі, повільно стежать за будь-чим
 
-# Missing flesh.
-wolfmed-look-dismemberment = [color=crimson]torn off at the joint[/color]
-wolfmed-look-stump = [color=crimson]ends in a stump[/color]
-wolfmed-look-necrosis = [color=purple]dark, dead-looking tissue[/color]
+# Відсутнє м'ясо.
+wolfmed-look-dismemberment = [color=crimson]відірване в суглобі[/color]
+wolfmed-look-stump = [color=crimson]закінчується культя[/color]
+wolfmed-look-necrosis = [color=purple]темна, мертво виглядаюча тканина[/color]
 
-# Chassis. Never flesh words.
-wolfmed-look-chassis-minor = scraped plating
-wolfmed-look-chassis-moderate = buckled plating
-wolfmed-look-chassis-severe = plating torn open
-wolfmed-look-chassis-critical = the casing caved in
-wolfmed-look-dent-minor = a shallow dent
-wolfmed-look-dent-moderate = a deep dent
-wolfmed-look-dent-severe = plating hammered out of shape
-wolfmed-look-breach-minor = a punched hole with fluid seeping out
-wolfmed-look-breach-moderate = a torn breach running fluid
-wolfmed-look-breach-severe = [color=orange]a gaping breach, fluid running freely[/color]
-wolfmed-look-short-minor = scorch marks around a seam
-wolfmed-look-short-moderate = [color=yellow]sparks spitting from a seam[/color]
-wolfmed-look-short-severe = [color=yellow]sparks arcing across the plating[/color]
-wolfmed-look-servo-severe = hanging slack and unmoving
-wolfmed-look-servo-slack = it answers slowly and badly
-wolfmed-look-overheat-hot = giving off heat
-wolfmed-look-overheat-overheated = [color=orange]heat shimmering off it[/color]
-wolfmed-look-overheat-self = it runs uncomfortably hot
-wolfmed-look-frame-displaced = [color=orange]the frame bent out of true[/color]
-wolfmed-look-frame-comminuted = [color=crimson]the frame shattered, plating splayed open[/color]
+# Шасі. Ніколи не слова плоті.
+wolfmed-look-chassis-minor = подряпана обшивка
+wolfmed-look-chassis-moderate = прогнута обшивка
+wolfmed-look-chassis-severe = обшивка розірвана
+wolfmed-look-chassis-critical = корпус провалений
+wolfmed-look-dent-minor = неглибока вм'ятина
+wolfmed-look-dent-moderate = глибока вм'ятина
+wolfmed-look-dent-severe = обшивка вибита з форми
+wolfmed-look-breach-minor = пробитий отвір, з якого сочиться рідина
+wolfmed-look-breach-moderate = розірвана пробоїна, що витікає
+wolfmed-look-breach-severe = [color=orange]зяюча пробоїна, рідина витікає вільно[/color]
+wolfmed-look-short-minor = опікові сліди навколо шва
+wolfmed-look-short-moderate = [color=yellow]іскри сиплються зі шва[/color]
+wolfmed-look-short-severe = [color=yellow]іскри дугами через обшивку[/color]
+wolfmed-look-servo-severe = висить розслаблено і не рухається
+wolfmed-look-servo-slack = відповідає повільно і погано
+wolfmed-look-overheat-hot = випромінює тепло
+wolfmed-look-overheat-overheated = [color=orange]теплове мерехтіння[/color]
+wolfmed-look-overheat-self = працює некомфортно гаряче
+wolfmed-look-frame-displaced = [color=orange]рама зігнута з ладу[/color]
+wolfmed-look-frame-comminuted = [color=crimson]рама розтрощена, обшивка розкрита[/color]
 
-# Slime.
-wolfmed-look-slime-blunt-minor = a dented smear in the membrane
-wolfmed-look-slime-blunt-moderate = a deep dent in the membrane
-wolfmed-look-slime-blunt-severe = the membrane collapsed inward
-wolfmed-look-slime-blunt-critical = the membrane caved in
-wolfmed-look-slime-slash-minor = a shallow split in the membrane
-wolfmed-look-slime-slash-moderate = a deep split in the membrane
-wolfmed-look-slime-slash-severe = a gaping split leaking slime
-wolfmed-look-slime-slash-critical = the membrane laid open
-wolfmed-look-slime-piercing-minor = a small hole in the membrane
-wolfmed-look-slime-piercing-moderate = a deep hole in the membrane
-wolfmed-look-slime-piercing-severe = a wide hole leaking slime
-wolfmed-look-slime-piercing-critical = a hole punched clean through
-wolfmed-look-slime-burn-minor = clouded membrane
-wolfmed-look-slime-burn-moderate = blistered membrane
-wolfmed-look-slime-burn-severe = curdled membrane
-wolfmed-look-slime-burn-critical = membrane burned away
+# Слиз.
+wolfmed-look-slime-blunt-minor = вм'ятина в мембрані
+wolfmed-look-slime-blunt-moderate = глибока вм'ятина в мембрані
+wolfmed-look-slime-blunt-severe = мембрана провалилася всередину
+wolfmed-look-slime-blunt-critical = мембрана провалилася
+wolfmed-look-slime-slash-minor = неглибокий розріз мембрани
+wolfmed-look-slime-slash-moderate = глибокий розріз мембрани
+wolfmed-look-slime-slash-severe = зяючий розріз, що витікає слизом
+wolfmed-look-slime-slash-critical = мембрана розкрита
+wolfmed-look-slime-piercing-minor = невеликий отвір у мембрані
+wolfmed-look-slime-piercing-moderate = глибокий отвір у мембрані
+wolfmed-look-slime-piercing-severe = широкий отвір, що витікає слизом
+wolfmed-look-slime-piercing-critical = отвір пробитий наскрізь
+wolfmed-look-slime-burn-minor = каламутна мембрана
+wolfmed-look-slime-burn-moderate = пухирчаста мембрана
+wolfmed-look-slime-burn-severe = зсідла мембрана
+wolfmed-look-slime-burn-critical = мембрана обгоріла
 
-# Plant.
-wolfmed-look-plant-blunt-minor = a bruised stem
-wolfmed-look-plant-blunt-moderate = a crushed stem
-wolfmed-look-plant-blunt-severe = a badly crushed stem
-wolfmed-look-plant-blunt-critical = the stem pulped
-wolfmed-look-plant-slash-minor = a shallow cut in the bark
-wolfmed-look-plant-slash-moderate = a deep cut in the bark
-wolfmed-look-plant-slash-severe = a split running through the stem
-wolfmed-look-plant-slash-critical = the stem split open
-wolfmed-look-plant-piercing-minor = a small bore hole
-wolfmed-look-plant-piercing-moderate = a deep bore hole
-wolfmed-look-plant-piercing-severe = a wide bore through the stem
-wolfmed-look-plant-piercing-critical = the stem bored through
-wolfmed-look-plant-burn-minor = scorched leaves
-wolfmed-look-plant-burn-moderate = blackened leaves
-wolfmed-look-plant-burn-severe = a charred stem
-wolfmed-look-plant-burn-critical = burned to cinder
+# Рослина.
+wolfmed-look-plant-blunt-minor = забитий стебло
+wolfmed-look-plant-blunt-moderate = розчавлене стебло
+wolfmed-look-plant-blunt-severe = сильно розчавлене стебло
+wolfmed-look-plant-blunt-critical = стебло розплющене
+wolfmed-look-plant-slash-minor = неглибокий поріз кори
+wolfmed-look-plant-slash-moderate = глибокий поріз кори
+wolfmed-look-plant-slash-severe = розріз вздовж стебла
+wolfmed-look-plant-slash-critical = стебло розколоте
+wolfmed-look-plant-piercing-minor = невеликий отвір
+wolfmed-look-plant-piercing-moderate = глибокий отвір
+wolfmed-look-plant-piercing-severe = широкий отвір через стебло
+wolfmed-look-plant-piercing-critical = стебло пробите наскрізь
+wolfmed-look-plant-burn-minor = обгоріле листя
+wolfmed-look-plant-burn-moderate = почорніле листя
+wolfmed-look-plant-burn-severe = обгоріле стебло
+wolfmed-look-plant-burn-critical = згоріло до попелу
 
-# LOOK2: row labels. Two to four words each; the sentences above are what the chip says on hover.
+# LOOK2: позначки рядків. Два-чотири слова кожна; речення вище — це те, що чіп каже при наведенні.
 
-# Blood, treatment, infection and what the patient alone knows.
-wolfmed-look-bleed-oozing-short = oozing blood
-wolfmed-look-bleed-flowing-short = bleeding freely
-wolfmed-look-bleed-spurting-short = spurting blood
-wolfmed-look-bleed-oozing-mechanical-short = weeping fluid
-wolfmed-look-bleed-flowing-mechanical-short = leaking fluid
-wolfmed-look-bleed-spurting-mechanical-short = spraying fluid
-wolfmed-look-soaking-short = blood soaking through
-wolfmed-look-soaking-mechanical-short = fluid soaking through
-wolfmed-look-treatment-bandaged-short = bandaged
-wolfmed-look-treatment-clamped-short = clamped
-wolfmed-look-treatment-sutured-short = stitched
-wolfmed-look-treatment-cauterized-short = seared shut
-wolfmed-look-splint-gauze-short = gauze wrap
-wolfmed-look-splint-splint-short = splinted
-wolfmed-look-splint-splintimprovised-short = rough splint
-wolfmed-look-splint-splinttribal-short = wooden splint
-wolfmed-look-tourniquet-short = tourniquet
-wolfmed-look-infection-local-short = red and inflamed
-wolfmed-look-infection-spreading-short = red streaks
+# Кров, лікування, інфекція і те, що знає лише пацієнт.
+wolfmed-look-bleed-oozing-short = капає кров
+wolfmed-look-bleed-flowing-short = вільно кровоточить
+wolfmed-look-bleed-spurting-short = б'є кров
+wolfmed-look-bleed-oozing-mechanical-short = випускає рідину
+wolfmed-look-bleed-flowing-mechanical-short = витікає рідина
+wolfmed-look-bleed-spurting-mechanical-short = розбризкує рідину
+wolfmed-look-soaking-short = кров просочується
+wolfmed-look-soaking-mechanical-short = рідина просочується
+wolfmed-look-treatment-bandaged-short = перев'язано
+wolfmed-look-treatment-clamped-short = затиснуто
+wolfmed-look-treatment-sutured-short = зашито
+wolfmed-look-treatment-cauterized-short = припечене
+wolfmed-look-splint-gauze-short = марлева пов'язка
+wolfmed-look-splint-splint-short = у шині
+wolfmed-look-splint-splintimprovised-short = груба шина
+wolfmed-look-splint-splinttribal-short = дерев'яна шина
+wolfmed-look-tourniquet-short = джгут
+wolfmed-look-infection-local-short = червоне і запалене
+wolfmed-look-infection-spreading-short = червоні смуги
 wolfmed-look-scars-short = { $count } { $count ->
-    [one] scar
-   *[other] scars
+    [one] шрам
+   *[other] шрамів
 }
-wolfmed-look-numb-short = numb
+wolfmed-look-numb-short = оніміло
 
-# Bruising and crushing.
-wolfmed-look-bruise-minor-short = faint bruising
-wolfmed-look-bruise-moderate-short = dark bruising
-wolfmed-look-bruise-severe-short = deep bruising
-wolfmed-look-bruise-critical-short = black bruising
-wolfmed-look-crush-moderate-short = crushed and swollen
-wolfmed-look-crush-severe-short = badly crushed
+# Синці і роздавлення.
+wolfmed-look-bruise-minor-short = легкі синці
+wolfmed-look-bruise-moderate-short = темні синці
+wolfmed-look-bruise-severe-short = глибокі синці
+wolfmed-look-bruise-critical-short = чорні синці
+wolfmed-look-crush-moderate-short = роздавлене і набрякле
+wolfmed-look-crush-severe-short = сильно роздавлене
 
-# Cuts and punctures.
-wolfmed-look-cut-minor-short = shallow cut
-wolfmed-look-cut-moderate-short = deep cut
-wolfmed-look-cut-severe-short = gaping cut
-wolfmed-look-cut-critical-short = flesh laid open
-wolfmed-look-puncture-minor-short = small puncture
-wolfmed-look-puncture-moderate-short = deep puncture
-wolfmed-look-puncture-severe-short = wide puncture
-wolfmed-look-puncture-critical-short = punched through
-wolfmed-look-avulsion-minor-short = bite, torn skin
-wolfmed-look-avulsion-moderate-short = bite, torn flesh
-wolfmed-look-avulsion-severe-short = chunk torn out
-wolfmed-look-claw-minor-short = claw marks
-wolfmed-look-claw-moderate-short = claw gashes
-wolfmed-look-claw-severe-short = clawed open
-wolfmed-look-arterial-short = cut artery
-wolfmed-look-incision-short = open incision
-wolfmed-look-surgical-scar-short = surgical scar
+# Порізи і проколи.
+wolfmed-look-cut-minor-short = неглибокий поріз
+wolfmed-look-cut-moderate-short = глибокий поріз
+wolfmed-look-cut-severe-short = зяючий поріз
+wolfmed-look-cut-critical-short = м'ясо відкрите
+wolfmed-look-puncture-minor-short = невеликий прокол
+wolfmed-look-puncture-moderate-short = глибокий прокол
+wolfmed-look-puncture-severe-short = широкий прокол
+wolfmed-look-puncture-critical-short = пробито наскрізь
+wolfmed-look-avulsion-minor-short = укус, відірвана шкіра
+wolfmed-look-avulsion-moderate-short = укус, відірване м'ясо
+wolfmed-look-avulsion-severe-short = вирваний шматок
+wolfmed-look-claw-minor-short = подряпини кігтями
+wolfmed-look-claw-moderate-short = рвані подряпини
+wolfmed-look-claw-severe-short = розірване кігтями
+wolfmed-look-arterial-short = перерізана артерія
+wolfmed-look-incision-short = відкритий розріз
+wolfmed-look-surgical-scar-short = хірургічний шрам
 
-# Gunshots.
-wolfmed-look-graze-short = bullet graze
-wolfmed-look-gunshot-minor-short = bullet hole
-wolfmed-look-gunshot-moderate-short = bullet wound
-wolfmed-look-gunshot-severe-short = wide gunshot
-wolfmed-look-gunshot-critical-short = gunshot torn open
-wolfmed-look-lodged-round-short = bullet, no exit
-wolfmed-look-shrapnel-minor-short = metal fragment
-wolfmed-look-shrapnel-moderate-short = metal fragments
-wolfmed-look-shrapnel-severe-short = peppered with metal
+# Поранення кулями.
+wolfmed-look-graze-short = дотичне поранення
+wolfmed-look-gunshot-minor-short = кульовий отвір
+wolfmed-look-gunshot-moderate-short = кульове поранення
+wolfmed-look-gunshot-severe-short = широке кульове
+wolfmed-look-gunshot-critical-short = кульове розірване
+wolfmed-look-lodged-round-short = куля без виходу
+wolfmed-look-shrapnel-minor-short = металевий уламок
+wolfmed-look-shrapnel-moderate-short = металеві уламки
+wolfmed-look-shrapnel-severe-short = розсіяне металом
 
-# Burns, cold and acid.
-wolfmed-look-burn-minor-short = reddened skin
-wolfmed-look-burn-moderate-short = blistered skin
-wolfmed-look-burn-severe-short = raw burn
-wolfmed-look-burn-critical-short = burned black
-wolfmed-look-charring-moderate-short = charred skin
-wolfmed-look-charring-severe-short = charred tissue
-wolfmed-look-charring-critical-short = blackened crust
-wolfmed-look-frostbite-minor-short = waxy skin
-wolfmed-look-frostbite-moderate-short = frozen white
-wolfmed-look-frostbite-severe-short = frozen grey
-wolfmed-look-frostbite-critical-short = blackened extremities
-wolfmed-look-chemical-minor-short = raw skin
-wolfmed-look-chemical-moderate-short = skin eaten away
-wolfmed-look-chemical-severe-short = eaten to the flesh
-wolfmed-look-electrical-minor-short = scorch mark
-wolfmed-look-electrical-moderate-short = entry burn
-wolfmed-look-electrical-severe-short = deep electrical burn
-wolfmed-look-electrical-critical-short = split, burnt skin
-wolfmed-look-internal-burn-self-short = burns inside
+# Опіки, холод і кислота.
+wolfmed-look-burn-minor-short = почервоніла шкіра
+wolfmed-look-burn-moderate-short = пухирчаста шкіра
+wolfmed-look-burn-severe-short = сирій опік
+wolfmed-look-burn-critical-short = обгоріло чорною
+wolfmed-look-charring-moderate-short = обгоріла шкіра
+wolfmed-look-charring-severe-short = обгоріла тканина
+wolfmed-look-charring-critical-short = чорна кірка
+wolfmed-look-frostbite-minor-short = воскова шкіра
+wolfmed-look-frostbite-moderate-short = замерзле біле
+wolfmed-look-frostbite-severe-short = замерзле сіре
+wolfmed-look-frostbite-critical-short = почорнілі кінцівки
+wolfmed-look-chemical-minor-short = сира шкіра
+wolfmed-look-chemical-moderate-short = шкіра з'їдена
+wolfmed-look-chemical-severe-short = з'їдено до м'яса
+wolfmed-look-electrical-minor-short = опікова пляма
+wolfmed-look-electrical-moderate-short = вхідний опік
+wolfmed-look-electrical-severe-short = глибокий електричний опік
+wolfmed-look-electrical-critical-short = розтріскана шкіра
+wolfmed-look-internal-burn-self-short = пече всередині
 
-# Bone, joints and the head.
-wolfmed-look-fracture-displaced-short = bent wrong
-wolfmed-look-fracture-comminuted-short = bone through skin
-wolfmed-look-fracture-ache-short = aches to move
-wolfmed-look-fracture-ache-bad-short = sharp on movement
-wolfmed-look-dislocation-short = out of joint
-wolfmed-look-tendon-self-short = answers badly
-wolfmed-look-concussion-self-short = head swimming
-wolfmed-look-concussion-severe-short = unfocused eyes
+# Кістка, суглоби і голова.
+wolfmed-look-fracture-displaced-short = зігнуто неправильно
+wolfmed-look-fracture-comminuted-short = кістка крізь шкіру
+wolfmed-look-fracture-ache-short = болить при русі
+wolfmed-look-fracture-ache-bad-short = гостро при русі
+wolfmed-look-dislocation-short = вивих
+wolfmed-look-tendon-self-short = відповідає погано
+wolfmed-look-concussion-self-short = голова пливе
+wolfmed-look-concussion-severe-short = не сфокусовані очі
 
-# Missing flesh.
-wolfmed-look-dismemberment-short = torn off
-wolfmed-look-stump-short = a stump
-wolfmed-look-necrosis-short = dead tissue
+# Відсутнє м'ясо.
+wolfmed-look-dismemberment-short = відірвано
+wolfmed-look-stump-short = куля
+wolfmed-look-necrosis-short = мертва тканина
 
-# Chassis.
-wolfmed-look-chassis-minor-short = scraped plating
-wolfmed-look-chassis-moderate-short = buckled plating
-wolfmed-look-chassis-severe-short = plating torn open
-wolfmed-look-chassis-critical-short = casing caved in
-wolfmed-look-dent-minor-short = shallow dent
-wolfmed-look-dent-moderate-short = deep dent
-wolfmed-look-dent-severe-short = plating hammered
-wolfmed-look-breach-minor-short = hole, seeping fluid
-wolfmed-look-breach-moderate-short = breach, running fluid
-wolfmed-look-breach-severe-short = gaping breach
-wolfmed-look-short-minor-short = scorched seam
-wolfmed-look-short-moderate-short = sparking seam
-wolfmed-look-short-severe-short = arcing sparks
-wolfmed-look-servo-severe-short = hanging slack
-wolfmed-look-servo-slack-short = answers slowly
-wolfmed-look-overheat-hot-short = giving off heat
-wolfmed-look-overheat-overheated-short = shimmering with heat
-wolfmed-look-overheat-self-short = runs hot
-wolfmed-look-frame-displaced-short = frame bent
-wolfmed-look-frame-comminuted-short = frame shattered
+# Шасі.
+wolfmed-look-chassis-minor-short = подряпана обшивка
+wolfmed-look-chassis-moderate-short = прогнута обшивка
+wolfmed-look-chassis-severe-short = обшивка розірвана
+wolfmed-look-chassis-critical-short = корпус провалений
+wolfmed-look-dent-minor-short = неглибока вм'ятина
+wolfmed-look-dent-moderate-short = глибока вм'ятина
+wolfmed-look-dent-severe-short = обшивка вибита
+wolfmed-look-breach-minor-short = отвір, сочиться
+wolfmed-look-breach-moderate-short = пробоїна, витікає
+wolfmed-look-breach-severe-short = зяюча пробоїна
+wolfmed-look-short-minor-short = опіковий шов
+wolfmed-look-short-moderate-short = іскристий шов
+wolfmed-look-short-severe-short = іскри дугами
+wolfmed-look-servo-severe-short = висить розслаблено
+wolfmed-look-servo-slack-short = відповідає повільно
+wolfmed-look-overheat-hot-short = випромінює тепло
+wolfmed-look-overheat-overheated-short = мерехтить від тепла
+wolfmed-look-overheat-self-short = працює гаряче
+wolfmed-look-frame-displaced-short = рама зігнута
+wolfmed-look-frame-comminuted-short = рама розтрощена
 
-# Slime.
-wolfmed-look-slime-blunt-minor-short = dented membrane
-wolfmed-look-slime-blunt-moderate-short = deep dent
-wolfmed-look-slime-blunt-severe-short = membrane collapsed
-wolfmed-look-slime-blunt-critical-short = membrane caved in
-wolfmed-look-slime-slash-minor-short = shallow split
-wolfmed-look-slime-slash-moderate-short = deep split
-wolfmed-look-slime-slash-severe-short = gaping split
-wolfmed-look-slime-slash-critical-short = membrane laid open
-wolfmed-look-slime-piercing-minor-short = small hole
-wolfmed-look-slime-piercing-moderate-short = deep hole
-wolfmed-look-slime-piercing-severe-short = wide hole
-wolfmed-look-slime-piercing-critical-short = punched through
-wolfmed-look-slime-burn-minor-short = clouded membrane
-wolfmed-look-slime-burn-moderate-short = blistered membrane
-wolfmed-look-slime-burn-severe-short = curdled membrane
-wolfmed-look-slime-burn-critical-short = membrane burned away
+# Слиз.
+wolfmed-look-slime-blunt-minor-short = вм'ятина мембрани
+wolfmed-look-slime-blunt-moderate-short = глибока вм'ятина
+wolfmed-look-slime-blunt-severe-short = мембрана провалилася
+wolfmed-look-slime-blunt-critical-short = мембрана провалена
+wolfmed-look-slime-slash-minor-short = неглибокий розріз
+wolfmed-look-slime-slash-moderate-short = глибокий розріз
+wolfmed-look-slime-slash-severe-short = зяючий розріз
+wolfmed-look-slime-slash-critical-short = мембрана розкрита
+wolfmed-look-slime-piercing-minor-short = невеликий отвір
+wolfmed-look-slime-piercing-moderate-short = глибокий отвір
+wolfmed-look-slime-piercing-severe-short = широкий отвір
+wolfmed-look-slime-piercing-critical-short = пробито наскрізь
+wolfmed-look-slime-burn-minor-short = каламутна мембрана
+wolfmed-look-slime-burn-moderate-short = пухирчаста мембрана
+wolfmed-look-slime-burn-severe-short = зсідла мембрана
+wolfmed-look-slime-burn-critical-short = мембрана обгоріла
 
-# Plant.
-wolfmed-look-plant-blunt-minor-short = bruised stem
-wolfmed-look-plant-blunt-moderate-short = crushed stem
-wolfmed-look-plant-blunt-severe-short = badly crushed stem
-wolfmed-look-plant-blunt-critical-short = stem pulped
-wolfmed-look-plant-slash-minor-short = shallow cut
-wolfmed-look-plant-slash-moderate-short = deep cut
-wolfmed-look-plant-slash-severe-short = split stem
-wolfmed-look-plant-slash-critical-short = stem split open
-wolfmed-look-plant-piercing-minor-short = small bore hole
-wolfmed-look-plant-piercing-moderate-short = deep bore hole
-wolfmed-look-plant-piercing-severe-short = wide bore
-wolfmed-look-plant-piercing-critical-short = bored through
-wolfmed-look-plant-burn-minor-short = scorched leaves
-wolfmed-look-plant-burn-moderate-short = blackened leaves
-wolfmed-look-plant-burn-severe-short = charred stem
-wolfmed-look-plant-burn-critical-short = burned to cinder
+# Рослина.
+wolfmed-look-plant-blunt-minor-short = забите стебло
+wolfmed-look-plant-blunt-moderate-short = розчавлене стебло
+wolfmed-look-plant-blunt-severe-short = сильно розчавлене стебло
+wolfmed-look-plant-blunt-critical-short = стебло розплющене
+wolfmed-look-plant-slash-minor-short = неглибокий поріз
+wolfmed-look-plant-slash-moderate-short = глибокий поріз
+wolfmed-look-plant-slash-severe-short = розколоте стебло
+wolfmed-look-plant-slash-critical-short = стебло розколоте
+wolfmed-look-plant-piercing-minor-short = невеликий отвір
+wolfmed-look-plant-piercing-moderate-short = глибокий отвір
+wolfmed-look-plant-piercing-severe-short = широкий отвір
+wolfmed-look-plant-piercing-critical-short = пробите наскрізь
+wolfmed-look-plant-burn-minor-short = обгоріле листя
+wolfmed-look-plant-burn-moderate-short = почорніле листя
+wolfmed-look-plant-burn-severe-short = обгоріле стебло
+wolfmed-look-plant-burn-critical-short = згоріло до попелу
 
-# Evisceration (EVISC). Nothing covers this one: clothing does not close an abdomen.
+# ВИПОТОШЕННЯ (EVISC). Нічого не прикриває це: одяг не закриває живіт.
 
-wolfmed-look-evisceration = [color=crimson]their abdomen laid open, organs exposed[/color]
-wolfmed-look-evisceration-short = abdomen laid open
-wolfmed-look-chassis-breach = [color=orange]their torso plating peeled back, internals exposed[/color]
-wolfmed-look-chassis-breach-short = torso torn open
+wolfmed-look-evisceration = [color=crimson]живіт розкритий, органи оголені[/color]
+wolfmed-look-evisceration-short = живіт розкритий
+wolfmed-look-chassis-breach = [color=orange]обшивка тулуба відлуплена, внутрішності оголені[/color]
+wolfmed-look-chassis-breach-short = тулуб розірваний
 
-# ARREST: what anyone can see from across the room once the heart has stopped.
-wolfmed-look-appears-dead-self = You do not look alive.
-wolfmed-look-appears-dead-other = { CAPITALIZE(THE($target)) } appears to be dead.
+# АРЕШТ: що будь-хто може побачити з іншого кінця кімнати після зупинки серця.
+wolfmed-look-appears-dead-self = Ви не виглядаєте живим.
+wolfmed-look-appears-dead-other = { CAPITALIZE(THE($target)) } виглядає мертвим.
 
-# BRAIN: what a hand on the neck and an ear to the chest tell you.
-wolfmed-look-no-pulse-self = You cannot find your own pulse.
-wolfmed-look-no-pulse-other = { CAPITALIZE(THE($target)) } has no pulse.
-wolfmed-look-not-breathing-self = You are not breathing.
-wolfmed-look-not-breathing-other = { CAPITALIZE(THE($target)) } is not breathing.
+# BRAIN: що каже рука на шиї і вухо до грудей.
+wolfmed-look-no-pulse-self = Ви не можете знайти свій пульс.
+wolfmed-look-no-pulse-other = { CAPITALIZE(THE($target)) } не має пульсу.
+wolfmed-look-not-breathing-self = Ви не дихаєте.
+wolfmed-look-not-breathing-other = { CAPITALIZE(THE($target)) } не дихає.
 
-# M1a: the chest and the pulse, from the networked vitals (plan §4.5, §5.5).
-wolfmed-look-gasping-self = You are gasping for air.
-wolfmed-look-gasping-other = { CAPITALIZE(THE($target)) } is gasping for air.
-wolfmed-look-breathing-slow-self = Your breathing is slow and shallow.
-wolfmed-look-breathing-slow-other = { CAPITALIZE(THE($target)) } is breathing slowly and shallowly.
-wolfmed-look-pale-self = You look pale.
-wolfmed-look-pale-other = { CAPITALIZE(THE($target)) } looks pale.
-wolfmed-look-pulse-weak-self = You are pale and clammy, and your pulse is weak and fast.
-wolfmed-look-pulse-weak-other = { CAPITALIZE(THE($target)) } is pale and clammy, with a weak, rapid pulse.
-wolfmed-look-pulse-faint-self = You can barely find your own pulse.
-wolfmed-look-pulse-faint-other = { CAPITALIZE(THE($target)) } has a barely palpable pulse.
-wolfmed-look-shutdown-self = Nothing inside you is running.
-wolfmed-look-shutdown-other = Nothing inside { THE($target) } is running.
+# M1a: грудна клітка і пульс з мережевих життєвих показників (план §4.5, §5.5).
+wolfmed-look-gasping-self = Ви хапаєте повітря.
+wolfmed-look-gasping-other = { CAPITALIZE(THE($target)) } хапає повітря.
+wolfmed-look-breathing-slow-self = Ваше дихання повільне і поверхневе.
+wolfmed-look-breathing-slow-other = { CAPITALIZE(THE($target)) } дихає повільно і поверхнево.
+wolfmed-look-pale-self = Ви виглядаєте блідим.
+wolfmed-look-pale-other = { CAPITALIZE(THE($target)) } виглядає блідим.
+wolfmed-look-pulse-weak-self = Ви бліді і липкі, а пульс слабкий і частий.
+wolfmed-look-pulse-weak-other = { CAPITALIZE(THE($target)) } блідий і липкий, зі слабким, частим пульсом.
+wolfmed-look-pulse-faint-self = Ви ледве можете знайти свій пульс.
+wolfmed-look-pulse-faint-other = { CAPITALIZE(THE($target)) } має ледве відчутний пульс.
+wolfmed-look-shutdown-self = Нічого всередині вас не працює.
+wolfmed-look-shutdown-other = Нічого всередині { THE($target) } не працює.
 
-# M2 (plan §5.5): the medic's close-up signs. AVPU from the state and cause; lips and pupils from the vitals.
-wolfmed-look-avpu-alert = { CAPITALIZE(THE($target)) } is awake and answers you.
-wolfmed-look-avpu-voice = { CAPITALIZE(THE($target)) } is drowsy and responds only to voice.
-wolfmed-look-avpu-pain = { CAPITALIZE(THE($target)) } is out cold and stirs only to pain.
-wolfmed-look-avpu-unresponsive = { CAPITALIZE(THE($target)) } is unresponsive.
-wolfmed-look-blue-lips = { CAPITALIZE(POSS-ADJ($target)) } lips are blue.
-wolfmed-look-pupils-pinpoint = { CAPITALIZE(POSS-ADJ($target)) } pupils are pinpoint.
-wolfmed-look-pupils-unequal = { CAPITALIZE(POSS-ADJ($target)) } pupils are unequal, and { SUBJECT($target) } { CONJUGATE-BE($target) } confused.
-# M2 (plan §5.3, OD20): Play dead, seen from a distance.
-wolfmed-look-lifeless-other = { CAPITALIZE(THE($target)) } appears lifeless.
+# M2 (план §5.5): близькі ознаки медика. AVPU за станом і причиною; губи і зіниці за життєвими показниками.
+wolfmed-look-avpu-alert = { CAPITALIZE(THE($target)) } прокинувся і відповідає вам.
+wolfmed-look-avpu-voice = { CAPITALIZE(THE($target)) } сонливий і відповідає лише на голос.
+wolfmed-look-avpu-pain = { CAPITALIZE(THE($target)) } відключений і рухається лише від болю.
+wolfmed-look-avpu-unresponsive = { CAPITALIZE(THE($target)) } не реагує.
+wolfmed-look-blue-lips = Губи { CAPITALIZE(POSS-ADJ($target)) } сині.
+wolfmed-look-pupils-pinpoint = Зіниці { CAPITALIZE(POSS-ADJ($target)) } звужені до точки.
+wolfmed-look-pupils-unequal = Зіниці { CAPITALIZE(POSS-ADJ($target)) } нерівні, і { SUBJECT($target) } { CONJUGATE-BE($target) } розгубленим.
+# M2 (план §5.3, OD20): прикидаючись мертвим, видно здалеку.
+wolfmed-look-lifeless-other = { CAPITALIZE(THE($target)) } виглядає безжиттєвим.
 
-# P5-5: the chassis form of Onyx's health-examinable-part-bleeding. Nothing reads it yet.
-health-examinable-part-bleeding-mechanical = leaking fluid
+# P5-5: шасі-форма Onyx-рядка health-examinable-part-bleeding. Ніхто її ще не читає.
+health-examinable-part-bleeding-mechanical = витікає рідина

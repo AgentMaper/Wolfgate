@@ -1,51 +1,51 @@
-# Playtest 4, IV: the IV drip.
+# Playtest 4, IV: крапельниця.
 
-wolfmed-iv-verb-attach = Attach IV to { $target }
-wolfmed-iv-verb-detach = Take the needle out
-wolfmed-iv-verb-eject = Remove { $container }
-wolfmed-iv-verb-mode-take = Set to take blood
-wolfmed-iv-verb-mode-inject = Set to inject
-wolfmed-iv-verb-category-rate = Flow rate
-wolfmed-iv-verb-rate-stop = Stop ({ $rate } u/s)
-wolfmed-iv-verb-rate-slow = Slow ({ $rate } u/s)
-wolfmed-iv-verb-rate-normal = Normal ({ $rate } u/s)
-wolfmed-iv-verb-rate-fast = Fast ({ $rate } u/s)
+wolfmed-iv-verb-attach = Під'єднати крапельницю до { $target }
+wolfmed-iv-verb-detach = Вийняти голку
+wolfmed-iv-verb-eject = Зняти { $container }
+wolfmed-iv-verb-mode-take = Режим забору крові
+wolfmed-iv-verb-mode-inject = Режим введення
+wolfmed-iv-verb-category-rate = Швидкість потоку
+wolfmed-iv-verb-rate-stop = Зупинити ({ $rate } од./с)
+wolfmed-iv-verb-rate-slow = Повільно ({ $rate } од./с)
+wolfmed-iv-verb-rate-normal = Нормально ({ $rate } од./с)
+wolfmed-iv-verb-rate-fast = Швидко ({ $rate } од./с)
 
-wolfmed-iv-attach-begin-user = You begin attaching { THE($drip) } to { THE($target) }.
-wolfmed-iv-attach-begin-others = { CAPITALIZE(THE($user)) } begins attaching { THE($drip) } to { THE($target) }...
-wolfmed-iv-attach-done-user = You attach { THE($drip) } to { THE($target) }.
-wolfmed-iv-attach-done-others = { CAPITALIZE(THE($user)) } attaches { THE($drip) } to { THE($target) }.
-wolfmed-iv-detached = { CAPITALIZE(THE($target)) } is detached from { THE($drip) }.
-wolfmed-iv-ripped-patient = The IV needle is ripped out of you, leaving an open bleeding wound!
-wolfmed-iv-ripped-others = The IV needle is ripped out of { THE($target) }!
-wolfmed-iv-no-container = There's nothing attached to { THE($drip) }!
-wolfmed-iv-cannot-inject = You can't put a needle in { THE($target) }.
-wolfmed-iv-too-far = { CAPITALIZE(THE($target)) } is too far from { THE($drip) }.
-wolfmed-iv-not-empty = Something is already hanging on { THE($drip) }.
-wolfmed-iv-loaded = You hang { THE($container) } on { THE($drip) }.
-wolfmed-iv-mode-now-inject = { CAPITALIZE(THE($drip)) } is now injecting.
-wolfmed-iv-mode-now-take = { CAPITALIZE(THE($drip)) } is now taking blood.
-wolfmed-iv-rate-set = Flow set to { $rate } u/s.
-wolfmed-iv-pack-no-refill = A universal globin pack can't be refilled; hang a beaker or a jug to take blood.
+wolfmed-iv-attach-begin-user = Ви починаєте під'єднувати { THE($drip) } до { THE($target) }.
+wolfmed-iv-attach-begin-others = { CAPITALIZE(THE($user)) } починає під'єднувати { THE($drip) } до { THE($target) }...
+wolfmed-iv-attach-done-user = Ви під'єднуєте { THE($drip) } до { THE($target) }.
+wolfmed-iv-attach-done-others = { CAPITALIZE(THE($user)) } під'єднує { THE($drip) } до { THE($target) }.
+wolfmed-iv-detached = { CAPITALIZE(THE($target)) } від'єднаний від { THE($drip) }.
+wolfmed-iv-ripped-patient = Голку крапельниці вирвано з вас, залишивши відкриту кровоточиву рану!
+wolfmed-iv-ripped-others = Голку крапельниці вирвано з { THE($target) }!
+wolfmed-iv-no-container = До { THE($drip) } нічого не під'єднано!
+wolfmed-iv-cannot-inject = Не можна вставити голку в { THE($target) }.
+wolfmed-iv-too-far = { CAPITALIZE(THE($target)) } занадто далеко від { THE($drip) }.
+wolfmed-iv-not-empty = На { THE($drip) } вже щось висить.
+wolfmed-iv-loaded = Ви вішаєте { THE($container) } на { THE($drip) }.
+wolfmed-iv-mode-now-inject = { CAPITALIZE(THE($drip)) } тепер вводить.
+wolfmed-iv-mode-now-take = { CAPITALIZE(THE($drip)) } тепер забирає кров.
+wolfmed-iv-rate-set = Потік встановлено на { $rate } од./с.
+wolfmed-iv-pack-no-refill = Універсальний пакет глобіну не можна поповнити; для забору крові повісьте мензурку або глек.
 
-# Emotes the drip makes in chat, after its name.
-wolfmed-iv-pings = pings.
-wolfmed-iv-beeps = beeps loudly.
+# Емоції, які крапельниця видає в чат після свого імені.
+wolfmed-iv-pings = пищить.
+wolfmed-iv-beeps = голосно пищить.
 
-wolfmed-iv-examine-mode-inject = It is injecting at { $rate } u/s.
-wolfmed-iv-examine-mode-take = It is taking blood at { $rate } u/s.
-wolfmed-iv-examine-packs = Attached { $count ->
-    [one] is a universal globin pack
-   *[other] are { $count } universal globin packs
-}, { $units } u of globin left.
-wolfmed-iv-examine-opened = An opened universal globin pack hangs on the line with { $units } u left.
-wolfmed-iv-examine-pack-take = A universal globin pack can't be refilled: taking blood needs a beaker or a jug.
-wolfmed-iv-examine-pack-refused = Universal globin packs can't help { THE($target) }.
-wolfmed-iv-examine-container = Attached is { THE($container) } with { $units } u of liquid.
-wolfmed-iv-examine-container-empty = Attached is an empty { $container }.
-wolfmed-iv-examine-nothing = No container is attached.
-wolfmed-iv-examine-connected = { CAPITALIZE(THE($target)) } is connected.
-wolfmed-iv-examine-not-connected = Nothing is connected.
+wolfmed-iv-examine-mode-inject = Вона вводить зі швидкістю { $rate } од./с.
+wolfmed-iv-examine-mode-take = Вона забирає кров зі швидкістю { $rate } од./с.
+wolfmed-iv-examine-packs = Під'єднано { $count ->
+    [one] універсальний пакет глобіну
+   *[other] { $count } універсальних пакетів глобіну
+}, залишилося { $units } од. глобіну.
+wolfmed-iv-examine-opened = На лінії висить відкритий універсальний пакет глобіну з { $units } од. залишку.
+wolfmed-iv-examine-pack-take = Універсальний пакет глобіну не можна поповнити: для забору крові потрібна мензурка або глек.
+wolfmed-iv-examine-pack-refused = Універсальні пакети глобіну не допоможуть { THE($target) }.
+wolfmed-iv-examine-container = Під'єднано { THE($container) } з { $units } од. рідини.
+wolfmed-iv-examine-container-empty = Під'єднано порожній { $container }.
+wolfmed-iv-examine-nothing = Контейнер не під'єднано.
+wolfmed-iv-examine-connected = { CAPITALIZE(THE($target)) } під'єднаний.
+wolfmed-iv-examine-not-connected = Нічого не під'єднано.
 
-alerts-wolfmed-iv-connected-name = IV connected
-alerts-wolfmed-iv-connected-desc = An IV line is in your arm. Have it taken out, or bring the stand or the medic with you, before you move away, or it will be pulled out.
+alerts-wolfmed-iv-connected-name = Крапельниця під'єднана
+alerts-wolfmed-iv-connected-desc = Крапельниця у вашій руці. Вийміть її або візьміть стійку чи медика з собою, перш ніж відійти, інакше її вирвуть.

@@ -1,69 +1,69 @@
-wg-powder-toy-share = Share
-wg-powder-toy-share-tip = Puts what's on the screen in the gallery.
-wg-powder-toy-gallery = Gallery
-wg-powder-toy-gallery-tip = See and open what other players have made.
+wg-powder-toy-share = Поділитися
+wg-powder-toy-share-tip = Ставить те, що на екрані, у галерею.
+wg-powder-toy-gallery = Галерея
+wg-powder-toy-gallery-tip = Дивитися і відкривати те, що створили інші гравці.
 
-wg-powder-gallery-title = Powder Toy Gallery
-wg-powder-gallery-search = Search by name, author or description
-wg-powder-gallery-sort-top = Top
-wg-powder-gallery-sort-newest = Newest
-wg-powder-gallery-sort-yours = Yours
+wg-powder-gallery-title = Галерея Powder Toy
+wg-powder-gallery-search = Пошук за назвою, автором або описом
+wg-powder-gallery-sort-top = Топ
+wg-powder-gallery-sort-newest = Найновіші
+wg-powder-gallery-sort-yours = Ваші
 wg-powder-gallery-total = { $count ->
-    [one] 1 creation
-   *[other] { $count } creations
+    [one] 1 створення
+   *[other] { $count } створень
 }
-wg-powder-gallery-page = Page { $page } of { $pages }
-wg-powder-gallery-back = Previous page.
-wg-powder-gallery-next = Next page.
+wg-powder-gallery-page = Сторінка { $page } з { $pages }
+wg-powder-gallery-back = Попередня сторінка.
+wg-powder-gallery-next = Наступна сторінка.
 
-wg-powder-gallery-offline = Join a server to share and see creations.
-wg-powder-gallery-unavailable = The gallery isn't available right now.
-wg-powder-gallery-none = Nobody has shared anything yet. Be the first!
-wg-powder-gallery-none-yours = You haven't shared anything yet.
-wg-powder-gallery-none-found = No creations match your search.
+wg-powder-gallery-offline = Приєднайтеся до сервера, щоб ділитися і бачити створення.
+wg-powder-gallery-unavailable = Галерея зараз недоступна.
+wg-powder-gallery-none = Ніхто ще нічим не поділився. Будьте першим!
+wg-powder-gallery-none-yours = Ви ще нічим не поділилися.
+wg-powder-gallery-none-found = Жодне створення не відповідає пошуку.
 
-wg-powder-gallery-author = by { $author }
-wg-powder-gallery-facts = { $particles } particles, shared { $date }
+wg-powder-gallery-author = від { $author }
+wg-powder-gallery-facts = { $particles } частинок, поділено { $date }
 wg-powder-gallery-like = +1
-wg-powder-gallery-like-tip = Give this creation a +1.
-wg-powder-gallery-like-back = Take your +1 back.
-wg-powder-gallery-like-own = You can't give your own creation a +1.
+wg-powder-gallery-like-tip = Дати цьому створенню +1.
+wg-powder-gallery-like-back = Забрати свій +1 назад.
+wg-powder-gallery-like-own = Ви не можете дати +1 власному створенню.
 wg-powder-gallery-likes = { $count ->
-    [one] 1 like
-   *[other] { $count } likes
+    [one] 1 вподобання
+   *[other] { $count } вподобань
 }
 
-wg-powder-gallery-open = Open
-wg-powder-gallery-open-warning = This replaces what's on your screen.
-wg-powder-gallery-opening = Opening...
-wg-powder-gallery-opened = Opened "{ $title }".
-wg-powder-gallery-open-failed = That creation can't be opened right now. Try again in a minute.
-wg-powder-gallery-open-damaged = That creation is damaged and can't be opened.
-wg-powder-gallery-delete = Delete
-wg-powder-gallery-delete-warning = This deletes your creation and its likes for everyone.
-wg-powder-gallery-remove = Remove
-wg-powder-gallery-remove-warning = This hides it from everyone. "powdergallery restore { $id }" puts it back.
-wg-powder-gallery-gone = Removed from the gallery.
+wg-powder-gallery-open = Відкрити
+wg-powder-gallery-open-warning = Це замінить те, що на вашому екрані.
+wg-powder-gallery-opening = Відкриття...
+wg-powder-gallery-opened = Відкрито \"{ $title }\".
+wg-powder-gallery-open-failed = Це створення зараз не вдається відкрити. Спробуйте знову за хвилину.
+wg-powder-gallery-open-damaged = Це створення пошкоджене і не може бути відкрите.
+wg-powder-gallery-delete = Видалити
+wg-powder-gallery-delete-warning = Це видаляє ваше створення і його вподобання для всіх.
+wg-powder-gallery-remove = Видалити
+wg-powder-gallery-remove-warning = Це приховує його від усіх. \"powdergallery restore { $id }\" повертає.
+wg-powder-gallery-gone = Видалено з галереї.
 
-wg-powder-share-title = Share a Creation
-wg-powder-share-name = Name
-wg-powder-share-description = Description (optional)
-wg-powder-share-note = Everyone can see and open it. It shows your username, { $name }.
-wg-powder-share-send = Share
-wg-powder-share-sending = Sharing...
-wg-powder-share-empty = There's nothing on the screen to share yet.
-wg-powder-share-stopped = The game has stopped. Press Start Again first.
-wg-powder-share-too-big = There's too much going on to share this. Let it settle, or clear some of it, and try again.
-wg-powder-share-result-notitle = Give it a name first.
-wg-powder-share-result-invalid = The server didn't accept this creation.
-wg-powder-share-result-known = This creation is already in the gallery.
-wg-powder-share-result-removed = A moderator removed this creation, so it can't be shared again.
-wg-powder-share-result-dailylimit = You've shared as many creations as you can today. Try again tomorrow.
-wg-powder-share-result-toomany = You have as many creations in the gallery as you can. Delete one to share another.
-wg-powder-share-result-unavailable = The gallery isn't available right now. Try again in a minute.
+wg-powder-share-title = Поділитися створенням
+wg-powder-share-name = Назва
+wg-powder-share-description = Опис (необов'язково)
+wg-powder-share-note = Усі можуть бачити і відкривати. Показує ваше ім'я користувача, { $name }.
+wg-powder-share-send = Поділитися
+wg-powder-share-sending = Поширення...
+wg-powder-share-empty = На екрані ще нічого немає для поширення.
+wg-powder-share-stopped = Гра зупинилася. Спочатку натисніть "Почати знову".
+wg-powder-share-too-big = Занадто багато відбувається, щоб поділитися цим. Дайте йому влягтися або очистіть частину, потім спробуйте знову.
+wg-powder-share-result-notitle = Спочатку дайте назву.
+wg-powder-share-result-invalid = Сервер не прийняв це створення.
+wg-powder-share-result-known = Це створення вже є в галереї.
+wg-powder-share-result-removed = Модератор видалив це створення, тож його не можна поширити знову.
+wg-powder-share-result-dailylimit = Ви поділилися сьогодні стільки створень, скільки можна. Спробуйте завтра.
+wg-powder-share-result-toomany = У вас у галереї стільки створень, скільки можна. Видаліть одне, щоб поділитися іншим.
+wg-powder-share-result-unavailable = Галерея зараз недоступна. Спробуйте знову за хвилину.
 
-cmd-powdergallery-desc = Removes a creation from the Powder Toy gallery, or puts it back.
-cmd-powdergallery-help = Usage: powdergallery <remove|restore> <id>
-cmd-powdergallery-unknown = There is no creation { $id }.
-cmd-powdergallery-removed = Removed creation { $id }.
-cmd-powdergallery-restored = Restored creation { $id }.
+cmd-powdergallery-desc = Видаляє створення з галереї Powder Toy або повертає його.
+cmd-powdergallery-help = Використання: powdergallery <remove|restore> <id>
+cmd-powdergallery-unknown = Створення { $id } немає.
+cmd-powdergallery-removed = Видалено створення { $id }.
+cmd-powdergallery-restored = Відновлено створення { $id }.

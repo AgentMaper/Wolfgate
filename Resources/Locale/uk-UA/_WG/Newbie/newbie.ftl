@@ -1,23 +1,23 @@
 wg-newbie-examine = [color=lightgreen]{CAPITALIZE(SUBJECT($ent))} {CONJUGATE-BE($ent)} new around here.[/color]
 wg-newbie-ship-name = {$name} (L)
-wg-newbie-option-show-tag = Show My Newbie Tag (hiding it ends new player protection)
+wg-newbie-option-show-tag = Показувати мій тег новачка (приховування завершує захист нового гравця)
 guide-entry-wg-rule-conflict-six-new-players = Conflict Rule 6 - New Players
 
-wg-newbie-welcome-title = Welcome to Wolfgate
-wg-newbie-welcome-text = For your first {$hours} hours, a learner plate above your head and [bold](L)[/bold] after your ship's name tell other players you're new.
+wg-newbie-welcome-title = Ласкаво просимо до Wolfgate
+wg-newbie-welcome-text = Протягом ваших перших {$hours} годин табличка учня над головою та [bold](L)[/bold] після назви вашого корабля повідомляють іншим гравцям, що ви новачок.
 
-    - Press F1 to ask an admin a question through [bold]Ahelp[/bold].
-    - Press Numpad 0 to open the [bold]guidebook[/bold] for jobs, ships and rules.
-    - Conflict Rule 6 explains how the tag protects you and your crew.
-    - Hiding the tag in Options > Extra turns off that protection.
-wg-newbie-welcome-dont-show = Don't show this again
-wg-newbie-welcome-rules = Read the new player rules
-wg-newbie-welcome-ok = Got it
-wg-newbie-crew-title = Finding your first crew
-wg-newbie-crew-text = Want to learn the ropes before buying a ship? Join someone else's crew for a shift.
+    - Натисніть F1, щоб поставити запитання адміну через [bold]Ahelp[/bold].
+    - Натисніть Numpad 0, щоб відкрити [bold]довідник[/bold] за професіями, кораблями та правилами.
+    - Conflict Rule 6 пояснює, як тег захищає вас і ваш екіпаж.
+    - Приховування тегу в Параметрах > Додатково вимикає цей захист.
+wg-newbie-welcome-dont-show = Більше не показувати
+wg-newbie-welcome-rules = Прочитати правила для новачків
+wg-newbie-welcome-ok = Зрозуміло
+wg-newbie-crew-title = Пошук вашого першого екіпажу
+wg-newbie-crew-text = Хочете навчитися перед тим, як купувати корабель? Приєднайтеся до чийогось екіпажу на зміну.
 
-    Choose [bold]Crew[/bold] when you join the round, or ask on the station radio if anyone needs a hand.
-wg-newbie-crew-ok = Okay
+    Оберіть [bold]Екіпаж[/bold], коли приєднуєтеся до раунду, або запитайте по рації станції, чи потрібна комусь допомога.
+wg-newbie-crew-ok = Добре
 
-# Character editor
-wg-newbie-trait-blocked = [color=#ff8c00]You won't start with this trait while your newbie tag is active.[/color]
+# Редактор персонажа
+wg-newbie-trait-blocked = [color=#ff8c00]Ви не почнете з цією рисою, поки активний ваш тег новачка.[/color]

@@ -1,12 +1,12 @@
-# Playtest 3: the autodoc's own atmosphere. The readout beside the status, and the examine line for the seal.
+# Playtest 3: власна атмосфера автодока. Показник поруч зі статусом і рядок огляду печатки.
 
 wolfmed-autodoc-seal-open = КРИШКА ВІДКРИТА
-wolfmed-autodoc-seal-sealed = ГЕРМЕТИЧНО
-wolfmed-autodoc-seal-unpowered = НЕГЕРМЕТИЧНО: НЕМАЄ ЖИВЛЕННЯ
-wolfmed-autodoc-seal-breached = ПРОБОЇНА: ЗОВНІШНЯ АТМОСФЕРА
-wolfmed-autodoc-seal-vented = НЕГЕРМЕТИЧНО: ПРОВІТРЮВАННЯ
+wolfmed-autodoc-seal-sealed = ЗАПЕЧАТАНО
+wolfmed-autodoc-seal-unpowered = НЕ ЗАПЕЧАТАНО: НЕМАЄ ЖИВЛЕННЯ
+wolfmed-autodoc-seal-breached = ПРОБОЇНА КОРПУСУ: ЗОВНІШНЯ АТМОСФЕРА
+wolfmed-autodoc-seal-vented = НЕ ЗАПЕЧАТАНО: ВЕНТИЛЯЦІЯ
 
-wolfmed-autodoc-examine-seal-sealed = Ущільнення зачинені. Пацієнт дихає власним повітрям капсули.
-wolfmed-autodoc-examine-seal-unpowered = Без живлення ущільнення обвисли. Пацієнт дихає повітрям приміщення.
-wolfmed-autodoc-examine-seal-breached = [color=red]Корпус пробитий[/color], і всередину потрапляє зовнішнє повітря. Пробоїну можна заварити.
-wolfmed-autodoc-examine-seal-vented = Вентиляційні отвори відкриті. Пацієнт дихає повітрям приміщення.
+wolfmed-autodoc-examine-seal-sealed = Печатки закриті. Пацієнт дихає повітрям під.
+wolfmed-autodoc-examine-seal-unpowered = Печатки висять без живлення. Пацієнт дихає повітрям кімнати.
+wolfmed-autodoc-examine-seal-breached = [color=red]Корпус пробито[/color] і зовнішнє повітря потрапляє всередину. Зварювальний інструмент може закрити.
+wolfmed-autodoc-examine-seal-vented = Вентиляція відкрита. Пацієнт дихає повітрям кімнати.

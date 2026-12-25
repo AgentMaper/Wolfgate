@@ -1,249 +1,247 @@
-# Consciousness and painkillers (CONSC).
+# Свідомість і знеболювальні (CONSC).
 
-alerts-wolfmed-downed-name = Downed
-alerts-wolfmed-downed-desc = On the floor. You can crawl, talk and use what you carry.
+alerts-wolfmed-downed-name = Збитий
+alerts-wolfmed-downed-desc = На підлозі. Ви можете повзти, говорити і використовувати те, що несете.
 
-# Painkiller tiers, as the analyzer and the guidebook name them.
+# Рівні знеболювального, як їх називає аналізатор і гайдбук.
 
-wolfmed-pain-relief-tier-none = none
-wolfmed-pain-relief-tier-weak = weak
-wolfmed-pain-relief-tier-strong = strong
-wolfmed-pain-relief-tier-stimulant = stimulant
-wolfmed-pain-relief-tier-emergency = emergency
+wolfmed-pain-relief-tier-none = немає
+wolfmed-pain-relief-tier-weak = слабке
+wolfmed-pain-relief-tier-strong = сильне
+wolfmed-pain-relief-tier-stimulant = стимулятор
+wolfmed-pain-relief-tier-emergency = екстрене
 
 reagent-effect-guidebook-wolfmed-pain-relief =
     { $chance ->
-        [1] Relieves
-       *[other] chance to relieve
-    } pain at the { $tier } tier, worth { $strength } pain. Treats nothing.
+        [1] Полегшує
+       *[other] шанс полегшити
+    } біль на рівні { $tier }, вартістю { $strength } болю. Нічого не лікує.
 
-# Analyzer banners.
+# Банери аналізатора.
 
-health-analyzer-wound-pain-relief = Pain relief: { $tier }, { $seconds }s left. Masks pain only; treats nothing.
-health-analyzer-wound-sedation = Sedation { $percent }%. Breathing is depressed past 60%.
-health-analyzer-wound-banner-pain-relief = Pain relief
-health-analyzer-wound-banner-sedation = Sedation
+health-analyzer-wound-pain-relief = Знеболювання: { $tier }, залишилося { $seconds } с. Лише знімає біль; нічого не лікує.
+health-analyzer-wound-sedation = Седація { $percent }%. Дихання пригнічене понад 60%.
+health-analyzer-wound-banner-pain-relief = Знеболювання
+health-analyzer-wound-banner-sedation = Седація
 
-# Wolfmed's own painkiller ladder.
+# Власна шкала знеболювальних Wolfmed.
 
-reagent-name-wolfmed-analgesic = analgesic
-reagent-desc-wolfmed-analgesic = Eases moderate pain. Severe injuries can still keep you down.
+reagent-name-wolfmed-analgesic = аналгетик
+reagent-desc-wolfmed-analgesic = Полегшує помірний біль. При важких травмах ви все ще можете залишатися збитим.
 
-reagent-name-wolfmed-opiate = opiate
-reagent-desc-wolfmed-opiate = May end a pain faint. Slows movement and can suppress breathing with repeated doses. Severe trauma still needs treatment.
+reagent-name-wolfmed-opiate = опіат
+reagent-desc-wolfmed-opiate = Може припинити непритомність від болю. Сповільнює рух і може пригнічити дихання при повторних дозах. Важка травма все одно потребує лікування.
 
-reagent-name-wolfmed-stim = stim
-reagent-desc-wolfmed-stim = Suppresses pain for 15 seconds, then forces a 15-second crash. Cannot overcome severe trauma or blood loss.
+reagent-name-wolfmed-stim = стимулятор
+reagent-desc-wolfmed-stim = Пригнічує біль на 15 секунд, потім змушує 15-секундний крах. Не може подолати важку травму або втрату крові.
 
-# M1a: causes (plan §5.1-5.2). Every line that names a cause and promises anything is conditional, and the
-# blocked forms are shown while something else also holds the body.
+# M1a: причини (план §5.1-5.2). Кожен рядок, що називає причину і щось обіцяє, є умовним, а заблоковані форми показуються, коли щось інше також тримає тіло.
 
-wolfmed-condition-title-up = On your feet
-wolfmed-condition-title-dead = Dead
-wolfmed-condition-title-downed = Downed: { $cause }
-wolfmed-condition-title-out = Unconscious: { $cause }
-wolfmed-condition-cause-unknown = something else
+wolfmed-condition-title-up = На ногах
+wolfmed-condition-title-dead = Мертвий
+wolfmed-condition-title-downed = Збитий: { $cause }
+wolfmed-condition-title-out = Без свідомості: { $cause }
+wolfmed-condition-cause-unknown = щось інше
 wolfmed-condition-cause-with-source = { $cause } ({ $source })
-wolfmed-condition-source-unknown = unknown cause
-wolfmed-condition-blockers = Also: { $blockers }.
+wolfmed-condition-source-unknown = невідома причина
+wolfmed-condition-blockers = Також: { $blockers }.
 wolfmed-condition-chat = [color=#d9b38c]{ $message }[/color]
 
-wolfmed-condition-down = You collapse.
-wolfmed-condition-out = Everything goes dark.
-wolfmed-condition-wake = You come round.
-wolfmed-condition-wake-up = You come round and stand.
-wolfmed-condition-stand = You get up.
-wolfmed-condition-heart-restart = Your heart restarts.
-wolfmed-condition-heart-restart-still = Your heart restarts. Still down: { $cause }. { $help }
-wolfmed-condition-adrenaline-start = Adrenaline: you can crawl faster for a while.
-wolfmed-condition-adrenaline-end = The adrenaline fades.
+wolfmed-condition-down = Ви падаєте.
+wolfmed-condition-out = Все темніє.
+wolfmed-condition-wake = Ви приходите до тями.
+wolfmed-condition-wake-up = Ви приходите до тями і встаєте.
+wolfmed-condition-stand = Ви встаєте.
+wolfmed-condition-heart-restart = Ваше серце перезапускається.
+wolfmed-condition-heart-restart-still = Ваше серце перезапускається. Досі збитий: { $cause }. { $help }
+wolfmed-condition-adrenaline-start = Адреналін: ви можете повзти швидше деякий час.
+wolfmed-condition-adrenaline-end = Адреналін відступає.
 
-# Playtest 1: the patient feels a painkiller arrive and leave. Keys are built from the tier name.
-wolfmed-painkiller-takes-hold-weak = The painkiller takes the edge off.
-wolfmed-painkiller-takes-hold-strong = The opiate takes hold. Your movements feel sluggish.
-wolfmed-painkiller-takes-hold-stimulant = The stimulant kicks in.
-wolfmed-painkiller-takes-hold-emergency = The stim hits. Expect a crash in 15 seconds.
-wolfmed-painkiller-fading = The stronger painkiller wears off.
-wolfmed-painkiller-worn-off = The painkiller wears off.
+# Playtest 1: пацієнт відчуває прихід і зникнення знеболювального. Ключі будуються з назви рівня.
+wolfmed-painkiller-takes-hold-weak = Знеболювальне знімає гостроту.
+wolfmed-painkiller-takes-hold-strong = Опіат діє. Рухи відчуваються млявими.
+wolfmed-painkiller-takes-hold-stimulant = Стимулятор діє.
+wolfmed-painkiller-takes-hold-emergency = Стим б'є. Очікуйте крах через 15 секунд.
+wolfmed-painkiller-fading = Сильніше знеболювальне відступає.
+wolfmed-painkiller-worn-off = Знеболювальне відступило.
 
-wolfmed-cause-pain = pain
-wolfmed-cause-pain-symptom = Pain has you on the floor.
-wolfmed-cause-pain-help = A painkiller gets you moving, unless something else holds you. The wounds remain.
-wolfmed-cause-pain-help-mechanical = Sensors overloaded. Weld and cable the frame; painkillers do nothing.
-wolfmed-cause-pain-down = The pain drops you.
-wolfmed-cause-pain-wake = You come round, still in agony.
-wolfmed-cause-pain-stand = The pain eases. You stand.
+wolfmed-cause-pain = біль
+wolfmed-cause-pain-symptom = Біль тримає вас на підлозі.
+wolfmed-cause-pain-help = Знеболювальне поверне рух, якщо ніщо інше вас не тримає. Рани залишаються.
+wolfmed-cause-pain-help-mechanical = Сенсори перевантажені. Зваріть і прокладіть кабелі рами; знеболювальні не діють.
+wolfmed-cause-pain-down = Біль кладе вас.
+wolfmed-cause-pain-wake = Ви приходите до тями, все ще в agony.
+wolfmed-cause-pain-stand = Біль відступає. Ви встаєте.
 
-wolfmed-cause-pain-faint = a pain faint
-wolfmed-cause-pain-faint-title = Passed out: pain
-wolfmed-cause-pain-faint-symptom = Pain knocked you out.
-wolfmed-cause-pain-faint-help = You come round in seconds.
-wolfmed-cause-pain-faint-help-timed = Coming round in { $seconds } s.
-wolfmed-cause-pain-faint-help-blocked = The pain passes in seconds; something else keeps you under.
-wolfmed-cause-pain-faint-out = The pain takes you under.
+wolfmed-cause-pain-faint = непритомність від болю
+wolfmed-cause-pain-faint-title = Непритомний: біль
+wolfmed-cause-pain-faint-symptom = Біль вибив вас з свідомості.
+wolfmed-cause-pain-faint-help = Ви прийдете до тями за секунди.
+wolfmed-cause-pain-faint-help-timed = Прийдете до тями через { $seconds } с.
+wolfmed-cause-pain-faint-help-blocked = Біль мине за секунди; щось інше тримає вас під.
+wolfmed-cause-pain-faint-out = Біль тягне вас під.
 
-wolfmed-cause-blood = blood loss
-wolfmed-cause-blood-symptom = Light-headed and cold.
-wolfmed-cause-blood-help = Stop the bleeding. You need blood, not painkillers.
-wolfmed-cause-blood-help-out = You come round as your blood recovers, if the bleeding stops.
-wolfmed-cause-blood-help-out-blocked = You need blood, and the rest treated.
-wolfmed-cause-blood-down = You sink to the floor, light-headed.
-wolfmed-cause-blood-out = Everything goes grey.
-wolfmed-cause-blood-wake = You come round, weak and cold.
-wolfmed-cause-blood-stand = Steady enough to stand.
+wolfmed-cause-blood = втрата крові
+wolfmed-cause-blood-symptom = Запаморочення і холод.
+wolfmed-cause-blood-help = Зупиніть кровотечу. Вам потрібна кров, а не знеболювальні.
+wolfmed-cause-blood-help-out = Ви прийдете до тями, коли кров відновиться, якщо кровотеча зупиниться.
+wolfmed-cause-blood-help-out-blocked = Вам потрібна кров і лікування решти.
+wolfmed-cause-blood-down = Ви опускаєтеся на підлогу, запаморочені.
+wolfmed-cause-blood-out = Все сіріє.
+wolfmed-cause-blood-wake = Ви приходите до тями, слабкі і холодні.
+wolfmed-cause-blood-stand = Досить стійко, щоб стояти.
 
-wolfmed-cause-oil = hydraulic pressure low
-wolfmed-cause-oil-title-out = Shutdown: hydraulic pressure low
-wolfmed-cause-oil-symptom = Hydraulic pressure low. The frame cannot stand.
-wolfmed-cause-oil-help = Weld the breach, refill the hydraulic fluid.
-wolfmed-cause-oil-help-out = Weld the breach, refill the hydraulic fluid.
-wolfmed-cause-oil-help-out-blocked = Weld the breach, refill the hydraulic fluid. Something else also holds the chassis.
-wolfmed-cause-oil-down = Hydraulic pressure drops. Your frame sags.
-wolfmed-cause-oil-out = Hydraulic pressure failed. Shutting down.
-wolfmed-cause-oil-wake = Pressure restored. Online.
-wolfmed-cause-oil-stand = Pressure holds. You stand.
+wolfmed-cause-oil = гідравлічний тиск низький
+wolfmed-cause-oil-title-out = Вимкнено: гідравлічний тиск низький
+wolfmed-cause-oil-symptom = Гідравлічний тиск низький. Рама не може стояти.
+wolfmed-cause-oil-help = Заваріть пробоїну, поповніть гідравлічну рідину.
+wolfmed-cause-oil-help-out = Заваріть пробоїну, поповніть гідравлічну рідину.
+wolfmed-cause-oil-help-out-blocked = Заваріть пробоїну, поповніть гідравлічну рідину. Щось інше також тримає шасі.
+wolfmed-cause-oil-down = Гідравлічний тиск падає. Ваша рама провисає.
+wolfmed-cause-oil-out = Гідравлічний тиск відмовив. Вимикаюся.
+wolfmed-cause-oil-wake = Тиск відновлено. Онлайн.
+wolfmed-cause-oil-stand = Тиск тримає. Ви стоїте.
 
-wolfmed-cause-hypoxia = no oxygen
-wolfmed-cause-hypoxia-title-downed = Short of breath
-wolfmed-cause-hypoxia-source-airway = no air
-wolfmed-cause-hypoxia-source-lungs = lungs failing
-wolfmed-cause-hypoxia-source-circulation = poor circulation
-wolfmed-cause-hypoxia-source-sepsis = sepsis
-wolfmed-cause-hypoxia-source-sedation = breathing slowed
-wolfmed-cause-hypoxia-source-vacuum = vacuum exposure
-wolfmed-cause-hypoxia-symptom = You cannot get your breath.
-wolfmed-cause-hypoxia-help = Get to air. Treat what starves you of oxygen.
-wolfmed-cause-hypoxia-help-out = You need air or internals, and the cause treated.
-wolfmed-cause-hypoxia-down = Short of breath, you sink to the floor.
-wolfmed-cause-hypoxia-out = Your vision narrows to nothing.
-wolfmed-cause-hypoxia-wake = You come round gasping.
-wolfmed-cause-hypoxia-stand = Your breathing steadies.
+wolfmed-cause-hypoxia = немає кисню
+wolfmed-cause-hypoxia-title-downed = Не вистачає повітря
+wolfmed-cause-hypoxia-source-airway = немає повітря
+wolfmed-cause-hypoxia-source-lungs = легені відмовляють
+wolfmed-cause-hypoxia-source-circulation = поганий кровообіг
+wolfmed-cause-hypoxia-source-sepsis = сепсис
+wolfmed-cause-hypoxia-source-sedation = дихання сповільнене
+wolfmed-cause-hypoxia-source-vacuum = вплив вакууму
+wolfmed-cause-hypoxia-symptom = Ви не можете перевести подих.
+wolfmed-cause-hypoxia-help = Дістаньтеся повітря. Вилікуйте те, що позбавляє кисню.
+wolfmed-cause-hypoxia-help-out = Вам потрібне повітря або внутрішнє дихання і лікування причини.
+wolfmed-cause-hypoxia-down = Не вистачає повітря, і ви опускаєтеся на підлогу.
+wolfmed-cause-hypoxia-out = Ваш зір звужується до нічого.
+wolfmed-cause-hypoxia-wake = Ви приходите до тями, хапаючи повітря.
+wolfmed-cause-hypoxia-stand = Ваше дихання стабілізується.
 
-wolfmed-cause-sedation = overdose
-wolfmed-cause-sedation-title-downed = Drowsy
-wolfmed-cause-sedation-symptom = Painkillers are slowing you.
-wolfmed-cause-sedation-help = Wears off with time; naloxone reverses it. Another dose makes it worse.
-wolfmed-cause-sedation-help-out = Overdose. Breathing slowed. Naloxone reverses it, or it wears off with time.
-wolfmed-cause-sedation-down = You slump, eyelids drooping.
-wolfmed-cause-sedation-out = The painkillers drag you under.
-wolfmed-cause-sedation-wake = You surface, groggy.
-wolfmed-cause-sedation-stand = The drowsiness lifts.
+wolfmed-cause-sedation = передозування
+wolfmed-cause-sedation-title-downed = Сонливий
+wolfmed-cause-sedation-symptom = Знеболювальні вас сповільнюють.
+wolfmed-cause-sedation-help = Минає з часом; налоксон зворотньо діє. Ще одна доза робить гірше.
+wolfmed-cause-sedation-help-out = Передозування. Дихання сповільнене. Налоксон зворотньо діє або минає з часом.
+wolfmed-cause-sedation-down = Ви звалюєтеся, повіки важчають.
+wolfmed-cause-sedation-out = Знеболювальні тягнуть вас під.
+wolfmed-cause-sedation-wake = Ви спливаєте, розбиті.
+wolfmed-cause-sedation-stand = Сонливість відступає.
 
-wolfmed-cause-legs = legs
-wolfmed-cause-legs-symptom = Your legs will not hold you.
-wolfmed-cause-legs-help = Splint or repair a leg. You can crawl.
-wolfmed-cause-legs-down = Your legs give way.
-wolfmed-cause-legs-stand = You get your legs under you.
+wolfmed-cause-legs = ноги
+wolfmed-cause-legs-symptom = Ноги вас не тримають.
+wolfmed-cause-legs-help = Шинуйте або полагодьте ногу. Ви можете повзти.
+wolfmed-cause-legs-down = Ноги підкошуються.
+wolfmed-cause-legs-stand = Ви ставите ноги під себе.
 
-wolfmed-cause-crash = stim crash
-wolfmed-cause-crash-symptom = The stim wore off.
-wolfmed-cause-crash-help = Passes in seconds, unless something else holds you.
-wolfmed-cause-crash-down = The stim wears off. Your legs give out.
-wolfmed-cause-crash-stand = The crash passes.
+wolfmed-cause-crash = крах стимулятора
+wolfmed-cause-crash-symptom = Стимулятор відійшов.
+wolfmed-cause-crash-help = Минає за секунди, якщо ніщо інше вас не тримає.
+wolfmed-cause-crash-down = Стимулятор відходить. Ноги підкошуються.
+wolfmed-cause-crash-stand = Крах минає.
 
-wolfmed-cause-arrest = cardiac arrest
-wolfmed-cause-arrest-title = Cardiac arrest: { $source }
-wolfmed-cause-arrest-source-blood = blood loss
-wolfmed-cause-arrest-source-oxygen = no oxygen
-wolfmed-cause-arrest-source-heart = heart failure
-wolfmed-cause-arrest-source-sepsis = sepsis
-wolfmed-cause-arrest-source-shock = shock
-wolfmed-cause-arrest-source-other = unknown cause
-wolfmed-cause-arrest-symptom = Your heart has stopped.
-wolfmed-cause-arrest-help-out = Defibrillator needed. Brain injury in about a minute without CPR. You may let go.
-wolfmed-cause-arrest-out = Your heart stops.
+wolfmed-cause-arrest = зупинка серця
+wolfmed-cause-arrest-title = Зупинка серця: { $source }
+wolfmed-cause-arrest-source-blood = втрата крові
+wolfmed-cause-arrest-source-oxygen = немає кисню
+wolfmed-cause-arrest-source-heart = відмова серця
+wolfmed-cause-arrest-source-sepsis = сепсис
+wolfmed-cause-arrest-source-shock = шок
+wolfmed-cause-arrest-source-other = невідома причина
+wolfmed-cause-arrest-symptom = Ваше серце зупинилося.
+wolfmed-cause-arrest-help-out = Потрібен дефібрилятор. Пошкодження мозку приблизно за хвилину без СЛР. Ви можете відпустити.
+wolfmed-cause-arrest-out = Ваше серце зупиняється.
 
-wolfmed-cause-shutdown = shutdown
-wolfmed-cause-shutdown-title = Shutdown: { $source }
-wolfmed-cause-shutdown-source-power = no power
-wolfmed-cause-shutdown-source-pump = coolant pump offline
-wolfmed-cause-shutdown-source-fluid = hydraulic pressure lost
-wolfmed-cause-shutdown-symptom = Systems down. Without a pump or fluid the core is slowly burning out; a flat cell alone does no harm.
-wolfmed-cause-shutdown-help-out = A charged cell, a working pump or hydraulic fluid brings you back, unless something else holds you. You may let go.
-wolfmed-cause-shutdown-out = Power lost. Shutting down.
-wolfmed-cause-shutdown-wake = Systems online.
+wolfmed-cause-shutdown = вимкнення
+wolfmed-cause-shutdown-title = Вимкнення: { $source }
+wolfmed-cause-shutdown-source-power = немає живлення
+wolfmed-cause-shutdown-source-pump = охолоджувальна помпа не працює
+wolfmed-cause-shutdown-source-fluid = гідравлічний тиск втрачено
+wolfmed-cause-shutdown-symptom = Системи вимкнено. Без помпи або рідини ядро повільно вигорає; порожній акумулятор сам по собі не шкодить.
+wolfmed-cause-shutdown-help-out = Заряджений акумулятор, робоча помпа або гідравлічна рідина повернуть вас, якщо ніщо інше вас не тримає. Ви можете відпустити.
+wolfmed-cause-shutdown-out = Живлення втрачено. Вимикаюся.
+wolfmed-cause-shutdown-wake = Системи онлайн.
 
-wolfmed-cause-other = something else
+wolfmed-cause-other = щось інше
 
-# M1a: condition alerts. Short: clicking the alert gives the full text with what else holds you down.
+# M1a: сповіщення про стан. Коротко: клік по сповіщенню дає повний текст з тим, що ще тримає вас.
 
-alerts-wolfmed-downed-pain-name = Downed: pain
-alerts-wolfmed-downed-pain-desc = Pain has you down. Crawl and treat yourself. A painkiller gets you moving.
-alerts-wolfmed-downed-frame-name = Downed: frame damage
-alerts-wolfmed-downed-frame-desc = Sensors overloaded. The frame will not stand. Weld and cable to get moving.
-alerts-wolfmed-faint-pain-name = Passed out: pain
-alerts-wolfmed-faint-pain-desc = Knocked out by pain. Passes in seconds.
-alerts-wolfmed-downed-blood-name = Downed: blood loss
-alerts-wolfmed-downed-blood-desc = Light-headed and cold. Stop the bleeding. You need blood.
-alerts-wolfmed-out-blood-name = Unconscious: blood loss
-alerts-wolfmed-out-blood-desc = You come round as your blood recovers, if the bleeding stops.
-alerts-wolfmed-downed-oil-name = Downed: hydraulic pressure low
-alerts-wolfmed-downed-oil-desc = Hydraulic pressure low. Weld the breach, refill the hydraulic fluid.
-alerts-wolfmed-out-oil-name = Shutdown: hydraulic pressure low
-alerts-wolfmed-out-oil-desc = Shut down for lack of hydraulic pressure. Back online as it returns.
-alerts-wolfmed-downed-hypoxia-name = Short of breath
-alerts-wolfmed-downed-hypoxia-desc = Short of oxygen. Get to air.
-alerts-wolfmed-out-hypoxia-name = Unconscious: no oxygen
-alerts-wolfmed-out-hypoxia-desc = You need air or internals.
-alerts-wolfmed-downed-sedation-name = Drowsy
-alerts-wolfmed-downed-sedation-desc = Painkillers are slowing you. Wears off with time.
-alerts-wolfmed-out-sedation-name = Unconscious: overdose
-alerts-wolfmed-out-sedation-desc = Overdose. Breathing slowed. Naloxone reverses it, or it wears off with time.
-alerts-wolfmed-downed-legs-name = Downed: legs
-alerts-wolfmed-downed-legs-desc = Your legs will not hold you. Splint or repair. You can crawl.
-alerts-wolfmed-downed-crash-name = Downed: stim crash
-alerts-wolfmed-downed-crash-desc = Stim crash. Passes in seconds.
-alerts-wolfmed-out-arrest-name = Cardiac arrest
-alerts-wolfmed-out-arrest-desc = Heart stopped. Defibrillator needed. Brain injury in about a minute without CPR. You may let go.
-alerts-wolfmed-out-shutdown-name = Shutdown
-alerts-wolfmed-out-shutdown-desc = Systems down. Nothing is getting worse. A charged cell or working pump brings you back.
+alerts-wolfmed-downed-pain-name = Збитий: біль
+alerts-wolfmed-downed-pain-desc = Біль тримає вас збитим. Повзіть і лікуйте себе. Знеболювальне поверне рух.
+alerts-wolfmed-downed-frame-name = Збитий: пошкодження рами
+alerts-wolfmed-downed-frame-desc = Сенсори перевантажені. Рама не стоїть. Зваріть і прокладіть кабелі, щоб рухатися.
+alerts-wolfmed-faint-pain-name = Непритомний: біль
+alerts-wolfmed-faint-pain-desc = Непритомність від болю. Минає за секунди.
+alerts-wolfmed-downed-blood-name = Збитий: втрата крові
+alerts-wolfmed-downed-blood-desc = Запаморочені і холодні. Зупиніть кровотечу. Вам потрібна кров.
+alerts-wolfmed-out-blood-name = Без свідомості: втрата крові
+alerts-wolfmed-out-blood-desc = Ви прийдете до тями, коли кров відновиться, якщо кровотеча зупиниться.
+alerts-wolfmed-downed-oil-name = Збитий: гідравлічний тиск низький
+alerts-wolfmed-downed-oil-desc = Гідравлічний тиск низький. Заваріть пробоїну, поповніть гідравлічну рідину.
+alerts-wolfmed-out-oil-name = Вимкнено: гідравлічний тиск низький
+alerts-wolfmed-out-oil-desc = Вимкнено через брак гідравлічного тиску. Повернення онлайн при його поверненні.
+alerts-wolfmed-downed-hypoxia-name = Не вистачає повітря
+alerts-wolfmed-downed-hypoxia-desc = Брак кисню. Дістаньтеся повітря.
+alerts-wolfmed-out-hypoxia-name = Без свідомості: немає кисню
+alerts-wolfmed-out-hypoxia-desc = Вам потрібне повітря або внутрішнє дихання.
+alerts-wolfmed-downed-sedation-name = Сонливий
+alerts-wolfmed-downed-sedation-desc = Знеболювальні вас сповільнюють. Минає з часом.
+alerts-wolfmed-out-sedation-name = Без свідомості: передозування
+alerts-wolfmed-out-sedation-desc = Передозування. Дихання сповільнене. Налоксон зворотньо діє або минає з часом.
+alerts-wolfmed-downed-legs-name = Збитий: ноги
+alerts-wolfmed-downed-legs-desc = Ноги вас не тримають. Шинуйте або полагодьте. Ви можете повзти.
+alerts-wolfmed-downed-crash-name = Збитий: крах стимулятора
+alerts-wolfmed-downed-crash-desc = Крах стимулятора. Минає за секунди.
+alerts-wolfmed-out-arrest-name = Зупинка серця
+alerts-wolfmed-out-arrest-desc = Серце зупинилося. Потрібен дефібрилятор. Пошкодження мозку приблизно за хвилину без СЛР. Ви можете відпустити.
+alerts-wolfmed-out-shutdown-name = Вимкнено
+alerts-wolfmed-out-shutdown-desc = Системи вимкнено. Нічого не погіршується. Заряджений акумулятор або робоча помпа повернуть вас.
 
-# M1a: Call for help, the crawling stage's own action (plan §5.3).
-wolfmed-call-for-help-title = Call for help
-wolfmed-call-for-help-prompt = Shout (blank = "{ $default }")
-wolfmed-call-for-help-default = Help! I'm down!
-wolfmed-call-for-help-cooldown = You just called. Wait.
+# M1a: Покликати на допомогу, власна дія стадії повзання (план §5.3).
+wolfmed-call-for-help-title = Покликати на допомогу
+wolfmed-call-for-help-prompt = Крикнути (порожньо = "{ $default }")
+wolfmed-call-for-help-default = Допоможіть! Я збитий!
+wolfmed-call-for-help-cooldown = Ви щойно кликали. Зачекайте.
 
-# Playtest 2: what a limb's wound penalty costs, told once when it first bites and kept in the condition text.
-wolfmed-limb-penalty-hands = Your hands are hurt; everything takes longer.
-wolfmed-limb-penalty-hands-burn = Your hands are badly burned; everything takes longer.
-wolfmed-limb-penalty-legs = Your legs are hurt; moving is slow.
-wolfmed-limb-penalty-legs-burn = Your legs are badly burned; moving is slow.
+# Playtest 2: що коштує пенальті рани кінцівки, повідомляється один раз, коли вперше кусає, і залишається в тексті стану.
+wolfmed-limb-penalty-hands = Ваші руки пошкоджені; усе займає більше часу.
+wolfmed-limb-penalty-hands-burn = Ваші руки сильно обпечені; усе займає більше часу.
+wolfmed-limb-penalty-legs = Ваші ноги пошкоджені; рух повільний.
+wolfmed-limb-penalty-legs-burn = Ваші ноги сильно обпечені; рух повільний.
 
-# Playtest 3: a body that is down trying to climb onto a table.
-wolfmed-downed-cant-climb = You can't climb while you're down.
+# Playtest 3: тіло, яке збито, намагається залізти на стіл.
+wolfmed-downed-cant-climb = Ви не можете лізти, поки збиті.
 
-# Playtest 4, VISUALS: the pain HUD. AlertControl passes the alert's severity: the body's effective pain against its
-# soft cap, 0 to 7, in the light / strong / terrible / agony bands the self-examine lines use; 8 is a pain faint.
-alerts-wolfmed-pain-name = Pain
+# Playtest 4, VISUALS: HUD болю. AlertControl передає серйозність сповіщення: ефективний біль тіла проти м'якої межі, 0 до 7, у смугах легкий / сильний / жахливий / agony, які використовують рядки самоперевірки; 8 — непритомність від болю.
+alerts-wolfmed-pain-name = Біль
 alerts-wolfmed-pain-desc = { $severity ->
-        [0] Light pain.
-        [1] Light pain.
-        [2] Strong pain.
-        [3] Strong pain.
-        [4] Terrible pain.
-        [5] Terrible pain.
-        [6] Agony. A little more and it floors you.
-        [7] Agony, at or past the point it floors you.
-        [8] Floored by the pain. Crawl, or wait for it to ease.
-       *[other] Passed out from the pain. It passes in seconds.
+        [0] Легкий біль.
+        [1] Легкий біль.
+        [2] Сильний біль.
+        [3] Сильний біль.
+        [4] Жахливий біль.
+        [5] Жахливий біль.
+        [6] Агонія. Трохи більше — і ви на підлозі.
+        [7] Агонія, на межі або за межею, коли вас кладе.
+        [8] Покладено болем. Повзіть або чекайте, поки відпустить.
+       *[other] Непритомність від болю. Минає за секунди.
     }
-alerts-wolfmed-pain-mechanical-name = Sensor overload
+alerts-wolfmed-pain-mechanical-name = Перевантаження сенсорів
 alerts-wolfmed-pain-mechanical-desc = { $severity ->
-        [0] Minor fault signals.
-        [1] Minor fault signals.
-        [2] Fault signals.
-        [3] Fault signals.
-        [4] Heavy fault signals.
-        [5] Heavy fault signals.
-        [6] Sensors near overload. A little more and they drop you.
-        [7] Sensors overloaded, at or past the point they drop you.
-        [8] Sensors overloaded: dropped. Repairs clear it.
-       *[other] Sensor overload forced a reboot. Back online in seconds.
+        [0] Незначні сигнали несправності.
+        [1] Незначні сигнали несправності.
+        [2] Сигнали несправності.
+        [3] Сигнали несправності.
+        [4] Сильні сигнали несправності.
+        [5] Сильні сигнали несправності.
+        [6] Сенсори близько до перевантаження. Трохи більше — і вони вас покладуть.
+        [7] Сенсори перевантажені, на межі або за межею, коли вас кладуть.
+        [8] Сенсори перевантажені: покладено. Ремонт знімає.
+       *[other] Перевантаження сенсорів змусило перезавантаження. Онлайн за секунди.
     }
 
-wolfmed-grab-resist-self = You struggle against {THE($puller)}'s grip!
-wolfmed-grab-resist-others = {CAPITALIZE(THE($user))} struggles against {THE($puller)}'s grip!
-wolfmed-grab-resist-fail = You can't break free!
-wolfmed-grab-resist-free = {CAPITALIZE(THE($user))} breaks free of {THE($puller)}'s grip!
-wolfmed-grab-resist-held = {CAPITALIZE(THE($puller))} has you pinned. You can't break free!
+wolfmed-grab-resist-self = Ви боретеся з хваткою {THE($puller)}!
+wolfmed-grab-resist-others = {CAPITALIZE(THE($user))} бореться з хваткою {THE($puller)}!
+wolfmed-grab-resist-fail = Ви не можете вирватися!
+wolfmed-grab-resist-free = {CAPITALIZE(THE($user))} виривається з хватки {THE($puller)}!
+wolfmed-grab-resist-held = {CAPITALIZE(THE($puller))} пригнічує вас. Ви не можете вирватися!

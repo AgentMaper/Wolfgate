@@ -1,135 +1,132 @@
-# M1a: the analyzer's vitals block (plan §5.5). State and cause, breathing, circulation, and the defib verdict.
-# A shock succeeds on a roll, so the verdict never says it will work. [OD1 wording] on the dead line.
+# M1a: блок життєвих показників аналізатора (план §5.5). Стан і причина, дихання, кровообіг і вердикт дефіб.
+# Шок вдається з певною ймовірністю, тому вердикт ніколи не каже, що спрацює. [OD1 формулювання] на рядку про мертвих.
 
-wolfmed-vitals-state-up = CONSCIOUS
-wolfmed-vitals-state-up-mechanical = ONLINE
-wolfmed-vitals-state-downed = DOWNED: { $cause }
-wolfmed-vitals-state-faint = FAINTED: { $cause }
-wolfmed-vitals-state-faint-timed = FAINTED: { $cause }, { $seconds } s
-wolfmed-vitals-state-unconscious = UNCONSCIOUS: { $cause }
-wolfmed-vitals-state-arrest = CARDIAC ARREST: { $cause }
-wolfmed-vitals-state-shutdown = SHUTDOWN: { $cause }
-wolfmed-vitals-state-low-power = LOW POWER: cell empty
-wolfmed-vitals-state-dead = DEAD
-wolfmed-vitals-state-dead-brain = DEAD: catastrophic brain injury
-wolfmed-vitals-state-dead-mechanical = CORE FAILURE
-wolfmed-vitals-blockers = { $state } (also: { $blockers })
+wolfmed-vitals-state-up = У СВІДОМОСТІ
+wolfmed-vitals-state-up-mechanical = ОНЛАЙН
+wolfmed-vitals-state-downed = ЗБИТИЙ: { $cause }
+wolfmed-vitals-state-faint = НЕПРИТОМНИЙ: { $cause }
+wolfmed-vitals-state-faint-timed = НЕПРИТОМНИЙ: { $cause }, { $seconds } с
+wolfmed-vitals-state-unconscious = БЕЗ СВІДОМОСТІ: { $cause }
+wolfmed-vitals-state-arrest = ЗУПИНКА СЕРЦЯ: { $cause }
+wolfmed-vitals-state-shutdown = ВИМКНЕНО: { $cause }
+wolfmed-vitals-state-low-power = НИЗЬКЕ ЖИВЛЕННЯ: акумулятор порожній
+wolfmed-vitals-state-dead = МЕРТВИЙ
+wolfmed-vitals-state-dead-brain = МЕРТВИЙ: катастрофічне пошкодження мозку
+wolfmed-vitals-state-dead-mechanical = ВІДМОВА ЯДРА
+wolfmed-vitals-blockers = { $state } (також: { $blockers })
 
-wolfmed-vitals-cause-none = unknown cause
-wolfmed-vitals-cause-pain = pain
-wolfmed-vitals-cause-pain-mechanical = frame damage
-wolfmed-vitals-cause-painfaint = pain
-wolfmed-vitals-cause-blood = blood loss
-wolfmed-vitals-cause-oil = hydraulic pressure low
-wolfmed-vitals-cause-hypoxia = no oxygen
-wolfmed-vitals-cause-sedation = overdose
-wolfmed-vitals-cause-legs = legs
-wolfmed-vitals-cause-crash = stim crash
-wolfmed-vitals-cause-arrest = unknown cause
-wolfmed-vitals-cause-shutdown = unknown cause
-wolfmed-vitals-cause-other = other
+wolfmed-vitals-cause-none = невідома причина
+wolfmed-vitals-cause-pain = біль
+wolfmed-vitals-cause-pain-mechanical = пошкодження рами
+wolfmed-vitals-cause-painfaint = біль
+wolfmed-vitals-cause-blood = втрата крові
+wolfmed-vitals-cause-oil = гідравлічний тиск низький
+wolfmed-vitals-cause-hypoxia = немає кисню
+wolfmed-vitals-cause-sedation = передозування
+wolfmed-vitals-cause-legs = ноги
+wolfmed-vitals-cause-crash = крах стимулятора
+wolfmed-vitals-cause-arrest = невідома причина
+wolfmed-vitals-cause-shutdown = невідома причина
+wolfmed-vitals-cause-other = інше
 wolfmed-vitals-cause-with-source = { $cause } ({ $source })
 
-wolfmed-vitals-source-none = unknown cause
-wolfmed-vitals-source-airway = no air
-wolfmed-vitals-source-lungs = lungs failing
-wolfmed-vitals-source-circulation = poor circulation
-wolfmed-vitals-source-sepsis = sepsis
-wolfmed-vitals-source-sedation = breathing depressed
-wolfmed-vitals-source-vacuum = vacuum exposure
-wolfmed-vitals-source-arrestblood = blood
-wolfmed-vitals-source-arrestoxygen = oxygen
-wolfmed-vitals-source-arrestheart = heart
-wolfmed-vitals-source-arrestsepsis = sepsis
-wolfmed-vitals-source-arrestshock = shock
-wolfmed-vitals-source-arrestother = unknown cause
-wolfmed-vitals-source-power = no power
-wolfmed-vitals-source-pump = coolant pump offline
-wolfmed-vitals-source-fluid = hydraulic pressure lost
+wolfmed-vitals-source-none = невідома причина
+wolfmed-vitals-source-airway = немає повітря
+wolfmed-vitals-source-lungs = легені відмовляють
+wolfmed-vitals-source-circulation = поганий кровообіг
+wolfmed-vitals-source-sepsis = сепсис
+wolfmed-vitals-source-sedation = дихання пригнічене
+wolfmed-vitals-source-vacuum = вплив вакууму
+wolfmed-vitals-source-arrestblood = кров
+wolfmed-vitals-source-arrestoxygen = кисень
+wolfmed-vitals-source-arrestheart = серце
+wolfmed-vitals-source-arrestsepsis = сепсис
+wolfmed-vitals-source-arrestshock = шок
+wolfmed-vitals-source-arrestother = невідома причина
+wolfmed-vitals-source-power = немає живлення
+wolfmed-vitals-source-pump = охолоджувальна помпа не працює
+wolfmed-vitals-source-fluid = гідравлічний тиск втрачено
 
-# Playtest 3: breathing, the pulse and the blood are items on the one vitals line, shown only when not normal.
-wolfmed-vitals-breathing-depressed = Breathing depressed, sedation { $percent }%
-wolfmed-vitals-breathing-gasping = Not breathing: no air, gasping
-wolfmed-vitals-breathing-none-none = Not breathing
-wolfmed-vitals-breathing-none-noair = Not breathing: no air
-wolfmed-vitals-breathing-none-lungs = Not breathing: no working lungs
-wolfmed-vitals-breathing-none-sedation = Not breathing: sedation
-wolfmed-vitals-breathing-none-arrest = Not breathing
-wolfmed-vitals-breathing-none-nobrain = Not breathing: no brain
-wolfmed-vitals-breathing-none-dead = Not breathing
-wolfmed-vitals-cooling-offline = Cooling offline
+# Playtest 3: дихання, пульс і кров — пункти на одному рядку життєвих показників, показуються лише коли не в нормі.
+wolfmed-vitals-breathing-depressed = Дихання пригнічене, седація { $percent }%
+wolfmed-vitals-breathing-gasping = Не дихає: немає повітря, хапає
+wolfmed-vitals-breathing-none-none = Не дихає
+wolfmed-vitals-breathing-none-noair = Не дихає: немає повітря
+wolfmed-vitals-breathing-none-lungs = Не дихає: немає робочих легень
+wolfmed-vitals-breathing-none-sedation = Не дихає: седація
+wolfmed-vitals-breathing-none-arrest = Не дихає
+wolfmed-vitals-breathing-none-nobrain = Не дихає: немає мозку
+wolfmed-vitals-breathing-none-dead = Не дихає
+wolfmed-vitals-cooling-offline = Охолодження не працює
 
-wolfmed-vitals-pulse-low = Pale
-wolfmed-vitals-pulse-weak = Pulse weak, rapid
-wolfmed-vitals-pulse-critical = Pulse barely palpable
-wolfmed-vitals-pulse-none = No pulse
-# The blood's direction, after the percentage. Steady shows nothing.
+wolfmed-vitals-pulse-low = Блідий
+wolfmed-vitals-pulse-weak = Пульс слабкий, частий
+wolfmed-vitals-pulse-critical = Пульс ледве відчувається
+wolfmed-vitals-pulse-none = Пульсу немає
+# Напрямок крові після відсотка. Стаціонарний нічого не показує.
 wolfmed-vitals-trend-steady = { "" }
 wolfmed-vitals-trend-rising = ↑
 wolfmed-vitals-trend-falling = ↓
 wolfmed-vitals-trend-fallingfast = ↓↓
 
-wolfmed-vitals-verdict-indicated = Defib: shock indicated
-wolfmed-vitals-verdict-pulsepresent = Defib: refused: pulse present
-wolfmed-vitals-verdict-noheart = Defib: refused: no working heart, mend or transplant it first
-wolfmed-vitals-verdict-noblood = Defib: refused: blood { $percent }%, transfuse ≈ { $units } u first (≈ { $safe } u to { $line }%)
-wolfmed-vitals-verdict-braindead = Defib: refused: core destroyed, core repair surgery first
-wolfmed-vitals-verdict-nobrain = Defib: refused: no brain
-wolfmed-vitals-verdict-rotten = Defib: refused: body decayed
-wolfmed-vitals-verdict-unrevivable = Defib: refused: { $reason }
+wolfmed-vitals-verdict-indicated = Дефіб: шок показаний
+wolfmed-vitals-verdict-pulsepresent = Дефіб: відхилено: пульс присутній
+wolfmed-vitals-verdict-noheart = Дефіб: відхилено: немає робочого серця, спочатку відремонтуйте або пересадіть його
+wolfmed-vitals-verdict-noblood = Дефіб: відхилено: кров { $percent }%, спочатку перелийте ≈ { $units } од. (≈ { $safe } од. до { $line }%)
+wolfmed-vitals-verdict-braindead = Дефіб: відхилено: ядро знищено, спочатку хірургія ядра
+wolfmed-vitals-verdict-nobrain = Дефіб: відхилено: немає мозку
+wolfmed-vitals-verdict-rotten = Дефіб: відхилено: тіло розклалося
+wolfmed-vitals-verdict-unrevivable = Дефіб: відхилено: { $reason }
 
-# M2 (plan §5.5): the last arrest; a dead chassis's restart button.
-wolfmed-vitals-yes = yes
-wolfmed-vitals-no = no
-wolfmed-vitals-restart = After a restart: arrest cause { $cause }. Still present: { $present }.
-wolfmed-vitals-restart-transfuse = After a restart: arrest cause { $cause }. Still present: yes. Transfuse ≈ { $units } u within { $seconds } s to stop the heart stopping again; ≈ { $safe } u to { $line }% to stop the brain injury.
-wolfmed-vitals-restart-transfuse-late = After a restart: arrest cause { $cause }. Still present: yes. Transfuse ≈ { $safe } u to { $line }% to stop the brain injury.
-wolfmed-vitals-restart-verdict-ready = Restart: ready
-wolfmed-vitals-restart-verdict-nohead = Restart: refused: no head
-wolfmed-vitals-restart-verdict-nocore = Restart: refused: no positronic core
-wolfmed-vitals-restart-verdict-coredestroyed = Restart: refused: core destroyed, core repair surgery first
-wolfmed-vitals-restart-verdict-nopump = Restart: refused: no coolant pump
-wolfmed-vitals-restart-verdict-nopower = Restart: refused: no power
-wolfmed-vitals-restart-verdict-refused = Restart: refused
+# M2 (план §5.5): останній арешт; кнопка перезапуску мертвого шасі.
+wolfmed-vitals-yes = так
+wolfmed-vitals-no = ні
+wolfmed-vitals-restart = Після перезапуску: причина арешту { $cause }. Досі присутня: { $present }.
+wolfmed-vitals-restart-transfuse = Після перезапуску: причина арешту { $cause }. Досі присутня: так. Перелийте ≈ { $units } од. протягом { $seconds } с, щоб серце знову не зупинилося; ≈ { $safe } од. до { $line }%, щоб зупинити пошкодження мозку.
+wolfmed-vitals-restart-transfuse-late = Після перезапуску: причина арешту { $cause }. Досі присутня: так. Перелийте ≈ { $safe } од. до { $line }%, щоб зупинити пошкодження мозку.
+wolfmed-vitals-restart-verdict-ready = Перезапуск: готовий
+wolfmed-vitals-restart-verdict-nohead = Перезапуск: відхилено: немає голови
+wolfmed-vitals-restart-verdict-nocore = Перезапуск: відхилено: немає позитронного ядра
+wolfmed-vitals-restart-verdict-coredestroyed = Перезапуск: відхилено: ядро знищено, спочатку хірургія ядра
+wolfmed-vitals-restart-verdict-nopump = Перезапуск: відхилено: немає охолоджувальної помпи
+wolfmed-vitals-restart-verdict-nopower = Перезапуск: відхилено: немає живлення
+wolfmed-vitals-restart-verdict-refused = Перезапуск: відхилено
 
-## Playtest 3: the compact block. Line 2 is every abnormal vital joined by the separator; line 3 is what to do first.
-
-wolfmed-vitals-normal = Vitals normal
+## Playtest 3: компактний блок. Рядок 2 — усі ненормальні життєві показники, з'єднані роздільником; рядок 3 — що робити спочатку.
+wolfmed-vitals-normal = Життєві показники в нормі
 wolfmed-vitals-separator = { " · " }
-wolfmed-vitals-item-blood = Blood { $percent }% { $trend }
-wolfmed-vitals-item-oil = Fluid { $percent }% { $trend }
-wolfmed-vitals-item-burn-fluid = Burn fluid loss { $rate } u/s
-wolfmed-vitals-item-toxins = Toxins { $load }, { $band }
-wolfmed-vitals-item-liver-missing = No liver
+wolfmed-vitals-item-blood = Кров { $percent }% { $trend }
+wolfmed-vitals-item-oil = Рідина { $percent }% { $trend }
+wolfmed-vitals-item-burn-fluid = Втрата рідини від опіків { $rate } од./с
+wolfmed-vitals-item-toxins = Токсини { $load }, { $band }
+wolfmed-vitals-item-liver-missing = Немає печінки
 
-wolfmed-vitals-do-first = Do first: { $aids }
-wolfmed-vitals-do-first-none = Do first: nothing; stable
-# Each running route's first aid, a few words, in the routes' order.
-wolfmed-vitals-aid-transfuse = transfuse ≈ { $units } u
-wolfmed-vitals-aid-refill = refill hydraulic fluid ≈ { $units } u
-wolfmed-vitals-aid-bleeding = gauze or tourniquet the bleeding
-wolfmed-vitals-aid-bleeding-mechanical = weld the fluid leak
-wolfmed-vitals-aid-internalbleeding = surgery for the internal bleeding
-wolfmed-vitals-aid-burnfluid = dress the burns and give fluids
-wolfmed-vitals-aid-arrest = CPR, then the defibrillator
-wolfmed-vitals-aid-airway = air or internals
-wolfmed-vitals-aid-lungs = ventilator, autodoc or CPR, then lung surgery
-wolfmed-vitals-aid-circulation = transfuse
-wolfmed-vitals-aid-sepsis = antibiotics
-wolfmed-vitals-aid-sedation = naloxone
-wolfmed-vitals-aid-tissueloss = oxygen, now
-wolfmed-vitals-aid-coreheat = put the fire out, cool the chassis
-wolfmed-vitals-aid-toxin = antitoxin
-wolfmed-vitals-aid-heatstroke = cool them, now
-wolfmed-vitals-aid-vacuum = get them into pressure or a suit, now
-wolfmed-vitals-aid-marrow = anti-radiation drugs and blood
-wolfmed-vitals-aid-hypothermia = warm them
+wolfmed-vitals-do-first = Зробити спочатку: { $aids }
+wolfmed-vitals-do-first-none = Зробити спочатку: нічого; стабільно
+# Допомога кожної активної причини, кілька слів, у порядку причин.
+wolfmed-vitals-aid-transfuse = перелийте ≈ { $units } од.
+wolfmed-vitals-aid-refill = поповніть гідравлічну рідину ≈ { $units } од.
+wolfmed-vitals-aid-bleeding = бинт або джгут на кровотечу
+wolfmed-vitals-aid-bleeding-mechanical = заваріть витік рідини
+wolfmed-vitals-aid-internalbleeding = хірургія з приводу внутрішньої кровотечі
+wolfmed-vitals-aid-burnfluid = перев'яжіть опіки і дайте рідину
+wolfmed-vitals-aid-arrest = СЛР, потім дефібрилятор
+wolfmed-vitals-aid-airway = повітря або внутрішнє дихання
+wolfmed-vitals-aid-lungs = вентилятор, автодок або СЛР, потім хірургія легень
+wolfmed-vitals-aid-circulation = переливання
+wolfmed-vitals-aid-sepsis = антибіотики
+wolfmed-vitals-aid-sedation = налоксон
+wolfmed-vitals-aid-tissueloss = кисень, зараз
+wolfmed-vitals-aid-coreheat = загасіть вогонь, охолодіть шасі
+wolfmed-vitals-aid-toxin = антитоксин
+wolfmed-vitals-aid-heatstroke = охолодіть, зараз
+wolfmed-vitals-aid-vacuum = відведіть у тиск або в скафандр, зараз
+wolfmed-vitals-aid-marrow = протирадіаційні препарати і кров
+wolfmed-vitals-aid-hypothermia = зігрійте
 
-## Playtest 4, SEPSIS: sepsis past the organ-damage line. Replaces the plain sepsis aid while it runs.
+## Playtest 4, SEPSIS: сепсис після межі пошкодження органів. Замінює звичайну допомогу при сепсисі, поки триває.
+wolfmed-vitals-aid-sepsisorgans = антибіотики зараз, сепсис пошкоджує органи
 
-wolfmed-vitals-aid-sepsisorgans = antibiotics now, sepsis is damaging the organs
-
-## INFECTION: septic shock, sepsis past wolfmed.septic_shock_at. Replaces the two sepsis aids while it holds.
-
-wolfmed-vitals-aid-sepsis-shock = antibiotics now, septic shock
-wolfmed-vitals-aid-sepsisorgans-shock = antibiotics now, septic shock is damaging the organs
+## INFECTION: септичний шок, сепсис після wolfmed.septic_shock_at. Замінює дві допомоги при сепсисі, поки триває.
+wolfmed-vitals-aid-sepsis-shock = антибіотики зараз, септичний шок
+wolfmed-vitals-aid-sepsisorgans-shock = антибіотики зараз, септичний шок пошкоджує органи

@@ -1,115 +1,115 @@
-# M5: the remaining causes (plan §3.8-3.10): toxins, radiation, cold and heat.
+# M5: решта причин (план §3.8-3.10): токсини, радіація, холод і спека.
 
-# Toxins: Downed, then a toxic coma.
-wolfmed-cause-toxin = poisoning
-wolfmed-cause-toxin-title = Downed: poisoned
-wolfmed-cause-toxin-title-out = Unconscious: toxic coma
-wolfmed-cause-toxin-symptom = Nausea and weakness. There is poison in your blood.
-wolfmed-cause-toxin-help = Antitoxin (dylovene) clears it; your liver clears it slowly on its own. Painkillers will not help.
-wolfmed-cause-toxin-help-blocked = Antitoxin, and the rest treated, gets you up.
-wolfmed-cause-toxin-help-out = You will wake as the poison clears. Antitoxin (dylovene) clears it fast.
-wolfmed-cause-toxin-help-out-blocked = You will not wake until the poison clears and the rest is treated.
-wolfmed-cause-toxin-down = Your stomach heaves and your legs give way.
-wolfmed-cause-toxin-out = The poison drags you under.
-wolfmed-cause-toxin-wake = You come round, sick and weak.
-wolfmed-cause-toxin-stand = The nausea eases enough to stand.
+# Токсини: збитий, потім токсична кома.
+wolfmed-cause-toxin = отруєння
+wolfmed-cause-toxin-title = Збитий: отруєний
+wolfmed-cause-toxin-title-out = Непритомний: токсична кома
+wolfmed-cause-toxin-symptom = Нудота і слабкість. У крові отрута.
+wolfmed-cause-toxin-help = Антитоксин (діловен) виводить її; печінка виводить повільно сама. Знеболювальні не допоможуть.
+wolfmed-cause-toxin-help-blocked = Антитоксин, плюс лікування решти, піднімуть вас.
+wolfmed-cause-toxin-help-out = Ви прокинетеся, коли отрута вийде. Антитоксин (діловен) виводить її швидко.
+wolfmed-cause-toxin-help-out-blocked = Ви не прокинетеся, доки отрута не вийде і решта не буде вилікувана.
+wolfmed-cause-toxin-down = Шлунок вивертається, ноги підкошуються.
+wolfmed-cause-toxin-out = Отрута тягне вас у непритомність.
+wolfmed-cause-toxin-wake = Ви приходите до тями, хворі і слабкі.
+wolfmed-cause-toxin-stand = Нудота відступає достатньо, щоб стояти.
 
-# Radiation sickness: Downed only.
-wolfmed-cause-radiation = radiation sickness
-wolfmed-cause-radiation-title = Downed: radiation sickness
-wolfmed-cause-radiation-symptom = Sick and weak to the bone. Your blood is not coming back.
-wolfmed-cause-radiation-help = Get away from the radiation. Hyronalin or arithrazine treat it; you may need blood.
-wolfmed-cause-radiation-help-blocked = Anti-radiation drugs, and the rest treated, get you up.
-wolfmed-cause-radiation-down = A wave of sickness puts you on the floor.
-wolfmed-cause-radiation-wake = You come round, sick to the bone.
-wolfmed-cause-radiation-stand = The sickness eases enough to stand.
+# Променева хвороба: лише збитий.
+wolfmed-cause-radiation = променева хвороба
+wolfmed-cause-radiation-title = Збитий: променева хвороба
+wolfmed-cause-radiation-symptom = Хворі і слабкі до кісток. Кров не повертається.
+wolfmed-cause-radiation-help = Відійдіть від радіації. Гіронелін або арітразин лікують; може знадобитися кров.
+wolfmed-cause-radiation-help-blocked = Протирадіаційні препарати, плюс лікування решти, піднімуть вас.
+wolfmed-cause-radiation-down = Хвиля хвороби кладе вас на підлогу.
+wolfmed-cause-radiation-wake = Ви приходите до тями, хворі до кісток.
+wolfmed-cause-radiation-stand = Хвороба відступає достатньо, щоб стояти.
 
-# Hypothermia: Downed, then Unconscious. The heart stopping is the arrest cause.
-wolfmed-cause-cold = hypothermia
-wolfmed-cause-cold-title = Downed: hypothermic
-wolfmed-cause-cold-title-out = Unconscious: hypothermia
-wolfmed-cause-cold-symptom = Shivering, numb and slow.
-wolfmed-cause-cold-help = Get warm. Painkillers will not help.
-wolfmed-cause-cold-help-mechanical = The chassis has frozen stiff. Get it somewhere warm, or into a suit.
-wolfmed-cause-cold-help-blocked = Get warm, and have the rest treated.
-wolfmed-cause-cold-help-out = You will come round as you warm up.
-wolfmed-cause-cold-help-out-blocked = You will not come round until you are warm and the rest is treated.
-wolfmed-cause-cold-down = The cold takes your legs.
-wolfmed-cause-cold-out = The cold drags you under.
-wolfmed-cause-cold-wake = You come round, shivering.
-wolfmed-cause-cold-stand = Warm enough to stand.
+# Гіпотермія: збитий, потім непритомний. Зупинка серця — це причина арешту.
+wolfmed-cause-cold = гіпотермія
+wolfmed-cause-cold-title = Збитий: переохолоджений
+wolfmed-cause-cold-title-out = Непритомний: гіпотермія
+wolfmed-cause-cold-symptom = Тремтите, онімілі і повільні.
+wolfmed-cause-cold-help = Зігрійтеся. Знеболювальні не допоможуть.
+wolfmed-cause-cold-help-mechanical = Шасі замерзло. Віднесіть його у тепло або в скафандр.
+wolfmed-cause-cold-help-blocked = Зігрійтеся і вилікуйте решту.
+wolfmed-cause-cold-help-out = Ви прийдете до тями, коли зігрієтеся.
+wolfmed-cause-cold-help-out-blocked = Ви не прийдете до тями, доки не зігрієтеся і решта не буде вилікувана.
+wolfmed-cause-cold-down = Холод віднімає ноги.
+wolfmed-cause-cold-out = Холод тягне вас у непритомність.
+wolfmed-cause-cold-wake = Ви приходите до тями, тремтячи.
+wolfmed-cause-cold-stand = Досить тепло, щоб стояти.
 
-# Heat exhaustion, then heat stroke.
-wolfmed-cause-heat = overheating
-wolfmed-cause-heat-title = Downed: heat exhaustion
-wolfmed-cause-heat-title-out = Unconscious: heat stroke
-wolfmed-cause-heat-symptom = Dizzy, hot and dry.
-wolfmed-cause-heat-help = Get somewhere cool. Painkillers will not help.
-wolfmed-cause-heat-help-blocked = Get cool, and have the rest treated.
-wolfmed-cause-heat-help-out = Heat stroke is cooking your brain. You need cooling, now.
-wolfmed-cause-heat-help-out-blocked = You need cooling, and the rest treated, before you come round.
-wolfmed-cause-heat-down = The heat makes your head swim and you go down.
-wolfmed-cause-heat-out = The heat knocks you out.
-wolfmed-cause-heat-wake = You come round, feverish and dry.
-wolfmed-cause-heat-stand = Cool enough to stand.
+# Тепловий удар, потім тепловий удар.
+wolfmed-cause-heat = перегрів
+wolfmed-cause-heat-title = Збитий: тепловий удар
+wolfmed-cause-heat-title-out = Непритомний: тепловий удар
+wolfmed-cause-heat-symptom = Запаморочення, жар і сухість.
+wolfmed-cause-heat-help = Перейдіть у прохолоду. Знеболювальні не допоможуть.
+wolfmed-cause-heat-help-blocked = Охолодіться і вилікуйте решту.
+wolfmed-cause-heat-help-out = Тепловий удар варить ваш мозок. Потрібне охолодження, зараз.
+wolfmed-cause-heat-help-out-blocked = Потрібне охолодження і лікування решти, перш ніж ви прийдете до тями.
+wolfmed-cause-heat-down = Жар крутить голову, і ви падаєте.
+wolfmed-cause-heat-out = Жар вибиває вас з свідомості.
+wolfmed-cause-heat-wake = Ви приходите до тями, у лихоманці і сухі.
+wolfmed-cause-heat-stand = Досить прохолодно, щоб стояти.
 
-# The new drains behind hypoxia and the new arrest triggers.
-wolfmed-cause-hypoxia-source-toxin = toxic coma
-wolfmed-cause-hypoxia-source-heat = heat stroke
-wolfmed-cause-arrest-source-cold = cold
-wolfmed-cause-arrest-source-toxin = poisoning
-wolfmed-cause-arrest-source-heat = heat stroke
+# Нові стоки за гіпоксією і нові тригери арешту.
+wolfmed-cause-hypoxia-source-toxin = токсична кома
+wolfmed-cause-hypoxia-source-heat = тепловий удар
+wolfmed-cause-arrest-source-cold = холод
+wolfmed-cause-arrest-source-toxin = отруєння
+wolfmed-cause-arrest-source-heat = тепловий удар
 
-alerts-wolfmed-downed-toxin-name = Downed: poisoned
-alerts-wolfmed-downed-toxin-desc = Poison in your blood. Antitoxin (dylovene) clears it; your liver clears it slowly. You can crawl.
-alerts-wolfmed-out-toxin-name = Unconscious: toxic coma
-alerts-wolfmed-out-toxin-desc = You wake as the poison clears. Antitoxin clears it fast.
-alerts-wolfmed-downed-radiation-name = Downed: radiation sickness
-alerts-wolfmed-downed-radiation-desc = Get away from the radiation. Hyronalin or arithrazine treat it. You can crawl.
-alerts-wolfmed-downed-cold-name = Downed: hypothermic
-alerts-wolfmed-downed-cold-desc = Your core is too cold. Get warm. You can crawl.
-alerts-wolfmed-out-cold-name = Unconscious: hypothermia
-alerts-wolfmed-out-cold-desc = You come round as you warm up.
-alerts-wolfmed-downed-heat-name = Downed: heat exhaustion
-alerts-wolfmed-downed-heat-desc = Your core is too hot. Get somewhere cool. You can crawl.
-alerts-wolfmed-out-heat-name = Unconscious: heat stroke
-alerts-wolfmed-out-heat-desc = Heat stroke is damaging your brain. You need cooling.
+alerts-wolfmed-downed-toxin-name = Збитий: отруєний
+alerts-wolfmed-downed-toxin-desc = Отрута в крові. Антитоксин (діловен) виводить її; печінка виводить повільно. Ви можете повзти.
+alerts-wolfmed-out-toxin-name = Непритомний: токсична кома
+alerts-wolfmed-out-toxin-desc = Ви прокинетеся, коли отрута вийде. Антитоксин виводить її швидко.
+alerts-wolfmed-downed-radiation-name = Збитий: променева хвороба
+alerts-wolfmed-downed-radiation-desc = Відійдіть від радіації. Гіронелін або арітразин лікують. Ви можете повзти.
+alerts-wolfmed-downed-cold-name = Збитий: переохолоджений
+alerts-wolfmed-downed-cold-desc = Ваше ядро надто холодне. Зігрійтеся. Ви можете повзти.
+alerts-wolfmed-out-cold-name = Непритомний: гіпотермія
+alerts-wolfmed-out-cold-desc = Ви прийдете до тями, коли зігрієтеся.
+alerts-wolfmed-downed-heat-name = Збитий: тепловий удар
+alerts-wolfmed-downed-heat-desc = Ваше ядро надто гаряче. Перейдіть у прохолоду. Ви можете повзти.
+alerts-wolfmed-out-heat-name = Непритомний: тепловий удар
+alerts-wolfmed-out-heat-desc = Тепловий удар пошкоджує мозок. Потрібне охолодження.
 
-# The analyzer's vitals block.
-wolfmed-vitals-cause-toxin = poisoning
-wolfmed-vitals-cause-radiation = radiation sickness
-wolfmed-vitals-cause-cold = hypothermia
-wolfmed-vitals-cause-heat = overheating
-wolfmed-vitals-source-toxin = toxic coma
-wolfmed-vitals-source-heat = heat stroke
-wolfmed-vitals-source-arrestcold = cold
-wolfmed-vitals-source-arresttoxin = poisoning
-wolfmed-vitals-source-arrestheat = heat stroke
-wolfmed-vitals-toxin-band-low = low
-wolfmed-vitals-toxin-band-high = high
-wolfmed-vitals-toxin-band-coma = comatose, brain at risk
-wolfmed-vitals-radiation-low = Radiation { $dose }
-wolfmed-vitals-radiation-suppressed = Radiation { $dose }, marrow suppressed
-wolfmed-vitals-radiation-failing = Radiation { $dose }, marrow failing
-wolfmed-vitals-core-cold = Core temperature { $kelvin } K, hypothermic
-wolfmed-vitals-core-hot = Core temperature { $kelvin } K, overheating
-wolfmed-vitals-verdict-toocold = Defib: refused: core { $kelvin } K, rewarm above { $line } K first
+# Блок життєвих показників аналізатора.
+wolfmed-vitals-cause-toxin = отруєння
+wolfmed-vitals-cause-radiation = променева хвороба
+wolfmed-vitals-cause-cold = гіпотермія
+wolfmed-vitals-cause-heat = перегрів
+wolfmed-vitals-source-toxin = токсична кома
+wolfmed-vitals-source-heat = тепловий удар
+wolfmed-vitals-source-arrestcold = холод
+wolfmed-vitals-source-arresttoxin = отруєння
+wolfmed-vitals-source-arrestheat = тепловий удар
+wolfmed-vitals-toxin-band-low = низький
+wolfmed-vitals-toxin-band-high = високий
+wolfmed-vitals-toxin-band-coma = кома, мозок під загрозою
+wolfmed-vitals-radiation-low = Радіація { $dose }
+wolfmed-vitals-radiation-suppressed = Радіація { $dose }, кістковий мозок пригнічений
+wolfmed-vitals-radiation-failing = Радіація { $dose }, кістковий мозок відмовляє
+wolfmed-vitals-core-cold = Температура ядра { $kelvin } К, гіпотермія
+wolfmed-vitals-core-hot = Температура ядра { $kelvin } К, перегрів
+wolfmed-vitals-verdict-toocold = Дефіб: відхилено: ядро { $kelvin } К, спочатку зігріти вище { $line } К
 
-# The waiting ghost's "your body is getting worse" line.
-wolfmed-dormant-route-toxin = the poison is starving your brain
-wolfmed-dormant-route-heatstroke = heat stroke is damaging your brain
-wolfmed-dormant-route-marrow = your marrow is failing and you are losing blood
-wolfmed-dormant-route-hypothermia = you are still getting colder
+# Рядок привида, що чекає: "ваше тіло погіршується".
+wolfmed-dormant-route-toxin = отрута виснажує мозок
+wolfmed-dormant-route-heatstroke = тепловий удар пошкоджує мозок
+wolfmed-dormant-route-marrow = кістковий мозок відмовляє і ви втрачаєте кров
+wolfmed-dormant-route-hypothermia = ви досі охолоджуєтеся
 
-# The paddles.
-wolfmed-defib-too-cold = Shock refused: core temperature {$kelvin} K. Rewarm above {$rewarm} K first.
+# Лопатки.
+wolfmed-defib-too-cold = Шок відхилено: температура ядра {$kelvin} К. Спочатку зігріти вище {$rewarm} К.
 
-# Examine, close up.
-wolfmed-look-poisoned-self = You feel sick to your stomach.
-wolfmed-look-poisoned-other = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } retching and sweating.
-wolfmed-look-radiation-sick-self = You feel sick and weak to the bone.
-wolfmed-look-radiation-sick-other = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } grey and sickly, bruising at the gums.
-wolfmed-look-hypothermic-self = You are shivering, numb with cold.
-wolfmed-look-hypothermic-other = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } cold and stiff to the touch.
-wolfmed-look-overheated-self = Your skin is burning hot and dry.
-wolfmed-look-overheated-other = { CAPITALIZE(POSS-ADJ($target)) } skin is hot and dry.
+# Огляд зблизька.
+wolfmed-look-poisoned-self = Вам погано.
+wolfmed-look-poisoned-other = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } блює і пітніє.
+wolfmed-look-radiation-sick-self = Вам хворобливо і слабко до кісток.
+wolfmed-look-radiation-sick-other = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } сірим і хворобливим, з синцями на яснах.
+wolfmed-look-hypothermic-self = Ви тремтите, онімілі від холоду.
+wolfmed-look-hypothermic-other = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-BE($target) } холодним і закляклим на дотик.
+wolfmed-look-overheated-self = Ваша шкіра палить і суха.
+wolfmed-look-overheated-other = Шкіра { CAPITALIZE(POSS-ADJ($target)) } гаряча і суха.

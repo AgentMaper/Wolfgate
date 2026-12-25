@@ -1,9 +1,8 @@
-# Guidebook text for Wolfmed's own reagent effects that have no Onyx source.
+# Текст гайдбука для власних ефектів реагентів Wolfmed, що не мають джерела в Onyx.
 
-# TakeStaminaDamage: Onyx's effect overrides no guidebook text, but ReagentEffectGuidebookText is abstract here and
-# returning null would hide the effect from the guidebook.
+# TakeStaminaDamage: ефект Onyx не перевизначає текст гайдбука, але ReagentEffectGuidebookText абстрактний тут, і повернення null приховало б ефект з гайдбука.
 reagent-effect-guidebook-take-stamina-damage =
     { $chance ->
-        [1] Завдає
-        *[other] завдають
-    } { NATURALFIXED($amount, 2) } шкоди витривалості.
+        [1] Спричиняє
+        *[other] спричиняють
+    } { NATURALFIXED($amount, 2) } пошкодження витривалості.

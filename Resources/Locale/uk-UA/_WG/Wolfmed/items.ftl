@@ -1,14 +1,14 @@
-# Playtest 5, ITEMS: the synthetic repair kit's lathe entry, named like the other empty kits.
+# Playtest 5, ITEMS: запис лати синтетичного ремонтного набору, названий як інші порожні набори.
 
 lathe-recipe-WGMedkitSynthetic-name = синтетичний ремонтний набір (порожній)
 
-# Playtest 5: the antiseptic spray on a person (WolfmedAntisepticSpraySystem).
-wolfmed-antiseptic-spray-self = Ти оббризкуєш себе.
-wolfmed-antiseptic-spray-other = Ти оббризкуєш { THE($target) }.
+# Playtest 5: антисептичний спрей на людину (WolfmedAntisepticSpraySystem).
+wolfmed-antiseptic-spray-self = Ви обприскуєте себе.
+wolfmed-antiseptic-spray-other = Ви обприскуєте { THE($target) }.
 
-# Playtest 5: the plain and makeshift suture stacks.
-wolfmed-stack-suture = шовний матеріал
-wolfmed-stack-makeshift-suture = саморобний шовний матеріал
+# Playtest 5: звичайні і підручні стопки швів.
+wolfmed-stack-suture = шов
+wolfmed-stack-makeshift-suture = підручний шов
 
-ent-ClothingBackpackDuffelSurgeryAdvancedFilled = польова хірургічна сумка Type 92-Junyi
-    .desc = Стандартна речова сумка санітарів TSF, наповнена хірургічними засобами. Часто трапляється й поза TSFMC, бо багато з них опинилися в руках найманців по всій галактиці.
+ent-ClothingBackpackDuffelSurgeryAdvancedFilled = Полігонний хірургічний рюкзак Type 92-Junyi
+    .desc = Стандартний рюкзак, що зазвичай видається корпусменам TSF, наповнений хірургічними засобами. Часте видовище поза TSFMC, оскільки багато з них опинилися в руках найманців по всій галактиці.

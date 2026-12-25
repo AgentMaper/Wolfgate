@@ -1,42 +1,42 @@
-ui-vote-type-restart = Restart round
-ui-vote-type-gamemode = Next gamemode
-ui-vote-type-map = Next map
-ui-vote-type-votekick = Votekick
+ui-vote-type-restart = Перезапуск раунду
+ui-vote-type-gamemode = Наступний режим гри
+ui-vote-type-map = Наступна карта
+ui-vote-type-votekick = Вигнання голосуванням
 
-# Votekick reasons
-ui-vote-votekick-type-raiding = Raiding
-ui-vote-votekick-type-cheating = Cheating
-ui-vote-votekick-type-spamming = Spamming
+# Причини вигнання
+ui-vote-votekick-type-raiding = Рейд
+ui-vote-votekick-type-cheating = Чіти
+ui-vote-votekick-type-spamming = Спам
 
-# Window title of the vote create menu
-ui-vote-create-title = Call Vote
+# Заголовок вікна виклику голосування
+ui-vote-create-title = Викликати голосування
 
-# Submit button in the vote create button
-ui-vote-create-button = Call Vote
+# Кнопка надсилання у меню виклику
+ui-vote-create-button = Викликати голосування
 
-# Follow button in the vote create menu
-ui-vote-follow-button = Follow User
+# Кнопка стеження у меню виклику
+ui-vote-follow-button = Слідувати за користувачем
 
-# Timeout text if a standard vote type is currently on timeout.
-ui-vote-type-timeout = This vote was called too recently ({$remaining})
+# Текст таймауту, якщо стандартний тип голосування щойно викликали.
+ui-vote-type-timeout = Це голосування викликали занадто нещодавно ({$remaining})
 
-# Unavailable text if a vote type has been disabled manually.
-ui-vote-type-not-available = This vote type has been disabled
+# Текст недоступності, якщо тип голосування вимкнено вручну.
+ui-vote-type-not-available = Цей тип голосування вимкнено
 
-# Vote option only available for specific users.
+# Варіант голосування доступний лише для певних користувачів.
 ui-vote-trusted-users-notice =
-  This vote option is only available to players who have enough playtime or are whitelisted.
-  In addition, you must have been a ghost for { $timeReq } seconds.
+  Цей варіант голосування доступний лише гравцям, що мають достатній час гри або мають білий список.
+  Крім того, ви маєте бути привидом протягом { $timeReq } секунд.
 
-# Warning to not abuse a specific vote option.
+# Попередження про зловживання певним варіантом голосування.
 ui-vote-abuse-warning =
-  Warning!
-  Abuse of the votekick system may result in an indefinite ban!
+  Попередження!
+  Зловживання системою вигнання голосуванням може призвести до безстрокового бану!
 
-# Hue hue hue
-ui-vote-fluff = Powered by Robust™ Anti-Tamper Technology
+# Хе-хе
+ui-vote-fluff = Працює на технології Robust™ Anti-Tamper
 
-## Vote menu command
+## Команда меню голосування
 
-cmd-votemenu-desc = Opens the voting menu.
-cmd-votemenu-help = Usage: votemenu
+cmd-votemenu-desc = Відкриває меню голосування.
+cmd-votemenu-help = Використання: votemenu

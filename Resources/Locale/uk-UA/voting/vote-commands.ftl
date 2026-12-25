@@ -1,43 +1,43 @@
-### Voting system related console commands
+### Команди, пов'язані із системою голосування
 
-## 'createvote' command
+## Команда 'createvote'
 
-cmd-createvote-desc = Creates a vote
-cmd-createvote-help = Usage: createvote <'restart'|'preset'|'map'>
-cmd-createvote-cannot-call-vote-now = You can't call a vote right now!
-cmd-createvote-invalid-vote-type = Invalid vote type
-cmd-createvote-arg-vote-type = <vote type>
+cmd-createvote-desc = Створює голосування
+cmd-createvote-help = Використання: createvote <'restart'|'preset'|'map'>
+cmd-createvote-cannot-call-vote-now = Ви не можете викликати голосування зараз!
+cmd-createvote-invalid-vote-type = Невірний тип голосування
+cmd-createvote-arg-vote-type = <тип голосування>
 
-## 'customvote' command
+## Команда 'customvote'
 
-cmd-customvote-desc = Creates a custom vote
-cmd-customvote-help = Usage: customvote <title> <option1> <option2> [option3...]
-cmd-customvote-on-finished-tie = Tie between {$ties}!
-cmd-customvote-on-finished-win = {$winner} wins!
-cmd-customvote-arg-title = <title>
-cmd-customvote-arg-option-n = <option{ $n }>
+cmd-customvote-desc = Створює власне голосування
+cmd-customvote-help = Використання: customvote <назва> <варіант1> <варіант2> [варіант3...]
+cmd-customvote-on-finished-tie = Нічия між {$ties}!
+cmd-customvote-on-finished-win = {$winner} перемагає!
+cmd-customvote-arg-title = <назва>
+cmd-customvote-arg-option-n = <варіант{ $n }>
 
-## 'vote' command
+## Команда 'vote'
 
-cmd-vote-desc = Votes on an active vote
+cmd-vote-desc = Голосує у активному голосуванні
 cmd-vote-help = vote <voteId> <option>
-cmd-vote-cannot-call-vote-now = You can't call a vote right now!
-cmd-vote-on-execute-error-must-be-player = Must be a player
-cmd-vote-on-execute-error-invalid-vote-id = Invalid vote ID
-cmd-vote-on-execute-error-invalid-vote-options = Invalid vote options
-cmd-vote-on-execute-error-invalid-vote = Invalid vote
-cmd-vote-on-execute-error-invalid-option = Invalid option
+cmd-vote-cannot-call-vote-now = Ви не можете викликати голосування зараз!
+cmd-vote-on-execute-error-must-be-player = Має бути гравцем
+cmd-vote-on-execute-error-invalid-vote-id = Невірний ID голосування
+cmd-vote-on-execute-error-invalid-vote-options = Невірні варіанти голосування
+cmd-vote-on-execute-error-invalid-vote = Невірне голосування
+cmd-vote-on-execute-error-invalid-option = Невірний варіант
 
-## 'listvotes' command
+## Команда 'listvotes'
 
-cmd-listvotes-desc = Lists currently active votes
-cmd-listvotes-help = Usage: listvotes
+cmd-listvotes-desc = Показує поточні активні голосування
+cmd-listvotes-help = Використання: listvotes
 
-## 'cancelvote' command
+## Команда 'cancelvote'
 
-cmd-cancelvote-desc = Cancels an active vote
+cmd-cancelvote-desc = Скасовує активне голосування
 cmd-cancelvote-help = Usage: cancelvote <id>
-                      You can get the ID from the listvotes command.
-cmd-cancelvote-error-invalid-vote-id = Invalid vote ID
-cmd-cancelvote-error-missing-vote-id = Missing ID
+                      ID можна отримати з команди listvotes.
+cmd-cancelvote-error-invalid-vote-id = Невірний ID голосування
+cmd-cancelvote-error-missing-vote-id = Відсутній ID
 cmd-cancelvote-arg-id = <id>

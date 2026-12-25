@@ -1,243 +1,243 @@
-# What any squad's men say (NpcSquads). Each kind is numbered from 1 with no gaps: the system reads
-# wg-squad-<voice>-<kind>-<n> until one is missing. A voice says its own lines and these.
+# Що кажуть бійці будь-якого загону (NpcSquads). Кожен вид нумерується з 1 без пропусків: система читає
+# wg-squad-<voice>-<kind>-<n>, доки не зустріне пропуск. Голос каже свої репліки і ці.
 
-wg-squad-direction-north = north
-wg-squad-direction-northeast = north-east
-wg-squad-direction-east = east
-wg-squad-direction-southeast = south-east
-wg-squad-direction-south = south
-wg-squad-direction-southwest = south-west
-wg-squad-direction-west = west
-wg-squad-direction-northwest = north-west
-wg-squad-direction-invalid = right here
+wg-squad-direction-north = північ
+wg-squad-direction-northeast = північний схід
+wg-squad-direction-east = схід
+wg-squad-direction-southeast = південний схід
+wg-squad-direction-south = південь
+wg-squad-direction-southwest = південний захід
+wg-squad-direction-west = захід
+wg-squad-direction-northwest = північний захід
+wg-squad-direction-invalid = прямо тут
 
-# First sight of the enemy.
-wg-squad-common-contact-1 = Contact! { $direction }!
-wg-squad-common-contact-2 = Contact { $direction }!
-wg-squad-common-contact-3 = There! { $direction }!
-wg-squad-common-contact-4 = Movement, { $direction }!
-wg-squad-common-contact-5 = They're coming! { $direction }!
-wg-squad-common-contact-6 = Eyes { $direction }! Eyes { $direction }!
-wg-squad-common-contact-7 = I see them!
-wg-squad-common-contact-8 = Get down, get down! Contact!
+# Перший погляд на ворога.
+wg-squad-common-contact-1 = Контакт! { $direction }!
+wg-squad-common-contact-2 = Контакт { $direction }!
+wg-squad-common-contact-3 = Там! { $direction }!
+wg-squad-common-contact-4 = Рух, { $direction }!
+wg-squad-common-contact-5 = Ідуть! { $direction }!
+wg-squad-common-contact-6 = Очі { $direction }! Очі { $direction }!
+wg-squad-common-contact-7 = Бачу їх!
+wg-squad-common-contact-8 = Лягай, лягай! Контакт!
 
-# First sight of a player.
-wg-squad-common-contact-player-1 = Who the hell is that? { $direction }!
-wg-squad-common-contact-player-2 = That one's not ours! { $direction }!
-wg-squad-common-contact-player-3 = Stranger in the wire! { $direction }!
-wg-squad-common-contact-player-4 = New face, { $direction }! Drop them!
-wg-squad-common-contact-player-5 = Somebody fresh came down. Not for long.
-wg-squad-common-contact-player-6 = Clean boots! { $direction }! Shoot!
+# Перший погляд на гравця.
+wg-squad-common-contact-player-1 = Що за чорт? { $direction }!
+wg-squad-common-contact-player-2 = Це не наш! { $direction }!
+wg-squad-common-contact-player-3 = Чужий у дротах! { $direction }!
+wg-squad-common-contact-player-4 = Нове обличчя, { $direction }! Забирай його!
+wg-squad-common-contact-player-5 = Хтось свіжий спустився. Ненадовго.
+wg-squad-common-contact-player-6 = Чисті чоботи! { $direction }! Стріляй!
 
-# Hit by someone nobody has seen.
-wg-squad-common-taking-fire-1 = Taking fire!
-wg-squad-common-taking-fire-2 = Where's that coming from?
-wg-squad-common-taking-fire-3 = Sniper! Heads down!
-wg-squad-common-taking-fire-4 = Shots! Who's got eyes?
-wg-squad-common-taking-fire-5 = They've got us ranged!
-wg-squad-common-taking-fire-6 = Down! Down!
+# Обстріл невидимим ворогом.
+wg-squad-common-taking-fire-1 = Під обстрілом!
+wg-squad-common-taking-fire-2 = Звідки це?
+wg-squad-common-taking-fire-3 = Снайпер! Голови вниз!
+wg-squad-common-taking-fire-4 = Постріли! Хто бачить?
+wg-squad-common-taking-fire-5 = Нас дістали!
+wg-squad-common-taking-fire-6 = Лягай! Лягай!
 
-# Hit hard.
-wg-squad-common-hit-1 = I'm hit!
-wg-squad-common-hit-2 = Agh! I'm hit!
-wg-squad-common-hit-3 = They got me!
-wg-squad-common-hit-4 = Damn it! My arm!
-wg-squad-common-hit-5 = I'm bleeding!
-wg-squad-common-hit-6 = Oh, that's bad. That's bad.
-wg-squad-common-hit-7 = Took one!
-wg-squad-common-hit-8 = Bastards!
+# Влучили важко.
+wg-squad-common-hit-1 = Мене влучили!
+wg-squad-common-hit-2 = Ах! Мене влучили!
+wg-squad-common-hit-3 = Вони мене дістали!
+wg-squad-common-hit-4 = Чорт! Рука!
+wg-squad-common-hit-5 = Кров!
+wg-squad-common-hit-6 = О, це погано. Дуже погано.
+wg-squad-common-hit-7 = Отримав!
+wg-squad-common-hit-8 = Покидьки!
 
-wg-squad-common-hit-reply-1 = Stay down! Stay down!
-wg-squad-common-hit-reply-2 = Keep pressure on it!
-wg-squad-common-hit-reply-3 = You're all right! Keep shooting!
-wg-squad-common-hit-reply-4 = Hold on!
-wg-squad-common-hit-reply-5 = Medic! Get a medic up here!
+wg-squad-common-hit-reply-1 = Лежи! Лежи!
+wg-squad-common-hit-reply-2 = Тисни на рану!
+wg-squad-common-hit-reply-3 = Усе гаразд! Стріляй далі!
+wg-squad-common-hit-reply-4 = Тримайся!
+wg-squad-common-hit-reply-5 = Медик! Медика сюди!
 
-# One of them goes down.
-wg-squad-common-man-down-1 = Man down!
-wg-squad-common-man-down-2 = { $name } is down!
-wg-squad-common-man-down-3 = They got { $name }!
-wg-squad-common-man-down-4 = { $name }! No!
-wg-squad-common-man-down-5 = We lost one!
-wg-squad-common-man-down-6 = Stretcher! Stretcher here!
+# Один з них падає.
+wg-squad-common-man-down-1 = Поранений!
+wg-squad-common-man-down-2 = { $name } впав!
+wg-squad-common-man-down-3 = Вони дістали { $name }!
+wg-squad-common-man-down-4 = { $name }! Ні!
+wg-squad-common-man-down-5 = Втратили одного!
+wg-squad-common-man-down-6 = Носилки! Носилки сюди!
 
-wg-squad-common-leader-down-1 = { $name } is down! Who's got the squad?
-wg-squad-common-leader-down-2 = They got { $name }!
-wg-squad-common-leader-down-3 = We've lost { $name }!
+wg-squad-common-leader-down-1 = { $name } впав! Хто командує загоном?
+wg-squad-common-leader-down-2 = Вони дістали { $name }!
+wg-squad-common-leader-down-3 = Ми втратили { $name }!
 
-# Taking over.
-wg-squad-common-command-1 = On me! I've got the squad!
-wg-squad-common-command-2 = Listen up! You're mine now!
-wg-squad-common-command-3 = I've got it! Keep fighting!
+# Перехоплення командування.
+wg-squad-common-command-1 = За мною! Я командую загоном!
+wg-squad-common-command-2 = Слухати всім! Тепер ви мої!
+wg-squad-common-command-3 = Я командую! Бийтеся далі!
 
-# The man he was shooting at dropped.
-wg-squad-common-kill-1 = Got one!
-wg-squad-common-kill-2 = He's down!
-wg-squad-common-kill-3 = That's one!
-wg-squad-common-kill-4 = Dropped him!
-wg-squad-common-kill-5 = Stay down!
-wg-squad-common-kill-6 = One less!
-wg-squad-common-kill-7 = Good hit!
+# Ворог, у якого стріляли, впав.
+wg-squad-common-kill-1 = Один знято!
+wg-squad-common-kill-2 = Він упав!
+wg-squad-common-kill-3 = Це один!
+wg-squad-common-kill-4 = Поклав його!
+wg-squad-common-kill-5 = Лежи!
+wg-squad-common-kill-6 = На одного менше!
+wg-squad-common-kill-7 = Влучно!
 
-wg-squad-common-reloading-1 = Reloading!
-wg-squad-common-reloading-2 = Loading!
-wg-squad-common-reloading-3 = Changing mag!
-wg-squad-common-reloading-4 = I'm out! Loading!
-wg-squad-common-reloading-5 = Cover me, I'm loading!
+wg-squad-common-reloading-1 = Перезаряджаюсь!
+wg-squad-common-reloading-2 = Заряджаю!
+wg-squad-common-reloading-3 = Змінюю магазин!
+wg-squad-common-reloading-4 = Порожньо! Заряджаю!
+wg-squad-common-reloading-5 = Прикрийте, я заряджаю!
 
-wg-squad-common-covering-1 = Covering!
-wg-squad-common-covering-2 = I've got you!
-wg-squad-common-covering-3 = Go, go! Covering!
-wg-squad-common-covering-4 = Keeping their heads down!
-wg-squad-common-covering-5 = Covered!
+wg-squad-common-covering-1 = Прикриваю!
+wg-squad-common-covering-2 = Я тебе прикрию!
+wg-squad-common-covering-3 = Вперед, вперед! Прикриваю!
+wg-squad-common-covering-4 = Тримаю їх голови вниз!
+wg-squad-common-covering-5 = Прикрито!
 
-wg-squad-common-empty-1 = I'm dry!
-wg-squad-common-empty-2 = That's my last!
-wg-squad-common-empty-3 = Out! I'm out!
-wg-squad-common-empty-4 = No more rounds!
+wg-squad-common-empty-1 = Сухо!
+wg-squad-common-empty-2 = Це останні!
+wg-squad-common-empty-3 = Порожньо! Порожньо!
+wg-squad-common-empty-4 = Немає набоїв!
 
-# A fire team getting up to run.
-wg-squad-common-moving-1 = Moving!
-wg-squad-common-moving-2 = Moving up!
-wg-squad-common-moving-3 = Go! Go!
-wg-squad-common-moving-4 = Up! Move!
-wg-squad-common-moving-5 = Next hole! Go!
+# Відділення піднімається бігти.
+wg-squad-common-moving-1 = Рух!
+wg-squad-common-moving-2 = Рухаємось вперед!
+wg-squad-common-moving-3 = Вперед! Вперед!
+wg-squad-common-moving-4 = Вгору! Рух!
+wg-squad-common-moving-5 = До наступної воронки! Вперед!
 
-wg-squad-common-flank-left-1 = Going left!
-wg-squad-common-flank-left-2 = Round the left! With me!
-wg-squad-common-flank-left-3 = Left side! Move!
+wg-squad-common-flank-left-1 = Іду ліворуч!
+wg-squad-common-flank-left-2 = Обійти ліворуч! За мною!
+wg-squad-common-flank-left-3 = Лівий фланг! Рух!
 
-wg-squad-common-flank-right-1 = Going right!
-wg-squad-common-flank-right-2 = Round the right! With me!
-wg-squad-common-flank-right-3 = Right side! Move!
+wg-squad-common-flank-right-1 = Іду праворуч!
+wg-squad-common-flank-right-2 = Обійти праворуч! За мною!
+wg-squad-common-flank-right-3 = Правий фланг! Рух!
 
-wg-squad-common-fallback-1 = Fall back! Fall back!
-wg-squad-common-fallback-2 = We can't hold this! Back!
-wg-squad-common-fallback-3 = Pull out! Everybody out!
-wg-squad-common-fallback-4 = Back to the line! Move!
-wg-squad-common-fallback-5 = Too many! Get out of here!
+wg-squad-common-fallback-1 = Відступ! Відступ!
+wg-squad-common-fallback-2 = Не втримаємо! Назад!
+wg-squad-common-fallback-3 = Відходити! Усім відходити!
+wg-squad-common-fallback-4 = Назад до лінії! Рух!
+wg-squad-common-fallback-5 = Забагато! Забираймося звідси!
 
-wg-squad-common-clear-1 = Clear.
-wg-squad-common-clear-2 = They've gone quiet.
-wg-squad-common-clear-3 = That's it. Check yourselves.
-wg-squad-common-clear-4 = Clear. Anybody hit?
-wg-squad-common-clear-5 = Nothing moving.
+wg-squad-common-clear-1 = Чисто.
+wg-squad-common-clear-2 = Замовкли.
+wg-squad-common-clear-3 = Ось і все. Перевірте себе.
+wg-squad-common-clear-4 = Чисто. Хтось поранений?
+wg-squad-common-clear-5 = Нічого не рухається.
 
-wg-squad-common-arrived-1 = We're in! Spread out!
-wg-squad-common-arrived-2 = This is it. Hold here.
-wg-squad-common-arrived-3 = In position!
+wg-squad-common-arrived-1 = Ми на місці! Розосередьтесь!
+wg-squad-common-arrived-2 = Ось тут. Тримаємося.
+wg-squad-common-arrived-3 = На позиції!
 
-wg-squad-common-friendly-fire-1 = Check your fire!
-wg-squad-common-friendly-fire-2 = That's me, you idiot!
-wg-squad-common-friendly-fire-3 = Watch where you're shooting!
-wg-squad-common-friendly-fire-4 = Friendly! Friendly!
+wg-squad-common-friendly-fire-1 = Припини вогонь!
+wg-squad-common-friendly-fire-2 = Це я, ідіоте!
+wg-squad-common-friendly-fire-3 = Дивись, куди стріляєш!
+wg-squad-common-friendly-fire-4 = Свій! Свій!
 
-# Going over.
-wg-squad-common-assault-1 = Over the top! Go!
-wg-squad-common-assault-2 = Up and over! Move!
-wg-squad-common-assault-3 = This is it! Go, go, go!
+# У наступ.
+wg-squad-common-assault-1 = Уперед! Вперед!
+wg-squad-common-assault-2 = Вгору і вперед! Рух!
+wg-squad-common-assault-3 = Ось воно! Вперед, вперед, вперед!
 
-# Nothing happening.
-wg-squad-common-idle-1 = Does it ever stop raining here?
-wg-squad-common-idle-2 = My boots have been wet since I got here.
-wg-squad-common-idle-3 = Anybody got a dry smoke?
-wg-squad-common-idle-4 = Rats are bigger this week.
-wg-squad-common-idle-5 = Quiet today. I don't like it.
-wg-squad-common-idle-6 = They say there's a shield up there. I've never seen the sky to check.
-wg-squad-common-idle-7 = How long have you been down here?
-wg-squad-common-idle-8 = That duckboard's gone under again.
-wg-squad-common-idle-9 = I had a letter half written. It's pulp now.
-wg-squad-common-idle-10 = Hear that? No? Me neither. That's the worst of it.
-wg-squad-common-idle-11 = Somebody's cooking over there. I can smell it.
-wg-squad-common-idle-12 = Same mud. Same wire. Same faces across it.
-wg-squad-common-idle-13 = I can't feel my feet.
-wg-squad-common-idle-14 = You ever wonder who started it?
+# Нічого не відбувається.
+wg-squad-common-idle-1 = Тут колись припиняється дощ?
+wg-squad-common-idle-2 = Мої чоботи мокрі з того часу, як я прибув.
+wg-squad-common-idle-3 = Хтось має суху цигарку?
+wg-squad-common-idle-4 = Щури цього тижня більші.
+wg-squad-common-idle-5 = Тихо сьогодні. Не подобається мені це.
+wg-squad-common-idle-6 = Кажуть, там є щит. Я ніколи не бачив неба, щоб перевірити.
+wg-squad-common-idle-7 = Скільки ти тут?
+wg-squad-common-idle-8 = Ця дошка знову пішла під воду.
+wg-squad-common-idle-9 = Я напівнаписав листа. Тепер це макулатура.
+wg-squad-common-idle-10 = Чуєш? Ні? Я теж ні. Ось це найгірше.
+wg-squad-common-idle-11 = Хтось там готує. Я відчуваю запах.
+wg-squad-common-idle-12 = Той самий бруд. Той самий дріт. Ті самі обличчя навпроти.
+wg-squad-common-idle-13 = Я не відчуваю ніг.
+wg-squad-common-idle-14 = Ти коли-небудь думав, хто це почав?
 
-wg-squad-common-idle-reply-1 = Shut up and watch the wire.
-wg-squad-common-idle-reply-2 = No.
-wg-squad-common-idle-reply-3 = Longer than you.
-wg-squad-common-idle-reply-4 = Don't.
-wg-squad-common-idle-reply-5 = Ask me tomorrow.
-wg-squad-common-idle-reply-6 = Keep your voice down.
-wg-squad-common-idle-reply-7 = Same as yesterday.
-wg-squad-common-idle-reply-8 = Hm.
+wg-squad-common-idle-reply-1 = Замовкни і стеж за дротом.
+wg-squad-common-idle-reply-2 = Ні.
+wg-squad-common-idle-reply-3 = Довше за тебе.
+wg-squad-common-idle-reply-4 = Не треба.
+wg-squad-common-idle-reply-5 = Запитай завтра.
+wg-squad-common-idle-reply-6 = Тихіше.
+wg-squad-common-idle-reply-7 = Як учора.
+wg-squad-common-idle-reply-8 = Гм.
 
-# Lines that say what the squad can see and what it means to do about it. The numbers and the directions are the
-# squad's own: how many it has in sight, how far off, how many of its own are standing.
-wg-squad-common-contact-9 = Contact { $direction }, { $range } metres! { $count ->
-    [one] Just the one
-   *[other] { $count } of them
+# Репліки про те, що загін бачить і що збирається робити. Числа й напрямки —
+# власні загону: скільки він бачить, як далеко, скільки своїх стоїть.
+wg-squad-common-contact-9 = Контакт { $direction }, { $range } метрів! { $count ->
+    [one] Лише один
+   *[other] { $count } з них
 }!
 wg-squad-common-contact-10 = { $count ->
-    [one] One man
-   *[other] { $count } men
-}, { $direction }, { $range } metres. Pick your targets!
-wg-squad-common-contact-11 = Eyes { $direction }! { $range } metres and closing!
-wg-squad-common-contact-player-7 = Stranger, { $direction }, { $range } metres! Not one of theirs either!
+    [one] Один чоловік
+   *[other] { $count } чоловіків
+}, { $direction }, { $range } метрів. Вибирайте цілі!
+wg-squad-common-contact-11 = Очі { $direction }! { $range } метрів і наближаються!
+wg-squad-common-contact-player-7 = Чужий, { $direction }, { $range } метрів! Не їхній теж!
 wg-squad-common-contact-player-8 = { $count ->
-    [one] One
+    [one] Один
    *[other] { $count }
-} in the wrong kit, { $direction }! Watch the hands!
+} у чужому спорядженні, { $direction }! Стежте за руками!
 
-wg-squad-common-more-1 = More of them! { $count } now!
-wg-squad-common-more-2 = That's { $count }! They're feeding men in!
-wg-squad-common-more-3 = Count again! { $count } of them!
-wg-squad-common-more-4 = Another one, same place! { $count } up!
+wg-squad-common-more-1 = Ще! { $count } тепер!
+wg-squad-common-more-2 = Це { $count }! Підкидають людей!
+wg-squad-common-more-3 = Перерахуйте! { $count } з них!
+wg-squad-common-more-4 = Ще один, там само! { $count } на ногах!
 
-wg-squad-common-outnumbered-1 = { $count } of them and { $ours } of us! Make every round count!
-wg-squad-common-outnumbered-2 = They've got the numbers! { $count } to our { $ours }!
-wg-squad-common-outnumbered-3 = Too many to stand up to! Keep low and keep firing!
+wg-squad-common-outnumbered-1 = { $count } з них і { $ours } з нас! Кожен набій рахується!
+wg-squad-common-outnumbered-2 = Їх більше! { $count } проти наших { $ours }!
+wg-squad-common-outnumbered-3 = Забагато, щоб стояти! Тримайтеся низько і стріляйте!
 
-wg-squad-common-lost-1 = Lost him! Last seen { $direction }!
-wg-squad-common-lost-2 = No eyes on! He went { $direction }!
-wg-squad-common-lost-3 = They've gone to ground, { $direction }. Watch that side!
-wg-squad-common-lost-4 = Hold fire. Last seen { $direction }. Wait for him.
+wg-squad-common-lost-1 = Втратили! Останній раз бачили { $direction }!
+wg-squad-common-lost-2 = Немає очей! Пішов { $direction }!
+wg-squad-common-lost-3 = Вони залягли, { $direction }. Стежте з того боку!
+wg-squad-common-lost-4 = Вогонь припинити. Останній раз бачили { $direction }. Чекайте його.
 
-wg-squad-common-orders-hold-1 = Hold your bays! Let them come to the wire!
-wg-squad-common-orders-hold-2 = Nobody moves! Shoot from where you stand!
-wg-squad-common-orders-hold-3 = Stay on the step. Pick your man and wait for him.
-wg-squad-common-orders-hold-4 = We hold here. First team, left of the bay. Second team, right.
+wg-squad-common-orders-hold-1 = Тримайте позиції! Дайте їм підійти до дроту!
+wg-squad-common-orders-hold-2 = Ніхто не рухається! Стріляти з місця!
+wg-squad-common-orders-hold-3 = Залишайтеся на сходинці. Вибирайте свого і чекайте.
+wg-squad-common-orders-hold-4 = Тримаємося тут. Перше відділення — ліворуч від позиції, друге — праворуч.
 
-wg-squad-common-orders-assault-1 = Keep going! Shoot on the move, don't bunch up!
-wg-squad-common-orders-assault-2 = Don't stop in the open! First team up, second team fire!
-wg-squad-common-orders-assault-3 = Through them! Their trench is the only cover there is!
+wg-squad-common-orders-assault-1 = Вперед! Стріляйте на ходу, не збивайтеся!
+wg-squad-common-orders-assault-2 = Не зупиняйтеся на відкритому! Перше відділення вперед, друге прикриває!
+wg-squad-common-orders-assault-3 = Крізь них! Їхня траншея — єдине прикриття!
 
-wg-squad-common-orders-move-1 = Down! Return fire, then we go round them!
-wg-squad-common-orders-move-2 = Get to cover! First team, pin them! Second team, with me!
-wg-squad-common-orders-move-3 = Spread out! Don't give them one target!
+wg-squad-common-orders-move-1 = Лягай! Відповісти вогнем, потім обійти!
+wg-squad-common-orders-move-2 = До прикриття! Перше відділення придушує, друге — зі мною!
+wg-squad-common-orders-move-3 = Розосередьтесь! Не давайте їм однієї цілі!
 
-wg-squad-common-orders-withdraw-1 = Not our fight! Keep moving back, one team at a time!
-wg-squad-common-orders-withdraw-2 = Break contact! Second team covers, first team goes!
+wg-squad-common-orders-withdraw-1 = Не наш бій! Відходити, по одному відділенню!
+wg-squad-common-orders-withdraw-2 = Розірвати контакт! Друге відділення прикриває, перше відходить!
 
-wg-squad-common-clear-6 = Clear. { $up } up, { $down ->
-    [0] nobody down
-   *[other] { $down } down
-}. Check your ammunition.
-wg-squad-common-clear-7 = That's the last of them. { $up } of us still standing.
-wg-squad-common-clear-8 = Clear. Count off. I make it { $up }.
+wg-squad-common-clear-6 = Чисто. { $up } на ногах, { $down ->
+    [0] ніхто не впав
+   *[other] { $down } впали
+}. Перевірте набої.
+wg-squad-common-clear-7 = Це останні. { $up } з нас ще стоїть.
+wg-squad-common-clear-8 = Чисто. Перекличка. Я рахую { $up }.
 
-wg-squad-common-fallback-6 = That's { $down } down! Break off, back to the support line!
-wg-squad-common-fallback-7 = We've lost { $down }! Second team covers, everybody else goes!
-wg-squad-common-fallback-8 = { $up } of us left! Out, by teams, now!
+wg-squad-common-fallback-6 = Це { $down } впало! Відходити, до лінії підтримки!
+wg-squad-common-fallback-7 = Втратили { $down }! Друге відділення прикриває, решта відходить!
+wg-squad-common-fallback-8 = { $up } з нас залишилося! Відходимо, по відділеннях, зараз!
 
-wg-squad-common-kill-8 = One down! { $left ->
-    [0] That's all I can see
-   *[other] { $left } still up
+wg-squad-common-kill-8 = Один упав! { $left ->
+    [0] Це все, що бачу
+   *[other] { $left } ще стоїть
 }!
-wg-squad-common-kill-9 = Dropped him. { $left ->
-    [0] Nothing else moving
-   *[other] { $left } more
+wg-squad-common-kill-9 = Поклав його. { $left ->
+    [0] Більше нічого не рухається
+   *[other] ще { $left }
 }.
 
-wg-squad-common-idle-15 = They came over at this hour yesterday. Count your rounds.
-wg-squad-common-idle-16 = If they come, they come through the gap in the wire. Watch the gap.
-wg-squad-common-idle-17 = Keep your head below the bags. Their man on the left doesn't miss.
+wg-squad-common-idle-15 = Вони приходили в цю годину вчора. Рахуйте набої.
+wg-squad-common-idle-16 = Якщо прийдуть, то через розрив у дроті. Стежте за розривом.
+wg-squad-common-idle-17 = Тримайте голову нижче мішків. Їхній стрілець ліворуч не промахується.
 
-# Said of a player who has killed a squad's man this round: the squads know them by what they wear.
-wg-squad-common-contact-marked-1 = That's the one in the { $wearing }! { $direction }, { $range } metres!
-wg-squad-common-contact-marked-2 = The { $wearing } again! { $direction }! That one's had { $kills ->
-    [one] one
+# Сказано про гравця, який цього раунду вбив бійця загону: загони знають його за тим, що він носить.
+wg-squad-common-contact-marked-1 = Це той у { $wearing }! { $direction }, { $range } метрів!
+wg-squad-common-contact-marked-2 = Знову { $wearing }! { $direction }! Цей уже забрав { $kills ->
+    [one] одного
    *[other] { $kills }
-} of ours!
-wg-squad-common-contact-marked-3 = Eyes { $direction }! It's the { $wearing }. Everybody on that one!
-wg-squad-common-contact-marked-4 = The { $wearing }, { $direction }. Don't let them get close this time.
+} з наших!
+wg-squad-common-contact-marked-3 = Очі { $direction }! Це { $wearing }. Усі на нього!
+wg-squad-common-contact-marked-4 = { $wearing }, { $direction }. Цього разу не дайте йому наблизитися.

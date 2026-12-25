@@ -1,4 +1,4 @@
-wg-lattice-chip-sender = Lattice
+wg-lattice-chip-sender = Латіс
 
 wg-lattice-band-moored = Unison
 wg-lattice-band-slack = Detune
@@ -6,46 +6,46 @@ wg-lattice-band-adrift = Dissonance
 wg-lattice-band-untethered = Feedback
 wg-lattice-band-deep = the Coda
 
-wg-lattice-enter-moored = Back in anchored space. The Lattice holds here.
-wg-lattice-enter-slack = Leaving anchored space. Restricted space: {$band}. Unsafe. Trust your instruments less.
-wg-lattice-enter-adrift = Restricted space: {$band}. Unsafe. The Lattice barely holds here.
-wg-lattice-enter-untethered = Restricted space: {$band}. The Lattice does not reach here. FTL drives are dead. Turn back.
-wg-lattice-enter-deep = {$band}. Nothing holds here.
+wg-lattice-enter-moored = Повернення в закріплений простір. Тут Латіс тримається.
+wg-lattice-enter-slack = Вихід із закріпленого простору. Обмежений простір: {$band}. Небезпечно. Не довіряйте приладам повністю.
+wg-lattice-enter-adrift = Обмежений простір: {$band}. Небезпечно. Тут Латіс ледь тримається.
+wg-lattice-enter-untethered = Обмежений простір: {$band}. Латіс тут не сягає. FTL-двигуни мертві. Розвертайтеся.
+wg-lattice-enter-deep = {$band}. Тут нічого не тримається.
 
-wg-lattice-ftl-dead = The FTL drive won't spool. Nothing out here holds still enough to jump from.
-wg-lattice-ftl-target-dead = The FTL drive won't lock on. Nothing out there holds still enough to jump to.
+wg-lattice-ftl-dead = FTL-двигун не може розкрутитися. Тут нічого не достатньо нерухоме, щоб зістрибнути з цього місця.
+wg-lattice-ftl-target-dead = FTL-двигун не може захопити ціль. Там нічого не достатньо нерухоме, щоб прилетіти туди.
 
-ent-WGLatticeAnchorMarker = reality anchor
-    .desc = Holds the Lattice field.
-ent-WGLatticeAnchorRelayMarker = relay anchor
-    .desc = Holds a little of the Lattice field.
+ent-WGLatticeAnchorMarker = якір реальності
+    .desc = Тримає поле Латісу.
+ent-WGLatticeAnchorRelayMarker = ретрансляційний якір
+    .desc = Тримає трохи поля Латісу.
 
-wg-lattice-phantom-contact = Unknown contact
+wg-lattice-phantom-contact = Невідомий контакт
 
-wg-lattice-radio-wrap = [color={$color}]\[Common\] [bold]{$name}[/bold] says, "{$message}"[/color]
-wg-lattice-radio-name = Unknown
+wg-lattice-radio-wrap = [color={$color}]\\[Common\\] [bold]{$name}[/bold] says, \"{$message}\"[/color]
+wg-lattice-radio-name = Невідомий
 
-wg-lattice-whisper-1 = The hull creaks in a rhythm. It sounds like counting.
-wg-lattice-whisper-2 = Your hands feel slightly too far away.
-wg-lattice-whisper-3 = You were just somewhere else. You can't remember where.
-wg-lattice-whisper-4 = Someone is standing behind you. Nobody is there.
-wg-lattice-whisper-5 = The stars outside are in the wrong places.
-wg-lattice-whisper-6 = You hear your own voice from the next room.
-wg-lattice-whisper-7 = The deck tilts. The instruments say it didn't.
-wg-lattice-whisper-8 = Something is pulling at you from the direction of the black hole.
-wg-lattice-whisper-9 = You count the crew. You get one too many.
-wg-lattice-whisper-10 = The lights are a colour that doesn't have a name.
-wg-lattice-whisper-11 = The air tastes of metal and old blood.
-wg-lattice-whisper-12 = For a moment you forget which way is out.
+wg-lattice-whisper-1 = Корпус скрипить у ритмі. Схоже на рахунок.
+wg-lattice-whisper-2 = Ваші руки здаються трохи занадто далекими.
+wg-lattice-whisper-3 = Ви щойно були десь інде. Не можете згадати, де.
+wg-lattice-whisper-4 = Хтось стоїть позаду вас. Там нікого немає.
+wg-lattice-whisper-5 = Зірки ззовні в неправильних місцях.
+wg-lattice-whisper-6 = Ви чуєте свій власний голос з сусідньої кімнати.
+wg-lattice-whisper-7 = Палуба нахиляється. Прилади кажуть, що ні.
+wg-lattice-whisper-8 = Щось тягне вас у напрямку чорної діри.
+wg-lattice-whisper-9 = Ви рахуєте екіпаж. Виходять на одного більше.
+wg-lattice-whisper-10 = Світло має колір, який не має назви.
+wg-lattice-whisper-11 = Повітря смакує металом і старою кров'ю.
+wg-lattice-whisper-12 = На мить ви забуваєте, як виходити назовні.
 
-wg-lattice-radio-1 = ...can anyone hear me... the anchor's gone dark...
-wg-lattice-radio-2 = ...we're still out here... we never left...
-wg-lattice-radio-3 = ...turn around. Turn around. Turn around...
-wg-lattice-radio-4 = ...it's so quiet out here... why is it so quiet...
-wg-lattice-radio-5 = ...this is the relief crew, we're coming to get you...
-wg-lattice-radio-6 = ...don't trust the scanner. It's lying...
-wg-lattice-radio-7 = ...the Lattice is holding. The Lattice is holding. The Lattice is...
-wg-lattice-radio-8 = ...I can see your ship from here...
+wg-lattice-radio-1 = ...хто-небудь чує мене... якір погас...
+wg-lattice-radio-2 = ...ми досі тут... ми ніколи не виходили...
+wg-lattice-radio-3 = ...розверніться. Розверніться. Розверніться...
+wg-lattice-radio-4 = ...тут так тихо... чому тут так тихо...
+wg-lattice-radio-5 = ...це змінний екіпаж, ми йдемо вас забрати...
+wg-lattice-radio-6 = ...не довіряйте сканеру. Він бреше...
+wg-lattice-radio-7 = ...Латіс тримається. Латіс тримається. Латіс...
+wg-lattice-radio-8 = ...я бачу ваш корабель звідси...
 
 wg-lattice-fake-ship-1 = ISV Tern
 wg-lattice-fake-ship-2 = Kestrel Relief
@@ -56,295 +56,295 @@ wg-lattice-fake-ship-6 = ISV Quiet Return
 wg-lattice-fake-ship-7 = Drydock Tug 41
 wg-lattice-fake-ship-8 = SRV Patience
 
-wg-lattice-hail-1 = This is {$ship}. We have you on scope. Hold position, we're coming alongside.
-wg-lattice-hail-2 = {$ship} to the ship off our bow. Are you receiving? Please respond.
-wg-lattice-hail-3 = This is {$ship}, we're lost. We've been lost for a long time. Can we follow you home?
-wg-lattice-hail-4 = {$ship} here. We're right behind you. Don't look.
-wg-lattice-hail-5 = This is {$ship}. Your transponder says you've been dead for six days.
-wg-lattice-hail-6 = {$ship} hailing. We have your crew aboard. They want to talk to you.
+wg-lattice-hail-1 = Це {$ship}. Бачимо вас на сканері. Тримайте позицію, підходимо борт-о-борт.
+wg-lattice-hail-2 = {$ship} до корабля попереду нашого носа. Приймаєте? Відповідайте, будь ласка.
+wg-lattice-hail-3 = Це {$ship}, ми загублені. Ми загублені вже довго. Чи можемо ми піти за вами додому?
+wg-lattice-hail-4 = {$ship} тут. Ми right behind you. Не дивіться.
+wg-lattice-hail-5 = Це {$ship}. Ваш транспондер каже, що ви мертві вже шість днів.
+wg-lattice-hail-6 = {$ship} викликає. У нас ваш екіпаж на борту. Вони хочуть поговорити з вами.
 
-wg-material-exotic-matter = exotic matter
+wg-material-exotic-matter = екзотична матерія
 
-ent-WGMaterialExoticMatter = exotic matter
-    .desc = A shard of something that shouldn't hold together. It does anyway, and it's worth a fortune.
-    .suffix = Full
-ent-WGMaterialExoticMatter1 = exotic matter
-    .desc = A shard of something that shouldn't hold together. It does anyway, and it's worth a fortune.
+ent-WGMaterialExoticMatter = екзотична матерія
+    .desc = Осколок чогось, що не повинно триматися разом. Він тримається попри все і коштує статки.
+    .suffix = Повний
+ent-WGMaterialExoticMatter1 = екзотична матерія
+    .desc = Осколок чогось, що не повинно триматися разом. Він тримається попри все і коштує статки.
     .suffix = 1
-ent-WGLatticeStabiliser = Drift stabiliser
-    .desc = Keeps all Drift off the ship it's bolted to, lets none soak into the hull, and stops the Coda's rot and new flesh taking root. Flesh already aboard keeps growing. Needs power.
-ent-WGFlatpackLatticeStabiliser = Drift stabiliser flatpack
-    .desc = A flatpack used for building a Drift stabiliser.
-ent-WGLatticeCharm = anchor charm
-    .desc = A shard of exotic matter on a chain. Worn round the neck, it keeps your head clearer out past the Lattice.
+ent-WGLatticeStabiliser = стабілізатор дрейфу
+    .desc = Тримає весь Дрейф поза кораблем, на якому він прикручений, не дає йому просочуватися в корпус і зупиняє гниття Коди та проростання нового тіла. Тіло, що вже на борту, продовжує рости. Потребує живлення.
+ent-WGFlatpackLatticeStabiliser = плоский пакет стабілізатора дрейфу
+    .desc = Плоский пакет для будівництва стабілізатора дрейфу.
+ent-WGLatticeCharm = амулет якоря
+    .desc = Осколок екзотичної матерії на ланцюжку. Носиться на шиї, тримає розум яснішим за Латісом.
 
-ent-WGLatticeAnchorCoreAlpha = reality anchor
-    .desc = One of the Lattice's original anchors. Its glyphs hum in a key you feel in your teeth, and it holds the sector together.
-ent-WGLatticeAnchorCoreBeta = reality anchor
-    .desc = One of the Lattice's original anchors. Its glyphs hum in a key you feel in your teeth, and it holds the sector together.
-ent-WGLatticeAnchorCoreGamma = reality anchor
-    .desc = One of the Lattice's original anchors. Its glyphs hum in a key you feel in your teeth, and it holds the sector together.
-ent-WGLatticeAnchorCoreDelta = reality anchor
-    .desc = One of the Lattice's original anchors. Its glyphs hum in a key you feel in your teeth, and it holds the sector together.
-ent-WGLatticeAnchorCoreEpsilon = reality anchor
-    .desc = One of the Lattice's original anchors. Its glyphs hum in a key you feel in your teeth, and it holds the sector together.
-ent-WGLatticeAnchorCoreZeta = reality anchor
-    .desc = One of the Lattice's original anchors. Its glyphs hum in a key you feel in your teeth, and it holds the sector together.
-ent-WGLatticeAnchorShield = anchor shield generator
-    .desc = Fortress-grade shielding round a reality anchor. It draws on the anchor itself, so it never runs dry.
-ent-WGLatticeRelayAnchor = relay anchor
-    .desc = A small reality anchor. Bolted down on a parked hull with power, it pushes anchored space out round it.
-ent-WGLatticeSpireTurret = lattice spire
-    .desc = An old alien spire. It turns to follow you.
-ent-WGLatticeStationAnchor = station anchor
-    .desc = The station's own reality anchor. While it stands and has power, the station is anchored space, however far out it is.
-ent-WGFlatpackLatticeRelay = relay anchor flatpack
-    .desc = A flatpack used for building a relay anchor.
+ent-WGLatticeAnchorCoreAlpha = якір реальності
+    .desc = Один із початкових якорів Латісу. Його гліфи гудуть у тоні, який відчувається зубами, і він тримає сектор разом.
+ent-WGLatticeAnchorCoreBeta = якір реальності
+    .desc = Один із початкових якорів Латісу. Його гліфи гудуть у тоні, який відчувається зубами, і він тримає сектор разом.
+ent-WGLatticeAnchorCoreGamma = якір реальності
+    .desc = Один із початкових якорів Латісу. Його гліфи гудуть у тоні, який відчувається зубами, і він тримає сектор разом.
+ent-WGLatticeAnchorCoreDelta = якір реальності
+    .desc = Один із початкових якорів Латісу. Його гліфи гудуть у тоні, який відчувається зубами, і він тримає сектор разом.
+ent-WGLatticeAnchorCoreEpsilon = якір реальності
+    .desc = Один із початкових якорів Латісу. Його гліфи гудять у тоні, який відчувається зубами, і він тримає сектор разом.
+ent-WGLatticeAnchorCoreZeta = якір реальності
+    .desc = Один із початкових якорів Латісу. Його гліфи гудять у тоні, який відчувається зубами, і він тримає сектор разом.
+ent-WGLatticeAnchorShield = генератор щитів якоря
+    .desc = Фортечне екранування навколо якоря реальності. Він черпає енергію з самого якоря, тож ніколи не вичерпується.
+ent-WGLatticeRelayAnchor = ретрансляційний якір
+    .desc = Маленький якір реальності. Прикручений до припаркованого корпусу з живленням, він розширює закріплений простір навколо себе.
+ent-WGLatticeSpireTurret = шпиль Латісу
+    .desc = Стародавній інопланетний шпиль. Він повертається, щоб стежити за вами.
+ent-WGLatticeStationAnchor = станційний якір
+    .desc = Власний якір реальності станції. Поки він стоїть і має живлення, станція — закріплений простір, як далеко вона не була б.
+ent-WGFlatpackLatticeRelay = плоский пакет ретрансляційного якоря
+    .desc = Плоский пакет для будівництва ретрансляційного якоря.
 
-wg-lattice-station-name = Lattice anchor {$anchor}
-wg-lattice-station-name-dead = DEAD ANCHOR {$anchor}
-wg-lattice-anchor-name-1 = Alpha
-wg-lattice-anchor-name-2 = Beta
-wg-lattice-anchor-name-3 = Gamma
-wg-lattice-anchor-name-4 = Delta
-wg-lattice-anchor-name-5 = Epsilon
-wg-lattice-anchor-name-6 = Zeta
-wg-lattice-anchor-name-n = Anchor {$n}
+wg-lattice-station-name = якір Латісу {$anchor}
+wg-lattice-station-name-dead = МЕРТВИЙ ЯКІР {$anchor}
+wg-lattice-anchor-name-1 = Альфа
+wg-lattice-anchor-name-2 = Бета
+wg-lattice-anchor-name-3 = Гамма
+wg-lattice-anchor-name-4 = Дельта
+wg-lattice-anchor-name-5 = Епсилон
+wg-lattice-anchor-name-6 = Зета
+wg-lattice-anchor-name-n = Якір {$n}
 
-wg-lattice-breach-title = LATTICE BREACH: REALITY UNSTABLE
-wg-lattice-breach-chip = Anchor {$anchor} has fallen. Reality is coming loose to the {$direction}.
-wg-lattice-breach = Reality anchor {$anchor} has fallen. The Lattice is failing to the {$direction}, and reality is coming loose behind it. Anchored space is shrinking across the sector. Expect hallucinations, instrument faults and worse. All vessels in the {$direction} reaches: return to anchored space.
+wg-lattice-breach-title = ПОРУШЕННЯ ЛАТІСУ: РЕАЛЬНІСТЬ НЕСТАБІЛЬНА
+wg-lattice-breach-chip = Якір {$anchor} упав. Реальність розхитується на {$direction}.
+wg-lattice-breach = Якір реальності {$anchor} упав. Латіс слабшає на {$direction}, і реальність розхитується за ним. Закріплений простір скорочується по всьому сектору. Очікуйте галюцинації, несправності приладів і гірше. Усі судна в напрямку {$direction}: поверніться в закріплений простір.
 
-wg-lattice-compass-0 = east
-wg-lattice-compass-1 = north-east
-wg-lattice-compass-2 = north
-wg-lattice-compass-3 = north-west
-wg-lattice-compass-4 = west
-wg-lattice-compass-5 = south-west
-wg-lattice-compass-6 = south
-wg-lattice-compass-7 = south-east
+wg-lattice-compass-0 = схід
+wg-lattice-compass-1 = північний схід
+wg-lattice-compass-2 = північ
+wg-lattice-compass-3 = північний захід
+wg-lattice-compass-4 = захід
+wg-lattice-compass-5 = південний захід
+wg-lattice-compass-6 = південь
+wg-lattice-compass-7 = південний схід
 
 wg-lattice-defcon-reason = { $count ->
-    [one] a Lattice anchor lost
-   *[other] {$count} Lattice anchors lost
+    [one] якір Латісу втрачено
+   *[other] {$count} якорів Латісу втрачено
 }
 
-ent-WGChoirActionAnswer = Answer the song
-    .desc = Answer the Choir. Half who answer join it as antagonists; the other half die and rise as Remade. There's no going back.
+ent-WGChoirActionAnswer = Відповісти на пісню
+    .desc = Відповісти Хору. Половина тих, хто відповість, приєднається до нього як антагоністи; інша половина помре і підніметься як Перероблені. Назад дороги немає.
 
 wg-choir-wrap = [color=#d070ff][bold]{$message}[/bold][/color]
-wg-choir-offer-popup = Out here, something is singing. It knows your name.
-wg-choir-offer = A song reaches you from past the Lattice. It's beautiful, and it wants you. Use the "Answer the song" action within five minutes to join the Choir, an antagonist faction. Ignore it and it fades. Answering is a coin toss: half join the Choir, half die and rise as Remade. Choir members can't be revived. Server rules for antagonists apply.
-wg-choir-full = The song fades. It has all the voices it wants for now.
-wg-choir-joined-popup = You answer. The noise in your head turns into music.
-wg-choir-briefing = You are Choir now. The Lattice keeps the song out of the sector; you want it in. Break the anchors, carry Scions inward, and keep the Coda for the song. Out here nothing you see frightens you, and the Choir's ships and the Remade won't harm you. You can't be revived: when you die, your body turns Remade and you go with it. You're an antagonist: follow the server's antagonist rules.
-wg-choir-admin-offered = was offered the Choir (high Drift).
-wg-choir-admin-joined = joined the Choir.
+wg-choir-offer-popup = Тут, за межами, щось співає. Воно знає ваше ім'я.
+wg-choir-offer = Пісня досягає вас з-за Латісу. Вона прекрасна і хоче вас. Використайте дію "Відповісти на пісню" протягом п'яти хвилин, щоб приєднатися до Хору, фракції антагоністів. Ігноруйте її — і вона згасне. Відповідь — підкидання монети: половина приєднується до Хору, половина помирає і піднімається як Перероблені. Члени Хору не можуть бути відроджені. Застосовуються серверні правила для антагоністів.
+wg-choir-full = Пісня згасає. Наразі вона має достатньо голосів.
+wg-choir-joined-popup = Ви відповідаєте. Шум у голові перетворюється на музику.
+wg-choir-briefing = Тепер ви — Хор. Латіс тримає пісню поза сектором; ви хочете її всередині. Ламайте якорі, несіть Сціонів углиб і тримайте Коду для пісні. Тут, за межами, нічого з того, що ви бачите, вас не лякає, а кораблі Хору і Перероблені не нашкодять вам. Вас не можна відродити: коли ви помрете, ваше тіло перетвориться на Перероблене і піде з ним. Ви антагоніст: дотримуйтеся серверних правил для антагоністів.
+wg-choir-admin-offered = отримав пропозицію Хору (високий Дрейф).
+wg-choir-admin-joined = приєднався до Хору.
 wg-choir-defcon-reason = { $count ->
-    [one] a Choir agent active
-   *[other] {$count} Choir agents active
+    [one] агент Хору активний
+   *[other] {$count} агентів Хору активні
 }
 
-wg-lore-entry-unmooring = The Unmooring
-wg-lore-entry-lattice = The Lattice
-wg-lore-entry-choir = The Choir
-guide-entry-wg-lattice = The Lattice and Drift
+wg-lore-entry-unmooring = Роз'єднання
+wg-lore-entry-lattice = Латіс
+wg-lore-entry-choir = Хор
+guide-entry-wg-lattice = Латіс і Дрейф
 
-ent-WGLatticeWardenLance = Lattice warden lance
-    .desc = A gun that was never meant for human hands. It answers only to a reality anchor, and it does not miss.
-    .suffix = Lattice
-ent-WGLatticeLanceProjectile = lance bolt
-    .desc = Violet, and very, very hot.
+ent-WGLatticeWardenLance = спис охоронця Латісу
+    .desc = Зброя, що ніколи не призначалася для людських рук. Відповідає лише якорю реальності і не промахується.
+    .suffix = Латіс
+ent-WGLatticeLanceProjectile = болт списа
+    .desc = Фіолетовий і дуже, дуже гарячий.
 
-wg-lattice-defence-title = ANCHOR DEFENCE
-wg-lattice-defence-under-fire = Reality anchor {$anchor} is under fire from {$attacker}. Its shield is holding. Cease fire.
-wg-lattice-defence = Reality anchor {$anchor}'s shield is down. Defensive protocols engaged against {$attacker}. Its drones and lances will answer.
-wg-lattice-defence-unknown = an unknown vessel
-wg-lattice-defence-struck = Reality anchor {$anchor} has been struck. Its defences are on alert.
-wg-lattice-defence-answering = Reality anchor {$anchor} warned {$attacker} to cease fire. Its lances answer now, shield or no shield.
-wg-lattice-defence-scion = Reality anchor {$anchor} has found a Monolith Scion aboard {$attacker}. Its lances are breaking the ward.
-wg-lattice-trespass = Trespassers aboard reality anchor {$anchor}: {$attacker}.
-wg-lattice-central-struck = {$attacker} is attacking Caelestinus Central's anchor.
-wg-lattice-central-struck-title = Central anchor under attack
-wg-lattice-central-tamper = {$attacker} tried to unbolt Caelestinus Central's anchor.
-wg-lattice-central-tamper-popup = The anchor lashes out at you.
+wg-lattice-defence-title = ЗАХИСТ ЯКОРЯ
+wg-lattice-defence-under-fire = Якір реальності {$anchor} під обстрілом {$attacker}. Його щит тримається. Припиніть вогонь.
+wg-lattice-defence = Щит якоря реальності {$anchor} впав. Захисні протоколи задіяно проти {$attacker}. Його дрони і списи відповідатимуть.
+wg-lattice-defence-unknown = невідоме судно
+wg-lattice-defence-struck = Якір реальності {$anchor} уражено. Його оборона насторожі.
+wg-lattice-defence-answering = Якір реальності {$anchor} попередив {$attacker} припинити вогонь. Тепер відповідають його списи, щит чи ні.
+wg-lattice-defence-scion = Якір реальності {$anchor} виявив Сціона Моноліту на борту {$attacker}. Його списи ламають захист.
+wg-lattice-trespass = Порушники на якорі реальності {$anchor}: {$attacker}.
+wg-lattice-central-struck = {$attacker} атакує якір Централісу Целестінуса.
+wg-lattice-central-struck-title = Центральний якір під атакою
+wg-lattice-central-tamper = {$attacker} спробував відкрутити якір Централісу Целестінуса.
+wg-lattice-central-tamper-popup = Якір лупить по вас.
 
-wg-drift-alert-name = Drift
-wg-drift-alert-desc = How far reality has slipped from you. It fills out past anchored space and drains back inside it.
+wg-drift-alert-name = Дрейф
+wg-drift-alert-desc = Наскільки реальність зісковзнула від вас. Він наповнюється за межами закріпленого простору і вичерпується всередині нього.
 
-# A wreck in the Coda that has filled with Remade, as it shows on radar.
-wg-lattice-lost-ship-name = Lost ship
+# Уламок у Коді, що заповнився Переробленими, як він показується на радарі.
+wg-lattice-lost-ship-name = Втрачений корабель
 
-cmd-wghallucinate-desc = Shows one Drift hallucination to a player: Whisper, Radio, Hail, Blip, Sound, Glimpse, Phantom or Pulse.
-cmd-wghallucinate-help = Usage: wghallucinate <kind> [username]
-cmd-wghallucinate-no-player = No player called {$name}.
-cmd-wghallucinate-no-body = That player has no body.
+cmd-wghallucinate-desc = Показує гравцеві одну галюцинацію Дрейфу: Whisper, Radio, Hail, Blip, Sound, Glimpse, Phantom або Pulse.
+cmd-wghallucinate-help = Використання: wghallucinate <kind> [username]
+cmd-wghallucinate-no-player = Гравця на ім'я {$name} немає.
+cmd-wghallucinate-no-body = У цього гравця немає тіла.
 cmd-wghallucinate-hint-player = <username>
 
-wg-deep-rise-title = Your body rises
-wg-deep-rise-text = Out here nothing stays dead. Your body is getting up, and it isn't you any more. Go with it? You'll play a Remade: kill the living and spread the Unmooring.
-wg-deep-rise-accept = Rise
-wg-deep-rise-deny = Stay dead
-wg-deep-rise-joined = You stand up. You are Remade now. Kill the living.
+wg-deep-rise-title = Ваше тіло піднімається
+wg-deep-rise-text = Тут, за межами, нічого не залишається мертвим. Ваше тіло піднімається, і це вже не ви. Піти з ним? Ви гратимете Переробленого: вбивайте живих і поширюйте Роз'єднання.
+wg-deep-rise-accept = Піднятися
+wg-deep-rise-deny = Залишитися мертвим
+wg-deep-rise-joined = Ви встаєте. Тепер ви Перероблений. Вбивайте живих.
 
-wg-choir-confirm-title = Answer the song?
-wg-choir-confirm-text = The song wants you. Answering is a coin toss. 50% chance: you join the Choir, an antagonist. 50% chance: you die where you stand and rise as a Remade abomination. Either way, there's no going back.
-wg-choir-confirm-accept = I want to answer
-wg-choir-confirm-deny = Let it fade
-wg-choir-confirm-final-title = Are you sure?
-wg-choir-confirm-final-text = Last chance. Half of those who answer die and come back as Remade. If you join the Choir instead, you can never be revived: when you die, your body turns Remade and you go with it.
-wg-choir-confirm-final-accept = Answer the song
-wg-choir-abomination-popup = The song pours in, and there's too much of it. Your body breaks open and something else stands up.
-wg-choir-admin-abomination = answered the Choir and lost the coin toss: turning Remade.
-wg-choir-withdrawn-popup = The song reaches for you, tastes the necrotoxin and lets go.
-wg-choir-withdrawn = The song wanted your body, and the necrotoxin in it won't let it turn. The offer is gone, and you are still yourself.
-wg-choir-admin-withdrawn = answered the Choir and lost the coin toss, but necrotoxin stopped the change: offer withdrawn.
-wg-choir-unrevivable = The Choir has this one. The body won't take a heartbeat, and it is already changing.
-wg-choir-pda-mark = [color=#c43434]Red glyphs are scratched over the casing:[/color] [color=#c43434][font="WGLoreGlyphs" size=10]THESONGHASME[/font][/color]
-wg-choir-antag-name = Choir
-wg-choir-antag-objective = Bring the song into the sector: break the anchors and carry Scions inward.
+wg-choir-confirm-title = Відповісти на пісню?
+wg-choir-confirm-text = Пісня хоче вас. Відповідь — підкидання монети. 50% шанс: ви приєднуєтеся до Хору, антагоніста. 50% шанс: ви помираєте на місці і піднімаєтеся як потвора Переробленого. У будь-якому разі назад дороги немає.
+wg-choir-confirm-accept = Я хочу відповісти
+wg-choir-confirm-deny = Нехай згасне
+wg-choir-confirm-final-title = Ви впевнені?
+wg-choir-confirm-final-text = Останній шанс. Половина тих, хто відповідає, помирає і повертається як Перероблені. Якщо ж ви приєднаєтеся до Хору, вас не можна відродити: коли ви помрете, ваше тіло перетвориться на Перероблене і піде з ним.
+wg-choir-confirm-final-accept = Відповісти на пісню
+wg-choir-abomination-popup = Пісня вливається, і її забагато. Ваше тіло розривається, і на ноги стає щось інше.
+wg-choir-admin-abomination = відповів на Хор і програв підкидання монети: перетворюється на Переробленого.
+wg-choir-withdrawn-popup = Пісня простягається до вас, смакує некротоксин і відпускає.
+wg-choir-withdrawn = Пісня хотіла ваше тіло, а некротоксин у ньому не дає йому перетворитися. Пропозиція зникла, і ви залишаєтеся собою.
+wg-choir-admin-withdrawn = відповів на Хор і програв підкидання монети, але некротоксин зупинив зміну: пропозицію відкликано.
+wg-choir-unrevivable = Хор має цього. Тіло не прийме серцебиття, і воно вже змінюється.
+wg-choir-pda-mark = [color=#c43434]Червоні гліфи подряпані на корпусі:[/color] [color=#c43434][font=\"WGLoreGlyphs\" size=10]ПІСНЯМАЄМЕНЕ[/font][/color]
+wg-choir-antag-name = Хор
+wg-choir-antag-objective = Принести пісню в сектор: ламати якорі і нести Сціонів углиб.
 
-wg-song-excision-tool-name = a shard of exotic matter
-wg-song-excision-freed = The song goes quiet. For the first time in a long while, your head is your own. You are no longer Choir.
-wg-song-excision-freed-surgeon = The glyphs on the brain fade. The song is out.
-wg-song-excision-failed = The song screams through the open skull, and the body on the table stops breathing. Something else is waking up in it.
+wg-song-excision-tool-name = осколок екзотичної матерії
+wg-song-excision-freed = Пісня замовкає. Вперше за довгий час голова належить вам. Ви більше не Хор.
+wg-song-excision-freed-surgeon = Гліфи на мозку зникають. Пісня вийшла.
+wg-song-excision-failed = Пісня кричить через відкритий череп, і тіло на столі припиняє дихати. Щось інше пробуджується в ньому.
 
-wg-lattice-relay-loaded = You feed { $count ->
-    [one] a shard
-   *[other] {$count} shards
-} of exotic matter into the relay.
-wg-lattice-relay-full = The relay can't take any more exotic matter.
-wg-lattice-relay-empty = The relay gutters out. It needs exotic matter.
-wg-lattice-relay-fuel = It has exotic matter for about [color=#d070ff]{$minutes}[/color] more { $minutes ->
-    [one] minute
-   *[other] minutes
-} of holding.
-wg-lattice-relay-no-fuel = [color=#e04030]It has no exotic matter. Feed it shards to make it hold.[/color]
+wg-lattice-relay-loaded = Ви заряджаєте { $count ->
+    [one] осколок
+   *[other] {$count} осколків
+} екзотичної матерії в ретранслятор.
+wg-lattice-relay-full = Ретранслятор не може прийняти більше екзотичної матерії.
+wg-lattice-relay-empty = Ретранслятор згасає. Йому потрібна екзотична матерія.
+wg-lattice-relay-fuel = У ньому екзотичної матерії приблизно на [color=#d070ff]{$minutes}[/color] { $minutes ->
+    [one] хвилину
+   *[other] хвилин
+} утримання.
+wg-lattice-relay-no-fuel = [color=#e04030]У ньому немає екзотичної матерії. Зарядіть його осколками, щоб утримував.[/color]
 
-wg-coda-hunters = Something has come aboard. You can hear it moving.
-wg-coda-rot = The hull groans. Something out here is eating the ship.
-wg-coda-fail-thrusters = The thrusters cough and die.
-wg-coda-fail-gyros = The gyroscopes spin down. The ship won't turn.
-wg-coda-fail-power = The lights go out. The breakers have tripped.
-wg-coda-fail-flutter = The power stutters. The lights won't stay on.
-wg-coda-fail-doors = Somewhere aboard, the doors are moving on their own.
-wg-coda-leviathan-approach = Something enormous is out there. It is circling the ship.
-wg-coda-leviathan-pass = Something vast moves beneath the ship. The lights die. The hull groans.
-wg-coda-leviathan-touch = It touches the hull. The whole ship lurches.
-wg-coda-leviathan-leave = It sinks away into the dark. You can still feel it.
-wg-coda-mutate = Your arm twists, splits and hardens. It isn't yours any more.
-wg-coda-mutate-others = {CAPITALIZE(THE($name))}'s arm twists and splits into a blade of bone.
-wg-coda-mutate-wither = The thing your arm became withers and falls away.
-wg-lattice-mirror = You look down at yourself. That isn't you.
-wg-lattice-feedback-wrap = [color=#2cdb2c]\[Common\] [bold]{$name}[/bold] says, "{$message}"[/color]
-wg-lattice-knowing = [italic]You know, without knowing how, that something waits out there. Near {$x}, {$y}.[/italic]
-wg-coda-mutate-removed = The twisted arm is gone. You feel lighter.
-wg-drift-logger-examine = It has logged [color=#c0a0ff]{$readings}[/color] readings.
+wg-coda-hunters = Щось піднялося на борт. Ви чуєте, як воно рухається.
+wg-coda-rot = Корпус скрипить. Щось тут, за межами, їсть корабель.
+wg-coda-fail-thrusters = Трастери кашляють і вмирають.
+wg-coda-fail-gyros = Гіроскопи зупиняються. Корабель не поверне.
+wg-coda-fail-power = Світло гасне. Автомати вибили.
+wg-coda-fail-flutter = Живлення тремтить. Світло не може залишитися увімкненим.
+wg-coda-fail-doors = Деінде на борту двері рухаються самі по собі.
+wg-coda-leviathan-approach = Щось величезне там, ззовні. Воно кружляє навколо корабля.
+wg-coda-leviathan-pass = Щось величезне проходить під кораблем. Світло гасне. Корпус скрипить.
+wg-coda-leviathan-touch = Воно торкається корпусу. Увесь корабель підскакує.
+wg-coda-leviathan-leave = Воно тоне в темряві. Ви все ще відчуваєте його.
+wg-coda-mutate = Ваша рука скручується, тріскається і твердне. Вона більше не ваша.
+wg-coda-mutate-others = {CAPITALIZE(THE($name))}'s рука скручується і тріскається на кістяний клинок.
+wg-coda-mutate-wither = Те, чим стала ваша рука, в'яне і відпадає.
+wg-lattice-mirror = Ви дивитеся вниз на себе. Це не ви.
+wg-lattice-feedback-wrap = [color=#2cdb2c]\\[Common\\] [bold]{$name}[/bold] says, \"{$message}\"[/color]
+wg-lattice-knowing = [italic]Ви знаєте, не знаючи як, що щось чекає там, ззовні. Біля {$x}, {$y}.[/italic]
+wg-coda-mutate-removed = Скручена рука зникла. Ви відчуваєте себе легше.
+wg-drift-logger-examine = Він записав [color=#c0a0ff]{$readings}[/color] показників.
 wg-reagent-effect-guidebook-ground = { $chance ->
-        [1] Keeps
-        *[other] keep
-    } half the Drift felt off while it lasts and clears some from the head
+        [1] Зберігає
+        *[other] зберігає
+    } половину відчутого Дрейфу, поки діє, і очищає частину з голови
 reagent-name-wg-lodestar = lodestar
-reagent-desc-wg-lodestar = A heavy, faintly glowing sedative that holds a mind to where it is. Keeps half the Drift off while it lasts.
-wg-lattice-mimic-wrap = [bold]{$name}[/bold] says, "{$message}"
-wg-lattice-mimic-1 = {$name}. Look at me. Look at what you are.
-wg-lattice-mimic-2 = We should open the airlock. Just to see.
-wg-lattice-mimic-3 = I've been dead for an hour. Nobody noticed.
-wg-lattice-mimic-4 = Can you hear it singing? It knows your name, {$name}.
-wg-lattice-mimic-5 = Your face is wrong. Your face is wrong. Your face is wrong.
-wg-lattice-mimic-6 = Don't turn around.
-wg-lattice-mimic-7 = It's in the vents. It's been in the vents the whole time.
-wg-lattice-mimic-8 = I'm so hungry, {$name}.
-wg-lattice-mimic-9 = We were never crew. We were cargo.
-wg-lattice-mimic-10 = You're bleeding. Why aren't you bleeding?
-wg-lattice-mimic-11 = Let it in. It's cold out there.
-wg-lattice-mimic-12 = {$name}, we already turned. You're the last one.
+reagent-desc-wg-lodestar = Важкий, ледь світний седатив, що тримає розум там, де він є. Зберігає половину Дрейфу, поки діє.
+wg-lattice-mimic-wrap = [bold]{$name}[/bold] says, \"{$message}\"
+wg-lattice-mimic-1 = {$name}. Подивися на мене. Подивися, чим ти є.
+wg-lattice-mimic-2 = Нам варто відкрити шлюз. Просто подивитися.
+wg-lattice-mimic-3 = Я мертвий вже годину. Ніхто не помітив.
+wg-lattice-mimic-4 = Чи чуєш ти, як воно співає? Воно знає твоє ім'я, {$name}.
+wg-lattice-mimic-5 = Твоє обличчя неправильне. Твоє обличчя неправильне. Твоє обличчя неправильне.
+wg-lattice-mimic-6 = Не розвертайся.
+wg-lattice-mimic-7 = Воно у вентиляції. Воно було у вентиляції весь час.
+wg-lattice-mimic-8 = Я такий голодний, {$name}.
+wg-lattice-mimic-9 = Ми ніколи не були екіпажем. Ми були вантажем.
+wg-lattice-mimic-10 = Ти кровоточиш. Чому ти не кровоточиш?
+wg-lattice-mimic-11 = Впусти його. Там холодно.
+wg-lattice-mimic-12 = {$name}, ми вже повернулися. Ти останній.
 
-surgery-popup-step-WGLatticeStepExciseSong = {$user} is cutting the song out of {$target}'s brain.
-surgery-popup-step-WGLatticeStepCutTwistedArm = {$user} is cutting the twisted blade free of {$target}'s arm.
+surgery-popup-step-WGLatticeStepExciseSong = {$user} вирізає пісню з мозку {$target}.
+surgery-popup-step-WGLatticeStepCutTwistedArm = {$user} відтинає скручений клинок від руки {$target}.
 
-# The Coda and Drift depth.
-ent-WGCodaArmBlade = twisted arm
-    .desc = Bone and flesh where an arm used to be, split and hardened into a blade. It still twitches.
-ent-WGSurgeryCutTwistedArm = Cut Away the Twisted Arm
-ent-WGLatticeStepCutTwistedArm = Cut the blade free
-ent-WGRemadeTissue = Remade tissue
-    .desc = Bone and flesh grown wrong, cut from someone the Coda got its hands on. It is still warm.
-ent-WGDriftLogger = drift logger
-    .desc = Counts the Unmooring wherever it is carried. Station science buys its readings; the further out, the more they pay.
-ent-WGCodaFleshNode = flesh knot
-    .desc = A swollen knot of grey-red flesh grown into the deck. It pulses slowly. Something in it is listening.
+# Кода і глибина Дрейфу.
+ent-WGCodaArmBlade = скручена рука
+    .desc = Кістка і плоть там, де була рука, скручена і затверділа на клинок. Вона все ще смикається.
+ent-WGSurgeryCutTwistedArm = Відітнути скручену руку
+ent-WGLatticeStepCutTwistedArm = Відітнути клинок
+ent-WGRemadeTissue = тканина Перероблених
+    .desc = Кістка і плоть, вирощені неправильно, вирізані з того, до кого дісталася Кода. Вона все ще тепла.
+ent-WGDriftLogger = логер дрейфу
+    .desc = Рахує Роз'єднання, де б його не несли. Станційна наука купує його показники; чим далі, тим більше платять.
+ent-WGCodaFleshNode = м'ясний вузол
+    .desc = Запухлий вузол сіро-червоної плоті, врісший у палубу. Пульсує повільно. Щось у ньому слухає.
 
-ent-WGLatticeCentralAnchor = central anchor
-    .desc = Caelestinus Central's own reality anchor. While it stands, corruption can't grow on the station.
+ent-WGLatticeCentralAnchor = центральний якір
+    .desc = Власний якір реальності Централісу Целестінуса. Поки він стоїть, корупція не може рости на станції.
 
-wg-lattice-hex-turned-back = The hex field throws the Scion back. Nothing of the Monolith crosses a standing beam.
-wg-lattice-hex-ftl-refused = The FTL drive won't lock on. Something aboard can't be taken inside the hex field.
+wg-lattice-hex-turned-back = Поле шестикутників відкидає Сціона. Нічого з Моноліту не перетинає стоячий промінь.
+wg-lattice-hex-ftl-refused = FTL-двигун не захоплює ціль. Щось на борту не можна взяти всередину поля шестикутників.
 
-wg-lattice-unstring-title = The Unstringing
-wg-lattice-unstring = The last reality anchor has fallen. The Lattice is gone. Every relay and station anchor is letting go with it. The Coda is closing in from the edge, and FTL dies wherever it reaches. Get to the centre. Survive.
-wg-lattice-unstring-chip = The last anchor has fallen. The Coda is closing in.
+wg-lattice-unstring-title = Роз'єднання
+wg-lattice-unstring = Останній якір реальності упав. Латіс зник. Усі ретранслятори і станційні якорі відпускають його разом із ним. Кода наступає з краю, і FTL вмирає, де б вона не сягнула. Доберіться до центру. Виживіть.
+wg-lattice-unstring-chip = Останній якір упав. Кода наступає.
 
 wg-lattice-tacet-title = Tacet
-wg-lattice-tacet = Kyphrus has collapsed in on itself. The light it bent is gone, and every light in the sector went with it.
-wg-lattice-tacet-chip = Kyphrus has imploded. The lights are going out.
-wg-lattice-tacet-wave = A wall of force tears through the hull!
+wg-lattice-tacet = Кіфрус склався у себе. Світло, яке він згинав, зникло, і кожне світло в секторі пішло з ним.
+wg-lattice-tacet-chip = Кіфрус вибухнув усередину. Світло гасне.
+wg-lattice-tacet-wave = Стіна сили розриває корпус!
 
-wg-lattice-central-lost-title = Central anchor lost
-wg-lattice-central-lost = Caelestinus Central's anchor has been destroyed. Nothing keeps the growth off the station now.
-wg-lattice-central-lost-chip = Caelestinus Central's anchor is gone. Corruption can reach the station.
+wg-lattice-central-lost-title = Центральний якір втрачено
+wg-lattice-central-lost = Якір Централісу Целестінуса знищено. Ніщо більше не тримає росту поза станцією.
+wg-lattice-central-lost-chip = Якір Централісу Целестінуса зник. Корупція може досягти станції.
 
-cmd-wglattice-desc = Brings on the end of the Lattice, or sends a Scion's flesh ships, on your sector.
-cmd-wglattice-help = Usage: wglattice <siege|unstring|tacet>
-cmd-wglattice-no-field = No sector has a Lattice.
-cmd-wglattice-no-scion = No Scion on this sector.
-cmd-wglattice-siege-sent = Sent {$count} flesh ships.
+cmd-wglattice-desc = Наводить кінець Латісу або посилає кораблі плоті Сціона на ваш сектор.
+cmd-wglattice-help = Використання: wglattice <siege|unstring|tacet>
+cmd-wglattice-no-field = Жоден сектор не має Латісу.
+cmd-wglattice-no-scion = На цьому секторі немає Сціона.
+cmd-wglattice-siege-sent = Послано {$count} кораблів плоті.
 
-ent-WGLatticeStatusCartridge = Lattice status cartridge
-    .desc = A cartridge that hums faintly against the teeth. Something on it is listening to the anchors.
-ent-WGLatticeStatusConsole = Lattice status console
-    .desc = Its screen shows a ring of symbols that are never quite where you left them.
-ent-WGFlatpackLatticeStatusConsole = Lattice status console flatpack
-    .desc = A flatpack for a Lattice status console.
+ent-WGLatticeStatusCartridge = картридж статусу Латісу
+    .desc = Картридж, що ледь гуде проти зубів. Щось на ньому слухає якорі.
+ent-WGLatticeStatusConsole = консоль статусу Латісу
+    .desc = На її екрані кільце символів, які ніколи не там, де ви їх залишили.
+ent-WGFlatpackLatticeStatusConsole = плоский пакет консолі статусу Латісу
+    .desc = Плоский пакет для консолі статусу Латісу.
 
-wg-lattice-status-program-name = Lattice
-wg-lattice-status-window = Lattice
-wg-lattice-status-title = L A T T I C E
-wg-lattice-status-no-signal = ...nothing answers...
-wg-lattice-status-unstrung = UNSTRUNG
+wg-lattice-status-program-name = Латіс
+wg-lattice-status-window = Латіс
+wg-lattice-status-title = Л А Т Т І С
+wg-lattice-status-no-signal = ...нічого не відповідає...
+wg-lattice-status-unstrung = РОЗ'ЄДНАНИЙ
 wg-lattice-status-tacet = TACET
-wg-lattice-status-state = STATE
-wg-lattice-status-state-holding = holds
-wg-lattice-status-state-failing = slipping
-wg-lattice-status-state-unstrung = gone
-wg-lattice-status-integrity = HOLD
-wg-lattice-status-hex = RING
-wg-lattice-status-hex-sealed = closed
-wg-lattice-status-hex-broken = open {$count}
-wg-lattice-status-central = HEART
-wg-lattice-status-central-holding = still
-wg-lattice-status-central-lost = silent
-wg-lattice-status-flesh = FLESH
+wg-lattice-status-state = СТАН
+wg-lattice-status-state-holding = тримається
+wg-lattice-status-state-failing = зісковзує
+wg-lattice-status-state-unstrung = зник
+wg-lattice-status-integrity = УТРИМАННЯ
+wg-lattice-status-hex = КІЛЬЦЕ
+wg-lattice-status-hex-sealed = закрите
+wg-lattice-status-hex-broken = відкрите {$count}
+wg-lattice-status-central = СЕРЦЕ
+wg-lattice-status-central-holding = ще б'ється
+wg-lattice-status-central-lost = мовчить
+wg-lattice-status-flesh = ПЛОТЬ
 wg-lattice-status-flesh-none = -
 wg-lattice-status-flesh-count = {$count}
-wg-lattice-status-band = HERE
+wg-lattice-status-band = ТУТ
 
-wg-coda-taboo-popup = The word catches in your throat.
-wg-coda-taboo-popup-written = Your hand won't finish the word.
+wg-coda-taboo-popup = Слово застрягає в горлі.
+wg-coda-taboo-popup-written = Ваша рука не може закінчити слово.
 wg-coda-taboo-stumble-1 = {$first}-{$lower}-{$lower}o...
 wg-coda-taboo-stumble-2 = {$first}o... {$lower}od-
-wg-coda-taboo-stumble-3 = {$first}-{$lower}... the end
+wg-coda-taboo-stumble-3 = {$first}-{$lower}... кінець
 wg-coda-taboo-stumble-4 = {$first}-{$lower}o-
 
-wg-coda-rot-1 = Your skin prickles, even inside the suit. Something out here is touching you.
-wg-coda-rot-2 = Something is moving under your skin. Get back aboard.
-wg-coda-rot-3 = Your flesh is coming apart. The suit isn't keeping it out.
-wg-coda-rot-reminder = You can feel yourself changing. Get off the open space, now.
+wg-coda-rot-1 = Ваша шкіра свербить, навіть у скафандрі. Щось тут, за межами, торкається вас.
+wg-coda-rot-2 = Щось рухається під вашою шкірою. Поверніться на борт.
+wg-coda-rot-3 = Ваша плоть розпадається. Скафандр не стримує це.
+wg-coda-rot-reminder = Ви відчуваєте, як змінюєтеся. Злізайте з відкритого простору, зараз.
 
-wg-lattice-warp-anchor = Reality anchor: {$station}
-wg-lattice-warp-central = Reality anchor: Caelestinus Central
-wg-lattice-strike-painted = The anchor has painted your hull. Move off the marks!
-wg-lattice-hymn-marked = The Hymnbreaker has your hull marked. Raise your shield!
-wg-lattice-swarm = A swarm of glyphs pours from the anchor towards your shield!
-wg-lattice-rejected = The anchor refuses you. Space tears, and you are somewhere else.
-wg-lattice-core-holds = The anchor core sets itself back down, cracking.
+wg-lattice-warp-anchor = Якір реальності: {$station}
+wg-lattice-warp-central = Якір реальності: Централіс Целестінус
+wg-lattice-strike-painted = Якір пофарбував ваш корпус. З'їдьте з міток!
+wg-lattice-hymn-marked = Hymnbreaker позначив ваш корпус. Підніміть щит!
+wg-lattice-swarm = Рій гліфів виливається з якоря до вашого щита!
+wg-lattice-rejected = Якір відкидає вас. Простір рветься, і ви опиняєтеся деінде.
+wg-lattice-core-holds = Ядро якоря знову сідає на місце, тріснувши.

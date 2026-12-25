@@ -1,3 +1,3 @@
-# Button text in lobby/escape menu
+# Текст кнопки у лобі/меню виходу
 # WOLFGATE(TitleScreen): title case
-ui-vote-menu-button = Call Vote
+ui-vote-menu-button = Викликати голосування

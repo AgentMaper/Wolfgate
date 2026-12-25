@@ -1,62 +1,62 @@
-wg-brew-in = You drop {THE($item)} into the kettle to steep.
-wg-brew-done = The kettle's brew is ready. Pour yourself a cup.
+wg-brew-in = Ви кидаєте {THE($item)} у чайник, щоб настояти.
+wg-brew-done = Заварювання в чайнику готове. Налийте собі чашку.
 wg-brew-steeping = {$count ->
-    [one] Something is steeping.
-   *[other] {$count} things are steeping.
+    [one] Щось настоюється.
+   *[other] {$count} речей настоюються.
 }
-wg-brew-becoming = It is becoming {$drink}.
-wg-brew-powder-waiting = There's powder in it, waiting for the water to boil.
-wg-brew-poured-in = You pour {$amount}u from {THE($item)} into the kettle.
-wg-brew-poured-out = You pour {$amount}u from the kettle into {THE($item)}.
+wg-brew-becoming = Воно стає {$drink}.
+wg-brew-powder-waiting = У ньому є порошок, що чекає, поки вода закипить.
+wg-brew-poured-in = Ви вливаєте {$amount}u з {THE($item)} у чайник.
+wg-brew-poured-out = Ви вливаєте {$amount}u з чайника в {THE($item)}.
 
-wg-cup-fed = That hits the spot. You feel: {$traits}.
-wg-cup-worn-off = The warmth of your drink has faded.
-wg-cup-self = A good hot drink has you: {$traits}.
-wg-comfort-shared-cup = Sharing a pot makes it all the better.
-reagent-effect-guidebook-wg-cup-buff = Gives a hot drink's buff ({$traits}), beside any meal's.
+wg-cup-fed = Це те, що треба. Ви відчуваєте: {$traits}.
+wg-cup-worn-off = Тепло вашого напою минуло.
+wg-cup-self = Гарячий напій дає вам: {$traits}.
+wg-comfort-shared-cup = Спільний чайник робить це ще кращим.
+reagent-effect-guidebook-wg-cup-buff = Дає бонус гарячого напою ({$traits}), окрім будь-якого бонусу їжі.
 
-wg-meal-trait-wideawake = wide awake
-wg-meal-trait-clearheaded = clear-headed
-wg-meal-trait-soothed = soothed
-wg-meal-trait-numbed = numbed to aches
-wg-meal-trait-steeled = steeled
-wg-meal-trait-breatheeasy = breathing easy
+wg-meal-trait-wideawake = бадьорий
+wg-meal-trait-clearheaded = ясна голова
+wg-meal-trait-soothed = заспокоєний
+wg-meal-trait-numbed = нечутливий до болю
+wg-meal-trait-steeled = загартований
+wg-meal-trait-breatheeasy = дихає легко
 
-reagent-name-wg-tea-black = fresh black tea
-reagent-desc-wg-tea-black = A strong cup of black tea, brewed in a kettle. The spacer's cuppa before a long haul.
-reagent-name-wg-tea-green = fresh green tea
-reagent-desc-wg-tea-green = A pale, grassy green tea, brewed from fresh leaves. It clears the head.
-reagent-name-wg-tea-chamomile = fresh chamomile tea
-reagent-desc-wg-tea-chamomile = A gentle, honeyed chamomile tea. It settles the nerves.
-reagent-name-wg-tea-berry = fresh berry tea
-reagent-desc-wg-tea-berry = A sweet, tart tea of steeped berries. A pick-me-up.
-reagent-name-wg-tea-fruit = fresh fruit tea
-reagent-desc-wg-tea-fruit = A bright tea of steeped fruit. A pick-me-up.
-reagent-name-wg-coffee-fresh = fresh coffee
-reagent-desc-wg-coffee-fresh = Coffee brewed from freshly roasted beans. It wakes you right up.
-reagent-name-wg-cocoa-homemade = homemade cocoa
-reagent-desc-wg-cocoa-homemade = Rich cocoa brewed from the beans. Warm, sweet and comforting.
-reagent-name-wg-tea-poppy = poppy tea
-reagent-desc-wg-tea-poppy = A milky, bitter tea of poppies that dulls aches. One cup is plenty.
-reagent-name-wg-tea-aloe = aloe tea
-reagent-desc-wg-tea-aloe = A cool, green aloe tea that soothes burns and scrapes.
-reagent-name-wg-tea-lingzhi = lingzhi tea
-reagent-desc-wg-tea-lingzhi = An earthy, bitter tea of lingzhi mushrooms. It steels you.
-reagent-name-wg-tea-shore-sage = shore sage tea
-reagent-desc-wg-tea-shore-sage = A fresh, sharp tea of shore sage. It opens up the chest.
+reagent-name-wg-tea-black = свіжий чорний чай
+reagent-desc-wg-tea-black = Міцна чашка чорного чаю, заварена в чайнику. Чашка космонавта перед довгим перельотом.
+reagent-name-wg-tea-green = свіжий зелений чай
+reagent-desc-wg-tea-green = Блідий, трав'янистий зелений чай, заварений зі свіжого листя. Очищає голову.
+reagent-name-wg-tea-chamomile = свіжий ромашковий чай
+reagent-desc-wg-tea-chamomile = Ніжний, медовий ромашковий чай. Заспокоює нерви.
+reagent-name-wg-tea-berry = свіжий ягідний чай
+reagent-desc-wg-tea-berry = Солодкий, терпкий чай з настояних ягід. Підбадьорює.
+reagent-name-wg-tea-fruit = свіжий фруктовий чай
+reagent-desc-wg-tea-fruit = Яскравий чай з настояних фруктів. Підбадьорює.
+reagent-name-wg-coffee-fresh = свіжа кава
+reagent-desc-wg-coffee-fresh = Кава, заварена зі свіжообсмажених бобів. Розбудить вас.
+reagent-name-wg-cocoa-homemade = домашнє какао
+reagent-desc-wg-cocoa-homemade = Насичене какао, заварене з бобів. Тепле, солодке і затишне.
+reagent-name-wg-tea-poppy = маковий чай
+reagent-desc-wg-tea-poppy = Молочний, гіркий чай з маку, що притуплює біль. Однієї чашки достатньо.
+reagent-name-wg-tea-aloe = алоевий чай
+reagent-desc-wg-tea-aloe = Прохолодний, зелений алоевий чай, що заспокоює опіки і подряпини.
+reagent-name-wg-tea-lingzhi = чай із лінчжі
+reagent-desc-wg-tea-lingzhi = Землянистий, гіркий чай з грибів лінчжі. Загартовує вас.
+reagent-name-wg-tea-shore-sage = чай із прибережного шавлію
+reagent-desc-wg-tea-shore-sage = Свіжий, різкий чай із прибережного шавлію. Відкриває груди.
 
-wg-brew-leaflet = [head=2]Brewing a proper pot[/head]
+wg-brew-leaflet = [head=2]Заварювання правильної чашки[/head]
 
-    You need a kettle, a hob to heat it, and something to brew.
+    Вам потрібен чайник, конфорка, щоб його нагріти, і щось для заварювання.
 
-    1. [bold]Put the kettle on.[/bold] Fill it with water, set it on a lit hob, and wait for it to boil.
+    1. [bold]Поставте чайник.[/bold] Наповніть його водою, поставте на розпалену конфорку і чекайте, поки закипить.
 
-    2. [bold]Add your brew.[/bold] Drop in tea leaves, roasted coffee beans, berries or herbs, or pour in some tea powder from a pouch. A teaspoon measures it out neatly; a little goes a long way.
+    2. [bold]Додайте заварку.[/bold] Кидаєте чайні листя, обсмажені кавові боби, ягоди або трави, або всипаєте трохи чайного порошку з пакетика. Чайна ложка вимірює акуратно; трохи йде далеко.
 
-    3. [bold]Pour a cup.[/bold] When it's ready, use any cup, mug or glass on the kettle, or take the kettle off the hob and pour. A teapot is nice for serving, but you don't need one.
+    3. [bold]Налийте чашку.[/bold] Коли готово, використайте будь-яку чашку, кухоль або склянку на чайнику, або зніміть чайник з конфорки і налийте. Чайник для заварювання гарний для подачі, але не обов'язковий.
 
-    Only a kettle brews; a pot or a beaker won't. Tea brewed this way does you good, and it's nicer shared.
+    Заварює лише чайник; каструля або склянка не підійдуть. Чай, заварений так, робить вам добре, і краще ним ділитися.
 
-guide-entry-wg-brewing = Brewing
-wg-brew-not-ready = Nothing has brewed yet.
-wg-brew-still-steeping = The tea is still steeping. Put the kettle back on the hob until it's done.
+guide-entry-wg-brewing = Заварювання
+wg-brew-not-ready = Нічого ще не заварено.
+wg-brew-still-steeping = Чай ще настоюється. Поставте чайник назад на конфорку, поки не готово.
