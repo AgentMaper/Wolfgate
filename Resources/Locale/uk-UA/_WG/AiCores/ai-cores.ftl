@@ -1,6 +1,6 @@
-wg-ai-core-damaged-1 = [color=green]The casing is sound.[/color]
-wg-ai-core-damaged-2 = [color=yellow]The casing is dented and scratched.[/color]
-wg-ai-core-damaged-3 = [color=orange]The casing is split and the screen flickers.[/color]
-wg-ai-core-damaged-4 = [color=red]The casing is torn open and throwing sparks.[/color]
+wg-ai-core-damaged-1 = [color=green]Корпус цілий.[/color]
+wg-ai-core-damaged-2 = [color=yellow]Корпус вм'ятий і подряпаний.[/color]
+wg-ai-core-damaged-3 = [color=orange]Корпус тріснув, а екран мерехтить.[/color]
+wg-ai-core-damaged-4 = [color=red]Корпус розірвано, і з нього сиплються іскри.[/color]
 
-wg-ai-core-under-attack = Your core is taking damage.
+wg-ai-core-under-attack = Твоє ядро отримує пошкодження.

@@ -1,2 +1,2 @@
-wg-atmos-breach-alert = Atmos: {$grid} has vented into space from tile ({$x}, {$y}) for {$minutes} minutes straight, and there's no air supply left there to shut off. Space wind there is off for 10 minutes. The hole needs plugging.
-wg-atmos-breach-shutoff-examine = [color=orange]It has shut itself off, because the room it feeds is open to space.[/color] It starts again once the hole is sealed, or if it's unanchored and anchored again.
+wg-atmos-breach-alert = Атмосфера: {$grid} витекло в космос із тайла ({$x}, {$y}) рівно {$minutes} хвилин, і постачання повітря там більше немає, щоб перекрити. Космічний вітер там вимкнено на 10 хвилин. Дірку треба закрити.
+wg-atmos-breach-shutoff-examine = [color=orange]Він сам вимкнувся, бо кімната, яку він живить, відкрита в космос.[/color] Він знову запрацює, коли дірку закриють або якщо його відкріпити й закріпити знову.

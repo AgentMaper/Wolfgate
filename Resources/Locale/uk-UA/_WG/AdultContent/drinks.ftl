@@ -1,19 +1,19 @@
 # Drinks from pull request #1214, in the words of its authors.
 
-wg-reagent-name-peggnog = peggnog
-wg-reagent-desc-peggnog = Seasonal pilk.
-flavor-complex-wg-peggnog = like slightly-curdled eggnog
+wg-reagent-name-peggnog = пегног
+wg-reagent-desc-peggnog = Святковий пилк.
+flavor-complex-wg-peggnog = як трохи зсілий егног
 
-wg-reagent-name-holidayspirit = the holiday spirit
-wg-reagent-desc-holidayspirit = It's an old family recipe.
-flavor-complex-wg-holidayspirit = festive
+wg-reagent-name-holidayspirit = святковий дух
+wg-reagent-desc-holidayspirit = Це старий родинний рецепт.
+flavor-complex-wg-holidayspirit = святковий
 
-wg-reagent-name-goldroach = goldroach
-wg-reagent-desc-goldroach = A poor imitation of ground up bugs.
-flavor-complex-wg-goldroach = like the Ruby Mountain superstructure
+wg-reagent-name-goldroach = голдроуч
+wg-reagent-desc-goldroach = Погана імітація меленої комахи.
+flavor-complex-wg-goldroach = як надбудова Рубінової гори
 
-wg-reagent-name-methenol = methenol
-wg-reagent-desc-methenol = Medical-grade.
-flavor-complex-wg-methenol = like death..
+wg-reagent-name-methenol = метенол
+wg-reagent-desc-methenol = Медична якість.
+flavor-complex-wg-methenol = як смерть..
 
-reagent-physical-desc-wg-jolly = jolly
+reagent-physical-desc-wg-jolly = веселий

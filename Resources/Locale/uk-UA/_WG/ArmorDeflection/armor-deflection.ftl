@@ -1,4 +1,4 @@
-wg-armor-deflect-popup = The round ricochets off {THE($target)}'s armor!
-wg-armor-deflect-examine = [color=#c9a227]Ricochet Plating:[/color] Light rounds ({$threshold} piercing damage or less) ricochet off and may hit anyone nearby. Heavier rounds, and light ones with high armor penetration, still get through.
+wg-armor-deflect-popup = Куля рикошетом відскакує від броні {THE($target)}!
+wg-armor-deflect-examine = [color=#c9a227]Рикошетне покриття:[/color] Легкі кулі ({$threshold} колючих пошкоджень або менше) відскакують і можуть влучити в будь-кого поруч. Важчі кулі й легкі з високим пробиттям броні все одно проходять.
 # The rounds in the Juggernaut's Grazing list.
-wg-armor-deflect-examine-grazing = Ordinary 9x19mm, .45, 5.56x45mm and 6.8x52mm rounds get through too, but do very little damage.
+wg-armor-deflect-examine-grazing = Звичайні 9x19мм, .45, 5.56x45мм і 6.8x52мм також проходять, але завдають дуже мало шкоди.
