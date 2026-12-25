@@ -1,60 +1,59 @@
-  # Species
+  # Види
 
-  Nanotrasen employs a variety of sapient species.
+  Нанотрасен наймає різноманітні розумні види.
 
   <Box>
-    <GuideEntityEmbed Entity="MobArachnid" Caption="Arachnid"/>
-    <GuideEntityEmbed Entity="MobDiona" Caption="Diona"/>
-    <GuideEntityEmbed Entity="MobDwarf" Caption="Dwarf"/>
-    <GuideEntityEmbed Entity="MobHuman" Caption="Human"/>
+    <GuideEntityEmbed Entity="MobArachnid" Caption="Арахнід"/>
+    <GuideEntityEmbed Entity="MobDiona" Caption="Діона"/>
+    <GuideEntityEmbed Entity="MobDwarf" Caption="Гном"/>
+    <GuideEntityEmbed Entity="MobHuman" Caption="Людина"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="MobMoth" Caption="Moth Person"/>
-    <GuideEntityEmbed Entity="MobReptilian" Caption="Reptilian"/>
-    <GuideEntityEmbed Entity="MobSlimePerson" Caption="Slime Person"/>
-    <GuideEntityEmbed Entity="MobVox" Caption="Vox"/>
-    <GuideEntityEmbed Entity="MobResomi" Caption="Resomi"/>
+    <GuideEntityEmbed Entity="MobMoth" Caption="Молі-людина"/>
+    <GuideEntityEmbed Entity="MobReptilian" Caption="Рептиліанин"/>
+    <GuideEntityEmbed Entity="MobSlimePerson" Caption="Слизова людина"/>
+    <GuideEntityEmbed Entity="MobVox" Caption="Вокс"/>
+    <GuideEntityEmbed Entity="MobResomi" Caption="Резомі"/>
     <GuideEntityEmbed Entity="MobIPCDummy" Caption="I.P.C."/>
   </Box>
 
-  # Frontier specific species
+  # Види Фронтиру
   <Box>
-    <GuideEntityEmbed Entity="MobGoblin" Caption="Goblin"/>
+    <GuideEntityEmbed Entity="MobGoblin" Caption="Гоблін"/>
   </Box>
-  # Delta-V specific species
+  # Види Дельта-Ві
   <Box>
-    <GuideEntityEmbed Entity="MobVulpkanin" Caption="Vulpkanin"/>
-    <GuideEntityEmbed Entity="MobFelinid" Caption="Felinid"/>
-    <GuideEntityEmbed Entity="MobHarpy" Caption="Harpy"/>
-    <GuideEntityEmbed Entity="MobOni" Caption="Oni"/>
-    <GuideEntityEmbed Entity="MobChitinid" Caption="Chitinid"/>
-    <GuideEntityEmbed Entity="MobFeroxi" Caption="Feroxi"/>
-    <GuideEntityEmbed Entity="MobRodentia" Caption="Rodentia"/>
-    <GuideEntityEmbed Entity="RMCMobSkrell" Caption="Skrell"/>
-  </Box>
-
-  # Monolith specific species
-  <Box>
-    <GuideEntityEmbed Entity="MobProtogen" Caption="Protogen"/>
+    <GuideEntityEmbed Entity="MobVulpkanin" Caption="Вульпканін"/>
+    <GuideEntityEmbed Entity="MobFelind" Caption="Фелінід"/>
+    <GuideEntityEmbed Entity="MobHarpy" Caption="Гарпія"/>
+    <GuideEntityEmbed Entity="MobOni" Caption="Оні"/>
+    <GuideEntityEmbed Entity="MobChitnid" Caption="Хітинід"/>
+    <GuideEntityEmbed Entity="MobFerox" Caption="Ферокс"/>
+    <GuideEntityEmbed Entity="MobRodentia" Caption="Родентія"/>
+    <GuideEntityEmbed Entity="RMCMobSkrell" Caption="Скрелл"/>
   </Box>
 
-  # Goobstation specific species
+  # Види Моноліту
   <Box>
-    <GuideEntityEmbed Entity="MobTajaran" Caption="Tajaran"/>
-    <GuideEntityEmbed Entity="MobYowie" Caption="Yowie"/>
+    <GuideEntityEmbed Entity="MobProtogen" Caption="Протоген"/>
   </Box>
 
-  # Wolfgate specific species
+  # Види Губстейшн
   <Box>
-    <GuideEntityEmbed Entity="WGMobCanine" Caption="Canine"/>
-    <GuideEntityEmbed Entity="MobFelionoid" Caption="Felionoid"/>
+    <GuideEntityEmbed Entity="MobTajaran" Caption="Таджаран"/>
+    <GuideEntityEmbed Entity="MobYowie" Caption="Йові"/>
   </Box>
 
-  # More species
+  # Види Волфгейту
   <Box>
-    <GuideEntityEmbed Entity="MobAvali" Caption="Avali"/>
-    <GuideEntityEmbed Entity="MobShadekin" Caption="Shadekin"/>
-    <GuideEntityEmbed Entity="MobSynth" Caption="Synth"/>
-    <GuideEntityEmbed Entity="MobThaven" Caption="Thaven"/>
+    <GuideEntityEmbed Entity="WGMobCanine" Caption="Канін"/>
+    <GuideEntityEmbed Entity="MobFelionoid" Caption="Феліоноїд"/>
   </Box>
 
+  # Інші види
+  <Box>
+    <GuideEntityEmbed Entity="MobAvali" Caption="Авалі"/>
+    <GuideEntityEmbed Entity="MobShadekin" Caption="Шейдкін"/>
+    <GuideEntityEmbed Entity="MobSynth" Caption="Синт"/>
+    <GuideEntityEmbed Entity="MobThaven" Caption="Тавен"/>
+  </Box>
