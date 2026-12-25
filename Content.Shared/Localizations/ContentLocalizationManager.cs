@@ -28,6 +28,21 @@ namespace Content.Shared.Localizations
             var culture = new CultureInfo(Culture);
 
             _loc.LoadCulture(culture);
+            RegisterFunctions(culture);
+
+            var cultureEn = new CultureInfo("en-US");
+            if (!culture.Equals(cultureEn))
+            {
+                if (!_loc.HasCulture(cultureEn))
+                    _loc.LoadCulture(cultureEn);
+
+                RegisterFunctions(cultureEn);
+                _loc.SetFallbackCulture(cultureEn);
+            }
+        }
+
+        private void RegisterFunctions(CultureInfo culture)
+        {
             _loc.AddFunction(culture, "PRESSURE", FormatPressure);
             _loc.AddFunction(culture, "POWERWATTS", FormatPowerWatts);
             _loc.AddFunction(culture, "POWERJOULES", FormatPowerJoules);
@@ -43,14 +58,12 @@ namespace Content.Shared.Localizations
 
 
             /*
-             * The following language functions are specific to the english localization. When working on your own
-             * localization you should NOT modify these, instead add new functions specific to your language/culture.
-             * This ensures the english translations continue to work as expected when fallbacks are needed.
+             * These functions use English plural rules. Untranslated Ukrainian catalog entries still
+             * call them with English text, so retain them for both catalogs until those entries are localized.
+             * English fallback messages must have the same functions registered in their own bundle.
              */
-            var cultureEn = new CultureInfo("uk-UA");
-
-            _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
-            _loc.AddFunction(cultureEn, "MANY", FormatMany);
+            _loc.AddFunction(culture, "MAKEPLURAL", FormatMakePlural);
+            _loc.AddFunction(culture, "MANY", FormatMany);
         }
 
         private ILocValue FormatMany(LocArgs args)
