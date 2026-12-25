@@ -1,7 +1,7 @@
-advertisement-vandalizedclothes-1 = I don't dig ya looks, choom! Get preem threads here!
-advertisement-vandalizedclothes-2 = Don'tcha wanna look totally preem?
-advertisement-vandalizedclothes-3 = D'you wanna look preem or what?! Shlep over here!
-advertisement-vandalizedclothes-4 = Ya new look will flatline ya input!
-advertisement-vandalizedclothes-5 = Now with added composite armor plates!
-advertisement-vandalizedclothes-6 = Preem threads! Nova getups! Check 'em out, choom!
-advertisement-vandalizedclothes-7 = Nova outfit you have goin' there! For a GONK!
+advertisement-vandalizedclothes-1 = Мені не подобається твій вигляд, чуме! Візьми прем шмотки тут!
+advertisement-vandalizedclothes-2 = Невже не хочеш виглядати цілком прем?
+advertisement-vandalizedclothes-3 = Хочеш прем вигляд чи що?! Тягнися сюди!
+advertisement-vandalizedclothes-4 = Твій новий вигляд вб'є наповал!
+advertisement-vandalizedclothes-5 = Тепер з доданими композитними бронепластинами!
+advertisement-vandalizedclothes-6 = Прем шмотки! Нові прикиди! Заціни, чуме!
+advertisement-vandalizedclothes-7 = Новий прикид, у якому ти ходиш! Для ДУРНЯ!

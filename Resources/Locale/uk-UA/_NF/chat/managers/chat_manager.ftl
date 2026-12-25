@@ -1,37 +1,37 @@
 chat-speech-verb-name-vulpkanin = Vulpkanin
-chat-speech-verb-vulpkanin-1 = rawrs
-chat-speech-verb-vulpkanin-2 = barks
-chat-speech-verb-vulpkanin-3 = rurs
-chat-speech-verb-vulpkanin-4 = yaps
-chat-speech-verb-vulpkanin-5 = yeeps
+chat-speech-verb-vulpkanin-1 = гарчить
+chat-speech-verb-vulpkanin-2 = гавкає
+chat-speech-verb-vulpkanin-3 = ричить
+chat-speech-verb-vulpkanin-4 = тяфкає
+chat-speech-verb-vulpkanin-5 = пищить
 
 chat-speech-verb-name-felinid = Felinid
-chat-speech-verb-felinid-1 = mraows
-chat-speech-verb-felinid-2 = mews
-chat-speech-verb-felinid-3 = meows
-chat-speech-verb-felinid-4 = purrs out
+chat-speech-verb-felinid-1 = нявкає
+chat-speech-verb-felinid-2 = мявкає
+chat-speech-verb-felinid-3 = нявчить
+chat-speech-verb-felinid-4 = муркоче
 
 chat-speech-verb-name-harpy = Harpy
-chat-speech-verb-harpy-1 = chirps
-chat-speech-verb-harpy-2 = tweets
-chat-speech-verb-harpy-3 = caws
-chat-speech-verb-harpy-4 = trills
+chat-speech-verb-harpy-1 = цвірінькає
+chat-speech-verb-harpy-2 = тьохкає
+chat-speech-verb-harpy-3 = каркає
+chat-speech-verb-harpy-4 = трелить
 
 chat-speech-verb-name-goblin = Goblin
-chat-speech-verb-goblin-1 = jabbers
-chat-speech-verb-goblin-2 = vokers
-chat-speech-verb-goblin-3 = blurts out
-chat-speech-verb-goblin-4 = patters
-chat-speech-verb-goblin-5 = cuts
+chat-speech-verb-goblin-1 = торохтить
+chat-speech-verb-goblin-2 = галасує
+chat-speech-verb-goblin-3 = випалює
+chat-speech-verb-goblin-4 = дріботить
+chat-speech-verb-goblin-5 = рубає
 
 chat-speech-verb-name-rodentia = Rodentia
-chat-speech-verb-rodentia-1 = squeaks
-chat-speech-verb-rodentia-2 = pieps
-chat-speech-verb-rodentia-3 = chatters
-chat-speech-verb-rodentia-4 = squeals
+chat-speech-verb-rodentia-1 = пищить
+chat-speech-verb-rodentia-2 = цвірінькає
+chat-speech-verb-rodentia-3 = скрекоче
+chat-speech-verb-rodentia-4 = верещить
 
 chat-speech-verb-name-chitinid = Chitinid
-chat-speech-verb-chitinid-1 = clicks
-chat-speech-verb-chitinid-2 = chitters
-chat-speech-verb-chitinid-3 = hisses
-chat-speech-verb-chitinid-4 = buzzes
+chat-speech-verb-chitinid-1 = клацає
+chat-speech-verb-chitinid-2 = цокотить
+chat-speech-verb-chitinid-3 = шипить
+chat-speech-verb-chitinid-4 = дзижчить

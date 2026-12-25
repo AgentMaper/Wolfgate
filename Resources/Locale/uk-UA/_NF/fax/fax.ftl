@@ -1,2 +1,2 @@
-fax-delete-paper-intellectual-property = NT intellectual property detected, destroying original document.
-fax-delete-paper-generic = Safety overrides engaged, shredding original document.
+fax-delete-paper-intellectual-property = Виявлено інтелектуальну власність NT, оригінал документа знищується.
+fax-delete-paper-generic = Запобіжники безпеки спрацювали, оригінал документа подрібнюється.

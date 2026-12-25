@@ -1,3 +1,3 @@
-cargoproduct-category-name-shipammo = Shipgun Ammo
-cargoproduct-category-name-armorplate = Armor Plates
-cargoproduct-category-name-economy = Economy Components
+cargoproduct-category-name-shipammo = Боєприпаси корабельної зброї
+cargoproduct-category-name-armorplate = Бронепластини
+cargoproduct-category-name-economy = Економічні компоненти

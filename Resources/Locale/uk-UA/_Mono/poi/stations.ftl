@@ -23,8 +23,8 @@ frontier-lobby-crocus-description = Це карта для режиму «Кро
    - [color=red][bold]Особливим видам може бути важко грати тут![/bold][/color] - Повітря може бути занадто холодним для рептилій, інфраструктури для IPC мало, а воксам можуть заважати проблеми з атмосферою.
    - Цивільні в цьому режимі (поки що) вважаються [bold]вільними агентами[/bold] і не мають конкретної цілі. Стався до них як до нейтральної ролі «роби що хочеш».
 
-   - [color=red][bold]Special species' may have difficulty playing here![/bold][/color] - The air may be too cold for reptillians, there is little infrastructure for IPCs, and Voxes may struggle with the atmospherics problems.
-   - Civilians in this mode (for now) are considered [bold]free agents[/bold], and do not have a specific objective. Treat it as a neutral "do-whatever" role.
+   - [color=red][bold]Особливим видам може бути важко грати тут![/bold][/color] - Повітря може бути занадто холодним для рептилій, інфраструктури для IPC мало, а воксам можуть заважати проблеми з атмосферою.
+   - Цивільні в цьому режимі (поки що) вважаються [bold]вільними агентами[/bold] і не мають конкретної цілі. Стався до них як до нейтральної ролі «роби що хочеш».
 # WOLFGATE END
 
 # WOLFGATE(Underground) START: replace the wanted-role notice with the cantina listing

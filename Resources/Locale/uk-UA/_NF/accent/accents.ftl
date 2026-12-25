@@ -34,4 +34,4 @@ accent-words-fox-5 = Aaaaagh!
 accent-words-fox-6 = Screeee!
 
 # Accent Toggle
-accent-clothing-component-toggle = Toggle Accent
+accent-clothing-component-toggle = Перемкнути акцент

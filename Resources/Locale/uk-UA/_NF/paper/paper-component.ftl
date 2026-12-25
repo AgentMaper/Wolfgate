@@ -1,6 +1,6 @@
-paper-component-verb-sign = Sign
+paper-component-verb-sign = Підписати
 
-paper-component-action-signed-self = You sign {THE($target)}.
-paper-component-action-signed-other = {CAPITALIZE(THE($user))} signs {THE($target)}.
+paper-component-action-signed-self = Ти підписуєш {THE($target)}.
+paper-component-action-signed-other = {CAPITALIZE(THE($user))} підписує {THE($target)}.
 
-paper-component-examine-detail-signed-by = {CAPITALIZE(THE($paper))} {CONJUGATE-HAVE($paper)} been signed by: {$stamps}.
+paper-component-examine-detail-signed-by = {CAPITALIZE(THE($paper))} {CONJUGATE-HAVE($paper)} підписано: {$stamps}.

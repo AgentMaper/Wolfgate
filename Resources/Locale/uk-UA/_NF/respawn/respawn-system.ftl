@@ -1,9 +1,9 @@
 ## UI
-ghost-respawn-rules-window-title = Ghost Respawn Rules
-ghost-respawn-rules-window-confirm-button = I understand, respawn me
-ghost-gui-respawn-button-denied = Respawn ({$time}s)
-ghost-gui-respawn-button-allowed = Respawn
-ghost-respawn-rules-window-rules = Respawning follows a strict New Life Rule:
+ghost-respawn-rules-window-title = Правила повторного входу привида
+ghost-respawn-rules-window-confirm-button = Я розумію, повернути мене
+ghost-gui-respawn-button-denied = Повернення ({$time} с)
+ghost-gui-respawn-button-allowed = Повернення
+ghost-respawn-rules-window-rules = Повторний вхід підпадає під суворе правило нового життя:
     No matter which character you decide to return as,
     Forget the last 30 minutes before death.
     Do not seek revenge or act on information related to your death
@@ -13,6 +13,6 @@ ghost-respawn-rules-window-rules = Respawning follows a strict New Life Rule:
     You may not respawn as the same character on an opposing faction.
     Review the rules for more info.
 ## COMMMANDS
-ghost-respawn-command-desc = Respawns you if you're an eligible ghost.
-ghost-respawn-not-a-ghost = You're not currently ghosted.
-ghost-respawn-ineligible = You're not currently eligible
+ghost-respawn-command-desc = Повертає тебе, якщо ти привид, що має право.
+ghost-respawn-not-a-ghost = Ти зараз не привид.
+ghost-respawn-ineligible = Ти зараз не маєш права

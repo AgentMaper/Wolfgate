@@ -1,1 +1,1 @@
-cloning-console-uncloneable-trait-error = ERROR: UNKNOWN GENETIC DATA DETECTED, CLONING IS IMPOSSIBLE.
+cloning-console-uncloneable-trait-error = ПОМИЛКА: ВИЯВЛЕНО НЕВІДОМІ ГЕНЕТИЧНІ ДАНІ, КЛОНУВАННЯ НЕМОЖЛИВЕ.

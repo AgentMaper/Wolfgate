@@ -9,7 +9,7 @@ voucher-current-cooldown-seconds = Цей ваучер на перезарядц
 voucher-current-cooldown-minutes = Цей ваучер на перезарядці ще [color=yellow]{NATURALFIXED($cooldown, 1)}[/color] хвилин.
 
 shipyard-console-preview = Попередній перегляд
-shipyard-preview-ui-title = Previewer 100
+shipyard-preview-ui-title = Переглядач 100
 
 shipyard-preview-data-label = Дані корабля:
 shipyard-preview-tile-count = Кількість тайлів: {$count}

@@ -1,8 +1,8 @@
 # Metals
-materials-scrap = scrap
+materials-scrap = брухт
 
 # Ores
-materials-raw-scrap = unsorted scrap
+materials-raw-scrap = несортований брухт
 
 # Other
-materials-bluespace = bluespace
+materials-bluespace = блюспейс

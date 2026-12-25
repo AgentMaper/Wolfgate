@@ -1,2 +1,2 @@
-﻿station-event-gas-leak-nf-start-announcement = Attention. Gas leaks have been detected on shuttles. Affected crew are advised to avoid affected areas and wear suit internals in the meantime.
-station-event-gas-leak-nf-end-announcement = The source of the gas leaks has been fixed. Please be cautious around areas with gas remaining.
+﻿station-event-gas-leak-nf-start-announcement = Увага. На шатлах виявлено витік газу. Постраждалим членам екіпажу радять уникати уражених зон і тимчасово користуватися внутрішнім запасом повітря скафандра.
+station-event-gas-leak-nf-end-announcement = Джерело витоків газу усунуто. Будьте обережні в зонах, де ще лишився газ.

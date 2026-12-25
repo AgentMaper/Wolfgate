@@ -1,44 +1,44 @@
 ## UI
-bank-atm-menu-title = Colossus Central Bank
-bank-atm-menu-balance-label = Balance:{" "}
-bank-atm-menu-savings-label = Savings:{" "}
-bank-atm-menu-no-bank = No Bank Account!
-bank-atm-menu-withdraw-button = Withdraw
-bank-atm-menu-deposit-label = Deposit (Sector):{" "}
-bank-atm-menu-deposit-label-ut = Deposit (Savings):{" "}
-bank-atm-menu-amount-label = Withdraw:{" "}
-bank-atm-menu-no-deposit = Empty
-bank-atm-menu-deposit-button = Deposit
-bank-atm-reason-label = For:{" "}
-bank-atm-description-label = Description:{" "}
-bank-atm-menu-withdraw-amount = Withdraw Amount
-bank-atm-menu-untaxed = Untaxed!
+bank-atm-menu-title = Центральний банк Колосса
+bank-atm-menu-balance-label = Баланс:{" "}
+bank-atm-menu-savings-label = Заощадження:{" "}
+bank-atm-menu-no-bank = Немає банківського рахунку!
+bank-atm-menu-withdraw-button = Зняти
+bank-atm-menu-deposit-label = Депозит (сектор):{" "}
+bank-atm-menu-deposit-label-ut = Депозит (заощадження):{" "}
+bank-atm-menu-amount-label = Зняти:{" "}
+bank-atm-menu-no-deposit = Порожньо
+bank-atm-menu-deposit-button = Покласти
+bank-atm-reason-label = Для:{" "}
+bank-atm-description-label = Опис:{" "}
+bank-atm-menu-withdraw-amount = Сума зняття
+bank-atm-menu-untaxed = Без податку!
 
-vending-machine-menu-cash-slot-label = Cash Slot:{" "}
+vending-machine-menu-cash-slot-label = Щілина для готівки:{" "}
 
-bank-insufficient-funds = Insufficient Funds
-bank-atm-menu-transaction-denied = Transaction Denied
-bank-atm-menu-deposit-successful = Deposit Accepted
-bank-atm-menu-withdraw-successful = Transfer Approved
-bank-atm-menu-wrong-cash = Wrong Currency Type
-station-bank-atm-menu-title = Station Administration
+bank-insufficient-funds = Недостатньо коштів
+bank-atm-menu-transaction-denied = Транзакцію відхилено
+bank-atm-menu-deposit-successful = Депозит прийнято
+bank-atm-menu-withdraw-successful = Переказ схвалено
+bank-atm-menu-wrong-cash = Невірний тип валюти
+station-bank-atm-menu-title = Адміністрація станції
 # Withdrawal reasons
-station-bank-payroll = Payroll
-station-bank-work-order = Work Order
-station-bank-supplies = Station Supplies
-station-bank-bounty = Bounty
+station-bank-payroll = Зарплата
+station-bank-work-order = Наряд на роботу
+station-bank-supplies = Припаси станції
+station-bank-bounty = Винагорода
 # Deposit reasons
-station-bank-fines = Fines
-station-bank-donation = Donation
-station-bank-assets-sold = Assets Sold
+station-bank-fines = Штрафи
+station-bank-donation = Пожертва
+station-bank-assets-sold = Продане майно
 # Misc reasons (withdrawal and deposit)
-station-bank-required = (Required)
-station-bank-other = Other
+station-bank-required = (Обов'язково)
+station-bank-other = Інше
 
-station-bank-requires-reason = NT Requires transaction details
-station-bank-unauthorized = Unauthorized!
-bank-atm-menu-cash-error = ERR: INVALID
+station-bank-requires-reason = NT вимагає деталі транзакції
+station-bank-unauthorized = Немає дозволу!
+bank-atm-menu-cash-error = ПОМ: НЕДІЙСНО
 
 ## ATM entity
-bank-ATM-cashSlot = Cash Slot
-station-bank-ATM-cashSlot = Cash Slot
+bank-ATM-cashSlot = Щілина для готівки
+station-bank-ATM-cashSlot = Щілина для готівки

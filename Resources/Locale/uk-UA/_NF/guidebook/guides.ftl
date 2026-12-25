@@ -1,43 +1,43 @@
 # Base entries
 # WOLFGATE(Guidebook): server name
-guide-entry-nf14 = Wolfgate Basics
-guide-entry-basics = Starting Guide
-guide-entry-bank = Colossus Central Bank
-guide-entry-safety-deposit-box = Safety Deposit Box System
-guide-entry-piloting = Piloting
-guide-entry-startinggear = Starting Equipment
-guide-entry-hiring = Hiring Crew
-guide-entry-expeditions = Expeditions
-guide-entry-sector-topology = Sector Topology
-guide-entry-cargo-hauling = Cargo Hauling
-guide-entry-shipyard = Shipyard
-guide-entry-frontier-rules = Server Rules
+guide-entry-nf14 = Основи Wolfgate
+guide-entry-basics = Початковий посібник
+guide-entry-bank = Центральний банк Колосса
+guide-entry-safety-deposit-box = Система сейфових скриньок
+guide-entry-piloting = Пілотування
+guide-entry-startinggear = Стартове спорядження
+guide-entry-hiring = Наймання екіпажу
+guide-entry-expeditions = Експедиції
+guide-entry-sector-topology = Топологія сектору
+guide-entry-cargo-hauling = Вантажні перевезення
+guide-entry-shipyard = Корабельня
+guide-entry-frontier-rules = Правила сервера
 
 # Engineering entries
-guide-entry-gas-mining = Gas Mining
+guide-entry-gas-mining = Видобуток газу
 
 # Security entries
-guide-entry-nfsd-smuggling = Smuggling
+guide-entry-nfsd-smuggling = Контрабанда
 
 # Medical entries
-guide-entry-medical-bounties = Medical Bounties
-guide-entry-medical-doc = Director of Care
+guide-entry-medical-bounties = Медичні винагороди
+guide-entry-medical-doc = Директор турботи
 
 # Reference entries
-guide-entry-medicalrecipes = Medical Recipes
+guide-entry-medicalrecipes = Медичні рецепти
 
 # Expedition faction entries
-guide-entry-expedition-aberrant-flesh = Aberrant Flesh
-guide-entry-expedition-argocytes = Argocytes
-guide-entry-expedition-blood-cultists = Blood Cultists
-guide-entry-expedition-carps = Carps
-guide-entry-expedition-dinosaurs = Dinosaurs
-guide-entry-expedition-explorers = Explorers
-guide-entry-expedition-mercenaries = Mercenaries
-guide-entry-expedition-gangers = Punks
-guide-entry-expedition-silicons = Rogue Silicons
-guide-entry-expedition-syndicate-naval-forces = Syndicate Naval Forces
-guide-entry-expedition-xenos = Xenos
+guide-entry-expedition-aberrant-flesh = Аномальна плоть
+guide-entry-expedition-argocytes = Аргоцити
+guide-entry-expedition-blood-cultists = Кровні культисти
+guide-entry-expedition-carps = Карпи
+guide-entry-expedition-dinosaurs = Динозаври
+guide-entry-expedition-explorers = Дослідники
+guide-entry-expedition-mercenaries = Найманці
+guide-entry-expedition-gangers = Панки
+guide-entry-expedition-silicons = Бунтівні силікони
+guide-entry-expedition-syndicate-naval-forces = Морські сили Синдикату
+guide-entry-expedition-xenos = Ксеноси
 
 # Shipyard entries
 guide-entry-shipyard-akupara = Akupara
@@ -87,16 +87,16 @@ guide-entry-shipyard-tide = Tide
 guide-entry-shipyard-vagabond = Vagabond
 
 # Rules entries
-guide-entry-frontier-rule-zero-tolerance = Zero Tolerance
-guide-entry-frontier-rule-1 = 1. Community
-guide-entry-frontier-rule-2 = 2. IC Info
-guide-entry-frontier-rule-3 = 3. Escalation
-guide-entry-frontier-rule-4 = 4. Chat
-guide-entry-frontier-rule-5 = 5. Roleplay
-guide-entry-frontier-rule-6 = 6. Safezone
-guide-entry-frontier-rule-7 = 7. Antag
-guide-entry-frontier-rule-8 = 8. Safe Zone
-guide-entry-frontier-rule-9 = 9. Security
-guide-entry-frontier-rule-10 = 10. Command
-guide-entry-frontier-rule-11 = 11. Escalation
+guide-entry-frontier-rule-zero-tolerance = Нульова толерантність
+guide-entry-frontier-rule-1 = 1. Спільнота
+guide-entry-frontier-rule-2 = 2. Інформація персонажа (IC)
+guide-entry-frontier-rule-3 = 3. Ескалація
+guide-entry-frontier-rule-4 = 4. Чат
+guide-entry-frontier-rule-5 = 5. Рольова гра
+guide-entry-frontier-rule-6 = 6. Безпечна зона
+guide-entry-frontier-rule-7 = 7. Антагоніст
+guide-entry-frontier-rule-8 = 8. Безпечна зона
+guide-entry-frontier-rule-9 = 9. Безпека
+guide-entry-frontier-rule-10 = 10. Командування
+guide-entry-frontier-rule-11 = 11. Ескалація
 guide-entry-frontier-rule-12 = 12. PVP

@@ -1,51 +1,51 @@
 
-station-event-bluespace-dungeon-start-announcement = Signatures of a large inbound object have been detected. Investigate with caution, you are held liable for damages sustained or loss of life.
-station-event-bluespace-dungeon-warning-announcement = Bluespace instability detected on foreign object, five minutes until estimated departure.
-station-event-bluespace-dungeon-end-announcement = Critical bluespace instability detected, the foreign object has exited the sector.
+station-event-bluespace-dungeon-start-announcement = Виявлено сигнатури великого об'єкта, що наближається. Досліджуйте з обережністю: ви відповідальні за завдані збитки та втрачені життя.
+station-event-bluespace-dungeon-warning-announcement = Виявлено блюспейс-нестабільність чужорідного об'єкта. Орієнтовне відбуття через п'ять хвилин.
+station-event-bluespace-dungeon-end-announcement = Виявлено критичну блюспейс-нестабільність: чужорідний об'єкт залишив сектор.
 
-station-event-bluespace-scrap-start-announcement = Storms detected in bluespace lanes, expect inbound wreckage shortly. Wrecked ships are valid salvage targets.
-station-event-bluespace-scrap-warning-announcement = Bluespace instability detected on wreckage, five minutes until expected departure.
-station-event-bluespace-scrap-end-announcement = Critical bluespace instability detected, storm wreckage has exited the sector.
+station-event-bluespace-scrap-start-announcement = У блюспейс-смугах виявлено шторми. Очікуйте незабаром уламки, що наближаються. Зруйновані кораблі є законними цілями для утилізації.
+station-event-bluespace-scrap-warning-announcement = Виявлено блюспейс-нестабільність уламків. Очікуване відбуття через п'ять хвилин.
+station-event-bluespace-scrap-end-announcement = Виявлено критичну блюспейс-нестабільність: штормові уламки залишили сектор.
 
 # WOLFGATE(LoreBook) START: the UN name
 # station-event-bluespace-vault-start-announcement = A Solarian armored supply-vault is inbound to the sector. The TSFMC may declare the vault a restricted No Fly Zone. The TSFMC will be rewarded for its safe return, and must under no circumstances allow the server on-board to be stolen.
-station-event-bluespace-vault-start-announcement = A United Nations armored supply-vault is inbound to the sector. The TSFMC may declare the vault a restricted No Fly Zone. The TSFMC will be rewarded for its safe return, and must under no circumstances allow the server on-board to be stolen.
+station-event-bluespace-vault-start-announcement = До сектору наближається броньований сховище постачання Об'єднаних Націй. TSFMC може оголосити сховище закритою зоною, забороненою для польотів. TSFMC отримає винагороду за його безпечне повернення і за жодних обставин не повинна дозволити викрасти сервер на борту.
 # WOLFGATE END
-station-event-bluespace-vault-warning-announcement = Remote FTL procedures initialized, five minutes until vault extraction.
-station-event-bluespace-vault-end-announcement = We have retrieved the vault from this area of Colossus space. TSFMC accounts have been subsidized.
-station-event-bluespace-cache-start-announcement = A weapons cache originating from the Phaethon Dynasty is inbound to the sector. The TSFMC may declare the cache a No Fly Zone.
-station-event-bluespace-cache-warning-announcement = Remote FTL procedures initialized, five minutes until weapons cache extraction.
-station-event-bluespace-cache-end-announcement = We have retrieved the Phaethon weapons cache from your sector.
+station-event-bluespace-vault-warning-announcement = Ініційовано дистанційні FTL-процедури. Вилучення сховища через п'ять хвилин.
+station-event-bluespace-vault-end-announcement = Ми вилучили сховище з цієї ділянки космосу Колосса. Рахунки TSFMC були субсидовані.
+station-event-bluespace-cache-start-announcement = До сектору наближається схрон зброї Династії Фаетон. TSFMC може оголосити схрон забороною на польоти.
+station-event-bluespace-cache-warning-announcement = Ініційовано дистанційні FTL-процедури. Вилучення схрону зброї через п'ять хвилин.
+station-event-bluespace-cache-end-announcement = Ми вилучили схрон зброї Фаетона з вашого сектору.
 
-station-event-bluespace-asteroid-start-announcement = Long range scans indicate an unusually large asteroid entering the sector. Prospectors should divert operations for maximum profit potential.
-station-event-bluespace-asteroid-warning-announcement = Bluespace instability detected on asteroid, five minutes until estimated departure.
-station-event-bluespace-asteroid-end-announcement = Critical bluespace instability detected, the asteroid has exited the sector.
+station-event-bluespace-asteroid-start-announcement = Далекі сканування вказують на незвично великий астероїд, що входить у сектор. Золотошукачам варто змінити операції для максимального прибутку.
+station-event-bluespace-asteroid-warning-announcement = Виявлено блюспейс-нестабільність астероїда. Орієнтовне відбуття через п'ять хвилин.
+station-event-bluespace-asteroid-end-announcement = Виявлено критичну блюспейс-нестабільність: астероїд залишив сектор.
 
-station-event-bluespace-ship-start-announcement = We have detected an unusual FTL signature - long range scans indicate an unknown ship. All craft within its vicinity, be advised.
-station-event-bluespace-ship-warning-announcement = Remote FTL procedures initialized, five minutes until ship dissipation.
-station-event-bluespace-ship-end-announcement = In compliance with NanoTrasen FTL traffic patterns, the unknown ship has been dissipated to ensure non-collision.
+station-event-bluespace-ship-start-announcement = Ми виявили незвичайний FTL-підпис — далекі сканування вказують на невідомий корабель. Усі судна поблизу, будьте обережні.
+station-event-bluespace-ship-warning-announcement = Ініційовано дистанційні FTL-процедури. Розсіювання корабля через п'ять хвилин.
+station-event-bluespace-ship-end-announcement = Відповідно до FTL-схем руху NanoTrasen невідомий корабель було розсіяно, щоб уникнути зіткнення.
 
-station-event-bluespace-syndicate-ftl-interception-start-announcement = Attention all available TSF personnel! TSF-NC has disrupted the FTL-jump of a syndicate-aligned vessel, according to our deepspace scanners the vessel either already entered the real space in your sector or is about to enter. Code AAEDD: Analyze, Annihilate, Eliminate, Decimate, Destroy. Expect armed opposition, use of lethal force against enemy agents is authorized. Do note: any loss of TSF personnel will not be compensated. Reminder: Personnel who are granted security clearance for the engagement are required to surrender any hazardous materials to the local security department to ensure safe transportation of Syndicate technology to the Central Government for study. Should there be any prisoners, security personnel is required to prepare them for transportation to the Central Government for interrogation through the TSF Contraband Exchange System (TSFCES).
-station-event-bluespace-syndicate-ftl-interception-warning-announcement = Remote FTL procedures initialized, five minutes until Syndicate vessel dissipation.
-station-event-bluespace-syndicate-ftl-interception-end-announcement = To ensure safer passage in FTL traffic patterns, the Syndicate vessel has been dissipated to ensure non-collision.
+station-event-bluespace-syndicate-ftl-interception-start-announcement = Увага всім доступним співробітникам TSF! TSF-NC перервав FTL-стрибок судна, пов'язаного з Синдикатом. За даними наших далеких сканерів, судно вже увійшло в реальний простір у вашому секторі або ось-ось увійде. Код AAEDD: Analyse, Annihilate, Eliminate, Decimate, Destroy. Очікуйте збройного опору; застосування летальної сили проти ворожих агентів дозволено. Зауважте: будь-які втрати серед співробітників TSF не компенсуються. Нагадування: співробітники, які отримали допуск до операції, зобов'язані передати всі небезпечні матеріали місцевому відділу безпеки для безпечного транспортування технологій Синдикату до Центрального уряду для дослідження. Якщо будуть полонені, служба безпеки зобов'язана підготувати їх до транспортування до Центрального уряду для допиту через Систему обміну контрабандою TSF (TSFCES).
+station-event-bluespace-syndicate-ftl-interception-warning-announcement = Ініційовано дистанційні FTL-процедури. Розсіювання судна Синдикату через п'ять хвилин.
+station-event-bluespace-syndicate-ftl-interception-end-announcement = Щоб забезпечити безпечніший рух у FTL-схемах, судно Синдикату було розсіяно для уникнення зіткнення.
 
-station-event-bluespace-wizardfederation-scout-start-announcement = Attention all available TSF personnel! TSF-NC detected a Bluespace Anomaly in your sector with the signature indicative of the imminent arrival of a small Wizard Federation vessel. Code: Intercept, Detain, Incarcerate. Arrest the intruders and prepare them for transportation to the Central Government for interrogation through the TSF Contraband Exchange System (TSFCES).
-station-event-bluespace-wizardfederation-scout-warning-announcement = Remote FTL procedures initialized, five minutes until Wizard Federation vessel dissipation.
-station-event-bluespace-wizardfederation-scout-end-announcement = To ensure safer passage in FTL traffic patterns, the Wizard Federation vessel has been dissipated to ensure non-collision.
+station-event-bluespace-wizardfederation-scout-start-announcement = Увага всім доступним співробітникам TSF! TSF-NC виявив блюспейс-аномалію у вашому секторі з підписом, що вказує на неминуче прибуття малого судна Федерації магів. Код: Intercept, Detain, Incarcerate. Затримайте порушників і підготуйте їх до транспортування до Центрального уряду для допиту через Систему обміну контрабандою TSF (TSFCES).
+station-event-bluespace-wizardfederation-scout-warning-announcement = Ініційовано дистанційні FTL-процедури. Розсіювання судна Федерації магів через п'ять хвилин.
+station-event-bluespace-wizardfederation-scout-end-announcement = Щоб забезпечити безпечніший рух у FTL-схемах, судно Федерації магів було розсіяно для уникнення зіткнення.
 
-station-event-bluespace-bloodmoon-start-announcement = Attention all available TSF personnel! TSF-NC detected a Bluespace Anomaly in your sector with the signature indicative of the imminent arrival of a Blood Cult vessel. Code: Intercept, Expunge, Exterminate, Cauterise. Expect armed opposition, use of lethal force against enemy combatants is mandatory, take no prisoners. Warning! Materials on the Blood Cult vessel possess Level 3 Cognitohazard! Local security force is advised to take steps to limit NT personnel's exposure to hazardous materials. Reminder: NT personnel who are granted security clearance for the engagement are required to surrender any hazardous materials to the local security department for containment and undergo a medical examination afterward.
-station-event-bluespace-bloodmoon-warning-announcement = Remote FTL procedures initialized, five minutes until Blood Cult vessel dissipation.
-station-event-bluespace-bloodmoon-end-announcement = To ensure safer passage in FTL traffic patterns, the Blood Cult vessel has been dissipated to ensure non-collision.
+station-event-bluespace-bloodmoon-start-announcement = Увага всім доступним співробітникам TSF! TSF-NC виявив блюспейс-аномалію у вашому секторі з підписом, що вказує на неминуче прибуття судна Кровного культу. Код: Intercept, Expunge, Exterminate, Cauterise. Очікуйте збройного опору; застосування летальної сили проти ворожих бійців обов'язкове, полонених не брати. Увага! Матеріали на судні Кровного культу мають пізнавальну небезпеку 3-го рівня! Місцевим силам безпеки варто вжити заходів, щоб обмежити вплив небезпечних матеріалів на персонал NT. Нагадування: співробітники NT, які отримали допуск до операції, зобов'язані передати всі небезпечні матеріали місцевому відділу безпеки для ізоляції та після цього пройти медичний огляд.
+station-event-bluespace-bloodmoon-warning-announcement = Ініційовано дистанційні FTL-процедури. Розсіювання судна Кровного культу через п'ять хвилин.
+station-event-bluespace-bloodmoon-end-announcement = Щоб забезпечити безпечніший рух у FTL-схемах, судно Кровного культу було розсіяно для уникнення зіткнення.
 
-station-event-bluespace-generic-ftl-start-announcement = Attention all Colossus sector personnel! Colossus Sector Monitoring has detected an unidentified vessel entering the Colossus Sector. Investigate with caution, you may be at risk of harm or loss of life.
-station-event-bluespace-generic-ftl-warning-announcement = Remote FTL procedures initialized, five minutes until unidentified vessel dissipation.
-station-event-bluespace-generic-ftl-end-announcement = To ensure safer passage in FTL traffic patterns, the unidentified vessel has been dissipated to ensure non-collision.
+station-event-bluespace-generic-ftl-start-announcement = Увага всьому персоналу сектору Колосс! Моніторинг сектору Колосс виявив невідоме судно, що входить у сектор Колосс. Досліджуйте з обережністю: вам може загрожувати шкода або загибель.
+station-event-bluespace-generic-ftl-warning-announcement = Ініційовано дистанційні FTL-процедури. Розсіювання невідомого судна через п'ять хвилин.
+station-event-bluespace-generic-ftl-end-announcement = Щоб забезпечити безпечніший рух у FTL-схемах, невідоме судно було розсіяно для уникнення зіткнення.
 
 station-event-bluespace-name-BrokenMcDelivery = McDelivery
-station-event-bluespace-name-Cave = Cave
-station-event-bluespace-name-UnidentifiedVessel = Unidentified Vessel
+station-event-bluespace-name-Cave = Печера
+station-event-bluespace-name-UnidentifiedVessel = Невідоме судно
 # WOLFGATE(LoreBook) START: the UN name
 # station-event-bluespace-name-SecureNTVault = Secure Solarian Vault
-station-event-bluespace-name-SecureNTVault = Secure UN Vault
+station-event-bluespace-name-SecureNTVault = Захищене сховище ООН
 # WOLFGATE END
-station-event-bluespace-name-SyndicateWeaponsCache = Phaethon Weapons Cache
+station-event-bluespace-name-SyndicateWeaponsCache = Схрон зброї Фаетона

@@ -1,2 +1,2 @@
-station-event-power-grid-check-nf-start-announcement = Abnormal activity detected in shuttle powernets. As a precautionary measure, the affected shuttles' power will be shut down for an indeterminate duration.
-station-event-power-grid-check-nf-end-announcement = Power has been restored to the affected shuttles. We apologize for the inconvenience.
+station-event-power-grid-check-nf-start-announcement = Виявлено аномальну активність у енергомережах шатлів. Як запобіжний захід живлення уражених шатлів буде вимкнено на невизначений час.
+station-event-power-grid-check-nf-end-announcement = Живлення уражених шатлів відновлено. Просимо вибачення за незручності.

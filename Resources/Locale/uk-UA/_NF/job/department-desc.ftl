@@ -1,9 +1,9 @@
-﻿department-NF-description = Do your part to expand the TSF's influence in the sector.
+﻿department-NF-description = Роби свій внесок у розширення впливу TSF у секторі.
 # WOLFGATE(LoreBook) START: the UN name
 # department-NFAntag-description = Undermine the Trans-Solar Federation's efforts in the sector and generally be a nuisance to society.
-department-NFAntag-description = Undermine the United Nations Trans-Solar Federation's efforts in the sector and generally be a nuisance to society.
+department-NFAntag-description = Підривай зусилля Транс-Солярної Федерації Об'єднаних Націй у секторі й загалом дошкуляй суспільству.
 # WOLFGATE END
-department-NFCivilian-description = Team up with a crew and go out on adventures!
-department-NFCommand-description = Manage the sector, keep things running efficiently.
-department-NFCentralCommand-description = Get the sector under control, keep command on its toes.
-department-NFSecurity-description = Keep the peace around the sector.
+department-NFCivilian-description = Об'єднуйся в екіпаж і вирушай у пригоди!
+department-NFCommand-description = Керуй сектором, тримай усе ефективним.
+department-NFCentralCommand-description = Візьми сектор під контроль, тримай командування в тонусі.
+department-NFSecurity-description = Бережи мир у секторі.

@@ -1,5 +1,5 @@
-reagent-name-flavorol = flavorol
-reagent-desc-flavorol = All the vitamins, minerals, and carbohydrates the body needs in pure form.
+reagent-name-flavorol = флаворол
+reagent-desc-flavorol = Усі вітаміни, мінерали й вуглеводи, потрібні тілу, у чистому вигляді.
 
-reagent-name-raisins = raisins
-reagent-desc-raisins = Are they the best or worst part of the cookie? They're a bunch of desiccated grapes is what they are.
+reagent-name-raisins = родзинки
+reagent-desc-raisins = Вони найкраща чи найгірша частина печива? Вони купа сушених виноградин, ось що вони.

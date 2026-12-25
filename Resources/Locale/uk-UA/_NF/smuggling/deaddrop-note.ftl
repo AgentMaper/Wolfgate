@@ -8,17 +8,17 @@ dead-drop-hint-note =
     Check these to lend a hand, and we will pay you handsomely.
     Piety to the Sultan.
 
-dead-drop-time-known = next drop around {$time}
-dead-drop-time-unknown = next drop placed when we can
-dead-drop-hint-line = - {CAPITALIZE(INDEFINITE($object))} {$object} at {$poi} ({$time})
+dead-drop-time-known = наступний скид приблизно о {$time}
+dead-drop-time-unknown = наступний скид, коли зможемо
+dead-drop-hint-line = - {CAPITALIZE(INDEFINITE($object))} {$object} у {$poi} ({$time})
 
-dead-drop-hint-generic = object
-dead-drop-hint-poster = poster
-dead-drop-hint-table = table
-dead-drop-hint-vendor = vending machine
-dead-drop-hint-bench = bench
-dead-drop-hint-chair = chair
-dead-drop-hint-stool = stool
-dead-drop-hint-disposals = disposals bin
+dead-drop-hint-generic = предмет
+dead-drop-hint-poster = плакат
+dead-drop-hint-table = стіл
+dead-drop-hint-vendor = торговий автомат
+dead-drop-hint-bench = лава
+dead-drop-hint-chair = стілець
+dead-drop-hint-stool = табурет
+dead-drop-hint-disposals = сміттєвий контейнер
 
-dead-drop-station-hint-generic = a random location
+dead-drop-station-hint-generic = випадкове місце

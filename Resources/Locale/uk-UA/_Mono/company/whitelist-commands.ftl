@@ -1,28 +1,28 @@
-cmd-company-not-enough-permissions = Insufficient permissions to use this command.
+cmd-company-not-enough-permissions = Недостатньо прав для використання цієї команди.
 
-cmd-company-company-does-not-exist = Company {$company} does not exist.
-cmd-company-player-not-found = Player {$player} not found.
+cmd-company-company-does-not-exist = Компанії {$company} не існує.
+cmd-company-player-not-found = Гравця {$player} не знайдено.
 cmd-company-hint-player = [player]
 cmd-company-hint-company = [company]
 
-command-description-company-addmember = Lets a player play a whitelisted company.
-cmd-company-memberadd-already-whitelisted = {$player} is already whitelisted to play as {$companyId} .({$companyName}).
-cmd-company-memberadd-added = Added {$player} to the {$companyId} ({$companyName}) whitelist.
+command-description-company-addmember = Дозволяє гравцю грати за компанію зі списку дозволених.
+cmd-company-memberadd-already-whitelisted = {$player} вже має дозвіл грати за {$companyId} .({$companyName}).
+cmd-company-memberadd-added = Додано {$player} до списку дозволених для {$companyId} ({$companyName}).
 
-command-description-company-playercompanies = Gets all the companies that a player has been whitelisted for.
-cmd-company-playercompanies-whitelisted-for = Player {$player} is whitelisted for:
+command-description-company-playercompanies = Повертає всі компанії, на які гравець має дозвіл.
+cmd-company-playercompanies-whitelisted-for = Гравець {$player} має дозвіл на:
 {$companies}
 
-command-description-company-members = Gets all the players that has been whitelisted for a company.
-cmd-company-members-whitelisted-for = Company {$company} is whitelisted for:
+command-description-company-members = Повертає всіх гравців, які мають дозвіл на компанію.
+cmd-company-members-whitelisted-for = Компанія {$company} має дозвіл для:
     {$players}
     {$company} owners:
     {$owners}
 
-command-description-company-setowner = Set owner status of a player in company. Note: Add member to company before this command!
-cmd-company-setowner-success = Successfully changed owner status of {$player} to {$status}
+command-description-company-setowner = Встановлює статус власника гравця в компанії. Примітка: спершу додайте члена до компанії!
+cmd-company-setowner-success = Успішно змінено статус власника {$player} на {$status}
 
-command-description-company-removemember = Removes a player's ability to play a whitelisted company.
-cmd-company-memberremove-removed = Removed {$player} from the whitelist for {$companyId} ({$companyName}).
+command-description-company-removemember = Забирає у гравця можливість грати за компанію зі списку дозволених.
+cmd-company-memberremove-removed = Видалено {$player} зі списку дозволених для {$companyId} ({$companyName}).
 
-cmd-company-was-not-whitelisted = {$player} was not whitelisted to play as {$companyId} ({$companyName}).
+cmd-company-was-not-whitelisted = {$player} не мав дозволу грати за {$companyId} ({$companyName}).

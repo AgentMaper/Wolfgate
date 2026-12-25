@@ -1,8 +1,8 @@
-rock-dust-effect-nf-pleasant-memories-01 = Cheerful memories whirl within your mind.
-rock-dust-effect-nf-pleasant-memories-02 = Joyful recollections flood your thoughts.
-rock-dust-effect-nf-pleasant-memories-03 = Happy moments flood your thoughts.
-rock-dust-effect-nf-pleasant-memories-04 = You feel like diving deep into your mellow memories.
+rock-dust-effect-nf-pleasant-memories-01 = Веселі спогади крутяться у твоїй голові.
+rock-dust-effect-nf-pleasant-memories-02 = Радісні спогади нахлинують думки.
+rock-dust-effect-nf-pleasant-memories-03 = Щасливі моменти нахлинують думки.
+rock-dust-effect-nf-pleasant-memories-04 = Тобі хочеться поринути глибше у приємні спогади.
 
-rock-dust-effect-nf-tense-memories-01 = Somber memories stir in your mind.
-rock-dust-effect-nf-tense-memories-02 = Gloomy recollections swirl within your consciousness.
-rock-dust-effect-nf-tense-memories-03 = Grim thoughts resurface from the depths of your mind.
+rock-dust-effect-nf-tense-memories-01 = Похмурі спогади ворушаться в голові.
+rock-dust-effect-nf-tense-memories-02 = Гнітючі спогади кружляють у свідомості.
+rock-dust-effect-nf-tense-memories-03 = Похмурі думки спливають з глибини.

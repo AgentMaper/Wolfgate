@@ -1,7 +1,7 @@
-ventriloquist-rock-grasp-hand = You firmly grasp the pet rock.
-ventriloquist-rock-release-hand = You release your grip on the pet rock.
+ventriloquist-rock-grasp-hand = Ти міцно хапаєш камінь-улюбленця.
+ventriloquist-rock-release-hand = Ти відпускаєш камінь-улюбленця.
 
-ventriloquist-rock-grasped-hand  = You have been grasped.
-ventriloquist-rock-released-hand  = You been released.
-ventriloquist-rock-role-name = A pet rock
-ventriloquist-rock-role-description = You are a pet mineral.
+ventriloquist-rock-grasped-hand  = Тебе схопили.
+ventriloquist-rock-released-hand  = Тебе відпустили.
+ventriloquist-rock-role-name = Камінь-улюбленець
+ventriloquist-rock-role-description = Ти мінерал-улюбленець.

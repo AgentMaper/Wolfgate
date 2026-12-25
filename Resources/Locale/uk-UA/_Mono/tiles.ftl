@@ -1,1 +1,1 @@
-tiles-water = water
+tiles-water = вода

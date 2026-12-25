@@ -1,23 +1,23 @@
 ## Little Treats
-barsign-prototype-name-little-treats = Little Treats Tea Room
-barsign-prototype-description-little-treats = A delightfully relaxing tearoom for all the fancy lads in the cosmos.
+barsign-prototype-name-little-treats = Чайна «Маленькі смаколики»
+barsign-prototype-description-little-treats = Чудово затишна чайна для всіх вишуканих парубків космосу.
 
 ## Maltroach
 barsign-prototype-name-nf-maltroach = Maltroach
-barsign-prototype-description-nf-maltroach = Mothroaches politely greet you into the bar, or are they greeting each other?
+barsign-prototype-description-nf-maltroach = Таргано-прусаки ввічливо вітають тебе в барі, чи вони вітають одне одного?
 
 ## Neon Flamingos
-barsign-prototype-name-neon-flamingos = Neon Flamingos
-barsign-prototype-description-neon-flamingos = You doubt you'll be able to stand on one leg after you're done here.
+barsign-prototype-name-neon-flamingos = Неонові фламінго
+barsign-prototype-description-neon-flamingos = Сумніваєшся, що зможеш устояти на одній нозі, коли тут закінчиш.
 
 ## The Rune
-barsign-prototype-name-the-rune = The Rune
-barsign-prototype-description-the-rune = Reality-shifting drinks.
+barsign-prototype-name-the-rune = Руна
+barsign-prototype-description-the-rune = Напої, що зсувають реальність.
 
 ## Whiskey Echoes
 barsign-prototype-name-whiskey-echoes = Whiskey Echoes
-barsign-prototype-description-whiskey-echoes = Wew lad! Sit down and have a drink! No matter your affiliation, the slogan here is 'Death to sobriety!'
+barsign-prototype-description-whiskey-echoes = Оце так! Сідай і випий! Незалежно від твоєї належності, гасло тут — «Смерть тверезості!»
 
 ## Wyvern Shipyards
-barsign-prototype-name-wyvern-shipyards = Wyvern Shipyards
-barsign-prototype-description-wyvern-shipyards = Have a seat, relax and don't worry, the future can't come any faster!
+barsign-prototype-name-wyvern-shipyards = Корабельні Вайверна
+barsign-prototype-description-wyvern-shipyards = Сідай, розслабся й не хвилюйся: майбутнє не настане швидше!

@@ -1,4 +1,4 @@
 # Company Access
-company-tsf-access-denied = Access Denied: TSF biometrics required
-company-pdv-access-denied = Access Denied: PDV biometrics required
-company-neutral-access-denied = Access Denied: invalid company biometrics
+company-tsf-access-denied = Доступ заборонено: потрібна біометрія TSF
+company-pdv-access-denied = Доступ заборонено: потрібна біометрія PDV
+company-neutral-access-denied = Доступ заборонено: недійсна біометрія компанії

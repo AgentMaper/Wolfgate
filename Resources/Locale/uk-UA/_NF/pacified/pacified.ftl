@@ -1,4 +1,4 @@
 
 ## Messages shown to Pacified players when they try to do violence:
 
-pacified-cannot-throw-hairball = I can't possibly throw { THE($projectile) }, what if somebody vomits?
+pacified-cannot-throw-hairball = Я не можу кинути { THE($projectile) }, а якщо когось знудить?

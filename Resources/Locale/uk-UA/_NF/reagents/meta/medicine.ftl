@@ -1,5 +1,5 @@
-reagent-name-traumoxadone = traumoxadone
-reagent-desc-traumoxadone = A cryogenics chemical. Used to treat severe trauma via regeneration of the damaged tissue. Works regardless of the patient being alive or dead.
+reagent-name-traumoxadone = траумоксадон
+reagent-desc-traumoxadone = Кріогенний хімікат. Застосовується для лікування тяжких травм через регенерацію пошкоджених тканин. Діє незалежно від того, живий пацієнт чи мертвий.
 
-reagent-name-stelloxadone = stelloxadone
-reagent-desc-stelloxadone = A cryogenics chemical. Used to aggressively dissolve toxins from the body. Works regardless of the patient being alive or dead.
+reagent-name-stelloxadone = стелоксадон
+reagent-desc-stelloxadone = Кріогенний хімікат. Застосовується для агресивного розчинення токсинів з тіла. Діє незалежно від того, живий пацієнт чи мертвий.
