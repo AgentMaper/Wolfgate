@@ -5,7 +5,7 @@ namespace Content.Shared._NF.Bank;
 public static class BankSystemExtensions
 {
     /// <summary>The sign printed before a thaler amount.</summary>
-    public const string ThalerSign = "\u00DE";
+    public const string ThalerSign = "$";
 
     public enum CurrencySymbolLocation
     {
