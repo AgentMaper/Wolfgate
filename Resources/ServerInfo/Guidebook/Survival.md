@@ -1,38 +1,38 @@
 <Document>   
-# Survival 
-It is generally wise to avoid situations that will cause you harm, because medical can only heal you so much with limited chemicals and medical items and especially when there's nuclear operatives on your doorstep. 
+# Виживання 
+Зазвичай розумно уникати ситуацій, що можуть завдати вам шкоди, бо медицина може вилікувати вас лише обмеженою кількістю хімікатів і медичних засобів, особливо коли на вашому порозі ядерні оперативники. 
 
-## Identifying your situation 
-Your PDA contains both a vessel name and list of crew currently active in your vessel, a reminder for your name if needed, and your assigned job for the shift, allowing you to quickly assess the situation. 
+## Визначення вашої ситуації 
+Ваш КПК містить як назву судна, так і список екіпажу, що зараз активний на вашому судні, нагадування вашого імені за потреби, і призначену вам роботу на зміну, що дозволяє швидко оцінити ситуацію. 
 
-## Emergency Treatment 
-In the event of a serious emergency, there're a few things you can do to help ensure your long-term survival, including: 
-- If entering critical condition, use the emergency medipen from your emergency box, it'll make sure you don't end up unable to do anything. Emergency medipens can also be used to revive people currently in crit on the floor, and to prolong the amount of time you have to deal with poisons/etc. 
+## Екстрене лікування 
+У разі серйозної надзвичайної ситуації є кілька речей, які ви можете зробити, щоб забезпечити своє довготривале виживання, зокрема: 
+- Якщо ви в критичному стані, використайте екстрений медипен з вашого аварійного боксу, він гарантує, що ви не залишитеся нездатними щось робити. Екстренні медипени також можна використовувати для реанімації людей, що лежать у критичному стані на підлозі, і для продовження часу, який ви маєте на боротьбу з отрутами/тощо. 
 
 <Box> 
   <GuideEntityEmbed Entity="EmergencyMedipen"/> 
 </Box>
 
-- Your emergency box contains a breath mask and oxygen tank, which can help you survive longer in a spacing situation. If you're one of the slimepeople, be aware that nitrogen replaces oxygen for you and that your emergency box will start with a red tank of nitrogen replacing the standard blue/yellow oxygen tank. 
+- Ваш аварійний бокс містить дихальну маску й балон кисню, що можуть допомогти вам довше вижити в ситуації розгерметизації. Якщо ви один із слизолюдей, майте на увазі, що азот замінює кисень для вас, і що ваш аварійний бокс почнеться з червоного балона азоту замість стандартного синього/жовтого балона кисню. 
 
 <Box> 
   <GuideEntityEmbed Entity="ClothingMaskBreath"/> 
   <GuideEntityEmbed Entity="EmergencyOxygenTankFilled"/> 
 </Box>
 
-- If actively bleeding out, or simply wishing to prepare, it's possible to slice up cloth items with a knife or other sharp object and use the resulting cloth to create gauze in the crafting menu to stem bleeding with, however cloth alone can be used to less of a degree in emergencies. 
+- Якщо ви активно втрачаєте кров, або просто хочете підготуватися, можна розрізати тканинні предмети ножем чи іншим гострим предметом і використати отриману тканину для створення марлі в меню крафту для зупинки кровотечі, однак сама по собі тканина може використовуватися в надзвичайних ситуаціях у меншому ступені. 
 
 <Box>
   <GuideEntityEmbed Entity="Gauze"/>
   <GuideEntityEmbed Entity="MaterialCloth"/>
 </Box>
 
-## Other Various Tips
-- In lieu of an actual health analyzer, simply examining yourself and using the detailed examine is a good way to figure out what wounds you have. 
-- If going blind, carrots are another way to treat the issue (as they contain Oculine, the chemistry drug used to treat blindness) should they be available. 
-- Well-made meals (cooked food not from a vending machine) is generally much better for your overall health and can help heal smaller wounds more quickly. 
-- Simple bed rest can allow some wounds to close up on their own. Medical beds are best for this, providing a sterile surface and support for all damaged body parts, but any bed works. 
-- Actually sleeping on a bed boosts your healing rate even farther. 
-- Meals that contain proteins, such as meat, will tremendously help your body's condition after severe bloodloss. It's still advised to visit a doctor and get treated though. 
+## Інші різноманітні поради
+- Замість справжнього аналізатора здоров'я, просте самодослідження й використання детального огляду — добрий спосіб з'ясувати, які рани ви маєте. 
+- Якщо ви сліпнете, морква — ще один спосіб полікувати це (оскільки вона містить Окулін, хімічний препарат, що використовується для лікування сліпоти), якщо вона доступна. 
+- Добре приготовані страви (приготована їжа не з торгового автомата) загалом набагато кращі для вашого загального здоров'я і можуть допомогти швидше загоювати менші рани. 
+- Простий ліжковий відпочинок може дозволити деяким ранам закритися самим по собі. Медичні ліжка найкращі для цього, забезпечуючи стерильну поверхню і підтримку для всіх пошкоджених частин тіла, але працює будь-яке ліжко. 
+- Насправді сон на ліжку підвищує вашу швидкість зцілення ще більше. 
+- Страви, що містять білки, такі як м'ясо, надзвичайно допоможуть стану вашого тіла після сильної крововтрати. Все ж радиться відвідати лікаря й отримати лікування. 
   
 </Document> 
