@@ -1,68 +1,67 @@
-  # Reptilians
+  # Рептиліани
 
   <Box>
     <GuideEntityEmbed Entity="MobReptilian" Caption=""/>
   </Box>
 
 
-  ## Food
-  Reptilians are capable of eating raw meat, but will get ill from consuming chocolate or any other food containing theobromine.
+  ## Їжа
+  Рептиліани здатні їсти сире м'ясо, але отримають хворобу, споживаючи шоколад або будь-яку іншу їжу, що містить теобромін.
+
+  ## Фізичні властивості
+  Вони можуть тягти предмети своїм хвостом, тримаючи обидві руки вільними.
+
+  Вони отримують [color=#FFA500]15%[/color] менше шкоди від різання і [color=#FF0000]5%[/color] менше шкоди від тепла, але [color=#FFA500]25%[/color] більше шкоди від тупих ударів.
+
+  Їхній сирий ближній бій набагато потужніший за людський — 8 різаної зі швидкістю атаки 1.5
 
 
-  ## Physical properties
-  They can drag objects with their tail, keeping both their hands free.
+  ## Кігті
+  Рептиліани споряджені небезпечними кігтями, що мають різні стадії.
 
-  They receive [color=#FFA500]15%[/color] less damage from slash and [color=#FF0000]5%[/color] less damage from heat, but [color=#FFA500]25%[/color] more damage from blunt.
+  - Стадія 0 — [color=#FFA500]8 різаної шкоди.[/color]
+  - Стадія 1 — [color=#FFA500]11 різаної шкоди.[/color] [color=#FFDEAD]Розкид куль збільшується на 10%, шкода зброї в руках зменшується на 5%.[/color]
+  - Стадія 2 — [color=#FFA500]13 різаної шкоди, 2 проникаючої.[/color] [color=#FFDEAD]Розкид куль збільшується на 25%, шкода зброї в руках зменшується на 13%.[/color] Починаючи з цієї стадії, ви здатні широкомахати кігтями
+  - Стадія 3 — [color=#FFA500]15 різаної шкоди, 5 проникаючої.[/color] [color=#FFDEAD]Розкид куль збільшується на 45%, шкода зброї в руках зменшується на 25%.[/color]
+  <!-- WOLFGATE(Species): huge claws widen gun spread -->  - Стадія 4 — [color=#FFA500]18 різаної шкоди, 12 проникаючої.[/color] [color=#FFDEAD]Розкид куль збільшується на 65%, шкода зброї в руках зменшується на 50%.[/color]
 
-  Their raw melee is way more powerful than human - 8 slash with 1.5 attack rate
+  ### Обрізання кігтів
 
-
-  ## Claws
-  Reptilians are equipped with dangerous claws that have different stages.
-
-  - Stage 0 - [color=#FFA500]8 slash damage.[/color]
-  - Stage 1 - [color=#FFA500]11 slash damage.[/color] [color=#FFDEAD]Gun spread is increased by 10%, Handheld weapon damage is decreased by 5%[/color]
-  - Stage 2 - [color=#FFA500]13 slash damage, 2 piercing damage.[/color] [color=#FFDEAD]Gun spread is increased by 25%, Handheld weapon damage is decreased by 13%.[/color] Starting from this stage, you are capable of wideswinging with your claws
-  - Stage 3 - [color=#FFA500]15 slash damage, 5 piercing damage.[/color] [color=#FFDEAD]Gun spread is increased by 45%, Handheld weapon damage is decreased by 25%[/color]
-<!-- WOLFGATE(Species): huge claws widen gun spread -->  - Stage 4 - [color=#FFA500]18 slash damage, 12 piercing damage.[/color] [color=#FFDEAD]Gun spread is increased by 65%, Handheld weapon damage is decreased by 50%.[/color]
-
-  ### Cutting Claws
-
-  Using [color=#FFA500]wirecutters[/color], you can cut Reptilian's claws, reducing their stage by 1 and resetting the current growth progress.
+  Використовуючи [color=#FFA500]дротяний різак[/color], ви можете обрізати кігті Рептиліана, знижуючи їхню стадію на 1 і скидаючи поточний прогрес росту.
 
   <Box>
     <GuideEntityEmbed Entity="Wirecutter" Caption=""/>
   </Box>
 
-  ### Chemicals
+  ### Хімікати
 
-  Certain chemicals allow greater control over Reptilian claw growth. Phenoxzine boosts claw growth by 20x, while Meroxzine pauses all claw growth entirely. Both metabolize slowly, allowing long term usage to be effective.
+  Певні хімікати дозволяють більший контроль над ростом кігтів Рептиліана. Феноксизин прискорює ріст кігтів у 20 разів, а Мероксин повністю припиняє весь ріст кігтів. Обидва метаболізуються повільно, що робить тривале використання ефективним.
 
-  <GuideReagentEmbed Reagent="Phenoxzine"/>
-  <GuideReagentEmbed Reagent="Meroxzine"/>
+  <GuideReagentEmbed Reagent="Phenoxazine"/>
+  <GuideReagentEmbed Reagent="Meroxazine"/>
 
-  ## Temperature
+  ## Температура
 
-  Due to being cold-blooded, they are not capable of generating enough heat to sustain themselves in the [color=#4169E1]20C[/color] environment.
-<!-- WOLFGATE(Species): what each body temperature does -->  When their body drops below [color=#4169E1]25C[/color], they slow down. Colder still, they get woozy and their speech suffers. Below [color=#4169E1]12C[/color] they get [color=#FF0000]drowsy and start periodically falling unconscious[/color], and below [color=#4169E1]-33C[/color] the cold wounds them.
-<!-- WOLFGATE(Species): where the boost starts -->  However, they receive small regeneration and speed boost if they manage to sustain body temperature higher than [color=#FFA500]49C[/color].
+  Через те, що вони холоднокровні, вони не здатні генерувати достатньо тепла, щоб підтримувати себе в середовищі [color=#4169E1]20C[/color].
+  <!-- WOLFGATE(Species): what each body temperature does -->  Коли їхнє тіло падає нижче [color=#4169E1]26C[/color], вони сповільнюються. Холодніші, вони стають сонливими, і їхня мова страждає. Нижче [color=#4169E1]12C[/color] вони отримують [color=#FF0000]знімки і періодично падають без свідомості[/color], а нижче [color=#4169E1]-33C[/color] холод ранить їх.
+  <!-- WOLFGATE(Species): where the boost starts -->  Однак вони отримують невелику регенерацію і підвищення швидкості, якщо вдається підтримувати температуру тіла вище [color=#FFA500]49C[/color].
 
-  ### Heating up
+  ### Нагрівання
 
-<!-- WOLFGATE(Species): a campfire is too cool for the boost -->  - A lit welder or emergency flare in hand warms a Reptilian. In room air, even two at once aren't enough for the boost. A campfire keeps off the cold, but stops at about [color=#FFA500]38C[/color].
+  <!-- WOLFGATE(Species): a campfire is too cool for the boost -->  - Легкий зварювач або аварійний факел у руці зігріває Рептиліана. У кімнатному повітрі навіть два одночасно не достатньо для підвищення. Багаття відвертає холод, але зупиняється приблизно на [color=#FFA500]38C[/color].
   <Box>
     <GuideEntityEmbed Entity="Welder" Caption=""/>
     <GuideEntityEmbed Entity="Flare" Caption=""/>
     <GuideEntityEmbed Entity="Bonfire" Caption=""/>
   </Box>
-  - Wearing winter clothes or hardsuits will let you generate enough heat to stay somewhat comfortable.
-  - Reptilians are capable of exchanging heat with other creatures by hugging them. Hugging colder creature, however, will make situation worse.
+  - Носіння зимового одягу або скафандрів дозволить вам генерувати достатньо тепла, щоб залишатися дещо комфортними.
+  - Рептиліани здатні обмінюватися теплом з іншими істотами, обіймаючи їх. Обіймання холоднішої істоти, однак, погіршить ситуацію.
 
-  ## Cold, basking and the tail
+  ## Холод, прогрівання і хвіст
 
-<!-- WOLFGATE(RaceReptilian): what the body can do -->  Ordinary room air only slows you down. You get woozy when your body drops below [color=#4169E1]17C[/color]. From there your speech drags, and anyone who looks at you closely can see you need warming up.
+  <!-- WOLFGATE(RaceReptilian): what the body can do -->  Звичайне кімнатне повітря лише сповільнює вас. Ви стаєте сонливими, коли ваше тіло падає нижче [color=#4169E1]17C[/color]. Звідти ваша мова тягнеться, і будь-хто, хто дивиться на вас уважно, бачить, що вам потрібно зігрітися.
 
-  - **Bask:** lie down by a lit fire or a running heater that stands on the ground, with no wall between, or in the open on a hot world by day ([color=#FFA500]28C[/color] or more), and keep still for a minute. You then lose heat half as fast for 15 minutes. Each other Reptilian who basks beside you for at least half of it adds 3 minutes, up to 9. Getting soaked ends it. It doesn't heal you or make you faster.
-  - **Drop Tail:** slip away from whoever is dragging or carrying you and leave your tail on the floor. They can't take hold of you again for 4 seconds. It costs some blood. Until it grows back in 20 minutes, you need a free hand to pull things. It works once every 30 minutes, and not in cuffs, while stunned or unconscious, or without a tail.
-  - **Shed Skin:** an hour after you arrive or last shed, your skin goes dull and you can take it off in 20 seconds of keeping still. Blood, stains and acid on your skin come off with it. The new skin loses heat 25% faster for 5 minutes. Hang the old one on a wall, or make it into one leather on a tanning rack.
-  - **Tail Talk:** thump "come here", "danger", "quiet", "all well" or "help" on the floor. Anyone near hears a thump. Those within 12 tiles who know Draconic and stand on the same ship or ground feel it through walls and know what it means. You can do it every 5 seconds, but not while floating.
+  - **Грітися:** лягти біля легкого вогнища або працюючого обігрівача, що стоїть на землі, без стіни між ними, або на відкритому повітрі на спекотному світі вдень ([color=#FFA500]28C[/color] або вище), і залишатися нерухомим хвилину. Тоді ви втрачаєте тепло вдвічі повільніше протягом 15 хвилин. Кожен інший Рептиліан, що гріється поруч з вами принаймні половину цього часу, додає 3 хвилини, до 9. Намокання припиняє це. Це не лікує вас і не робить швидшими.
+  - **Скинути хвіст:** ковзнути від того, хто тягне або несе вас і залишити ваш хвіст на підлозі. Вони не можуть схопити вас знову 4 секунди. Це коштує трохи крові. Поки він не відросте за 20 хвилин, вам потрібна вільна рука, щоб тягти речі. Це працює раз на 30 хвилин, і не в куфсах, коли приголомшені чи без свідомості, або без хвоста.
+  - **Линяти:** через годину після прибуття або останньої линьки ваша шкіра тьмяніє і ви можете зняти її за 20 секунд стояння нерухомо. Кров, плями і кислота на вашій шкірі сходять з нею. Нова шкіра втрачає тепло на 25% швидше протягом 5 хвилин. Повісьте стару на стіну, або зробіть з неї шкіру на стійці для дублення.
+  - **Удар хвостом:** вдарте «come here», «danger», «quiet», «all well» або «help» на підлозі. Будь-хто поруч чує удар. Ті, хто в межах 12 клітинок і знає Драконік, і стоїть на тому ж кораблі або землі, відчувають його через стіни і знають, що він означає. Ви можете робити це кожні 5 секунд, але не під час плавання.
