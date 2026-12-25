@@ -1,3 +1,3 @@
-# Toxins
-The chemicals in this list contain toxins that induce certain effects and can cause death. Use responsibly.
+# Токсини
+Хімікати в цьому списку містять токсини, що викликають певні ефекти і можуть спричинити смерть. Використовуйте відповідально.
 <GuideReagentGroupEmbed Group="Toxins"/>
