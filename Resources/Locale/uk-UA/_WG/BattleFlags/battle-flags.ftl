@@ -1,17 +1,17 @@
-ent-WGBattleFlagTsf = TSFMC colours
-    .desc = The Federation's blue on a brass-shod staff. It takes both hands to carry. Marines in sight of it hold steadier and work faster.
-ent-WGBattleFlagPdv = Vanguard standard
-    .desc = The purple sun of the Dynasty on tan, swallow-tailed, on a brass-shod staff. It takes both hands to carry. The Vanguard in sight of it runs faster and feels less.
+ent-WGBattleFlagTsf = Кольори TSFMC
+    .desc = Синій колір Федерації на держаку з мідним наконечником. Щоб його нести, потрібні обидві руки. Коли морські піхотинці бачать його, вони тримаються впевненіше й працюють швидше.
+ent-WGBattleFlagPdv = Стандарт Vanguard
+    .desc = Пурпурове сонце Династії на жовтуватому полотнищі з розрізом у вигляді ластівчиного хвоста, на древку з мідним наконечником. Щоб нести його, потрібні обидві руки. Авангард, побачивши його, біжить швидше й відчуває менше.
 
-wg-battle-flag-alert-name = Under the colours
-wg-battle-flag-alert-desc = Your side's flag is raised nearby. You tire less and hurt less while you stay in sight of it.
+wg-battle-flag-alert-name = Під кольорами
+wg-battle-flag-alert-desc = Прапор вашого боку піднято неподалік. Ви менше втомлюєтеся і менше відчуваєте біль, поки залишаєтеся в межах її видимості.
 
-wg-battle-flag-gained = You stand under the colours.
-wg-battle-flag-lost = You have lost sight of the colours.
-wg-battle-flag-raised = The colours are up!
-wg-battle-flag-fallen = The colours have fallen!
-wg-battle-flag-planted = { CAPITALIZE(THE($user)) } plants the colours. They will take hold in { $seconds } seconds.
-wg-battle-flag-no-ground = There is nothing here to plant it in.
-wg-battle-flag-examine = Raised by its own side, it steadies them within [color=yellow]{ $range }[/color] tiles. Use it in hand to plant it.
-wg-battle-flag-examine-planted = It stands planted in the ground.
-wg-battle-flag-examine-settling = It stands planted, and will take hold in [color=yellow]{ $seconds }[/color] seconds.
+wg-battle-flag-gained = Ви стоїте під прапорами.
+wg-battle-flag-lost = Ви втратили з поля зору кольори.
+wg-battle-flag-raised = Кольори вже доступні!
+wg-battle-flag-fallen = Кольори зникли!
+wg-battle-flag-planted = { CAPITALIZE(THE($user)) } садить кольори. Вони вкоріняться за { $seconds } с.
+wg-battle-flag-no-ground = Тут немає, куди його посадити.
+wg-battle-flag-examine = Піднятий з власного боку, він утримує їх у межах [color=yellow]{ $range }[/color] клітинок. Використовуйте його в руці, щоб встановити.
+wg-battle-flag-examine-planted = Вона стоїть, вкопана в землю.
+wg-battle-flag-examine-settling = Він встановлений і закріпиться через [color=yellow]{ $seconds }[/color] с.

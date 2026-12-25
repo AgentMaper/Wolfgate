@@ -1,20 +1,20 @@
-wg-boarding-ftl-disrupted = FTL disrupted.
-wg-boarding-unknown-ship = Unidentified vessel
-wg-boarding-rope-hack-cable = hacking cable
-wg-boarding-tech-hack-harpoon = ARACHNE Hacking Harpoon
+wg-boarding-ftl-disrupted = Гіперпросторовий двигун пошкоджено.
+wg-boarding-unknown-ship = Неідентифіковане судно
+wg-boarding-rope-hack-cable = кабель для зламу
+wg-boarding-tech-hack-harpoon = Рубальний гарпун АРАХНИ
 
-wg-boarding-helm-hack = HACK IN PROGRESS: {$ships}
+wg-boarding-helm-hack = ВИКОНУЄТЬСЯ ЗЛОМ: {$ships}
     FTL offline. Cut the cable or pry out the dart.
-wg-boarding-helm-lockdown = SHIP HACKED: {$ships}
+wg-boarding-helm-lockdown = КОРАБЕЛЬ ЗЛАМАНО: {$ships}
     FTL offline, ship parked, guns can't target them. Cut the cable or pry out the dart.
-wg-boarding-helm-cable = HACKING CABLE IN {$ship}
+wg-boarding-helm-cable = ВЗЛАМ КАБЕЛЮ В {$ship}
     Ship guns locked.
-wg-boarding-helm-release = Release cable
+wg-boarding-helm-release = Трос розблокування
 
-wg-boarding-gunner-locked = Ship guns locked: hacking cable out.
-wg-boarding-gunner-lockout = Guns locked out: that line crosses the ship hacking you.
-wg-boarding-engines-disrupted = ION STRIKE: engines and gyroscopes down!
+wg-boarding-gunner-locked = Гармати корабля заблоковані: витягуємо кабель.
+wg-boarding-gunner-lockout = Гармати заблоковані: ця лінія перетинає корабель, який зламує вас.
+wg-boarding-engines-disrupted = ІОННИЙ УДАР: двигуни та гіроскопи виведені з ладу!
 
-ent-WGIonDisruptorBolt = ion disruptor bolt
-ent-WGIonDisruptor = SHRIKE ion disruptor
-    .desc = Fires an ion bolt that knocks out every thruster and gyroscope on the ship it hits for twenty seconds. Shields stop it.
+ent-WGIonDisruptorBolt = заряд іонного дезінтегратора
+ent-WGIonDisruptor = Іонний дезінтегратор SHRIKE
+    .desc = Випускає іонний снаряд, який на двадцять секунд виводить з ладу всі двигуни та гіроскопи на кораблі, у який він влучає. Щити його зупиняють.

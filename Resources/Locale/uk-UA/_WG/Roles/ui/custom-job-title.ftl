@@ -1,17 +1,17 @@
-custom-job-title-button = Custom Job
-custom-job-title-button-tooltip = Set your own job title for { $job }.
-custom-job-title-window-title = Custom Job and Title: { $job }
-custom-job-title-window-hint = Replaces "{ $job }" on your ID card, PDA, crew manifest and station records. Your access and job icon stay { $job }'s. It can't be another job's name, except service jobs and Mercenary. Leave it empty to use { $job }.
+custom-job-title-button = Власна посада
+custom-job-title-button-tooltip = Встановити власну назву посади для { $job }.
+custom-job-title-window-title = Власна посада і назва: { $job }
+custom-job-title-window-hint = Замінює «{ $job }» на вашій ID-картці, КПК, екіпажному маніфесті та записах станції. Ваш доступ і значок посади залишаються від { $job }. Це не може бути назва іншої посади, крім сервісних і Найманця. Залиште порожнім, щоб використовувати { $job }.
 
-custom-job-title-status-default = Using { $job }.
-custom-job-title-status-valid = Shown as: { $title }
-custom-job-title-status-rejected = Not used: { $reason }
+custom-job-title-status-default = Використовується { $job }.
+custom-job-title-status-valid = Показується як: { $title }
+custom-job-title-status-rejected = Не використано: { $reason }
 
-custom-job-title-too-long = longer than { $max } characters.
-custom-job-title-bad-character = "{ $character }" isn't allowed. Use letters, numbers, spaces and - ' . , & / ( )
-custom-job-title-no-letters = needs at least one letter.
-custom-job-title-matches-job = that's the { $job } job.
-custom-job-title-blocked = that title is reserved.
-custom-job-title-blocked-word = "{ $word }" isn't allowed in job titles.
+custom-job-title-too-long = довше за { $max } символів.
+custom-job-title-bad-character = «{ $character }» не дозволено. Використовуйте літери, цифри, пробіли та - ' . , & / ( )
+custom-job-title-no-letters = має бути хоча б одна літера.
+custom-job-title-matches-job = це посада { $job }.
+custom-job-title-blocked = ця назва зарезервована.
+custom-job-title-blocked-word = «{ $word }» не дозволено в назвах посад.
 
 custom-job-title-join-name = { $job } ({ $title })

@@ -1,44 +1,44 @@
-drydock-port-name-berth-sender = Drydock berth link
-drydock-port-description-berth-sender = Links the berth consoles this terminal works.
-drydock-port-name-berth-receiver = Drydock terminal link
-drydock-port-description-berth-receiver = Links the drydock terminal that works this berth.
+drydock-port-name-berth-sender = Зв'язок відсіку сухого доку
+drydock-port-description-berth-sender = Зв'язує пульти відсіку, з якими працює цей термінал.
+drydock-port-name-berth-receiver = Зв'язок терміналу сухого доку
+drydock-port-description-berth-receiver = Зв'язує термінал сухого доку, що працює з цим відсіком.
 
-drydock-console-locked = Berth locked. Use the drydock terminal.
-drydock-console-locked-notice = Berth locked: worked from the drydock terminal.
+drydock-console-locked = Відсік заблоковано. Використайте термінал сухого доку.
+drydock-console-locked-notice = Відсік заблоковано: працює з терміналу сухого доку.
 
-drydock-terminal-title = Drydock terminal
-drydock-terminal-berth-title = Berth { $berth }
+drydock-terminal-title = Термінал сухого доку
+drydock-terminal-berth-title = Відсік { $berth }
 drydock-terminal-header = { $count ->
-    [0] No berths linked
-    [one] 1 berth linked
-   *[other] { $count } berths linked
+    [0] Немає прив'язаних відсіків
+    [one] 1 відсік прив'язано
+   *[other] { $count } відсіків прив'язано
 }
-drydock-terminal-refresh = Refresh
-drydock-terminal-no-berths = Link berth consoles to this terminal with a multitool.
-drydock-terminal-open = Open
-drydock-terminal-locked = Locked
-drydock-terminal-lock = Lock
-drydock-terminal-unlock = Unlock
-drydock-terminal-all-berths = All berths
-drydock-terminal-lock-all = Lock all
-drydock-terminal-unlock-all = Unlock all
-drydock-terminal-price-now = Drydock price: x{ $multiplier } the usual price
-drydock-terminal-price-usual = Drydock price: the usual price
+drydock-terminal-refresh = Оновити
+drydock-terminal-no-berths = Прив'яжіть пульти відсіків до цього терміналу мультитулем.
+drydock-terminal-open = Відкрити
+drydock-terminal-locked = Заблоковано
+drydock-terminal-lock = Заблокувати
+drydock-terminal-unlock = Розблокувати
+drydock-terminal-all-berths = Усі відсіки
+drydock-terminal-lock-all = Заблокувати всі
+drydock-terminal-unlock-all = Розблокувати всі
+drydock-terminal-price-now = Ціна сухого доку: x{ $multiplier } від звичайної ціни
+drydock-terminal-price-usual = Ціна сухого доку: звичайна ціна
 drydock-terminal-price-placeholder = x1.0
-drydock-terminal-price-set = Set
-drydock-terminal-price-clear = Usual price
-drydock-terminal-footer = Standard berth console rates apply. Locked berths don't accept walk-ins or bookings.
-drydock-terminal-footer-commanded = This ship's rates apply. Locked berths don't accept walk-ins or bookings.
-drydock-terminal-footer-not-cleared = You aren't cleared to work this ship's drydock.
+drydock-terminal-price-set = Встановити
+drydock-terminal-price-clear = Звичайна ціна
+drydock-terminal-footer = Діють стандартні тарифи пульта відсіку. Заблоковані відсіки не приймають випадкових і бронювань.
+drydock-terminal-footer-commanded = Діють тарифи цього корабля. Заблоковані відсіки не приймають випадкових і бронювань.
+drydock-terminal-footer-not-cleared = Ви не маєте допуску для роботи з сухим доком цього корабля.
 
-drydock-terminal-status-no-cranes = No cranes linked
-drydock-terminal-status-empty = Empty
-drydock-terminal-status-berthed = { $ship }: { $work } to repair
-drydock-terminal-status-sound = { $ship }: nothing to repair
-drydock-terminal-status-working = { $ship }: repairing, { $percent }%, about { $minutes } min left
-drydock-terminal-status-breaking = { $ship }: breaking, { $percent }%, about { $minutes } min left
-drydock-terminal-unknown-ship = Unknown ship
+drydock-terminal-status-no-cranes = Немає прив'язаних кранів
+drydock-terminal-status-empty = Порожньо
+drydock-terminal-status-berthed = { $ship }: { $work } до ремонту
+drydock-terminal-status-sound = { $ship }: немає що ремонтувати
+drydock-terminal-status-working = { $ship }: ремонт, { $percent }%, приблизно { $minutes } хв залишилося
+drydock-terminal-status-breaking = { $ship }: руйнування, { $percent }%, приблизно { $minutes } хв залишилося
+drydock-terminal-unknown-ship = Невідомий корабель
 
-drydock-terminal-not-cleared = You aren't cleared to do that from this terminal.
-drydock-terminal-no-berth = That berth isn't linked to this terminal.
-drydock-terminal-bad-price = On a commanded ship, set a price multiplier between 0 and { $max }.
+drydock-terminal-not-cleared = Ви не маєте допуску для цього з цього терміналу.
+drydock-terminal-no-berth = Цей відсік не прив'язаний до цього терміналу.
+drydock-terminal-bad-price = На кораблі під командуванням встановіть множник ціни між 0 і { $max }.

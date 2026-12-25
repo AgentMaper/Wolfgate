@@ -1,20 +1,20 @@
-wg-asf-company-description = The Astraeus Star Federation is a union of many species, Sol among them. Its moth fleets ended humanity's last great war and offered the survivors a seat on the Federation council, where humans now sit as one member of many. The ASF keeps only a small presence in the Colossus Sector: a handful of envoys, researchers and colonists working out of Lantern Post. By the Federation's account, the United Nations ended centuries ago, and humanity has thrived without it. Its marines do not believe it, and nobody can settle the matter from inside the sector. Relations are cordial, if a little awkward given the subject.
+wg-asf-company-description = Зоряна Федерація Астрея – це об’єднання багатьох видів, серед яких і соляни. Її флотилії молей поклали край останній великій війні людства й запропонували вцілілим місце в Раді Федерації, де люди тепер є одним із багатьох членів. АСФ має лише незначну присутність у секторі Колосс: кілька посланців, дослідників і колоністів, які працюють у Ліхтарному посту. За даними Федерації, Організація Об’єднаних Націй припинила своє існування багато століть тому, і людство процвітало без неї. Її морські піхотинці не вірять у це, і ніхто не може вирішити це питання зсередини сектору. Відносини привітні, хоча й трохи незручні з огляду на тему.
 
-ent-WGAsfClothingUniformService = ASF service uniform
-    .desc = The standard duty uniform of the ASF. Purple tunic, dark trousers, tailored for most species.
-ent-WGAsfClothingHeadBeret = ASF beret
-    .desc = A purple ASF beret with the Federation crest on the front.
-ent-WGAsfClothingOuterGreatcoat = ASF greatcoat
-    .desc = A heavy purple greatcoat with gold shoulder boards, issued to ASF envoys.
-ent-WGAsfClothingOuterCoatLab = ASF lab coat
-    .desc = A lab coat cut for ASF field researchers, with purple cuffs and a Federation sash pinned across the chest. Protects against minor chemical spills.
+ent-WGAsfClothingUniformService = Форма служби ПС Афганістану
+    .desc = Стандартна службова форма АСФ. Фіолетова туніка, темні штани, пошиті для більшості видів.
+ent-WGAsfClothingHeadBeret = Берет АСЗ
+    .desc = Фіолетовий берет ПКС з емблемою Федерації спереду.
+ent-WGAsfClothingOuterGreatcoat = Шинель ЗСУ
+    .desc = Важке фіолетове пальто із золотими погонами, яке видають посланцям АСБ.
+ent-WGAsfClothingOuterCoatLab = Лабораторний халат для захисту від АЧС
+    .desc = Лабораторний халат, пошитий для польових дослідників АСФ, з фіолетовими манжетами та стрічкою Федерації, прикріпленою на грудях. Захищає від незначних розливів хімічних речовин.
 ent-WGAsfClothingOuterCoatLabOpened = { ent-WGAsfClothingOuterCoatLab }
     .desc = { ent-WGAsfClothingOuterCoatLab.desc }
-ent-WGAsfBanner = Astraeus Star Federation banner
-    .desc = The purple standard of the Astraeus Star Federation.
-ent-WGAsfMarineBanner = ASF Marine Corps banner
-    .desc = The standard of the ASF Marine Corps.
+ent-WGAsfBanner = Банер Федерації зірок Астрея
+    .desc = Пурпуровий прапор Зоряної Федерації Астрея.
+ent-WGAsfMarineBanner = Прапор Корпусу морської піхоти ЗСУ
+    .desc = Стандарт Корпусу морської піхоти ЗСУ.
 
-guide-entry-wg-asf = Astraeus Star Federation
-guide-entry-wg-shipyard-asf-revelation = ASF Revelation
-guide-entry-wg-shipyard-asf-surveyor = ASF Surveyor
+guide-entry-wg-asf = Зоряна федерація Астрея
+guide-entry-wg-shipyard-asf-revelation = Виявлення АЧС
+guide-entry-wg-shipyard-asf-surveyor = Спеціаліст із обстеження на АЧС

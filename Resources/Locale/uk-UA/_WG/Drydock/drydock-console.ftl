@@ -1,111 +1,111 @@
-drydock-console-no-ship = No ship is in the berth.
-drydock-console-reserved = Berth { $berth } is reserved for the { $ship }.
-drydock-console-busy = The drydock is busy.
-drydock-console-own-grid = The cranes can't work on the ship they're mounted on.
-drydock-console-ship-moving = Hold the ship still first.
-drydock-console-nothing-to-repair = Nothing to repair.
-drydock-console-insufficient-funds = Insufficient funds: { $price } thlr required.
-drydock-console-no-bank-account = No bank account found.
-drydock-console-no-character = No character data found.
-drydock-console-transaction-failed = The transaction failed.
-drydock-console-started = Repair started: { $count } { $count ->
-    [one] item
-   *[other] items
-} for { $price } thlr.
-drydock-console-voucher-used = Repair started: { $count } { $count ->
-    [one] item
-   *[other] items
-}, paid by your repair voucher.
-drydock-console-refit-started = Refit started on { $count } { $count ->
-    [one] machine
-   *[other] machines
+drydock-console-no-ship = У відсіку немає корабля.
+drydock-console-reserved = Відсік { $berth } зарезервовано для { $ship }.
+drydock-console-busy = Сухий док зайнятий.
+drydock-console-own-grid = Крани не можуть працювати з кораблем, на якому вони встановлені.
+drydock-console-ship-moving = Спочатку зафіксуйте корабель.
+drydock-console-nothing-to-repair = Немає що ремонтувати.
+drydock-console-insufficient-funds = Недостатньо коштів: потрібно { $price } талерів.
+drydock-console-no-bank-account = Банківський рахунок не знайдено.
+drydock-console-no-character = Дані персонажа не знайдено.
+drydock-console-transaction-failed = Транзакція не вдалася.
+drydock-console-started = Ремонт розпочато: { $count } { $count ->
+    [one] предмет
+   *[other] предметів
+} за { $price } талерів.
+drydock-console-voucher-used = Ремонт розпочато: { $count } { $count ->
+    [one] предмет
+   *[other] предметів
+}, оплачено ремонтним ваучером.
+drydock-console-refit-started = Модернізацію розпочато на { $count } { $count ->
+    [one] машині
+   *[other] машинах
 }.
-drydock-console-unknown-refit = Unknown refit.
-drydock-console-no-parts = No parts to refit.
-drydock-console-refit-maxed = Fully refitted.
-drydock-console-refit-tier-unavailable = That mark can't be fitted.
-drydock-console-finished = Work complete on { $ship }.
-drydock-console-finished-skipped = Work complete on { $ship }. Skipped { $count } { $count ->
-    [one] item
-   *[other] items
-} the cranes couldn't do. Refunded: { $refund } thlr.
-drydock-console-aborted = Ship left the berth. Unfinished work refunded: { $refund } thlr.
-drydock-console-aborted-power = The cranes lost power. Unfinished work refunded: { $refund } thlr.
-drydock-refund-waiting = Another { $amount } thlr will be refunded once the bank finishes a payment.
-drydock-refund-lost = { $amount } thlr could not be refunded.
-drydock-console-no-power = The cranes have no power.
-drydock-console-cranes-blocked = The cranes' arms are blocked.
-drydock-console-crane-busy = This crane is already working for another console.
+drydock-console-unknown-refit = Невідома модернізація.
+drydock-console-no-parts = Немає деталей для модернізації.
+drydock-console-refit-maxed = Повністю модернізовано.
+drydock-console-refit-tier-unavailable = Цю позначку не можна встановити.
+drydock-console-finished = Роботи на { $ship } завершено.
+drydock-console-finished-skipped = Роботи на { $ship } завершено. Пропущено { $count } { $count ->
+    [one] предмет
+   *[other] предметів
+}, які крани не могли виконати. Повернено: { $refund } талерів.
+drydock-console-aborted = Корабель покинув відсік. Незавершені роботи повернено: { $refund } талерів.
+drydock-console-aborted-power = Крани втратили живлення. Незавершені роботи повернено: { $refund } талерів.
+drydock-refund-waiting = Ще { $amount } талерів буде повернено, як тільки банк завершить платіж.
+drydock-refund-lost = Не вдалося повернути { $amount } талерів.
+drydock-console-no-power = Крани без живлення.
+drydock-console-cranes-blocked = Руки кранів заблоковані.
+drydock-console-crane-busy = Цей кран уже працює для іншого пульта.
 
-drydock-console-insufficient-materials = Not enough materials: { $missing } short.
-drydock-console-started-materials = Work started: { $count } { $count ->
-    [one] item
-   *[other] items
-}, paid from stored materials.
-drydock-console-finished-skipped-materials = Work complete on { $ship }. Skipped { $count } { $count ->
-    [one] item
-   *[other] items
-} the cranes couldn't do. Materials returned: { $refund }.
-drydock-console-aborted-materials = Ship left the berth. Unfinished work's materials returned: { $refund }.
-drydock-console-aborted-power-materials = The cranes lost power. Unfinished work's materials returned: { $refund }.
+drydock-console-insufficient-materials = Недостатньо матеріалів: не вистачає { $missing }.
+drydock-console-started-materials = Роботи розпочато: { $count } { $count ->
+    [one] предмет
+   *[other] предметів
+}, оплачено зі збережених матеріалів.
+drydock-console-finished-skipped-materials = Роботи на { $ship } завершено. Пропущено { $count } { $count ->
+    [one] предмет
+   *[other] предметів
+}, які крани не могли виконати. Матеріали повернено: { $refund }.
+drydock-console-aborted-materials = Корабель покинув відсік. Матеріали незавершених робіт повернено: { $refund }.
+drydock-console-aborted-power-materials = Крани втратили живлення. Матеріали незавершених робіт повернено: { $refund }.
 
-drydock-berth-lights-no-berth = No berth to light up.
+drydock-berth-lights-no-berth = Немає відсіку для підсвічування.
 
-drydock-console-break-unavailable = This console can't break hulls.
-drydock-console-break-station = Stations and outposts can't be broken.
-drydock-console-break-indestructible = This hull is too tough for the cranes to break.
-drydock-console-break-event = Bluespace event grids and the pieces broken off them can't be broken up.
-drydock-console-break-own-faction = This hull flies for your faction. Only another faction can break it.
-drydock-console-break-own-voucher = You got this hull with a voucher, so you can't break it.
-drydock-console-nothing-to-break = Nothing to break.
-drydock-console-break-started = Breaking up { $ship }: { $count } { $count ->
-    [one] tile
-   *[other] tiles
+drydock-console-break-unavailable = Цей пульт не може руйнувати корпуси.
+drydock-console-break-station = Станції та аванпости не можна руйнувати.
+drydock-console-break-indestructible = Цей корпус занадто міцний для кранів.
+drydock-console-break-event = Сітки блакитного простору і частини, відламані від них, не можна руйнувати.
+drydock-console-break-own-faction = Цей корпус літає за вашу фракцію. Лише інша фракція може його руйнувати.
+drydock-console-break-own-voucher = Ви отримали цей корпус за ваучером, тому не можете його руйнувати.
+drydock-console-nothing-to-break = Немає що руйнувати.
+drydock-console-break-started = Руйнування { $ship }: { $count } { $count ->
+    [one] плитка
+   *[other] плиток
 }.
-drydock-console-break-finished = { $ship } is broken up. Recovered: { $yield }.
-drydock-console-break-finished-skipped = Finished breaking { $ship }. { $count } { $count ->
-    [one] tile
-   *[other] tiles
-} left standing. Recovered: { $yield }.
-drydock-console-break-aborted = Ship left the berth. Breaking stopped. Recovered: { $yield }.
-drydock-console-break-aborted-power = The cranes lost power. Breaking stopped. Recovered: { $yield }.
+drydock-console-break-finished = { $ship } руйновано. Відновлено: { $yield }.
+drydock-console-break-finished-skipped = Руйнування { $ship } завершено. Залишилося { $count } { $count ->
+    [one] плитка
+   *[other] плиток
+}. Відновлено: { $yield }.
+drydock-console-break-aborted = Корабель покинув відсік. Руйнування зупинено. Відновлено: { $yield }.
+drydock-console-break-aborted-power = Крани втратили живлення. Руйнування зупинено. Відновлено: { $yield }.
 
-drydock-salvaged-flatpack-name = salvaged { $name } flatpack
-drydock-salvaged-flatpack-description = { CAPITALIZE(INDEFINITE($name)) } { $name } stripped off a broken hull. It unpacks damaged.
-drydock-voucher-examine-ship = Issued to the [color=yellow]{ $ship }[/color]. It repairs that ship only.
-drydock-voucher-issued-popup = FREE REPAIR EARNED!
-drydock-voucher-issued-holder = [font size=16][bold]FREE REPAIR EARNED![/bold][/font] The { $ship } gets one full repair at the Anvilhold Drydock, on the house. The voucher is in your hands: keep it on you when the cranes start.
-drydock-voucher-issued-crew = [font size=16][bold]FREE REPAIR EARNED![/bold][/font] The { $ship } gets one full repair at the Anvilhold Drydock, on the house. { $holder } holds the voucher.
+drydock-salvaged-flatpack-name = утилізований плоский пакет { $name }
+drydock-salvaged-flatpack-description = { CAPITALIZE(INDEFINITE($name)) } { $name }, знятий зі зруйнованого корпусу. Розпаковується пошкодженим.
+drydock-voucher-examine-ship = Видано для [color=yellow]{ $ship }[/color]. Ремонтує лише цей корабель.
+drydock-voucher-issued-popup = БЕЗКОШТОВНИЙ РЕМОНТ ЗАРОБЛЕНО!
+drydock-voucher-issued-holder = [font size=16][bold]БЕЗКОШТОВНИЙ РЕМОНТ ЗАРОБЛЕНО![/bold][/font] { $ship } отримує один повний ремонт у сухому доку Анвілголд за рахунок закладу. Ваучер у ваших руках: тримайте його при собі, коли крани почнуть працювати.
+drydock-voucher-issued-crew = [font size=16][bold]БЕЗКОШТОВНИЙ РЕМОНТ ЗАРОБЛЕНО![/bold][/font] { $ship } отримує один повний ремонт у сухому доку Анвілголд за рахунок закладу. { $holder } тримає ваучер.
 
-drydock-module-already-fitted = That module is already in this slot.
-drydock-module-fitted-elsewhere = That module is already fitted in slot { $slot }; a ship carries one of each.
-drydock-module-family = Slot { $slot } already holds a { wg-ship-module-family }; a ship carries one.
-drydock-module-slot-taken = Slot { $slot } already holds a module; empty it first.
-drydock-module-needs-kit = That module needs a { $kit } aboard the ship.
-drydock-module-not-owner = Only the ship's deed holder can empty its module slots.
-drydock-module-removed = Removed { $module } from slot { $slot }.
+drydock-module-already-fitted = Цей модуль уже встановлено в цьому слоті.
+drydock-module-fitted-elsewhere = Цей модуль уже встановлено в слот { $slot }; корабель несе лише один такий.
+drydock-module-family = У слоті { $slot } уже є { wg-ship-module-family }; корабель несе лише один.
+drydock-module-slot-taken = У слоті { $slot } уже є модуль; спочатку звільніть його.
+drydock-module-needs-kit = Цей модуль потребує { $kit } на борту корабля.
+drydock-module-not-owner = Лише власник судна може звільняти слоти модулів корабля.
+drydock-module-removed = Видалено { $module } зі слота { $slot }.
 
-drydock-record-no-record = This ship has no repair record to change.
-drydock-record-not-owner = Only the ship's owner can change its repair record. Carry the ship's deed.
-drydock-record-damaged = Repair the ship first. Only an undamaged ship can be recorded.
-drydock-record-tube-out = Retract the ship's docking umbilical first.
-drydock-record-unchanged = The ship already matches its repair record.
-drydock-record-only-uncovered = Nothing to record. These can't be covered: { $parts }.
-drydock-record-offer = Recording the ship's current fit costs { $price } thlr. Press again within { $seconds } seconds to pay.
-drydock-record-done = Current fit recorded for { $price } thlr.
-drydock-record-added = Added, each covered for one rebuild: { $parts }.
+drydock-record-no-record = У цього корабля немає запису ремонту для зміни.
+drydock-record-not-owner = Лише власник корабля може змінювати його запис ремонту. Несіть судно корабля.
+drydock-record-damaged = Спочатку відремонтуйте корабель. Лише неушкоджений корабель можна записати.
+drydock-record-tube-out = Спочатку втягніть стикувальний пупок корабля.
+drydock-record-unchanged = Корабель уже відповідає своєму запису ремонту.
+drydock-record-only-uncovered = Немає що записати. Ці не можна покрити: { $parts }.
+drydock-record-offer = Запис поточної конфігурації корабля коштує { $price } талерів. Натисніть ще раз протягом { $seconds } секунд, щоб заплатити.
+drydock-record-done = Поточну конфігурацію записано за { $price } талерів.
+drydock-record-added = Додано, кожен покритий для одного відновлення: { $parts }.
 drydock-record-tiles = { $count ->
-    [one] Added { $count } hull tile.
-   *[other] Added { $count } hull tiles.
+    [one] Додано { $count } плитку корпусу.
+   *[other] Додано { $count } плиток корпусу.
 }
 drydock-record-moved = { $count ->
-    [one] Moved or turned: { $count } part.
-   *[other] Moved or turned: { $count } parts.
+    [one] Переміщено або повернуто: { $count } деталь.
+   *[other] Переміщено або повернуто: { $count } деталей.
 }
 drydock-record-dropped = { $count ->
-    [one] Taken off the record: { $count } part no longer aboard.
-   *[other] Taken off the record: { $count } parts no longer aboard.
+    [one] Знято з запису: { $count } деталь більше не на борту.
+   *[other] Знято з запису: { $count } деталей більше не на борту.
 }
-drydock-record-uncovered = Can't be covered: { $parts }.
+drydock-record-uncovered = Не можна покрити: { $parts }.
 drydock-record-part = { $count }x { $name }
-drydock-record-more = { $count } more
+drydock-record-more = ще { $count }

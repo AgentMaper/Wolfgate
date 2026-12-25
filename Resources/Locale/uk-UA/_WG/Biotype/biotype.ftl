@@ -1,23 +1,23 @@
-wg-biotype-organic = Organic
-wg-biotype-organic-desc = A body of flesh and blood. It breathes, eats, bleeds blood and is treated with medicine and surgery.
-wg-biotype-synthetic = Synthetic
-wg-biotype-synthetic-desc = A machine body. It runs on a power cell, leaks hydraulic fluid and is repaired with welders and cable. It has the machines' radio channel, Trinary, built in.
-wg-biotype-label = Biotype
-wg-biotype-tooltip = Organic is a body of flesh and blood: it breathes, bleeds and is treated with medicine. Synthetic is a machine body: a chassis with hydraulic fluid and a power cell, repaired with welders and cable, with the machines' radio channel, Trinary, built in.
-wg-biotype-default = Species Default
-wg-biotype-trait-blocked = You must not be: {$biotypes}
+wg-biotype-organic = Органічний
+wg-biotype-organic-desc = Тіло з плоті й крові. Воно дихає, їсть, у нього тече кров, і його лікують за допомогою медикаментів та хірургічних операцій.
+wg-biotype-synthetic = Синтетичний
+wg-biotype-synthetic-desc = Корпус машини. Працює на енергетичному елементі, протікає гідравлічна рідина, ремонтується за допомогою зварювальних апаратів і кабелю. У ньому вбудований радіоканал машин – Trinary.
+wg-biotype-label = Біотип
+wg-biotype-tooltip = Органічний – це тіло з плоті й крові: воно дихає, кровоточить і лікується за допомогою медикаментів. Синтетичний – це тіло машини: шасі з гідравлічною рідиною та енергетичним елементом, яке ремонтується за допомогою зварювальних апаратів і кабелів, із вбудованим радіоканалом машин – Trinary.
+wg-biotype-default = Вид за замовчуванням
+wg-biotype-trait-blocked = Ви не повинні бути: {$biotypes}
 
-wg-biotype-lost-trait-title = Trait removed
+wg-biotype-lost-trait-title = Характеристику видалено
 wg-biotype-lost-trait-ok = OK
-wg-biotype-lost-trait-gone = {$character} no longer has the {$trait} trait.
-wg-biotype-lost-trait-uncloneable = Synthetic characters can't be cloned anyway, so the trait gave them points for nothing. It is now for organic characters only.
-wg-biotype-lost-trait-over = Without the points it gave, you are {$points} {$points ->
+wg-biotype-lost-trait-gone = {$character} більше не має характеристики «{$trait}».
+wg-biotype-lost-trait-uncloneable = Синтетичних персонажів усе одно не можна клонувати, тож ця риса давала їм очки дарма. Тепер вона призначена лише для органічних персонажів.
+wg-biotype-lost-trait-over = Без балів, які вона надала, у вас було б {$points} {$points ->
         [one] point
        *[other] points
     } over the limit in {$category}.
-wg-biotype-lost-trait-rebalance = Untick traits in the Traits tab until you are back within the limit, then save. If you save before that, the most expensive traits come off by themselves.
-wg-biotype-lost-trait-within = You are still within the limit for trait points. Save the character to finish.
+wg-biotype-lost-trait-rebalance = Знімайте позначки з рис на вкладці «Риси», доки не повернетеся в межі ліміту, а потім збережіть. Якщо ви збережете раніше, найдорожчі риси зникнуть самі собою.
+wg-biotype-lost-trait-within = Ви все ще не перевищили ліміт балів рис характеру. Збережіть персонажа, щоб завершити.
 
-wg-biotype-loadout-restriction = This item is not available for your current biotype.
-wg-biotype-requirement-whitelisted = Your character must have one of the following biotypes for you to select this:
-wg-biotype-requirement-blacklisted = Your character must not have one of the following biotypes for you to select this:
+wg-biotype-loadout-restriction = Цей елемент недоступний для вашого поточного біотипу.
+wg-biotype-requirement-whitelisted = Щоб вибрати це, ваш персонаж має мати один із наведених нижче біотипів:
+wg-biotype-requirement-blacklisted = Щоб ви могли вибрати це, ваш персонаж не повинен мати жодного з наведених нижче біотипів:

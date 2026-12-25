@@ -1,30 +1,30 @@
 # The Gut's cave life.
 
-ent-WGMobCavernBileSlug = bile slug
-    .desc = A fat yellow slug that grazes the bile. The acid doesn't trouble it, and it wants nothing to do with you.
+ent-WGMobCavernBileSlug = жовчний камінь
+    .desc = Товстий жовтий слимак, що пасеться в жовчі. Кислота йому не заважає, і він не хоче мати з вами нічого спільного.
 
-ent-WGMobCavernAntibody = antibody
-    .desc = A white blood cell grown to the size of a man. It engulfs whatever doesn't belong in the Gut.
+ent-WGMobCavernAntibody = Антитіло
+    .desc = Лейкоцит, вирощений до розмірів людини. Вона поглинає все, що не належить до Кишки.
 
-ent-WGMobCavernBloodLeech = blood leech
-    .desc = A leech that swims the blood channels. It bites whoever wades in and drinks.
+ent-WGMobCavernBloodLeech = Див. <bpt i="1" x="1"/>п’явка<ept i="1"/>.
+    .desc = П’явка, що плаває в кровоносних каналах. Вона кусає кожного, хто заходить у воду й п’є.
 
-ent-WGGastricMoss = gastric moss
-    .desc = A tuft of yellow-green moss from the stomach wall. Eat it for a little healing, or cut it up to bind on a wound.
+ent-WGGastricMoss = шлунковий мох
+    .desc = Кущик жовто-зеленого моху зі стінки шлунка. З’їжте його, щоб трохи зцілитися, або наріжте, щоб прикласти до рани.
 
-ent-WGMarrowCap = marrow cap
-    .desc = A cream-coloured cap that grew on bone dust. Cook two with water in a big bowl for mushroom soup.
+ent-WGMarrowCap = шапочка з кабачка
+    .desc = Шапинка кремового кольору, що виросла на кістковому порошку. Зваріть два з водою у великій мисці, щоб приготувати грибний суп.
 
-ent-WGCavernGastricMossPlant = gastric moss
-    .desc = Moss that thrives in the bile on the stomach wall. Pick it to eat or to dress a wound.
+ent-WGCavernGastricMossPlant = шлунковий мох
+    .desc = Мох, який росте в жовчі на стінці шлунка. Зберіть його, щоб з’їсти або перев’язати рану.
 
-ent-WGCavernMarrowCapPlant = marrow cap
-    .desc = A cream-coloured mushroom feeding on bone dust. Pick it and cook it.
+ent-WGCavernMarrowCapPlant = шапочка з кабачків
+    .desc = Гриб кремового кольору, що живиться кістковим пилом. Зберіть його та приготуйте.
 
-ent-WGCavernNerveWhip = nerve whip
-    .desc = A bundle of raw nerve, pink and twitching. Touch it and it fires: a shock, and a fall.
+ent-WGCavernNerveWhip = нервовий біль
+    .desc = Пучок оголених нервів, рожевий і здригається. Торкніться його, і він спалахне: удар і падіння.
 
-ent-WGCavernAcidPolyp = acid polyp
-    .desc = A bile-yellow polyp on the stomach wall. It spits digestive acid at anything that comes within sight.
+ent-WGCavernAcidPolyp = кислотний поліп
+    .desc = Жовтий поліп на стінці шлунка. Він плює травною кислотою на все, що потрапляє в поле зору.
 
-wg-cavern-nerve-whip-lashes = The nerves whip across you and the world jolts!
+wg-cavern-nerve-whip-lashes = Нерви напружуються, і світ навколо стрімко змінюється!

@@ -1,35 +1,35 @@
 # Species tab in the character creator.
-wg-creator-species-tab = Species
-wg-creator-species-heading = Pick a species
+wg-creator-species-tab = Види
+wg-creator-species-heading = Оберіть вид
 
 # One line per species, key facts only, under its prototype ID in lower case. Everything here is drawn from the species' own damage
 # modifiers, organs and components, so keep it in step with those if they change.
-species-summary-human = The baseline. No resistances, no weaknesses. Quick hands.
-species-summary-arachnid = Spins websilk and crafts with it. Two extra pockets. Suffocates faster.
-species-summary-avali = Ammonia raptor. Shrugs off cold, burns fast. Gets hungry faster.
-species-summary-wgcanine = Keeps a pack: howls across a ship, stands guard, drags friends home. You pick the snout.
-species-summary-chitinid = Chitin shell. Shrugs off radiation, hates cold. Needles will not go through.
-species-summary-diona = Plant. Tough against blows, catches fire easily. Splits into nymphs.
-species-summary-dwarf = Sees ore through rock. Healed by alcohol. Suffocates faster.
-species-summary-felinid = Small and weak. Takes more slash and blunt damage. Silent on bare feet. Claws.
-species-summary-felionoid = Silent on bare paws. Stalks its prey and shares its kills. Human durability.
-species-summary-feroxi = Tough build, cuts hurt more. Never needs to drink.
-species-summary-goblin = Small and poison hardy. Makes tools and stew out of rubbish, and haggles. Sets off every mousetrap.
-species-summary-harpy = Sings. Flies where there is altitude. Takes more brute.
-species-summary-ipc = Machine. No air, no food, runs on a power cell. Shock does double.
-species-summary-moth = Eats cloth as well as food. Flies. Burns easily.
-species-summary-oni = Hits hard in melee, poor with guns. Takes less brute. Carries crates and holds doors.
-species-summary-reptilian = Cold blooded. Handles heat, suffers in cold. Claws.
-species-summary-resomi = Tiny and fragile. Built for deep cold, overheats easily. Rides on shoulders, hops over tables and smells bad air.
-species-summary-rodentia = Small and squishy. Hides under tables. Sets off every mousetrap.
-species-summary-shadekin = Does not breathe. Sees and heals in the dark, slowed by bright light. Bleeds badly. Claws.
-species-summary-skrell = Handles heat and cold. Brittle under blows. Gets thirsty fast.
-species-summary-slimeperson = Squishy. Shrugs off blows, splits under blades. Hates cold. Holds items inside.
-species-summary-synth = Android. Fits cyborg tools, stores charge, prints parts. Shock hurts. No cloning.
-species-summary-tajaran = Furred and built for cold. Fragile. Silent on bare paws.
-species-summary-thaven = Bound by Moods you have to play out. Their hits drain stamina.
-species-summary-vox = Breathes nitrogen. Oxygen is poison. Lives on internals.
-species-summary-vulpkanin = Sharp nose, warm fur, dog colour vision. Burns a little easier.
+species-summary-human = Базовий. Жодних опорів, жодних слабкостей. Швидкі руки.
+species-summary-arachnid = Пряде павутинний шовк і майструє з нього. Два додаткові кишені. Задихається швидше.
+species-summary-avali = Аміачний раптор. Не боїться холоду, швидко згорає. Голоднішає швидше.
+species-summary-wgcanine = Тримає зграю: виє через корабель, стереже, тягне друзів додому. Ви обираєте морду.
+species-summary-chitinid = Хітиновий панцир. Не боїться радіації, ненавидить холод. Голки не проходять.
+species-summary-diona = Рослина. Міцна проти ударів, легко займається. Ділиться на німф.
+species-summary-dwarf = Бачить руду крізь камінь. Лікується алкоголем. Задихається швидше.
+species-summary-felinid = Маленька і слабка. Отримує більше пошкоджень від різання і тупої зброї. Безшумна босоніж. Кігті.
+species-summary-felionoid = Безшумна босоніж. Вистежує здобич і ділиться здобиччю. Людська витривалість.
+species-summary-feroxi = Міцна статура, різані рани болять більше. Ніколи не потребує питва.
+species-summary-goblin = Маленька і стійка до отрути. Робить інструменти і рагу зі сміття, торгуется. Спрацьовує на кожній мишоловці.
+species-summary-harpy = Співає. Літає там, де є висота. Отримує більше тупих пошкоджень.
+species-summary-ipc = Машина. Без повітря, без їжі, працює від акумулятора. Удар струмом подвійний.
+species-summary-moth = Їсть тканину так само, як їжу. Літає. Легко займається.
+species-summary-oni = Б'є сильно в ближньому бою, погано стріляє. Отримує менше тупих пошкоджень. Носить ящики і тримає двері.
+species-summary-reptilian = Холоднокровна. Переносить спеку, страждає від холоду. Кігті.
+species-summary-resomi = Крихітка і крихка. Зроблена для глибокого холоду, легко перегрівається. Їздить на плечах, перестрибує столи і чує погане повітря.
+species-summary-rodentia = Маленька і м'яка. Ховається під столами. Спрацьовує на кожній мишоловці.
+species-summary-shadekin = Не дихає. Бачить і лікується в темряві, сповільнюється яскравим світлом. Сильно кровоточить. Кігті.
+species-summary-skrell = Переносить спеку і холод. Крихка під ударами. Швидко спрагає.
+species-summary-slimeperson = М'яка. Поглинає удари, розколюється від клинків. Ненавидить холод. Тримає предмети всередині.
+species-summary-synth = Андроїд. Підходить для кіборг-інструментів, зберігає заряд, друкує деталі. Удар струмом болить. Без клонування.
+species-summary-tajaran = Вкрита хутром і зроблена для холоду. Крихка. Безшумна босоніж.
+species-summary-thaven = Зв'язана Настроями, які треба відігравати. Їхні удари виснажують витривалість.
+species-summary-vox = Дихає азотом. Кисень — отрута. Живе на внутрішньому повітрі.
+species-summary-vulpkanin = Гострий ніс, тепле хутро, собачий кольоровий зір. Горить трохи легше.
 
 # Protogen chassis. Takes extra shock.
-species-summary-protogen = The standard chassis. Armoured against blows, but shock and radiation bite.
+species-summary-protogen = Стандартне шасі. Захищене від ударів, але удар струмом і радіація кусаються.

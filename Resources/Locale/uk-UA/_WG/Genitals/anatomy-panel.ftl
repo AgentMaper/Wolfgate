@@ -1,79 +1,79 @@
 # In-game Anatomy panel (AnatomyUIController, AnatomyWindow). Clinical wording; arguments are localised words or numbers.
 
-wg-anatomy-window-title = Anatomy
-wg-anatomy-button-tooltip = Open the anatomy panel.
-ui-options-function-open-anatomy-panel = Open Anatomy Panel
+wg-anatomy-window-title = Анатомія
+wg-anatomy-button-tooltip = Відкрити панель анатомії.
+ui-options-function-open-anatomy-panel = Відкрити панель анатомії
 
 ## Settings
-wg-anatomy-reveal = Reveal Anatomy
-wg-anatomy-reveal-undergarments = When Undergarments Are Removed
-wg-anatomy-reveal-clothing = When Clothing Is Removed
-wg-anatomy-reveal-clothing-tooltip = Anatomy is drawn over undergarments once clothing is removed.
-wg-anatomy-undergarments = Undergarments
-wg-anatomy-undergarment-top = Top
-wg-anatomy-undergarment-bottom = Bottom
-wg-anatomy-undergarment-worn = Worn
-wg-anatomy-undergarment-removed = Removed
-wg-anatomy-undergarment-none = None Worn
-wg-anatomy-strip-consent = Others May Remove My Undergarments
-wg-anatomy-strip-consent-tooltip = Changes this consent setting directly. Turning it off puts back anything others removed.
-wg-anatomy-toggle-off = Off
-wg-anatomy-toggle-on = On
+wg-anatomy-reveal = Показати анатомію
+wg-anatomy-reveal-undergarments = Коли нижня білизна знята
+wg-anatomy-reveal-clothing = Коли одяг знято
+wg-anatomy-reveal-clothing-tooltip = Анатомія малюється поверх нижньої білизни після зняття одягу.
+wg-anatomy-undergarments = Нижня білизна
+wg-anatomy-undergarment-top = Верх
+wg-anatomy-undergarment-bottom = Низ
+wg-anatomy-undergarment-worn = Надіто
+wg-anatomy-undergarment-removed = Знято
+wg-anatomy-undergarment-none = Не надіто
+wg-anatomy-strip-consent = Інші можуть знімати мою нижню білизну
+wg-anatomy-strip-consent-tooltip = Змінює це налаштування згоди безпосередньо. Вимкнення повертає все, що інші зняли.
+wg-anatomy-toggle-off = Вимк.
+wg-anatomy-toggle-on = Увімк.
 
 ## Arousal
-wg-anatomy-arousal = Arousal
+wg-anatomy-arousal = Збудження
 wg-anatomy-arousal-value = { $value } ({ $state })
-wg-anatomy-arousal-state-none = none
-wg-anatomy-arousal-state-partial = partial
-wg-anatomy-arousal-state-full = full
-wg-anatomy-arousal-snap-none = None
-wg-anatomy-arousal-snap-partial = Partial
-wg-anatomy-arousal-snap-full = Full
+wg-anatomy-arousal-state-none = відсутнє
+wg-anatomy-arousal-state-partial = часткове
+wg-anatomy-arousal-state-full = повне
+wg-anatomy-arousal-snap-none = Відсутнє
+wg-anatomy-arousal-snap-partial = Часткове
+wg-anatomy-arousal-snap-full = Повне
 
 ## Organ rows
-wg-anatomy-row-penis = Penis: { $shape }, about { $length } cm (erect){ $sheath ->
-    [sheath] , sheath
-    [slit] , slit
+wg-anatomy-row-penis = Статевий член: { $shape }, приблизно { $length } см (ерегований){ $sheath ->
+    [sheath] , піхва
+    [slit] , щілина
    *[none] {""}
 }
-wg-anatomy-row-penis-plain = Penis
-wg-anatomy-row-testicles = Testicles: external, { $size }
-wg-anatomy-row-testicles-internal = Testicles: internal
-wg-anatomy-row-vagina = Vulva: { $shape }
-wg-anatomy-row-womb = Womb: internal
-wg-anatomy-row-breasts = Breasts: { $shape }, { $cup }{ $lactating ->
-    [yes] , lactating
+wg-anatomy-row-penis-plain = Статевий член
+wg-anatomy-row-testicles = Яєчка: зовнішні, { $size }
+wg-anatomy-row-testicles-internal = Яєчка: внутрішні
+wg-anatomy-row-vagina = Вульва: { $shape }
+wg-anatomy-row-womb = Матка: внутрішня
+wg-anatomy-row-breasts = Груди: { $shape }, { $cup }{ $lactating ->
+    [yes] , лактація
    *[no] {""}
 }
-wg-anatomy-shape-unknown = unspecified
-wg-anatomy-visibility = Visibility
-wg-anatomy-visibility-normal = Normal
-wg-anatomy-visibility-hidden = Always Hidden
-wg-anatomy-visibility-under = Under Clothing
-wg-anatomy-visibility-through = Show Through Clothing
-wg-anatomy-status = Status: { $status }
-wg-anatomy-status-exposed = exposed
-wg-anatomy-status-covered = covered by { $item }
-wg-anatomy-status-covered-generic = covered
-wg-anatomy-status-undergarment = covered by undergarment
-wg-anatomy-status-hidden = always hidden
-wg-anatomy-status-under = drawn under your clothing
-wg-anatomy-status-through = shown through clothing
+wg-anatomy-shape-unknown = не вказано
+wg-anatomy-visibility = Видимість
+wg-anatomy-visibility-normal = Звичайна
+wg-anatomy-visibility-hidden = Завжди приховано
+wg-anatomy-visibility-under = Під одягом
+wg-anatomy-visibility-through = Показувати крізь одяг
+wg-anatomy-status = Стан: { $status }
+wg-anatomy-status-exposed = відкрито
+wg-anatomy-status-covered = прикрито { $item }
+wg-anatomy-status-covered-generic = прикрито
+wg-anatomy-status-undergarment = прикрито нижньою білизною
+wg-anatomy-status-hidden = завжди приховано
+wg-anatomy-status-under = малюється під одягом
+wg-anatomy-status-through = показується крізь одяг
 
 ## Empty states and gates
-wg-anatomy-no-organs = No external anatomy.
-wg-anatomy-unavailable = Anatomy is not available for this body.
-wg-anatomy-gate-consent = The anatomy panel is part of adult content. Turn on Adult content in consent settings to use it.
+wg-anatomy-no-organs = Зовнішньої анатомії немає.
+wg-anatomy-unavailable = Анатомія недоступна для цього тіла.
+wg-anatomy-gate-consent = Панель анатомії є частиною контенту для дорослих. Увімкніть контент для дорослих у налаштуваннях згоди, щоб нею користуватися.
 
 ## Footer
-wg-anatomy-save-defaults = Save as Character Defaults
-wg-anatomy-save-defaults-tooltip = Saves the current reveal mode and visibility settings to the selected character.
-wg-anatomy-save-defaults-unavailable = Only available while the selected character is the one you are playing.
-wg-anatomy-consent-settings = Consent Settings
+wg-anatomy-save-defaults = Зберегти як типові для персонажа
+wg-anatomy-save-defaults-tooltip = Зберігає поточний режим показу і налаштування видимості для вибраного персонажа.
+wg-anatomy-save-defaults-unavailable = Доступно лише тоді, коли вибраний персонаж — це той, за якого ви граєте.
+wg-anatomy-consent-settings = Налаштування згоди
 
 ## One-time notice for accounts with Adult content on
-wg-anatomy-notice-title = Adult Content
-wg-anatomy-notice-text = Adult content now also covers the anatomy panel, anatomy sprites and anatomy examine descriptions.
-    Other players can only remove your undergarments or perform anatomy surgery on you if you also turn on those separate consent toggles. They are off unless you enable them.
-wg-anatomy-notice-open-consent = Open Consent Settings
+wg-anatomy-notice-title = Контент для дорослих
+wg-anatomy-notice-text = Контент для дорослих тепер також охоплює панель анатомії, спрайти анатомії і описи огляду анатомії.
+    Інші гравці можуть знімати вашу нижню білизну або проводити анатомічну хірургію над вами лише якщо ви також увімкнете ці окремі перемикачі згоди. Вони вимкнені, поки ви їх не увімкнете.
+wg-anatomy-notice-open-consent = Відкрити налаштування згоди
 wg-anatomy-notice-ok = OK

@@ -1,47 +1,46 @@
 # Chassis panel: popups, the status line and the component health bands.
 
-wg-chassis-panel-refuse-dead = Your chassis isn't running.
-wg-chassis-panel-refuse-shutdown = Your chassis is shut down. Get power to it first.
-wg-chassis-panel-refuse-mech = You can't reach your panel while strapped into a mech.
+wg-chassis-panel-refuse-dead = Ваше шасі не працює.
+wg-chassis-panel-refuse-shutdown = Ваше шасі вимкнено. Спочатку подайте живлення.
+wg-chassis-panel-refuse-mech = Ви не можете відкрити панель, поки пристебнуті до меха.
 
-wg-chassis-link-start-user = You plug into { THE($target) }'s maintenance port.
-wg-chassis-link-start-target = { CAPITALIZE(THE($user)) } plugs a multitool into your maintenance port.
-wg-chassis-link-done-target = { CAPITALIZE(THE($user)) } is linked into your chassis panel.
+wg-chassis-link-start-user = Ви підключаєтеся до сервісного порту { THE($target) }.
+wg-chassis-link-start-target = { CAPITALIZE(THE($user)) } підключає мультитул до вашого сервісного порту.
+wg-chassis-link-done-target = { CAPITALIZE(THE($user)) } підключений до вашої панелі шасі.
 
-wg-chassis-isolate-done = Servos and sensors in { THE($part) } cut.
-wg-chassis-restore-done = { CAPITALIZE(THE($part)) } is back online.
-wg-chassis-isolate-refuse = That part can't be isolated.
-wg-chassis-isolate-refuse-cuffed = The cuffs hold that limb. It can't be isolated.
-wg-chassis-restore-refuse-carrier = { CAPITALIZE(THE($part)) } is isolated. Restore it first.
-wg-chassis-restore-low-power = { CAPITALIZE(THE($part)) } stays dark until power returns.
+wg-chassis-isolate-done = Сервоприводи і сенсори в { THE($part) } відключено.
+wg-chassis-restore-done = { CAPITALIZE(THE($part)) } знову в мережі.
+wg-chassis-isolate-refuse = Цю частину не можна ізолювати.
+wg-chassis-isolate-refuse-cuffed = Наручники тримають цю кінцівку. Її не можна ізолювати.
+wg-chassis-restore-refuse-carrier = { CAPITALIZE(THE($part)) } ізольовано. Спочатку відновіть її.
+wg-chassis-restore-low-power = { CAPITALIZE(THE($part)) } залишається темною, поки не повернеться живлення.
 
-wg-chassis-detach-done = { CAPITALIZE(THE($part)) } comes off { THE($target) } in one piece.
-wg-chassis-detach-done-owner = Your coupling releases. { CAPITALIZE(THE($part)) } comes off.
-wg-chassis-detach-refuse = That part can't be detached.
+wg-chassis-detach-done = { CAPITALIZE(THE($part)) } від'єднується від { THE($target) } цілою.
+wg-chassis-detach-done-owner = Ваше з'єднання відпускає. { CAPITALIZE(THE($part)) } від'єднується.
+wg-chassis-detach-refuse = Цю частину не можна від'єднати.
 
-wg-chassis-reboot-start = { CAPITALIZE(THE($target)) } locks up and reboots.
-wg-chassis-reboot-done = Reboot complete. Sensor load cleared.
-wg-chassis-reboot-refuse-shutdown = A shut-down chassis can't reboot.
-wg-chassis-reboot-refuse-busy = Already rebooting.
-wg-chassis-reboot-refuse-cooldown = The chassis can't reboot again for { $seconds } seconds.
+wg-chassis-reboot-start = { CAPITALIZE(THE($target)) } зависає і перезавантажується.
+wg-chassis-reboot-done = Перезавантаження завершено. Сенсорне навантаження очищено.
+wg-chassis-reboot-refuse-shutdown = Вимкнене шасі не може перезавантажитися.
+wg-chassis-reboot-refuse-busy = Уже перезавантажується.
+wg-chassis-reboot-refuse-cooldown = Шасі не може перезавантажитися ще { $seconds } с.
 
-wg-chassis-overclock-on = Servos overclocked.
-wg-chassis-overclock-off = Servos back at rating.
-wg-chassis-overclock-refuse-shutdown = The chassis is shut down.
-wg-chassis-overclock-refuse-charge = Charge too low to overclock.
-wg-chassis-overclock-refuse-heat = Core too hot to overclock.
-wg-chassis-overclock-refuse-low-power = No power to overclock with.
-wg-chassis-overclock-auto-off = Overclock off. { $reason }
+wg-chassis-overclock-on = Сервоприводи розігнано.
+wg-chassis-overclock-off = Сервоприводи повернулися до норми.
+wg-chassis-overclock-refuse-shutdown = Шасі вимкнено.
+wg-chassis-overclock-refuse-charge = Заряду замало для розгону.
+wg-chassis-overclock-refuse-heat = Ядро занадто гаряче для розгону.
+wg-chassis-overclock-refuse-low-power = Немає живлення для розгону.
+wg-chassis-overclock-auto-off = Розгін вимкнено. { $reason }
 
-wg-chassis-mute-software-on = Software faults muted.
-wg-chassis-mute-software-off = Software faults shown.
-wg-chassis-mute-battery-on = Low battery sound muted.
-wg-chassis-mute-battery-off = Low battery sound on.
+wg-chassis-mute-software-on = Несправності програмного забезпечення заглушено.
+wg-chassis-mute-software-off = Несправності програмного забезпечення показано.
+wg-chassis-mute-battery-on = Звук низького заряду заглушено.
+wg-chassis-mute-battery-off = Звук низького заряду увімкнено.
 
-wg-chassis-status-nominal = All systems nominal.
-wg-chassis-status-shutdown = Shut down. Awaiting power.
-wg-chassis-status-reboot = Rebooting...
-wg-chassis-status-bay-open = Bay open. Plating loose.
-wg-chassis-status-overclocked = Servos overclocked.
-wg-chassis-status-low-power = Low power. One arm, crawl speed. Seat a charged cell.
-
+wg-chassis-status-nominal = Усі системи в нормі.
+wg-chassis-status-shutdown = Вимкнено. Очікування живлення.
+wg-chassis-status-reboot = Перезавантаження...
+wg-chassis-status-bay-open = Відсік відкрито. Броня послаблена.
+wg-chassis-status-overclocked = Сервоприводи розігнано.
+wg-chassis-status-low-power = Низьке живлення. Одна рука, швидкість повзання. Встановіть заряджений акумулятор.

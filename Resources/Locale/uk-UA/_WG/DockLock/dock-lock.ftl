@@ -1,15 +1,15 @@
-wg-dock-lock-button-off = PORT LOCK: OFF
-wg-dock-lock-button-on = PORT LOCK: ON
-wg-dock-lock-tooltip = A locked port refuses new docking and won't undock from this helm, Undock All included. The other ship can still undock from its own helm, unless a Judge locked the port: a Judge's lock is a clamp and holds them too. Only the ship's crew can change it.
-wg-dock-lock-not-crew = Only this ship's crew can lock or unlock its ports.
-wg-dock-lock-set-on = {$port} locked.
-wg-dock-lock-set-off = {$port} unlocked.
-wg-dock-lock-set-clamp = {$port} clamped. The ship docked to it can't undock until you unlock it.
-wg-dock-lock-refuse-undock = {$port} is locked. Unlock it on the docking screen to undock.
-wg-dock-lock-refuse-clamp = The other ship's {$port} is clamped by a Judge. You can't undock until they release it.
-wg-dock-lock-refuse-dock-own = {$port} is locked and takes no docking. Unlock it on the docking screen first.
-wg-dock-lock-refuse-dock-target = The other ship's {$port} is locked and refuses docking.
+wg-dock-lock-button-off = БЛОКУВАННЯ ПОРТУ: ВИМК
+wg-dock-lock-button-on = БЛОКУВАННЯ ПОРТУ: УВІМК
+wg-dock-lock-tooltip = Заблокований порт відмовляє у новому стикуванні і не розстикується з цього штурвала, включно з «Розстикувати всі». Інший корабель все ще може розстикуватися зі свого штурвала, якщо тільки порт не заблокував Суддя: блокування Судді — це затискач, що тримає їх теж. Змінити це може лише екіпаж корабля.
+wg-dock-lock-not-crew = Лише екіпаж цього корабля може блокувати або розблоковувати його порти.
+wg-dock-lock-set-on = {$port} заблоковано.
+wg-dock-lock-set-off = {$port} розблоковано.
+wg-dock-lock-set-clamp = {$port} затиснуто. Корабель, що пристикувався до нього, не може розстикуватися, поки ви не розблокуєте.
+wg-dock-lock-refuse-undock = {$port} заблоковано. Розблокуйте його на екрані стикування, щоб розстикуватися.
+wg-dock-lock-refuse-clamp = {$port} іншого корабля затиснуто Суддею. Ви не можете розстикуватися, поки вони його не звільнять.
+wg-dock-lock-refuse-dock-own = {$port} заблоковано і не приймає стикування. Спочатку розблокуйте його на екрані стикування.
+wg-dock-lock-refuse-dock-target = {$port} іншого корабля заблоковано і відмовляє у стикуванні.
 wg-dock-lock-held-all = {$count ->
-    [one] One locked port stays docked.
-   *[other] {$count} locked ports stay docked.
+    [one] Один заблокований порт залишається пристикованим.
+   *[other] {$count} заблокованих портів залишаються пристикованими.
 }

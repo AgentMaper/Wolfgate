@@ -1,32 +1,32 @@
-wg-guidebook-settings-button = Settings
-wg-guidebook-settings-button-tooltip = Change how the guidebook looks and opens.
-wg-guidebook-settings-title = Guidebook Settings
-wg-guidebook-settings-options-section = Guidebook
-wg-guidebook-settings-hover-previews = Preview a Linked Page When the Cursor Rests on Its Link
-wg-guidebook-settings-auto-links = Link Page Titles Mentioned in the Text to Their Pages
-wg-guidebook-settings-text-size = Page Text Size
+wg-guidebook-settings-button = Налаштування
+wg-guidebook-settings-button-tooltip = Змінити вигляд і відкриття посібника.
+wg-guidebook-settings-title = Налаштування посібника
+wg-guidebook-settings-options-section = Посібник
+wg-guidebook-settings-hover-previews = Попередній перегляд пов'язаної сторінки при наведенні курсора на посилання
+wg-guidebook-settings-auto-links = Пов'язувати заголовки сторінок, згадані в тексті, з їхніми сторінками
+wg-guidebook-settings-text-size = Розмір тексту сторінки
 wg-guidebook-settings-text-size-value = {$percent}%
-wg-guidebook-settings-start-page = Open On
-wg-guidebook-settings-start-home = The Home Page
-wg-guidebook-settings-start-last = The Last Page I Read
-wg-guidebook-settings-start-default = The Server's Default Page
-wg-guidebook-settings-tree-depth = Contents Open To
+wg-guidebook-settings-start-page = Відкривати
+wg-guidebook-settings-start-home = Головну сторінку
+wg-guidebook-settings-start-last = Останню прочитану сторінку
+wg-guidebook-settings-start-default = Типову сторінку сервера
+wg-guidebook-settings-tree-depth = Зміст відкрито до
 wg-guidebook-settings-tree-depth-value = { $depth ->
-    [0] Top Sections
-    [1] One Level Down
-   *[other] {$depth} levels down
+    [0] Верхніх розділів
+    [1] Одного рівня вниз
+   *[other] {$depth} рівнів вниз
 }
-wg-guidebook-settings-auto-open = Open the Guidebook in the Lobby While I'm New
-wg-guidebook-settings-sections = Sections Shown in the Contents
-wg-guidebook-settings-sections-hint = Hidden sections still open from links and search.
-wg-guidebook-settings-sections-none = Open the guidebook once to list its sections.
+wg-guidebook-settings-auto-open = Відкривати посібник у лобі, поки я новачок
+wg-guidebook-settings-sections = Розділи, що показуються у змісті
+wg-guidebook-settings-sections-hint = Приховані розділи все одно відкриваються з посилань і пошуку.
+wg-guidebook-settings-sections-none = Відкрийте посібник один раз, щоб перелічити його розділи.
 
-wg-guidebook-checklist-title = Start Here
-wg-guidebook-checklist-progress = {$read} of {$total} read
-wg-guidebook-checklist-read = Read
-wg-guidebook-checklist-unread = Not read yet
-wg-guidebook-checklist-hide = Hide This
-wg-guidebook-checklist-hide-tooltip = Hide this list. Every page in it stays in the contents.
+wg-guidebook-checklist-title = Почніть тут
+wg-guidebook-checklist-progress = {$read} з {$total} прочитано
+wg-guidebook-checklist-read = Прочитано
+wg-guidebook-checklist-unread = Ще не прочитано
+wg-guidebook-checklist-hide = Сховати це
+wg-guidebook-checklist-hide-tooltip = Сховати цей список. Усі сторінки в ньому залишаються у змісті.
 
-wg-guidebook-help-key-none = No guide for that.
-ui-options-function-wg-guide-help = Open Guide for Hovered or Held Item
+wg-guidebook-help-key-none = Для цього немає посібника.
+ui-options-function-wg-guide-help = Відкрити посібник для предмета під курсором або в руці

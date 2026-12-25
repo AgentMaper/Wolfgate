@@ -1,60 +1,60 @@
-wg-quick-signal-affirmative = Affirmative
-wg-quick-signal-affirmative-label = YES
-wg-quick-signal-negative = Negative
-wg-quick-signal-negative-label = NO
-wg-quick-signal-stand-by = Stand by
-wg-quick-signal-stand-by-label = WAIT
-wg-quick-signal-attention = Pay attention
-wg-quick-signal-attention-label = LOOK
-wg-quick-signal-warning = Warning
-wg-quick-signal-warning-label = DANGER
-wg-quick-signal-concern = Concern
-wg-quick-signal-concern-label = UNEASY
-wg-quick-signal-help = Need assistance
-wg-quick-signal-help-label = HELP
-wg-quick-signal-rally = Rally on me
-wg-quick-signal-rally-label = ON ME
-wg-quick-signal-hold-fire = Hold fire
-wg-quick-signal-hold-fire-label = CEASE
-wg-quick-signal-greetings = Greetings
-wg-quick-signal-greetings-label = HELLO
-wg-quick-signal-thanks = Thanks
-wg-quick-signal-thanks-label = THANKS
+wg-quick-signal-affirmative = Підтверджую
+wg-quick-signal-affirmative-label = ТАК
+wg-quick-signal-negative = Негативно
+wg-quick-signal-negative-label = НІ
+wg-quick-signal-stand-by = Зачекайте
+wg-quick-signal-stand-by-label = ЧЕКАЙ
+wg-quick-signal-attention = Увага
+wg-quick-signal-attention-label = ДИВИСЬ
+wg-quick-signal-warning = Попередження
+wg-quick-signal-warning-label = НЕБЕЗПЕКА
+wg-quick-signal-concern = Занепокоєння
+wg-quick-signal-concern-label = ТРИВОГА
+wg-quick-signal-help = Потрібна допомога
+wg-quick-signal-help-label = ДОПОМОГА
+wg-quick-signal-rally = Збирайтеся біля мене
+wg-quick-signal-rally-label = ДО МЕНЕ
+wg-quick-signal-hold-fire = Припинити вогонь
+wg-quick-signal-hold-fire-label = СТІЙ
+wg-quick-signal-greetings = Вітання
+wg-quick-signal-greetings-label = ПРИВІТ
+wg-quick-signal-thanks = Дякую
+wg-quick-signal-thanks-label = ДЯКУЮ
 
-wg-quick-signal-wheel-locates = { $signal } (tells everyone where you are)
-wg-quick-signal-wheel-everyone = To: everyone nearby
-wg-quick-signal-wheel-crew = To: crew only
-wg-quick-signal-wheel-crew-tooltip = Choose who your signals go to
-wg-quick-signal-to-crew = { $sender }, to crew
-wg-quick-signal-channel-crew = { $channel }, crew only
+wg-quick-signal-wheel-locates = { $signal } (повідомляє всім ваше місце)
+wg-quick-signal-wheel-everyone = До: всіх поблизу
+wg-quick-signal-wheel-crew = До: лише екіпажу
+wg-quick-signal-wheel-crew-tooltip = Оберіть, кому йдуть ваші сигнали
+wg-quick-signal-to-crew = { $sender }, екіпажу
+wg-quick-signal-channel-crew = { $channel }, лише екіпаж
 wg-quick-signal-from-ship = { $sender } ({ $ship })
 wg-quick-signal-count = x{ $count }
-wg-quick-signal-distance = { $distance } m
+wg-quick-signal-distance = { $distance } м
 wg-quick-signal-busy = { $count ->
-    [one] Busy channel: 1 more signal
-   *[other] Busy channel: { $count } more signals
+    [one] Зайнято: ще 1 сигнал
+   *[other] Зайнято: ще { $count } сигналів
 }
 wg-quick-signal-radar = { $signal }: { $sender }
 
-wg-quick-signal-chat = [color={ $color }]{ $channel } [bold]{ $sender }[/bold] signals: [color={ $signalColor }][bold]{ $signal }[/bold][/color][/color]
-wg-quick-signal-chat-located = [color={ $color }]{ $channel } [bold]{ $sender }[/bold] signals: [color={ $signalColor }][bold]{ $signal }[/bold][/color] from { $x }, { $y }[/color]
+wg-quick-signal-chat = [color={ $color }]{ $channel } [bold]{ $sender }[/bold] сигналить: [color={ $signalColor }][bold]{ $signal }[/bold][/color][/color]
+wg-quick-signal-chat-located = [color={ $color }]{ $channel } [bold]{ $sender }[/bold] сигналить: [color={ $signalColor }][bold]{ $signal }[/bold][/color] з { $x }, { $y }[/color]
 
-wg-quick-signal-fail-disabled = Quick signals are switched off.
-wg-quick-signal-fail-incapacitated = You are in no state to signal.
-wg-quick-signal-fail-cuffed = You can't reach your radio with your hands bound.
-wg-quick-signal-fail-no-hands = You have no working hand to signal with.
-wg-quick-signal-fail-no-radio = You need a headset or built-in radio with shortband to signal.
-wg-quick-signal-fail-no-crew = You have no crew to signal.
-wg-quick-signal-fail-too-soon = You are signalling too fast.
-wg-quick-signal-fail-no-signal = Your signal doesn't get out.
+wg-quick-signal-fail-disabled = Швидкі сигнали вимкнено.
+wg-quick-signal-fail-incapacitated = Ви не в змозі подати сигнал.
+wg-quick-signal-fail-cuffed = Ви не можете дістати радіо зв'язаними руками.
+wg-quick-signal-fail-no-hands = У вас немає робочої руки для сигналу.
+wg-quick-signal-fail-no-radio = Потрібна гарнітура або вбудоване радіо з короткою хвилею.
+wg-quick-signal-fail-no-crew = У вас немає екіпажу для сигналу.
+wg-quick-signal-fail-too-soon = Ви сигналите надто часто.
+wg-quick-signal-fail-no-signal = Ваш сигнал не проходить.
 
-ui-options-function-wg-open-quick-signals = Open the signal wheel
-ui-options-wg-quick-signals = Quick signals
-ui-options-wg-quick-signals-receive = Receive quick signals over shortband
-ui-options-wg-quick-signals-receive-tooltip = Off, nobody's signals reach you: no notice, no tone and no chat line. You can still send them.
-ui-options-wg-quick-signals-place = Notice position
-ui-options-wg-quick-signals-place-top = Top of the screen
-ui-options-wg-quick-signals-place-hands = Above the hands
-ui-options-wg-quick-signals-place-chat = Beside the chat
-ui-options-wg-quick-signals-sound = Play a tone with a quick signal
-ui-options-wg-quick-signals-chat = Write quick signals in the chat log
+ui-options-function-wg-open-quick-signals = Відкрити колесо сигналів
+ui-options-wg-quick-signals = Швидкі сигнали
+ui-options-wg-quick-signals-receive = Отримувати швидкі сигнали по короткій хвилі
+ui-options-wg-quick-signals-receive-tooltip = Вимкнено — сигнали нікого до вас не доходять: жодного сповіщення, звуку чи рядка в чаті. Ви все одно можете їх подавати.
+ui-options-wg-quick-signals-place = Розташування сповіщення
+ui-options-wg-quick-signals-place-top = Верх екрана
+ui-options-wg-quick-signals-place-hands = Над руками
+ui-options-wg-quick-signals-place-chat = Біля чату
+ui-options-wg-quick-signals-sound = Відтворювати звук зі швидким сигналом
+ui-options-wg-quick-signals-chat = Записувати швидкі сигнали в журнал чату

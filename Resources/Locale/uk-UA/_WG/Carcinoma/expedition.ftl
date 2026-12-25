@@ -1,12 +1,12 @@
-ent-WGConductorGanglion = conductor ganglion
-    .desc = A violet bundle of twitching nerves. The lab wants it whole. Grinding it yields 10u of puncturase.
-ent-WGBroodmotherSac = broodmother sac
-    .desc = A sealed sac from a Carcinoma broodmother. The lab wants it whole. Grinding it yields 10u of omnizine.
-ent-WGAvatarCrest = Avatar crest
-    .desc = A branching ridge of bone from the Avatar of Carcinoma. The Bench accepts it as proof of the kill.
+ent-WGConductorGanglion = провідний ганглій
+    .desc = Фіолетовий пучок нервів, що сіпаються. Лабораторія хоче отримати його цілим. Подрібнення дає 10 од. пунктурази.
+ent-WGBroodmotherSac = мішок матері-насінниці
+    .desc = Запечатаний мішок від самки-виводка карциноми. Лабораторії він потрібен цілим. Подрібнення дає 10 од. омінізину.
+ent-WGAvatarCrest = Герб аватара
+    .desc = Розгалужений кістковий гребінь Аватара карциноми. Суд приймає його як доказ вбивства.
 
-wg-heart-orders = New Carcinoma contracts on the public board ({ $count }). Check your PDA.
-wg-heart-order-specimens = Carcinoma field specimens
-wg-heart-order-specimens-brief = Collect one ganglion from a synaptic conductor and one sac from a broodmother near a progenitor heart in the Gut. Pack both intact in the manifest parcel and deliver it to { $destination }. Ground specimens are worthless to us.
-wg-heart-order-crest = Hunt the Avatar of Carcinoma
-wg-heart-order-crest-brief = Draw more than 350u from a progenitor heart in the Gut to lure out the Avatar. Kill it and cut its crest free with a knife. Pack the crest in the manifest parcel and return it to { $destination }.
+wg-heart-orders = Нові контракти на лікування карциноми на загальній дошці ({ $count }). Перевірте свій КПК.
+wg-heart-order-specimens = Зразки з ділянки карциноми
+wg-heart-order-specimens-brief = Збери один ганглій із синаптичного провідника та один мішок із маткою-виводком біля серця-пращура в Кишках. Покладіть обидва зразки неушкодженими в посилку з декларацією та доставте її до { $destination }. Роздавлені зразки для нас нічого не варті.
+wg-heart-order-crest = Полювати на Аватара Карциноми
+wg-heart-order-crest-brief = Витягніть понад 350 од. із серця пращура в Кишках, щоб виманити Аватара. Убийте його та відріжте його гребінь ножем. Покладіть гребінь у посилку з маніфестом і поверніть її { $destination }.

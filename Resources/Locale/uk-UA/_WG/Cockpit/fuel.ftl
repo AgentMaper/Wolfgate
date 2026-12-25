@@ -1,8 +1,8 @@
-wg-cockpit-fuel = FUEL
-wg-cockpit-fuel-low = LOW
-wg-cockpit-fuel-sources = Reporting reserves from { $sources } installed fuel sources.
-wg-cockpit-fuel-no-signal = No ship fuel telemetry is available.
-wg-cockpit-fuel-no-sources = No installed fuel sources report reserves.
-wg-cockpit-fuel-incomplete = Fuel telemetry is unavailable for { $unknown } of { $sources } installed fuel sources.
-wg-cockpit-fuel-help = Average reserve across installed generators and reactors, including those switched off. Nuclear reserves use remaining fuel-rod activity. Loose generators and spare fuel are excluded. This percentage does not predict operating time.
-wg-cockpit-fuel-low-help = FUEL LOW lights amber at { $low }% or less, red below { $critical }% and flashes below { $emergency }%. It stays dark unless all installed sources report their reserves.
+wg-cockpit-fuel = ПАЛИВО
+wg-cockpit-fuel-low = НИЗЬКИЙ
+wg-cockpit-fuel-sources = Звітність про запаси з { $sources } встановлених джерел палива.
+wg-cockpit-fuel-no-signal = Телеметрія суднового палива недоступна.
+wg-cockpit-fuel-no-sources = Жодне встановлене джерело палива не повідомляє про запаси.
+wg-cockpit-fuel-incomplete = Телеметрія палива недоступна для { $unknown } із { $sources } встановлених джерел палива.
+wg-cockpit-fuel-help = Середній резерв серед встановлених генераторів і реакторів, зокрема вимкнених. Ядерні запаси використовують залишки активності паливних стрижнів. Незакріплені генератори та запасне паливо не враховуються. Цей відсоток не передбачає час роботи.
+wg-cockpit-fuel-low-help = ІНДИКАТОР НИЗЬКОГО РІВНЯ ПАЛИВА світиться жовтим кольором, коли рівень становить { $low }% або менше, червоним – коли рівень нижче { $critical }%, і блимає, коли рівень нижче { $emergency }%. Він залишається неактивним, доки всі встановлені джерела не повідомлять про свої запаси.

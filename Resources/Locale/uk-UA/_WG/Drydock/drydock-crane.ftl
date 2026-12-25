@@ -1,20 +1,20 @@
-drydock-port-name-crane-sender = Drydock crane link
-drydock-port-description-crane-sender = Links the cranes that work this console's berth.
-drydock-port-name-crane-receiver = Drydock console link
-drydock-port-description-crane-receiver = Links the drydock console whose berth this crane works.
+drydock-port-name-crane-sender = Зв'язок крана сухого доку
+drydock-port-description-crane-sender = Зв'язує крани, що працюють у відсіку цього пульта.
+drydock-port-name-crane-receiver = Зв'язок пульта сухого доку
+drydock-port-description-crane-receiver = Зв'язує пульт сухого доку, у відсіку якого працює цей кран.
 
-drydock-crane-examine-linked = Linked to { $console }.
-drydock-crane-examine-unlinked = Not linked to a drydock console.
-drydock-crane-examine-blocked = Its arm is blocked by { $blocker }.
-drydock-crane-examine-load = Draws { $kw } kW while working.
-drydock-crane-examine-power = Receiving { $percent }% of its power.
+drydock-crane-examine-linked = Прив'язано до { $console }.
+drydock-crane-examine-unlinked = Не прив'язано до пульта сухого доку.
+drydock-crane-examine-blocked = Його рукоятка заблокована { $blocker }.
+drydock-crane-examine-load = Споживає { $kw } кВт під час роботи.
+drydock-crane-examine-power = Отримує { $percent }% живлення.
 
-drydock-crane-mirror-panel-closed = Open its panel first.
-drydock-crane-mirror-anchored = Unbolt it first.
-drydock-crane-mirror-done = You move the arm to the other side.
+drydock-crane-mirror-panel-closed = Спочатку відкрийте його панель.
+drydock-crane-mirror-anchored = Спочатку відболтуйте.
+drydock-crane-mirror-done = Ви переносите рукоятку на інший бік.
 
-drydock-crane-upgrade-speed = Work speed
-drydock-crane-upgrade-length = Berth length in tiles
-drydock-crane-upgrade-width = Berth width in tiles
-drydock-crane-upgrade-efficiency = Power draw from capacitors
-drydock-crane-upgrade-load = Total working power draw (speed and reach raise it)
+drydock-crane-upgrade-speed = Швидкість роботи
+drydock-crane-upgrade-length = Довжина відсіку в клітинках
+drydock-crane-upgrade-width = Ширина відсіку в клітинках
+drydock-crane-upgrade-efficiency = Споживання живлення з конденсаторів
+drydock-crane-upgrade-load = Загальне робоче споживання (швидкість і дальність підвищують його)

@@ -1,12 +1,12 @@
-wg-combat-music-tab = Combat Music
-wg-combat-music-heading = Combat playlist
-wg-combat-music-help = Tick the tracks you want when you switch to combat mode. One is picked at random, and when it ends another follows for as long as combat mode stays on; every ticked track plays before any repeats. Tick none to keep your faction's own combat music. The volume is the Combat music slider in Options.
-wg-combat-music-all = Select all
-wg-combat-music-none = Clear
-wg-combat-music-listen = Listen
-wg-combat-music-stop = Stop
-wg-combat-music-summary-default = Faction default
+wg-combat-music-tab = Бойова музика
+wg-combat-music-heading = Бойовий плейлист
+wg-combat-music-help = Відмітьте треки, які хочете чути в режимі бою. Один обирається випадково, а коли він закінчується, за ним іде інший, поки режим бою залишається увімкненим; кожен відмічений трек звучить до будь-яких повторів. Якщо не відмітити жодного, залишається власна бойова музика вашої фракції. Гучність — це повзунок «Бойова музика» в налаштуваннях.
+wg-combat-music-all = Вибрати всі
+wg-combat-music-none = Очистити
+wg-combat-music-listen = Слухати
+wg-combat-music-stop = Зупинити
+wg-combat-music-summary-default = Типова для фракції
 wg-combat-music-summary = { $count ->
-    [one] 1 track
-   *[other] { $count } tracks
+    [one] 1 трек
+   *[other] { $count } треків
 }

@@ -7,7 +7,7 @@ wg-ahelp-ticket-closed-staff = [color=#7fd48a]{ $staff } закриває { $num
 wg-ahelp-ticket-closed-player-rejected = Персонал закрив твоє звернення: персонал нічого не може тут зробити. Якщо вважаєш це помилкою, надішли ще одне повідомлення з подробицями.
 wg-ahelp-ticket-closed-player-ic = Персонал закрив твоє звернення як внутрішньоігрову справу. Розв'яжи її в ролі; напиши знову, якщо щось порушує правила.
 wg-ahelp-ticket-round-end-closer = Кінець раунду
-wg-ahelp-ticket-closed-by-player-staff = [color=#7fd48a]{ $staff } самостійно закриває своє { $number ->
+wg-ahelp-ticket-closed-by-player-staff = [color=#7fd48a]{ $staff } самостійно закриває свій { $number ->
     [0] звернення
    *[other] звернення №{ $number }
 }.[/color]
@@ -48,7 +48,7 @@ wg-ahelp-loadout-player = Персонал знову видав тобі спо
 ## Ticket panel
 
 wg-ahelp-tickets-title = Звернення по допомогу
-wg-ahelp-tickets-search-placeholder = Пошук імен і №номерів; Enter шукає в тексті повідомлень
+wg-ahelp-tickets-search-placeholder = Пошук імен і номерів; Enter шукає в тексті повідомлень
 wg-ahelp-tickets-filter-mine = Мої
 wg-ahelp-tickets-filter-online = Онлайн
 wg-ahelp-tickets-filter-notes = Є нотатки
@@ -61,7 +61,7 @@ wg-ahelp-tickets-empty = Цього раунду звернень немає.
 wg-ahelp-tickets-none-selected = Вибери звернення або скористайся дією «Повідомлення» на гравцеві, щоб створити його.
 wg-ahelp-tickets-number = #{ $number }
 wg-ahelp-tickets-number-pending = #…
-wg-ahelp-tickets-age = { $minutes ->
+wg-ahelp-tickets-age = хвилин
     [0] зараз
    *[other] { $minutes }m
 }
@@ -101,14 +101,14 @@ wg-ahelp-tickets-export-tooltip = Зберегти цю розмову в тек
 wg-ahelp-tickets-viewers = Переглядають: { $names }
 wg-ahelp-tickets-ship-tooltip = Відкрити { $ship } у Shipmaster
 wg-ahelp-tickets-ship-jump = Перейти
-wg-ahelp-tickets-ship-jump-tooltip = Переносить тебе на борт цього корабля, як і перехід у Shipmaster.
+wg-ahelp-tickets-ship-jump-tooltip = Переносити тебе на борт цього корабля, як і перехід у Shipmaster.
 wg-ahelp-tickets-section-actions = Швидкі дії
 wg-ahelp-tickets-case-file = Справа
 wg-ahelp-tickets-case-file-tooltip = Показує матеріали справ поруч зі зверненням, щоб зібрати докази та вставити їх гравцеві.
 wg-ahelp-export-header = Звернення №{ $number } · раунд { $round } · { $character } ({ $username }) · { $state }
-wg-ahelp-export-scope = Далі всі повідомлення AHelp із цим гравцем за раунд, з цього та інших звернень.
+wg-ahelp-export-scope = Далі всі повідомлення AHelp із цим гравцем за раунд, із цього та інших звернень.
 wg-ahelp-assist-link = [Відкрити звернення]
-wg-ahelp-chat-placeholder = Введи повідомлення й натисни Enter
+wg-ahelp-chat-placeholder = Введіть повідомлення й натисніть Enter
 wg-ahelp-chat-send = Надіслати
 wg-ahelp-chat-seen = Переглянуто
 wg-ahelp-chat-unseen = Ще не переглянуто
@@ -137,7 +137,7 @@ wg-ahelp-macro-cancel = Скасувати
 
 ## Player card
 
-wg-ahelp-card-playtime = Награно: { $hours } год{ $new ->
+wg-ahelp-card-playtime = Награно: { $hours } рік{ $new ->
     [true] {" "}(новий гравець)
    *[false] {""}
 }
@@ -178,7 +178,7 @@ wg-ahelp-loadout-prompt = Видати гравцеві { $player } споряд
    *[other] Це коштує { $price } талерів.
 }
 wg-ahelp-loadout-free = Видати безкоштовно
-wg-ahelp-loadout-charge = { $price ->
+wg-ahelp-loadout-charge = {price}
     [-1] Списати з гравця
    *[other] Списати з гравця ({ $price })
 }

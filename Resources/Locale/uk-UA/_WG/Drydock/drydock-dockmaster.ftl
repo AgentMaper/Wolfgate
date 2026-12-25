@@ -1,18 +1,18 @@
-drydock-hail-service = Drydock services
+drydock-hail-service = Послуги сухого доку
 
-drydock-hail-greeting-1 = { $ship }, this is { $name } at { $location }. Go ahead.
-drydock-hail-greeting-2 = { $name } at { $location }. What can I do for ye, { $ship }?
-drydock-hail-greeting-3 = { $ship }, you've got the dockmaster at { $location }. Need a berth?
+drydock-hail-greeting-1 = { $ship }, це { $name } на { $location }. Прийом.
+drydock-hail-greeting-2 = { $name } на { $location }. Чим можу допомогти, { $ship }?
+drydock-hail-greeting-3 = { $ship }, у вас докмейстер на { $location }. Потрібен відсік?
 
-drydock-hail-offer = Pick what ye need under Drydock services and I'll find ye a berth.
-drydock-hail-booked = Berth { $berth } is yours. Hold her steady once you're in and the cranes will start.
-drydock-hail-working = Still working on your ship in berth { $berth }. Give us another { $minutes } min.
+drydock-hail-offer = Оберіть, що потрібно, у розділі «Послуги сухого доку», і я знайду вам відсік.
+drydock-hail-booked = Відсік { $berth } ваш. Тримайтеся рівно, коли заїдете, і крани почнуть роботу.
+drydock-hail-working = Усе ще працюємо над вашим кораблем у відсіку { $berth }. Дайте ще { $minutes } хв.
 
-drydock-dockmaster-greeting = Aye, what do ye need?
-drydock-dockmaster-farewell = Mind your head under the cranes.
-drydock-dockmaster-prompt-how = How does the drydock work?
-drydock-dockmaster-response-how = Hail me for a berth or use the berth console yourself. Follow the green lights in and hold still. Ye pay when the cranes start. Anything they can't reach or finish, I refund.
-drydock-dockmaster-prompt-hail = Do I have to come in person?
-drydock-dockmaster-response-hail = Save yourself the walk. Hail me from the helm and pick Drydock services.
-drydock-dockmaster-prompt-who = Who are you?
-drydock-dockmaster-response-who = Hammer Ironstrike. I've been running cranes at Anvilhold for forty years. Still like to take a shift when the desk's quiet.
+drydock-dockmaster-greeting = Ага, що вам треба?
+drydock-dockmaster-farewell = Обережно з головою під кранами.
+drydock-dockmaster-prompt-how = Як працює сухий док?
+drydock-dockmaster-response-how = Викличте мене за відсіком або скористайтеся пультом відсіку самі. Йдіть за зеленими вогнями і тримайтеся нерухомо. Ви платите, коли крани починають роботу. Все, чого вони не дістануть або не завершать, я поверну.
+drydock-dockmaster-prompt-hail = Чи треба приходити особисто?
+drydock-dockmaster-response-hail = Збережіть собі прогулянку. Викличте мене зі штурвала і оберіть «Послуги сухого доку».
+drydock-dockmaster-prompt-who = Хто ви?
+drydock-dockmaster-response-who = Геммер Айронстрайк. Я сорок років керую кранами на Енвілголді. Досі люблю вийти на зміну, коли на столі тихо.

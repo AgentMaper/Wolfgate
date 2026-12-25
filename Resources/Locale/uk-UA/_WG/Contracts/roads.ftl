@@ -1,17 +1,17 @@
 # Road sweeps: points along one stretch of a world's roads, reached in turn on foot or at the wheel.
 
 wg-contract-location-road = {$active ->
-    [true] {$count} checkpoints over about {$km} km on {$world}. Follow your waypoint to the next one.
-   *[false] {$count} checkpoints over about {$km} km on {$world}. Accept to see the route.
+    [true] {$count} контрольних точок приблизно на {$km} км по {$world}. Йдіть за путівником до наступної.
+   *[false] {$count} контрольних точок приблизно на {$km} км по {$world}. Прийміть, щоб побачити маршрут.
 }
-wg-contract-objective-road-count = Reach all {$count} checkpoints in order, on foot or by vehicle
-wg-contract-objective-road = Reach the road at {$x}, {$y}
-wg-contract-road-ambush = "{$title}": movement off the road. It is an ambush.
-wg-contract-road-cache = "{$title}": You found a supply cache by the road.
+wg-contract-objective-road-count = Відвідати всі {$count} контрольних точок по порядку, пішки або транспортом
+wg-contract-objective-road = Вийти на дорогу за координатами {$x}, {$y}
+wg-contract-road-ambush = «{$title}»: рух поза дорогою. Це засідка.
+wg-contract-road-cache = «{$title}»: Ви знайшли тайник із припасами біля дороги.
 
-wg-contract-marshals-road-patrol = Road patrol
-wg-contract-marshals-road-patrol-brief = Raiders have been stopping traffic on this road. Check in at all {$count} points along the route. Expect an ambush.
-wg-contract-marshals-road-clearance = Highway clearance
-wg-contract-marshals-road-clearance-brief = Wildlife has blocked the highway. Take a crew of at least two and check in at {$count} points along the road. Expect trouble at most stops.
-wg-contract-coldev-road-survey = Road survey
-wg-contract-coldev-road-survey-brief = We need a road survey before we can license any new outposts. Log all {$count} checkpoints in order. You can walk it, but a vehicle will save time.
+wg-contract-marshals-road-patrol = Патруль дороги
+wg-contract-marshals-road-patrol-brief = Рейдери зупиняють рух на цій дорозі. Перевірте всі {$count} точок маршруту. Очікуйте засідку.
+wg-contract-marshals-road-clearance = Очищення шосе
+wg-contract-marshals-road-clearance-brief = Дика природа заблокувала шосе. Візьміть екіпаж щонайменше з двох і перевірте {$count} точок уздовж дороги. На більшості зупинок очікуйте неприємностей.
+wg-contract-coldev-road-survey = Обстеження дороги
+wg-contract-coldev-road-survey-brief = Нам потрібне обстеження дороги перед ліцензуванням нових аванпостів. Зареєструйте всі {$count} контрольних точок по порядку. Можна йти пішки, але транспорт заощадить час.

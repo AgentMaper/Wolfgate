@@ -1,6 +1,6 @@
-wg-neck-suit-verb-cosmetic = Adjust for non-functional use
-wg-neck-suit-verb-functional = Adjust for functional use
-wg-neck-suit-popup-cosmetic = You adjust {THE($item)} for non-functional use.
-wg-neck-suit-popup-functional = You adjust {THE($item)} for functional use.
-wg-neck-suit-examine-suit = [color=lightblue]While holding it, it can be adjusted for non-functional use and worn in a neck slot over other armor, for the look.[/color]
-wg-neck-suit-examine-neck = [color=lightblue]It's adjusted for non-functional use: worn in a neck slot, with no protection. While holding it, it can be adjusted back.[/color]
+wg-neck-suit-verb-cosmetic = Налаштувати для некорисного використання
+wg-neck-suit-verb-functional = Налаштувати для корисного використання
+wg-neck-suit-popup-cosmetic = Ви налаштували {THE($item)} для некорисного використання.
+wg-neck-suit-popup-functional = Ви налаштували {THE($item)} для корисного використання.
+wg-neck-suit-examine-suit = [color=lightblue]Тримаючи його, можна налаштувати для некорисного використання і носити в слоті шиї поверх іншої броні, для вигляду.[/color]
+wg-neck-suit-examine-neck = [color=lightblue]Налаштовано для некорисного використання: носиться в слоті шиї, без захисту. Тримаючи, можна повернути назад.[/color]

@@ -1,15 +1,15 @@
-wg-energy-shield-already-running = You already use a different energy shield. Turn it off first.
-wg-energy-shield-lockout = Your last shield just broke. Another shield can start in {$seconds} {$seconds ->
-    [one] second
-   *[other] seconds
+wg-energy-shield-already-running = Ви вже використовуєте інший енергетичний щит. Спочатку вимкніть його.
+wg-energy-shield-lockout = Ваш останній щит щойно зламався. Інший щит можна запустити через {$seconds} {$seconds ->
+    [one] секунду
+   *[other] секунд
 }.
-wg-energy-shield-collapse-self = Your energy shield breaks!
-wg-energy-shield-collapse-others = {CAPITALIZE(THE($wearer))}'s energy shield breaks!
+wg-energy-shield-collapse-self = Ваш енергетичний щит зламався!
+wg-energy-shield-collapse-others = Енергетичний щит {CAPITALIZE(THE($wearer))} зламався!
 
-wg-energy-shield-examine-ranged = It stops [color=lightblue]bullets, beams and thrown objects[/color]. Lasers and shocks use more of its charge.
-wg-energy-shield-examine-stamina = It stops [color=lightblue]stun bolts and other shots that cause stamina damage[/color].
-wg-energy-shield-examine-melee = It does [color=orange]not stop[/color] blades, batons or fists.
-wg-energy-shield-examine-charge = It starts [color=yellow]empty[/color] each time it turns on and takes about {$seconds} seconds to fill.
-wg-energy-shield-examine-emp = An EMP [color=red]breaks[/color] it.
-wg-energy-shield-examine-emp-hardened = After an EMP, it keeps [color=yellow]{$percent}%[/color] of its charge.
-wg-energy-shield-examine-slow = When it is on, its wearer moves [color=yellow]{$percent}%[/color] slower.
+wg-energy-shield-examine-ranged = Зупиняє [color=lightblue]кулі, промені і кинуті предмети[/color]. Лазери і удари струмом витрачають більше заряду.
+wg-energy-shield-examine-stamina = Зупиняє [color=lightblue]стан-болти і інші постріли, що завдають пошкодження витривалості[/color].
+wg-energy-shield-examine-melee = [color=orange]Не зупиняє[/color] клинки, кийки і кулаки.
+wg-energy-shield-examine-charge = Запускається [color=yellow]порожнім[/color] щоразу при увімкненні і наповнюється приблизно за {$seconds} секунд.
+wg-energy-shield-examine-emp = ЕМІ [color=red]зламує[/color] його.
+wg-energy-shield-examine-emp-hardened = Після ЕМІ зберігає [color=yellow]{$percent}%[/color] заряду.
+wg-energy-shield-examine-slow = Коли увімкнено, його носій рухається на [color=yellow]{$percent}%[/color] повільніше.

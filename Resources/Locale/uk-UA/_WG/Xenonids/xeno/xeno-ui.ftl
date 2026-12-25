@@ -1,29 +1,29 @@
-rmc-xeno-words-of-the-queen-header = The words of the Queen reverberate in our head...
+rmc-xeno-words-of-the-queen-header = Слова Королеви відлунюють у нашій голові...
 
-xeno-ui-reserve-parasites-title = Reserve Children
-xeno-ui-reserve-parasites-apply-button-text = Apply
-xeno-reserve-parasites-verb = Reserve Children
+xeno-ui-reserve-parasites-title = Резерв дітей
+xeno-ui-reserve-parasites-apply-button-text = Застосувати
+xeno-reserve-parasites-verb = Резервувати дітей
 
-xeno-ui-find-parasite-title = Find Parasite
-xeno-ui-find-parasite-spawn-button = Take Parasite
+xeno-ui-find-parasite-title = Знайти паразита
+xeno-ui-find-parasite-spawn-button = Взяти паразита
 xeno-ui-find-parasite-item = {$itemName} ({$areaName})
-xeno-ui-default-area-name = Unknown
+xeno-ui-default-area-name = Невідомо
 
-xeno-ui-name-tunnel-title = Name Tunnel
-xeno-ui-name-tunnel-submit-text = Apply Name
-xeno-ui-rename-tunnel-verb = Rename Tunnel
-xeno-ui-enter-tunnel-verb = Enter Tunnel
+xeno-ui-name-tunnel-title = Назвати тунель
+xeno-ui-name-tunnel-submit-text = Застосувати назву
+xeno-ui-rename-tunnel-verb = Перейменувати тунель
+xeno-ui-enter-tunnel-verb = Увійти в тунель
 
-xeno-ui-select-destination-tunnel-title = Select Destination Tunnel
-xeno-ui-select-destination-tunnel-submit-text = Select Tunnel
+xeno-ui-select-destination-tunnel-title = Обрати тунель призначення
+xeno-ui-select-destination-tunnel-submit-text = Обрати тунель
 
-rmc-xeno-ui-burrowed-need-time = You ghosted too recently. You cannot become a burrowed larva until 2.5 minutes have passed ({$seconds} seconds remaining).
+rmc-xeno-ui-burrowed-need-time = Ви занадто нещодавно покинули тіло. Ви не можете стати заритою личинкою, поки не мине 2.5 хвилини (залишилось {$seconds} с).
 
-rmc-xeno-tracker-target-Queen = Queen
-rmc-xeno-tracker-target-HiveLeader = Hive Leader
-rmc-xeno-tracker-target-Tunnel = Tunnel
-rmc-xeno-tracker-target-HiveCore = Hive Core
+rmc-xeno-tracker-target-Queen = Королева
+rmc-xeno-tracker-target-HiveLeader = Лідер вулика
+rmc-xeno-tracker-target-Tunnel = Тунель
+rmc-xeno-tracker-target-HiveCore = Ядро вулика
 
-rmc-xeno-ui-ovi-needed-label = [bold][color=red]The Queen must be in their ovipositor for you to gain points![/color][/bold]
-rmc-xeno-ui-evolution-points = Evolution points: { $points } / { $maxPoints }
-rmc-ui-xeno-strain-confirm = Confirm
+rmc-xeno-ui-ovi-needed-label = [bold][color=red]Королева має бути у своєму яйцекладі, щоб ви отримували очки![/color][/bold]
+rmc-xeno-ui-evolution-points = Очки еволюції: { $points } / { $maxPoints }
+rmc-ui-xeno-strain-confirm = Підтвердити

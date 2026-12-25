@@ -1,8 +1,8 @@
-wg-contract-repairs-offer = Ship damaged? For { $minutes } minutes you can hand back your { $pay } thalers for { $value } thalers of repairs at the Anvilhold Drydock. Open the contract under History, on a contract board or in the Contracts app.
-wg-contract-repairs-taken = You handed back { $pay } thalers for { $value } thalers of repairs to the { $ship }. The repair credit is in your hands or at your feet.
-wg-contract-repairs-gone = That pay can no longer be taken as repairs.
-wg-contract-repairs-no-ship = You need a ship to repair: own one, or stand aboard one.
-wg-contract-repairs-spent = You need the { $pay } thalers in your bank to hand them back.
-wg-contract-card-repairs = Take { $value } of repairs instead
-wg-contract-card-repairs-confirm = Hand back { $pay } thalers?
-wg-contract-card-repairs-tip = Hands your pay for this contract back for a card of repair credit worth a fifth more. It only repairs your ship, or the one you are aboard, at the Anvilhold Drydock, and can't be turned back into cash.
+wg-contract-repairs-offer = Корабель пошкоджено? Протягом { $minutes } хвилин ви можете повернути свої { $pay } талерів за { $value } талерів ремонту в сухому доку Анвілголд. Відкрийте контракт у розділі «Історія», на дошці контрактів або в застосунку «Контракти».
+wg-contract-repairs-taken = Ви повернули { $pay } талерів за { $value } талерів ремонту для { $ship }. Кредит на ремонт у вас в руках або біля ніг.
+wg-contract-repairs-gone = Ці гроші більше не можна отримати як ремонт.
+wg-contract-repairs-no-ship = Потрібен корабель для ремонту: володійте ним або стійте на борту.
+wg-contract-repairs-spent = Вам потрібно мати { $pay } талерів у банку, щоб повернути їх.
+wg-contract-card-repairs = Взяти { $value } ремонту замість
+wg-contract-card-repairs-confirm = Повернути { $pay } талерів?
+wg-contract-card-repairs-tip = Повертає вашу плату за цей контракт за картку ремонтного кредиту вартістю на п'яту більше. Вона ремонтує лише ваш корабель або той, на борту якого ви перебуваєте, у сухому доку Анвілголд, і не може бути перетворена назад на готівку.
