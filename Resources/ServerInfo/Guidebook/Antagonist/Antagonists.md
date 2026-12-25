@@ -1,16 +1,16 @@
-  # Antagonists
-  Antagonists are the driving force of every shift.
-  They are the catalysts for chaos, conflict and mystery in Space Station 14 that also serve to provide a challenge the TSF and its [color=#cb0000]Security[/color] force.
-  You can expect them to act in violation of Space Law and they're often tasked with objectives that include theft, subterfuge and murder.
+  # Антагоністи
+  Антагоністи — рушійна сила кожної зміни.
+  Вони є каталізаторами хаосу, конфлікту та таємниці в Space Station 14, що також служать викликом для TSF і її сили [color=#cb0000]Безпеки[/color].
+  Ви можете очікувати, що вони діятимуть із порушенням Космічного Закону, і їм часто доручають завдання, що включають крадіжку, підступ і вбивство.
 
-  These bad actors are more often than not employed or backed by the [color=#ff0000]Syndicate[/color], a rival organization to Nanotrasen that wants nothing more than to see it burn.
+  Ці зловмисники частіше за все працюють на або підтримуються [color=#ff0000]Синдикатом[/color], організацією-суперником Nanotrasen, що хоче лише одного — бачити, як вона згорить.
 
-  ## Various Antagonists
-  Antagonists can take many forms, like:
-  - [Traitors](Traitors) amongst the crew who must assassinate, steal and decieve.
-  - [Thieves](Thieves) driven by kleptomania, determined to get their fix using their special gloves.
-  - [Revolutionaries](Revolutionaries) who are intent on taking control of the station from the inside.
-  - [textlink="Nuclear operatives" link="Nuclear Operatives"], with the goal of infiltrating and destroying the station.
-  - [Space Ninjas](SpaceNinja), masters of espionage and sabotage with special gear.
-  - [Zombies](Zombies) that crave the flesh of every crew member and creature on board.
-  - [Various non-humanoid creatures](MinorAntagonists) that generally attack anything that moves.
+  ## Різні антагоністи
+  Антагоністи можуть мати різні форми, як-от:
+  - [Зрадники](Traitors) серед екіпажу, що мають убивати, красти і обманювати.
+  - [Злодії](Thieves) рухомі клептоманією, вирішені отримати своє за допомогою спеціальних рукавиць.
+  - [Революціонери](Revolutionaries), що мають намір захопити станцію зсередини.
+  - [textlink="Ядерні оперативники" link="Nuclear Operatives"], з метою проникнути і знищити станцію.
+  - [Космічні ніндзя](SpaceNinja), майстри шпигунства і саботажу зі спеціальним спорядженням.
+  - [Зомбі](Zombies), що прагнуть плоті кожного члена екіпажу і створіння на борту.
+  - [Різні не-гуманоїдні створіння](MinorAntagonists), що загалом атакують усе, що рухається.
