@@ -1,108 +1,108 @@
-  # Traitors
+  # Зрадники
 
   <Box>
-    [color=#999999]*"WHISKEY. ECHO. WHISKEY. LIMA. ALPHA. DELTA. AGENT, YOU HAVE BEEN ACTIVATED."*[/color]
+    [color=#999999]*«ВІСКІ. ЕХО. ВІСКІ. ЛІМА. АЛЬФА. ДЕЛЬТА. АГЕНТЕ, ВИ АКТИВОВАНІ.»*[/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="PosterContrabandSyndicateRecruitment" Caption=""/>
   </Box>
-  Traitors are antagonists employed by the [color=#ff0000]Syndicate.[/color] You are a sleeper agent who has access to various tools and weapons through your **uplink**.
-  You also receive **codewords** to identify other agents, and a coordinated team of traitors can have *brutal results.*
+  Зрадники — антагоністи, що працюють на [color=#ff0000]Синдикат.[/color] Ви — сплячий агент, що має доступ до різних інструментів і зброї через ваш **аплінк**.
+  Ви також отримуєте **кодові слова** для ідентифікації інших агентів, і скоординована команда зрадників може мати *жорстокі результати.*
 
-  Anyone besides [department heads](Command) or members of [Security](Security) can be a traitor.
+  Будь-хто, окрім [голів відділів](Command) або членів [Безпеки](Security), може бути зрадником.
 
-  ## Uplink & Activation
-  The [color=cyan]uplink[/color] is your most important tool as a traitor. You can exchange the 20 [color=red]telecrystals[/color] (TC) you start with for items that will help you with your objectives.
+  ## Аплінк і активація
+  [color=cyan]Аплінк[/color] — ваш найважливіший інструмент як зрадника. Ви можете обміняти 20 [color=red]телекристалів[/color] (ТК), з якими ви починаєте, на предмети, що допоможуть вам із завданнями.
 
-  By pressing [color=yellow]**[keybind="OpenCharacterMenu"]**[/color], you'll see your personal uplink code. **Setting your PDA's ringtone as this code will open the uplink.**
-  Pressing [color=yellow]**[keybind="OpenCharacterMenu"]**[/color] also lets you view your objectives and the codewords.
+  Натиснувши [color=yellow]**[keybind="OpenCharacterMenu"]**[/color], ви побачите ваш особистий код аплінку. **Встановивши мелодію вашого КПК на цей код, ви відкриєте аплінк.**
+  Натиснувши [color=yellow]**[keybind="OpenCharacterMenu"]**[/color], ви також можете переглянути ваші завдання і кодові слова.
 
-  If you do not have a PDA when you are activated, an [color=cyan]uplink implant[/color] is provided **for the full [color=red]TC[/color] price of the implant.**
-  It can be accessed from your hotbar.
+  Якщо у вас немає КПК при активації, надається [color=cyan]імплант аплінку[/color] **за повну [color=red]ТК[/color]-ціну імпланта.**
+  До нього можна отримати доступ з вашої панелі швидкого доступу.
   <Box>
-    <GuideEntityEmbed Entity="PassengerPDA" Caption="PDA"/>
-    <GuideEntityEmbed Entity="Telecrystal" Caption="Telecrystals"/>
-    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="Uplink Implant"/>
+    <GuideEntityEmbed Entity="PassengerPDA" Caption="КПК"/>
+    <GuideEntityEmbed Entity="Telecrystal" Caption="Телекристали"/>
+    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="Імплант аплінку"/>
   </Box>
 
-  **Make sure to close your PDA uplink to prevent anyone else from seeing it.** You don't want [color=#cb0000]Security[/color] to get their hands on this premium selection of contraband!
+  **Переконайтеся, що ви закрили аплінк КПК, щоб ніхто інший не побачив його.** Ви не хочете, щоб [color=#cb0000]Безпека[/color] отримала в руки цей преміальний вибір контрабанди!
 
-  Implanted uplinks are not normally accessible to other people, so they do not have any security measures. They can, however, be removed from you with an empty implanter.
+  Імплантовані аплінки зазвичай недоступні іншим людям, тому вони не мають жодних заходів безпеки. Однак їх можуть видалити з вас порожнім імплантером.
 
   <Box>
-    <GuideEntityEmbed Entity="WeaponPistolCobra" Caption="Weaponry"/>
-    <GuideEntityEmbed Entity="AmmoBox7.62x39mmFMJ" State="icon" Caption="Ammo"/>
-    <GuideEntityEmbed Entity="C4" Caption="Explosives"/>
-    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie" Caption="Wearables"/>
-    <GuideEntityEmbed Entity="Stimpack" Caption="Chemicals"/>
+    <GuideEntityEmbed Entity="WeaponPistolCobra" Caption="Озброєння"/>
+    <GuideEntityEmbed Entity="AmmoBox7.62x39mmFMJ" State="icon" Caption="Боєприпаси"/>
+    <GuideEntityEmbed Entity="C4" Caption="Вибухівка"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie" Caption="Одяг"/>
+    <GuideEntityEmbed Entity="Stimpack" Caption="Хімікати"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Deception"/>
-    <GuideEntityEmbed Entity="Emag" Caption="Disruption"/>
-    <GuideEntityEmbed Entity="StorageImplanter" Caption="Implants"/>
-    <GuideEntityEmbed Entity="MobMonkeySyndicateAgentNukeops" Caption="Allies"/>
-    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Pointless"/>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Обман"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Порушення"/>
+    <GuideEntityEmbed Entity="StorageImplanter" Caption="Імпланти"/>
+    <GuideEntityEmbed Entity="MobMonkeySyndicateAgentNukeops" Caption="Союзники"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Безглузді"/>
   </Box>
 
-  The purchases that you make should be to help you with your objectives. Some gear may not be of use to you, and you'll have to choose between being sneaky or going loud.
+  Покупки, що ви робите, мають допомогти вам із завданнями. Деяке спорядження може бути вам непотрібним, і вам доведеться обирати між прихованістю і гучністю.
 
-  ## Coordination
-  Codewords are words or phrases that every traitor will know. They provide a discreet way to identify or establish contact with a fellow traitor, which can be useful if your objectives include *[color=cyan]keeping them alive[/color]* or *[color=cyan]helping them with their objectives.[/color]*
+  ## Координація
+  Кодові слова — це слова або фрази, що їх знатиме кожен зрадник. Вони надають непомітний спосіб ідентифікувати або встановити контакт із співзрадником, що може бути корисним, якщо ваші завдання включають *[color=cyan]утримання їх живими[/color]* або *[color=cyan]допомогу їм із їхніми завданнями.[/color]*
 
-  When you find some friends, **you can withdraw [color=red]telecrystals[/color] from your uplink to give to them.** They can put these in their own uplink to spend for themselves.
+  Коли ви знайдете друзів, **ви можете вилучити [color=red]телекристали[/color] з вашого аплінку і передати їх їм.** Вони можуть вкласти їх у свій власний аплінк для витрат.
 
-  Some offers available on your uplink require more than 20 TC to purchase, so if you want them you'll have to share.
+  Деякі пропозиції, доступні у вашому аплінку, вимагають більше 20 ТК для купівлі, тож якщо ви їх хочете, доведеться ділитися.
 
-  ## Assassination
-  One of your objectives may be to *[color=cyan]kill or maroon a crewmember.[/color]*
+  ## Вбивство
+  Одним із ваших завдань може бути *[color=cyan]вбити або висадити члена екіпажу.[/color]*
 
-  You can [color=cyan]maroon[/color] your target by **preventing them from reaching CentComm** via the evacuation shuttle or an escape pod.
+  Ви можете [color=cyan]висадити[/color] вашу ціль, **запобігши їй дістатися до Центрального Командування** через евакуаційний шатл або капсулу втечі.
 
-  If you can't maroon your target or they're too important to leave alive, you'll have to get your hands dirty and [color=cyan]murder[/color] them. Make sure your target is not alive when the **evacuation shuttle gets to CentComm,** and don't let them be resuscitated.
+  Якщо ви не можете висадити вашу ціль або вона надто важлива, щоб залишити живою, доведеться забруднити руки і [color=cyan]вбити[/color] її. Переконайтеся, що ваша ціль не жива, коли **евакуаційний шатл дістанеться до Центрального Командування**, і не дайте її реанімувати.
 
-  Remember, the Syndicate want only your targets dead. [color=red]Try to avoid mass murder or major damage to the station,[/color] as the more innocent lives you take, the more of a liability you become.
+  Пам'ятайте, Синдикат хоче смерті лише ваших цілей. [color=red]Намагайтеся уникати масового вбивства або великих пошкоджень станції,[/color] бо чим більше невинних життів ви заберете, тим більшою загрозою ви станете.
 
-  ## Evasion & Self-Termination
-  Your objectives may require you to *[color=cyan]make it to CentComm without being killed or captured.[/color]* Don't let [color=#cb0000]Security[/color] stop you, complete your other objectives and **come back alive.**
+  ## Ухилення та самознищення
+  Ваші завдання можуть вимагати, щоб ви *[color=cyan]дісталися до Центрального Командування, не бувши вбитим або захопленим.[/color]* Не дайте [color=#cb0000]Безпеці[/color] вас зупинити, виконайте ваші інші завдання і **поверніться живим.**
 
-  Alternatively, your objectives may require you to *[color=cyan]die a glorious death.[/color]* **Make sure you don't come back from the dead,** or else you may wake up in cuffs.
+  Альтернативно, ваші завдання можуть вимагати, щоб ви *[color=cyan]померли славною смертю.[/color]* **Переконайтеся, що ви не повернетеся з мертвих,** або ж можете прокинутися в кайданках.
 
-  ## Appropiation
-  More often than not, you'll have to *[color=cyan]steal a possession of a department head.[/color]*
+  ## Привласнення
+  Частіше за все вам доведеться *[color=cyan]вкрасти володіння голови відділу.[/color]*
 
-  The target may be in their office, or on their person. It may become necessary to kill whoever is carrying it, if you cannot pickpocket them.
+  Ціль може бути в його офісі або при ньому. Може стати необхідним убити того, хто її носить, якщо ви не можете витягнути її кишеньковою крадіжкою.
 
-  You may be tasked with:
-  - Stealing the [color=yellow]Captain[/color]'s **ID Card**, **antique laser pistol**, **jetpack**, or **nuclear authentication disk**.
+  Вас можуть зобов'язати вкрасти:
+  - [color=yellow]Капітан[/color]'s **ID-картку**, **антикварний лазерний пістолет**, **реактивний ранець** або **диск ядерної автентифікації**.
   <Box>
     <GuideEntityEmbed Entity="CaptainIDCard" Caption=""/>
     <GuideEntityEmbed Entity="WeaponAntiqueLaser" Caption=""/>
     <GuideEntityEmbed Entity="JetpackCaptainFilled" Caption=""/>
     <GuideEntityEmbed Entity="NukeDisk" Caption=""/>
   </Box>
-  - Stealing the [color=#5b97bc]Chief Medical Officer[/color]'s **hypospray** or **handheld crew monitor**.
+  - [color=#5b97bc]Головний лікар[/color]'s **гіпоспрей** або **портативний монітор екіпажу**.
   <Box>
     <GuideEntityEmbed Entity="Hypospray" Caption=""/>
     <GuideEntityEmbed Entity="HandheldCrewMonitorEmpty" Caption=""/>
   </Box>
-  - Stealing the [color=#c96dbf]Research Director[/color]'s **experimental hardsuit** or **hand teleporter**.
+  - [color=#c96dbf]Директор з досліджень[/color]'s **експериментальний бронескафандр** або **ручний телепортер**.
   <Box>
     <GuideEntityEmbed Entity="ClothingModsuitResearchDirectorPowerCell" Caption=""/>
     <GuideEntityEmbed Entity="HandTeleporter" Caption=""/>
   </Box>
-  - Stealing the [color=#cb0000]Head of Security[/color]'s **energy shotgun**.
+  - [color=#cb0000]Голова безпеки[/color]'s **енергетичний дробовик**.
   <Box>
     <GuideEntityEmbed Entity="WeaponEnergyShotgun" Caption=""/>
   </Box>
-  - Stealing the [color=#f39f27]Chief Engineer[/color]'s **advanced magboots**.
+  - [color=#f39f27]Головний інженер[/color]'s **вдосконалені магнітні черевики**.
   <Box>
     <GuideEntityEmbed Entity="ClothingShoesBootsMagAdv" Caption=""/>
   </Box>
-  - Stealing the [color=#b18644]Quartermaster[/color]'s **requisition digi-board**.
+  - [color=#b18644]Квартирмейстер[/color]'s **цифрову дошку запитів**.
   <Box>
     <GuideEntityEmbed Entity="BoxFolderQmClipboard" Caption=""/>
   </Box>
-  - Butchering Ian, the [color=#9fed58]Head of Personnel[/color]'s dog, and obtaining the **corgi meat**.
+  - Забити Іана, пса [color=#9fed58]Голови персоналу[/color], і отримати **м'ясо коргі**.
   <Box>
     <GuideEntityEmbed Entity="MobCorgiIan" Caption=""/>
     <GuideEntityEmbed Entity="FoodMeatCorgi" Caption=""/>
