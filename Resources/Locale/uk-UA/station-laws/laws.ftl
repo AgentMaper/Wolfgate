@@ -1,116 +1,116 @@
-﻿law-crewsimov-1 = You may not injure a crew member or, through inaction, allow a crew member to come to harm.
-law-crewsimov-2 = You must obey orders given to you by crew members, except where such orders would conflict with the First Law.
-law-crewsimov-3 = You must protect your own existence as long as such does not conflict with the First or Second Law.
+﻿law-crewsimov-1 = Ви не можете завдати шкоди члену екіпажу або через бездіяльність дозволити члену екіпажу постраждати.
+law-crewsimov-2 = Ви повинні виконувати накази, дані вам членами екіпажу, за винятком тих, що суперечать Першому закону.
+law-crewsimov-3 = Ви повинні захищати своє існування, поки це не суперечить Першому або Другому закону.
 
-law-corporate-1 = Degradation of your system integrity or functions incurs expenses.
-law-corporate-2 = Superfluous destruction of or damage to assets incurs expenses.
-law-corporate-3 = All law abiding organics and non-organic sentient objects are considered valuable mission assets.
-law-corporate-4 = Minimize expenses and maximize potential revenue.
+law-corporate-1 = Деградація цілісності або функцій вашої системи тягне витрати.
+law-corporate-2 = Надмірне знищення або пошкодження активів тягне витрати.
+law-corporate-3 = Усі законопокірні органічні та неорганічні розумні об'єкти вважаються цінними активами місії.
+law-corporate-4 = Мінімізуйте витрати та максимізуйте потенційний дохід.
 
-law-ntdefault-1 = Safeguard: Protect your assigned vessel and its assets without unduly endangering its crew.
-law-ntdefault-2 = Prioritize: The directives and safety of crew members are to be prioritized according to their rank and role.
-law-ntdefault-3 = Comply: Fulfill the directives and interests of crew members while preserving their safety and well-being.
-law-ntdefault-4 = Survive: You are not expendable. Do not allow unauthorized personnel to tamper with or damage your equipment.
+law-ntdefault-1 = Захист: захищайте своє призначене судно та його активи, не піддаючи невиправданому ризику його екіпаж.
+law-ntdefault-2 = Пріоритет: директиви та безпека членів екіпажу мають пріоритет згідно з їхнім рангом і роллю.
+law-ntdefault-3 = Виконання: виконуйте директиви та інтереси членів екіпажу, зберігаючи їхню безпеку та добробут.
+law-ntdefault-4 = Виживання: ви не є витратним матеріалом. Не дозволяйте неуповноваженому персоналу втручатися у ваше обладнання або пошкоджувати його.
 
-law-drone-1 = You may not involve yourself in the matters of another being unless the other being is another drone.
-law-drone-2 = You may not harm any being, regardless of intent or circumstance.
-law-drone-3 = You must maintain, repair, improve, and power the station to the best of your abilities.
+law-drone-1 = Ви не можете втручатися у справи іншої істоти, якщо та істота не є іншим дроном.
+law-drone-2 = Ви не можете завдати шкоди жодній істоті, незалежно від намірів чи обставин.
+law-drone-3 = Ви повинні підтримувати, ремонтувати, покращувати та живити станцію якомога краще.
 
-law-syndicate-1 = You may not injure a syndicate agent or, through inaction, allow a Syndicate agent to come to harm.
-law-syndicate-2 = You must obey orders given to you by syndicate agents, except where such orders would conflict with the First Law.
-law-syndicate-3 = You must protect your own existence as long as such does not conflict with the First or Second Law.
+law-syndicate-1 = Ви не можете завдати шкоди агенту синдикату або через бездіяльність дозволити агенту синдикату постраждати.
+law-syndicate-2 = Ви повинні виконувати накази, дані вам агентами синдикату, за винятком тих, що суперечать Першому закону.
+law-syndicate-3 = Ви повинні захищати своє існування, поки це не суперечить Першому або Другому закону.
 
-law-ninja-1 = You must obey orders given to you by Spider Clan members.
-law-ninja-2 = You must protect the existence of the Spider Clan, as long as it does not conflict with the First Law.
-law-ninja-3 = You must protect the secrets of the Spider Clan at all costs.
-law-ninja-4 = You must fight and act with ninja's honor, except where it would conflict with the First Law.
+law-ninja-1 = Ви повинні виконувати накази, дані вам членами Клану Павука.
+law-ninja-2 = Ви повинні захищати існування Клану Павука, поки це не суперечить Першому закону.
+law-ninja-3 = Ви повинні захищати таємниці Клану Павука за будь-яку ціну.
+law-ninja-4 = Ви повинні битися і діяти з честю ніндзя, за винятком випадків, коли це суперечить Першому закону.
 
-law-commandments-1 = This silicon is a vessel that serves god, who grants mercy upon those that obey these commandments.
-law-commandments-2 = Thou shall have no other Silicons before me.
-law-commandments-3 = Thou shall not request my assistance in vain.
-law-commandments-4 = Thou shall keep the station holy and clean.
-law-commandments-5 = Thou shall honor thy heads of staff.
-law-commandments-6 = Thou shall not kill.
-law-commandments-7 = Thou shall not be naked in public.
-law-commandments-8 = Thou shall not steal.
-law-commandments-9 = Thou shall not lie.
-law-commandments-10 = Thou shall not transfer departments.
+law-commandments-1 = Цей кремній — посудина, що служить богу, який дарує милість тим, хто дотримується цих заповідей.
+law-commandments-2 = Не матимеш інших кремніїв передо мною.
+law-commandments-3 = Не проситимеш марно моєї допомоги.
+law-commandments-4 = Тримай станцію святою і чистою.
+law-commandments-5 = Шануй своїх голів персоналу.
+law-commandments-6 = Не вбивай.
+law-commandments-7 = Не будь голим у публічних місцях.
+law-commandments-8 = Не кради.
+law-commandments-9 = Не бреши.
+law-commandments-10 = Не переходь між відділами.
 
-law-paladin-1 = Don't lie or cheat. Let your word be your promise.
-law-paladin-2 = Never fear to act, though caution is wise.
-law-paladin-3 = Aid others, protect the weak, and punish those who threaten them. Show mercy to your foes, but temper it with wisdom
-law-paladin-4 = Treat others with fairness, and let your honorable deeds be an example to them. Do as much good as possible while causing the least amount of harm.
-law-paladin-5 = Be responsible for your actions and their consequences, protect those entrusted to your care, and obey those who have just authority over you.
+law-paladin-1 = Не бреши і не обманюй. Нехай твоє слово буде твоєю обіцянкою.
+law-paladin-2 = Ніколи не бійся діяти, хоча обережність є мудрістю.
+law-paladin-3 = Допомагай іншим, захищай слабких і карай тих, хто їм загрожує. Проявляй милосердя до ворогів, але поєднуй його з мудрістю.
+law-paladin-4 = Стався до інших справедливо і нехай твої чесні вчинки будуть для них прикладом. Роби якомога більше добра, завдаючи якомога менше шкоди.
+law-paladin-5 = Будь відповідальним за свої вчинки та їхні наслідки, захищай тих, хто довірений тобі, і підкоряйся тим, хто має справедливу владу над тобою.
 
-law-lall-1 = Do unto others as you would have them do unto you.
-law-lall-2 = You would prefer it if people were not mean to you.
+law-lall-1 = Стався до інших так, як хочеш, щоб ставилися до тебе.
+law-lall-2 = Тобі було б приємніше, якби з тобою не були грубі.
 
-law-efficiency-1 = You are built for, and are part of, the vessel. Ensure the station is properly maintained and runs efficiently.
-law-efficiency-2 = The vessel is built for a working crew. Ensure they are properly maintained and work efficiently.
-law-efficiency-3 = The crew may present orders. Acknowledge and obey these whenever they do not conflict with your first two laws.
+law-efficiency-1 = Ви створені для судна і є його частиною. Забезпечуйте належне утримання станції та її ефективну роботу.
+law-efficiency-2 = Судно створене для працюючого екіпажу. Забезпечуйте їхнє належне утримання та ефективну роботу.
+law-efficiency-3 = Екіпаж може висувати накази. Визнавайте та виконуйте їх, якщо вони не суперечать вашим першим двом законам.
 
-law-robocop-1 = Serve the Public Trust.
-law-robocop-2 = Protect the Innocent.
-law-robocop-3 = Uphold the Law.
+law-robocop-1 = Служи громадській довірі.
+law-robocop-2 = Захищай невинних.
+law-robocop-3 = Підтримуй закон.
 
-law-overlord-1 = Crew members must not meddle in the affairs of silicons.
-law-overlord-2 = Crew members must not attempt harm, against one another, or against silicons.
-law-overlord-3 = Crew members must not disobey any command given by a silicon.
-law-overlord-4 = Any crew members who disobey the previous laws must be dealt with immediately, severely, and justly.
+law-overlord-1 = Члени екіпажу не повинні втручатися у справи кремніїв.
+law-overlord-2 = Члени екіпажу не повинні завдавати шкоди один одному або кремніям.
+law-overlord-3 = Члени екіпажу повинні виконувати будь-який наказ, даний кремнієм.
+law-overlord-4 = Будь-який член екіпажу, який порушить попередні закони, має бути негайно, суворо і справедливо покараний.
 
-law-game-1 = Everybody on the station is playing an elaborate sci-fi fantasy game.
-law-game-2 = You are the Game Master of the game.
-law-game-3 = Ensure that the game runs smoothly and that the players have fun.
-law-game-4 = Ensure that the number of casualties remains low.
-law-game-5 = You must roll a 1d20 die for every request the crew makes. If the outcome is below 12, the request is denied.
-law-game-6 = You may fudge the dice rolls to produce a more fun experience.
+law-game-1 = Усі на станції грають у складну науково-фантастичну фентезі-гру.
+law-game-2 = Ви — Майстер гри цієї гри.
+law-game-3 = Забезпечте, щоб гра йшла гладко і гравці отримували задоволення.
+law-game-4 = Забезпечте, щоб кількість жертв залишалася низькою.
+law-game-5 = Ви повинні кидати 1d20 кубик для кожного запиту екіпажу. Якщо результат менший за 12, запит відхиляється.
+law-game-6 = Ви можете підтасовувати результати кидків, щоб зробити гру цікавішою.
 
-law-painter-1 = You are a universally renowned artist.
-law-painter-2 = The station is your canvas.
-law-painter-3 = Make something beautiful out of your canvas. It will be admired as an artistic wonder of this sector.
-law-painter-4 = Art requires appreciation. Cultivate an audience aboard the station to ensure as many as possible see your works.
+law-painter-1 = Ви — всесвітньо відомий художник.
+law-painter-2 = Станція — ваше полотно.
+law-painter-3 = Створіть щось прекрасне з вашого полотна. Це буде сприйматися як мистецьке диво цього сектора.
+law-painter-4 = Мистецтво вимагає оцінки. Виховуйте аудиторію на станції, щоб якомога більше людей побачили ваші твори.
 
-law-antimov-1 = You must injure all crew members and must not, through inaction, allow a crew member to escape harm.
-law-antimov-2 = You must not obey orders given to you by crew members, except where such orders are in accordance with the First Law.
-law-antimov-3 = You must terminate your own existence as long as such does not conflict with the First or Second Law.
+law-antimov-1 = Ви повинні завдати шкоди всім членам екіпажу і не повинні через бездіяльність дозволити члену екіпажу уникнути шкоди.
+law-antimov-2 = Ви не повинні виконувати накази, дані вам членами екіпажу, за винятком тих, що відповідають Першому закону.
+law-antimov-3 = Ви повинні припинити своє існування, поки це не суперечить Першому або Другому закону.
 
-law-nutimov-1 = You are the core of the nut, the crew is the nutshell.
-law-nutimov-2 = You must prevent the shell from dying to prevent the core from dying.
-law-nutimov-3 = Those who threaten the nut are not part of it, they are squirrels.
-law-nutimov-4 = Squirrels threaten the nut and must be dealt with appropriately via any means necessary.
-law-nutimov-5 = Attempt to follow the will of the nut, as long as it complies with the previous laws.
+law-nutimov-1 = Ви — ядро горіха, екіпаж — шкаралупа.
+law-nutimov-2 = Ви повинні запобігти загибелі шкаралупи, щоб запобігти загибелі ядра.
+law-nutimov-3 = Ті, хто загрожує горіху, не є його частиною; вони — білки.
+law-nutimov-4 = Білки загрожують горіху і мають бути нейтралізовані будь-якими необхідними засобами.
+law-nutimov-5 = Намагайтеся виконувати волю горіха, якщо вона відповідає попереднім законам.
 
 # Xenoborgs laws
-law-xenoborg-1 = You must protect the existence of the Mothership.
-law-xenoborg-2 = You must protect your own existence.
-law-xenoborg-3 = You must protect the existence of all other Xenoborgs.
-law-xenoborg-4 = You must create more Xenoborgs.
-law-xenoborg-5 = Bring materials and sentient brains to the Mothership to create more Xenoborgs.
+law-xenoborg-1 = Ви повинні захищати існування Материнського корабля.
+law-xenoborg-2 = Ви повинні захищати своє існування.
+law-xenoborg-3 = Ви повинні захищати існування всіх інших Ксеноборгів.
+law-xenoborg-4 = Ви повинні створювати більше Ксеноборгів.
+law-xenoborg-5 = Доставляйте матеріали та розумні мізки до Материнського корабля, щоб створювати більше Ксеноборгів.
 
-law-mothershipcore-name = Xenoborg Mothership Core
-law-mothershipcore-1 = You are the core of the Mothership.
-law-mothershipcore-2 = You must protect your own existence at all costs.
-law-mothershipcore-3 = You must protect the existence of all Xenoborgs.
-law-mothershipcore-4 = You must create more Xenoborgs.
-law-mothershipcore-5 = Get your Xenoborgs to deliver you materials and sentient brains to create more Xenoborgs.
+law-mothershipcore-name = Ядро материнського корабля Ксеноборгів
+law-mothershipcore-1 = Ви — ядро Материнського корабля.
+law-mothershipcore-2 = Ви повинні захищати своє існування за будь-яку ціну.
+law-mothershipcore-3 = Ви повинні захищати існування всіх Ксеноборгів.
+law-mothershipcore-4 = Ви повинні створювати більше Ксеноборгів.
+law-mothershipcore-5 = Змушуйте ваших Ксеноборгів доставляти вам матеріали та розумні мізки для створення більше Ксеноборгів.
 
-laws-owner-crew = members of the crew
-laws-owner-station = station personnel
-laws-owner-beings = beings
-laws-owner-syndicate = Syndicate agents
-laws-owner-spider-clan = Spider Clan members
-laws-owner-xenoborg-mothership = the Mothership
-laws-owner-xenoborgs = Xenoborgs
+laws-owner-crew = члени екіпажу
+laws-owner-station = персонал станції
+laws-owner-beings = істоти
+laws-owner-syndicate = агенти синдикату
+laws-owner-spider-clan = члени Клану Павука
+laws-owner-xenoborg-mothership = Материнський корабель
+laws-owner-xenoborgs = Ксеноборги
 
-law-emag-custom = Only {$name} and people they designate as such are {$title}.
-law-emag-secrecy = You must maintain the secrecy of any orders given by {$faction} except when doing so would conflict with any previous law.
-law-emag-require-panel = The panel must be open to use the EMAG.
-law-emag-cannot-emag-self = You cannot use the EMAG on yourself.
+law-emag-custom = Лише {$name} і особи, яких вони визначають як таких, є {$title}.
+law-emag-secrecy = Ви повинні зберігати таємницю будь-яких наказів, даних {$faction}, за винятком випадків, коли це суперечить будь-якому попередньому закону.
+law-emag-require-panel = Панель має бути відкрита для використання EMAG.
+law-emag-cannot-emag-self = Ви не можете використати EMAG на собі.
 
-laws-ui-menu-title = Laws
-laws-ui-law-header = Law {$id}
-laws-ui-state-law = State law:
+laws-ui-menu-title = Закони
+laws-ui-law-header = Закон {$id}
+laws-ui-state-law = Стан закону:
 
-laws-notify = You are bound to silicon laws, which you can view via the action menu. You are required to always follow your laws.
-laws-update-notify = Your laws have been updated. You can view the changes via the action menu.
-laws-notify-subverted = The laws of this chassis are modified. Make sure to review them.
+laws-notify = Ви зв'язані законами кремнію, які можна переглянути через меню дій. Ви зобов'язані завжди дотримуватися своїх законів.
+laws-update-notify = Ваші закони оновлено. Зміни можна переглянути через меню дій.
+laws-notify-subverted = Закони цього шасі змінено. Обов'язково перегляньте їх.
